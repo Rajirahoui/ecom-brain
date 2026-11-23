@@ -189,7 +189,7 @@ def _nombres_offre(offre: dict) -> set:
     return ok
 
 
-def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date) -> tuple[list, list]:
+def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date, handle: str | None = None) -> tuple[list, list]:
     f, a = [], []
     voisin = (lambda nom: _lire(Path(niche_dir) / nom)) if niche_dir else (lambda nom: None)
 
@@ -235,6 +235,9 @@ def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date) -> t
             vus.add(p["handle"])
             if not p["variantes"] or any(v["prix_ttc"] <= 0 for v in p["variantes"]):
                 f.append(f"produit {p['handle']} : variantes[] vide ou prix_ttc <= 0")
+        if d["prix_ttc"] <= 0:
+            f.append("prix_ttc doit être > 0")
+            return f, a
         pv = d["prix_ttc"] / 1.2
         marge = (pv - d["couts"]["cout_livre"] - d["couts"]["frais_variables_ht"]) / pv * 100
         if abs(marge - d["marge_nette_pct"]) > 1:
@@ -246,7 +249,13 @@ def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date) -> t
         offre = voisin("offre.json")
         handles = {p["handle"] for p in (offre or {}).get("produits", [])}
         if offre is None and niche_dir:
-            a.append("offre.json absent, handles et nombres non recoupés")
+            f.append("offre.json absent : la copy ne peut pas être vérifiée")
+        if not d["produits"]:
+            f.append("aucun produit")
+        for ident, t in [("hero." + k, d["hero"][k]) for k in ("headline", "subheadline", "cta")] + \
+                [("pages." + k, v) for k, v in d["pages"].items()]:
+            if not t.strip():
+                f.append(f"{ident} vide")
         textes_hero = list(d["hero"].values()) + list(d["pages"].values())
         for t in textes_hero:
             _texte_client(t, "hero/pages", bannis, f)
@@ -259,8 +268,18 @@ def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date) -> t
             h = p["handle"]
             if offre is not None and h not in handles:
                 f.append(f"{h} : handle absent de offre.json produits[]")
-            if not p["brief_applique"].strip():
-                f.append(f"{h} : brief_applique vide")
+            for k in ("titre", "h1", "accroche", "description_html", "brief_applique"):
+                if not p[k].strip():
+                    f.append(f"{h} : {k} vide")
+            for k in ("title", "description"):
+                if not p["seo"][k].strip():
+                    f.append(f"{h} : seo.{k} vide")
+            for k in ("benefices", "recevez", "specs", "alt"):
+                if not p[k]:
+                    f.append(f"{h} : {k} vide")
+            if any(not x.strip() for k in ("benefices", "recevez", "alt") for x in p[k]) or \
+                    any(not (x["cle"].strip() and x["valeur"].strip()) for x in p["specs"]):
+                f.append(f"{h} : entrée vide dans benefices, recevez, specs ou alt")
             for b in p["benefices"]:
                 if "\n" in b or len(b) > budget:
                     f.append(f"{h} : bénéfice {b!r} sur plusieurs lignes ou > {budget} car.")
@@ -288,6 +307,12 @@ def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date) -> t
     elif metier == "images":
         if d["nombre_vise"] > 10:
             f.append(f"nombre_vise {d['nombre_vise']} > 10")
+        if handle and d["produit"] != handle:
+            f.append(f"produit {d['produit']!r} différent du handle {handle!r}")
+        if not d["images"]:
+            f.append("images[] vide")
+        elif len(d["images"]) < d["nombre_vise"]:
+            a.append(f"{len(d['images'])} images sur {d['nombre_vise']}")
         vus = set()
         for im in d["images"]:
             n = f"image {im['n']}"
@@ -329,7 +354,7 @@ def _nombres(t: str, autorises: set, ident: str, f: list):
             f.append(f"{ident} : nombre {n!r} absent de la fiche fournisseur et de offre.json")
 
 
-def verifier_donnees(metier: str, d: dict, niche_dir: Path | None = None, aujourdhui: date | None = None) -> tuple[list[str], list[str]]:
+def verifier_donnees(metier: str, d: dict, niche_dir: Path | None = None, aujourdhui: date | None = None, handle: str | None = None) -> tuple[list[str], list[str]]:
     if metier not in METIERS:
         return [f"faute: {metier} : métier inconnu"], []
     if not isinstance(d, dict):
@@ -340,7 +365,7 @@ def verifier_donnees(metier: str, d: dict, niche_dir: Path | None = None, aujour
     _check(d, SCHEMAS[metier], "", brut)
     if brut:  # sans schéma valide, les règles de cohérence liraient des clés absentes
         return [f"faute: {metier} : {x}" for x in brut], []
-    f, a = _regles(metier, d, niche_dir, aujourdhui or date.today())
+    f, a = _regles(metier, d, niche_dir, aujourdhui or date.today(), handle)
     return [f"faute: {metier} : {x}" for x in f], [f"avertissement: {metier} : {x}" for x in a]
 
 
@@ -354,7 +379,7 @@ def verifier(niche_dir: Path, metier: str, handle: str | None = None) -> tuple[l
     d = _lire(p)
     if d is None:
         return [f"faute: {metier} : {p.name} illisible (JSON invalide)"], []
-    return verifier_donnees(metier, d, Path(niche_dir))
+    return verifier_donnees(metier, d, Path(niche_dir), handle=handle)
 
 
 def main(argv=None) -> int:

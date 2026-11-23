@@ -169,6 +169,50 @@ def test_fichier_absent_ou_illisible():
         _a(vm.verifier(n, "images")[0], "handle")
 
 
+def test_copy_vide_est_fautif():
+    d = json.loads((FIX / "copy-ok.json").read_text())
+    p = d["produits"][0]
+    for k in ("titre", "h1", "accroche", "description_html"):
+        p[k] = ""
+    p.update(benefices=[], recevez=[], specs=[], alt=[])
+    p["seo"] = {"title": "", "description": ""}
+    d["hero"].update(headline="", subheadline="", cta="")
+    d["pages"] = {"livraison": "", "retours": "", "a_propos": ""}
+    f = vm.verifier_donnees("copy", d)[0]
+    _a(f, "h1 vide", "benefices vide", "seo.title vide", "hero.cta vide", "pages.retours vide", "specs vide", "alt vide")
+
+
+def test_copy_sans_produit_et_sans_offre():
+    d = json.loads((FIX / "copy-ok.json").read_text())
+    d["produits"] = []
+    _a(vm.verifier_donnees("copy", d)[0], "aucun produit")
+    with tempfile.TemporaryDirectory() as t:
+        n = _niche(Path(t))
+        (n / "offre.json").unlink()
+        _a(vm.verifier(n, "copy")[0], "offre.json absent : la copy ne peut pas")
+
+
+def test_offre_prix_zero_sans_traceback():
+    with tempfile.TemporaryDirectory() as t:
+        n = _niche(Path(t))
+        d = json.loads((n / "offre.json").read_text())
+        d["prix_ttc"] = 0
+        (n / "offre.json").write_text(json.dumps(d))
+        r = subprocess.run([sys.executable, str(SCRIPT), "offre", str(n)], capture_output=True, text=True)
+        assert r.returncode == 1 and "prix_ttc doit être > 0" in r.stdout and "Traceback" not in r.stderr, (r.stdout, r.stderr)
+
+
+def test_images_vide_ou_incomplet_et_handle():
+    d = json.loads((FIX / "images-ok.json").read_text())
+    d["nombre_vise"] = 5
+    f, a = vm.verifier_donnees("images", d)
+    assert f == [] and any("2 images sur 5" in x for x in a), (f, a)
+    d["images"] = []
+    _a(vm.verifier_donnees("images", d)[0], "images[] vide")
+    d = json.loads((FIX / "images-ok.json").read_text())
+    _a(vm.verifier_donnees("images", d, handle="autre")[0], "différent du handle")
+
+
 def test_cli_codes_de_sortie():
     with tempfile.TemporaryDirectory() as t:
         n = _niche(Path(t), "persona")
