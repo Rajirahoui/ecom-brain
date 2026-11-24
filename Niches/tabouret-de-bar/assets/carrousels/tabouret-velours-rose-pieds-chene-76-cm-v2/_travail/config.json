@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en velours rose poudré : coque d'une pièce à haut dossier arrondi (45 cm), coussin d'assise intégré à couture de bord, quatre pieds carrés en chêne clair évasés, croisillon sous l'assise, repose-pieds en croix à 30 cm du sol, assise fixe à 76 cm, hauteur totale 112 cm, vendu À L'UNITÉ (Temu 603566550946187). PC, 24-11. Décor D14 (noir mat et noyer : le rose et le chêne clair ressortent). Références : 1 = galerie/01 (trois-quarts sur fond blanc), 2 = galerie/02 (face), 3 = galerie/03 (profil), 6 = galerie/01 recadrée sur la coque (macro). Seulement trois photos (detail/ = les mêmes) : pas de vue de dos ni de cotes : 9 = trois-quarts depuis l'autre côté, 10 = gros plan des pieds et du repose-pieds ; cotes de la fiche (112 cm, 76 cm). Petite étiquette noire à logo sur le flanc des photos : jamais reprise (contrôle après génération). Aucun avis : 12 = situation.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool in a three-quarter view on white: the exact shape of the pink velvet shell, the seat cushion, the four light oak legs and the cross footrest. Image 2 = supplier picture of the same stool from the front. Image 3 = supplier picture of the same stool from the side: the high backrest rising from the seat.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool with a ONE-PIECE SHELL upholstered in POWDER PINK VELVET (a soft pale rose pink with a gentle sheen), like images 1 to 3. Not bright pink, not fuchsia, not peach, not lilac;\n- the shell has a HIGH BACKREST (about 45 cm) shaped like a tulip: narrower near the seat, wider and softly rounded at the top, gently curved around the back, with small side wings at seat level;\n- a padded SEAT CUSHION inside the shell, with a thin seam along its edge;\n- FOUR SQUARE LEGS in LIGHT OAK with a visible grain, splayed outward toward the floor, joined under the seat by a wooden cross frame;\n- a CROSS-SHAPED wooden FOOTREST: rails from the four legs meeting at the center, about 30 cm above the floor, like image 1;\n- small pads under the feet.\nSeat height 76 cm, fixed; total height 112 cm; seat about 48 x 42 cm. No metal, no armrests, no buttons, no label, no tag, no logo on the shell, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft powder pink velvet with a gentle sheen and light nap variations, satin light oak with a visible straight grain. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the pink velvet shells and the seats face the camera",
+ "decor": "D14",
+ "h": 102,
+ "ecart": 26,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top of each backrest rises well above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few eucalyptus branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the black backsplash just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The powder pink velvet and the light oak legs stand out clearly against the walnut island and the matte black cabinets.",
+ "vues": {
+  "02-gauche": ", the pink velvet shell with its high tulip backrest, the seat cushion, the four splayed light oak legs and the cross footrest",
+  "02-droite": ": the high backrest seen from the front, the seat cushion, the four splayed oak legs and the cross footrest",
+  "06": ": the high backrest rising from the seat and leaning back slightly, the seat cushion edge-on, two splayed oak legs in front covering the two behind, and the footrest rail",
+  "08": ": the high pink backrest centered above the seat cushion, the four splayed oak legs symmetrical and the cross footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "oak legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four splayed square light oak legs and the cross-shaped wooden footrest meeting at the center, with the small pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours",
+  "refs": [
+   "refs/6-fournisseur-velours.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the pink velvet shell and seat seen close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the edge of the seat cushion inside the shell.\n\nCOMPOSITION\n- The front edge of the seat cushion with its thin seam crosses the frame in a soft curve; above it the inside of the shell, below it the rounded rim of the shell.\n- Macro lens, shallow depth of field: the seam is sharp, the edges melt into blur. Soft directional light from the upper left, grazing the velvet so its short pile and soft sheen read.\n\nTHE MATERIAL\n- Soft powder pink velvet, short pile, gentle sheen; tone-on-tone seam. NOT bright pink, NOT fuchsia, NOT peach.\n\nRULES\nNo text, no logo, no label, no watermark, no person, no hand, no object.\nReal photograph look, natural pile. Not a 3D render."
+ }
+}

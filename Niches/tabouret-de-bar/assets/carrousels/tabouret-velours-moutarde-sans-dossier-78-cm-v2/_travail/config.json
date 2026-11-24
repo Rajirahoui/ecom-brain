@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise carrée de 28 x 28 cm, coussin épais en velours moutarde (30 mm de mousse), piètement en tube carré d'acier noir mat : quatre pieds droits, ceinture sous l'assise, cadre repose-pieds carré à 20 cm du sol, hauteur 78 cm, vendu À L'UNITÉ (Temu 609216060357533). PC, 24-11. Décor D25 (damier beige : le moutarde et le noir ressortent). Références : 1 = galerie/01 (vue presque de face sur fond blanc), 2 = galerie/02 (assise de près), 3 = galerie/03 (piètement et repose-pieds de près), 6 = galerie/02 (velours, macro). galerie/04 (cinq tabourets d'autres couleurs) : écartée, seul le moutarde est en vente. Pas de photo de cotes : cote de la fiche (78 cm). Sans dossier : 9 = vue plongeante, 10 = gros plan des pieds. Aucun avis : 12 = situation.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool on white: the exact square mustard velvet seat, the four straight square black legs and the footrest frame. Image 2 = supplier close-up of the seat: the thick square cushion and the velvet. Image 3 = supplier close-up of the black square-tube legs and the low square footrest frame.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a simple BACKLESS bar stool;\n- the SEAT is a small SQUARE cushion (28 x 28 cm, about 5 cm thick) upholstered in MUSTARD VELVET (a warm golden ochre-mustard with a soft sheen), with straight sides and softly rounded edges, like images 1 and 2. Not bright yellow, not orange, not brown;\n- FOUR STRAIGHT vertical legs in SQUARE-SECTION matte BLACK steel tube, not splayed, the stool forming a tall narrow column;\n- a black square-tube apron frame just under the seat, joining the tops of the four legs;\n- a SQUARE black footrest FRAME of four square-tube rails joining the legs low down, about 20 cm above the floor, like images 1 and 3;\n- small pads under the feet.\nTotal height 78 cm, the seat on top; footprint about 30 x 30 cm. No backrest, no armrests, no round tubes, no wood, no chrome, no gold, no buttons, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft mustard velvet with a gentle sheen and light nap variations, matte black powder-coated square steel. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the square mustard seats and the straight black legs face the camera",
+ "decor": "D25",
+ "h": 105,
+ "ecart": 25,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 35,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream stoneware jug with a few dried grasses",
+  "an empty round walnut board"
+ ],
+ "prise": "on the off-white plastered wall just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The mustard velvet seats and the black frames stand out clearly against the warm off-white plaster counter.",
+ "vues": {
+  "02-gauche": ", the square mustard velvet seat, the four straight square black legs, the apron under the seat and the low square footrest frame",
+  "02-droite": ": the square seat seen from one side, two straight black legs in front and the footrest rail between them",
+  "06": ": the square seat edge-on, two straight black legs in front covering the two behind, the apron under the seat and the footrest rail low down",
+  "08": ": the square mustard seat, the four straight square black legs, the apron and the low square footrest frame"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "black legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four straight square black steel legs and the low square footrest frame of square tubes, with the small pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours",
+  "refs": [
+   "refs/6-fournisseur-velours.jpg",
+   "refs/1-fournisseur-face.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the mustard velvet seat seen close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat.\n\nCOMPOSITION\n- The softly rounded corner of the thick square cushion fills the frame: the top of the seat above, the straight side below, the velvet wrapping around the corner.\n- Macro lens, shallow depth of field: the corner is sharp, the far part melts into blur. Soft directional light from the upper left, grazing the velvet so its short pile and soft sheen read, with lighter and darker zones where the nap turns.\n\nTHE MATERIAL\n- Warm golden ochre-mustard velvet, soft short pile. NOT bright yellow, NOT orange, NOT brown.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural pile. Not a 3D render."
+ }
+}
