@@ -1,4 +1,5 @@
-"""Plan du site HTML du store tabouret, lié depuis l'en-tête (Raji, 2026-11-24 : « mets le sitemap dans le header »).
+"""Plan du site HTML du store tabouret, lié depuis le pied de page (Raji, 2026-11-25 : « le sitemap doit être mis dans
+le footer », après un premier essai dans l'en-tête le 24/11 ; l'en-tête est revenu à la maquette).
 
 La page /pages/plan-du-site (modèle page.plan-du-site) liste les collections du méga-menu, tous les modèles
 en ligne, les articles du blog et les pages d'aide. Règle de Raji : « tabouret de bar » dans chaque Hn ; la page
@@ -12,6 +13,7 @@ MANUEL = Path(__file__).resolve().parent.parent / "Niches/tabouret-de-bar/theme-
 SECTION_F = MANUEL / "sections/tb-plan-du-site.liquid"
 GABARIT_F = MANUEL / "templates/page.plan-du-site.json"
 ENTETE = (MANUEL / "sections/tb-header.liquid").read_text(encoding="utf-8")
+PIED = (MANUEL / "sections/tb-footer.liquid").read_text(encoding="utf-8")
 CSS = (MANUEL / "assets/tb-commun.css").read_text(encoding="utf-8")
 URL = "/pages/plan-du-site"
 
@@ -49,18 +51,17 @@ def test_contenu_collections_modeles_articles_pages():
         assert page in s, page
 
 
-def test_lien_dans_l_entete_pc_et_mobile():
-    menu_pc = ENTETE.split('<nav class="menu"')[1].split("</nav>")[0]
-    menu_mobile = ENTETE.split('aria-label="Menu mobile"')[1].split("</nav>")[0]
-    assert URL in menu_pc and URL in menu_mobile
+def test_lien_dans_le_pied_de_page_pas_dans_l_entete():
+    colonne_aide = PIED.split('<p class="t">Aide</p>')[1].split("</ul>")[0]
+    assert URL in colonne_aide
+    assert URL not in ENTETE
 
 
 def test_style_du_plan():
     assert re.search(r"\.tb \.tb-plan\{", CSS)
 
 
-def test_entete_tient_de_1024_a_1599_px():
-    """6 liens dans le menu : sans resserrer, l'en-tête dépasse l'écran sous 1280 px et colle à la recherche à 1366 px (mesuré le 24/11)."""
-    bloc = re.search(r"@media \(min-width:1024px\) and \(max-width:1599px\)\{/\* entete-6-liens \*/(.*?)\n\}", CSS, re.S)
-    assert bloc and "grid-template-columns:auto 1fr auto" in bloc.group(1) and "clamp(" in bloc.group(1)
-    assert re.search(r"@media \(min-width:1024px\) and \(max-width:1279px\)\{/\* entete-etroit \*/", CSS)
+def test_entete_revenu_a_la_maquette():
+    """Le resserrement du menu (24/11) ne servait qu'au 6e lien : retiré avec lui."""
+    for trace in ("entete-6-liens", "entete-etroit", "tb-plan-lien"):
+        assert trace not in CSS, trace

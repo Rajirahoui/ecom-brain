@@ -181,20 +181,4 @@
 .tb .tb-plan a:hover{text-decoration:underline}
 .tb .tb-plan-liste{columns:3 240px;column-gap:32px}
 .tb .tb-plan-liste+.tb-plan-st{margin-top:22px}
-.tb .menu a.tb-plan-lien{white-space:nowrap}
 @media (max-width:767px){.tb .tb-plan h1{font-size:26px}.tb .tb-plan-t{font-size:21px}.tb .tb-plan-grille{grid-template-columns:repeat(2,1fr);gap:20px 16px}}
-
-/* ---- En-tête à 6 liens (plan du site, 2026-11-24). Le menu prend la place libre entre le logo et la droite, ses écarts se resserrent
-   avec la largeur. Sans ça (mesuré le 24/11), l'en-tête dépasse l'écran sous 1280 px et le menu colle à la recherche à 1366 px.
-   Au-delà de 1599 px, l'en-tête reste celui de la maquette. ---- */
-@media (min-width:1024px) and (max-width:1599px){/* entete-6-liens */
-  .tb .entete{grid-template-columns:auto 1fr auto;column-gap:24px}
-  .tb .menu{justify-content:center;gap:clamp(14px, calc((100vw - 1160px) / 5), 46px)}
-  .tb .menu a{white-space:nowrap}
-}
-@media (min-width:1024px) and (max-width:1279px){/* entete-etroit */
-  .tb .entete{padding:0 20px}
-  .tb .menu{font-size:13px;letter-spacing:0;gap:clamp(12px, calc((100vw - 920px) / 5), 30px)}
-  .tb .recherche{position:relative;min-width:0;width:44px;height:44px;padding:0;border-bottom:0;justify-content:center}
-  .tb .recherche span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-}

@@ -30,6 +30,7 @@ updated: 2026-11-16
     - Avec 6 liens, l'en-tête dépassait l'écran sous 1280 px et touchait la recherche à 1366 px. De 1024 à 1599 px, le menu occupe la place libre entre le logo et la droite, et ses écarts se resserrent avec la largeur. De 1024 à 1279 px, la recherche passe en icône. Mesuré de 1024 à 1920 px : au moins 30 px de chaque côté du menu, icônes dans l'écran. Rien ne change à partir de 1600 px.
     - Ajouté sur la même copie `212286079301` que le carrousel PC (un « go » publie les deux). MD5 vérifiés, préversion contrôlée (rôle unpublished). **En attente du « go ».**
     - Constat, hors demande : l'accueil en ligne déborde déjà en largeur de 1024 à 1180 px, à cause d'une section du corps de page, pas de l'en-tête.
+    - 2026-11-25, Raji : « le sitemap doit être mis dans le footer ». Lien déplacé dans la colonne « Aide » du pied de page ; retiré de l'en-tête (PC et menu mobile) avec le resserrement du menu, qui ne servait qu'à lui. En-tête de la copie = celui du thème en ligne (fichier identique, positions mesurées identiques de 390 à 1920 px). MD5 vérifiés. **En attente du « go »** (publie aussi le carrousel PC).
   - ⚠️ `tb_theme_build.py` effacerait le blog : `tb-blog.css`, `tb-article`, `tb-blog` et le layout du 23/11 ne sont que dans `theme-src/build/`, pas dans `manuel/`. Ne pas lancer le build complet avant de les y reporter.
 
 ## [2026-11-24] — Tabouret de bar : article n° 2 du robot blog (matin, PC)
