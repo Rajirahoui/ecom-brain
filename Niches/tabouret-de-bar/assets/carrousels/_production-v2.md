@@ -127,9 +127,10 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N17 | `tabouret-chenille-noire-dossier-bandeau-65-cm-lot-4` | 609759910552518 | D13 | brouillon créé `16403594707269`, 12 médias vérifiés |
 | N18 | `tabouret-exterieur-hdpe-noir-accoudoirs-70-cm` | 607162730422451 | D12 | brouillon créé `16403615383877`, 12 médias vérifiés |
 | N19 | `tabouret-coque-vert-olive-reglable` | 607479618445853 | D22 | brouillon créé `16403634979141`, 12 médias vérifiés |
-| N20 | `tabouret-velours-vert-fonce-capitonne-76-cm-lot-4` | 603871225203114 | D23 | 9/12 faits et vérifiés (01-09, guide, cotes) ; 10, 11, 12 bloqués par le quota Codex des deux comptes le 22-11 ~06h, remis en tête de file |
+| N20 | `tabouret-velours-vert-fonce-capitonne-76-cm-lot-4` | 603871225203114 | D23 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411272544581 (10-12 faits le 24-11, compte 1) |
 | N21 | `tabouret-metal-bronze-dossier-haut-76-cm-lot-4` | 603668891989134 | D25 | en file (avis réel n° 3 en image 12) |
 | N22 | `tabouret-velours-gris-fonce-75-cm-lot-4` | 609273505539168 | D26 | en file (vraie vue de dos ; cotes 112 / 75,5 du dessin fournisseur galerie/08) |
+| N23 | `tabouret-coque-bleu-canard-pied-noir-reglable` | 609759910589891 | D3 | en file (24-11 ; pas de dos ni d'avis : 9-10 autres positions, 12 situation) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
