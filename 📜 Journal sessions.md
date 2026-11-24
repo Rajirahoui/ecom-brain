@@ -8,6 +8,13 @@ updated: 2026-11-24
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-24] : Campagne 30, le profil Maison Rivet sans la saison
+
+- **Consigne de Raji** après c29 : « ce genre de niche, il faut l'analyser pour trouver la bonne niche ». Le porte-manteau devient un profil à chercher : petits spécialistes en tête de SERP, Shopify mono-produit en Shopping, gamme à 100 € et plus, sans saison.
+- **21 têtes de la maison** criblées (volume, SD, saison), puis Shopping, puis SERP. **Retenu : futon** (22 200/mois, SD 24, creux 82, SERP futon-factory, futons.fr, futon-boutique, médiane Shopping 199 €, AliExpress 57,69 €, ×3,45).
+- **Condition** : rentable en payant vers 249 € (2 % de conversion), pas à 199 € (6 %). À instruire : port, délai, épaisseur réelle, angle face aux fabricants français.
+- **Prochaine étape** : GO de Raji pour instruire le futon (3 heures).
+
 ## [2026-11-24] : Campagne 29, porte-manteau (réf. Maison Rivet) et déco fonctionnelle × Google
 
 - **Demande** : analyser le porte-manteau en niche seule, puis les niches déco du même genre. Déclencheur : un ami de Raji vend des porte-manteaux en Ads + SEO (`maison-rivet.com`, 1 200 € de CA en 18 jours, déclaré).

@@ -1,0 +1,285 @@
+{
+ "outil": "ubersuggest keyword_overview · google shopping udm=28 · ubersuggest serp_analysis (cache) · match_keywords (poignée, store, bureau)",
+ "date": "2026-11-24",
+ "lignes": [
+  {
+   "tete": "futon",
+   "volume": 22200,
+   "sd": 24,
+   "cpc": 0.57,
+   "intention": "Transactional",
+   "creux_sur_pic": 82,
+   "shopping_med_q3": [
+    199.0,
+    327.53
+   ],
+   "serp": "futon-factory.fr (DA 31) n°1, futons.fr (DA 23) n°3, futon-boutique.com (DA 22) n°4",
+   "verdict": "retenu",
+   "motif": ""
+  },
+  {
+   "tete": "miroir salle de bain",
+   "volume": 49500,
+   "sd": 30,
+   "cpc": 0.65,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "shopping_med_q3": [
+    95.0,
+    167.44
+   ],
+   "serp": "Leroy Merlin, IKEA, masalledebain.com (45)",
+   "verdict": "ecarte",
+   "motif": "Hors profil : SERP sans spécialiste de DA < 25 dans le top 3 (Leroy Merlin, IKEA, masalledebain.com DA 45)"
+  },
+  {
+   "tete": "meuble tv",
+   "volume": 165000,
+   "sd": 34,
+   "cpc": 0.54,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "shopping_med_q3": [
+    199.95,
+    309.95
+   ],
+   "serp": "bobochicparis.com, IKEA, made-in-meubles.com",
+   "verdict": "ecarte",
+   "motif": "Hors profil : SERP tenue par bobochicparis (DA 47), IKEA, made-in-meubles (34), et meuble mort au coefficient en c18"
+  },
+  {
+   "tete": "table de chevet",
+   "volume": 135000,
+   "sd": 34,
+   "cpc": 0.44,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "shopping_med_q3": [
+    67.99,
+    124.49
+   ],
+   "serp": "sweeek.fr, IKEA, idmarket.com",
+   "verdict": "ecarte",
+   "motif": "Hors profil : SERP tenue par sweeek (DA 45), IKEA, idmarket (49), et meuble mort au coefficient en c18"
+  },
+  {
+   "tete": "meuble vasque",
+   "volume": 12100,
+   "sd": 32,
+   "cpc": 0.73,
+   "intention": "Transactional",
+   "creux_sur_pic": 82,
+   "shopping_med_q3": [
+    319.0,
+    504.5
+   ],
+   "serp": "IKEA, masalledebain.com, bricodepot.fr",
+   "verdict": "ecarte",
+   "motif": "Hors profil : SERP tenue par IKEA, masalledebain.com (DA 45), Brico Dépôt ; meuble lourd en céramique"
+  },
+  {
+   "tete": "table a repasser",
+   "volume": 18100,
+   "sd": 25,
+   "cpc": 0.25,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "shopping_med_q3": [
+    69.94,
+    117.97
+   ],
+   "serp": "boulanger.com, leifheit.fr, e.leclerc",
+   "verdict": "ecarte",
+   "motif": "Hors profil : SERP de marques et d'enseignes (Boulanger, Leifheit, Leclerc) ; la gamme à 100 € et plus est Laurastar"
+  },
+  {
+   "tete": "housse de canape",
+   "volume": 27100,
+   "sd": 23,
+   "cpc": 0.47,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "shopping_med_q3": [
+    35.92,
+    47.92
+   ],
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "G8 : Q3 Shopping 47,92 € (médiane 35,92 €)"
+  },
+  {
+   "tete": "sonnette sans fil",
+   "volume": 22200,
+   "sd": 25,
+   "cpc": 0.56,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "shopping_med_q3": [
+    21.99,
+    29.99
+   ],
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "G8 : Q3 Shopping 29,99 € (médiane 21,99 €), Amazon 54 fois dans le bloc"
+  },
+  {
+   "tete": "abattant wc",
+   "volume": 27100,
+   "sd": 35,
+   "cpc": 0.31,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "shopping_med_q3": [
+    34.9,
+    48.48
+   ],
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "G8 : Q3 Shopping 48,48 € (médiane 34,90 €)"
+  },
+  {
+   "tete": "colonne de douche",
+   "volume": 49500,
+   "sd": 37,
+   "cpc": 0.44,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "G3 : SD 37 au-dessus de la butée 35"
+  },
+  {
+   "tete": "lit cabane",
+   "volume": 60500,
+   "sd": 36,
+   "cpc": 0.38,
+   "intention": "Transactional",
+   "creux_sur_pic": 54,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "G3 : SD 36 au-dessus de la butée 35"
+  },
+  {
+   "tete": "panier a linge",
+   "volume": 14800,
+   "sd": 36,
+   "cpc": 0.28,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "G3 : SD 36 au-dessus de la butée 35"
+  },
+  {
+   "tete": "meuble salle de bain",
+   "volume": 165000,
+   "sd": 41,
+   "cpc": 0.55,
+   "intention": "Transactional",
+   "creux_sur_pic": 82,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "G3 : SD 41"
+  },
+  {
+   "tete": "coffre fort",
+   "volume": 40500,
+   "sd": 48,
+   "cpc": 0.8,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "G3 : SD 48"
+  },
+  {
+   "tete": "store enrouleur",
+   "volume": 14800,
+   "sd": 23,
+   "cpc": 1.36,
+   "intention": "Transactional",
+   "creux_sur_pic": 45,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "V7 : creux 45 (pic d'été), sous le plancher de 50"
+  },
+  {
+   "tete": "bibliotheque",
+   "volume": 74000,
+   "sd": 53,
+   "cpc": 0.49,
+   "intention": "Informational",
+   "creux_sur_pic": 67,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "Intention Informational, et SD 53"
+  },
+  {
+   "tete": "desserte",
+   "volume": 14800,
+   "sd": 21,
+   "cpc": 0.27,
+   "intention": "Informational",
+   "creux_sur_pic": 67,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "Intention Informational"
+  },
+  {
+   "tete": "etagere metallique",
+   "volume": 6600,
+   "sd": 19,
+   "cpc": 0.99,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "V1 : 6 600 sous 8 000"
+  },
+  {
+   "tete": "judas numerique",
+   "volume": 880,
+   "sd": 14,
+   "cpc": 0.36,
+   "intention": "Transactional",
+   "creux_sur_pic": 37,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "V1 : 880"
+  },
+  {
+   "tete": "poignee de meuble",
+   "volume": 2400,
+   "sd": 15,
+   "cpc": 0.44,
+   "intention": "Transactional",
+   "creux_sur_pic": null,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "V1 : 2 400 (boutique mono-produit millapoignees.fr vue en c24)"
+  },
+  {
+   "tete": "bureau assis debout",
+   "volume": 27100,
+   "sd": 34,
+   "cpc": 1.96,
+   "intention": "Transactional",
+   "creux_sur_pic": null,
+   "shopping_med_q3": null,
+   "serp": "",
+   "verdict": "ecarte",
+   "motif": "Déjà écarté en c3, non rouvert (mesure du 24/11 : 27 100, SD 34, CPC 1,96 €)"
+  }
+ ]
+}

@@ -1,0 +1,1271 @@
+{
+ "schema": 1,
+ "campagne": {
+  "titre": "Campagne 30 : le profil Maison Rivet, sans la saison × Google",
+  "canal": "google",
+  "marche": "FR",
+  "date": "2026-11-24"
+ },
+ "fiches": [
+  {
+   "id": "futon",
+   "nom": "Futon",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "retenu",
+   "rang": 1,
+   "raison": "Seul profil Maison Rivet sans saison : 22 200/mois transactionnel, SD 24, creux 82 sur 100, SERP tenue par trois spécialistes (futon-factory.fr DA 31, futons.fr DA 23, futon-boutique.com DA 22), médiane Shopping 199 €. AliExpress : matelas futon japonais épais à 57,69 € (531 vendus), coefficient ×3,45, sous l'achat maximum d'environ 67 € pour 45 % nets. Payant : à 199 € et 0,57 € de CPC, il faut 6 % de conversion (CAC max 9,52 €) ; à 249 € (sous le Q3 de 327 €), le CAC max remonte à ~28 € et 2 % suffisent. Le prix de lancement se fixe donc à ~249 €, pas à la médiane. À vérifier à l'instruction : port et délai réels, poids, épaisseur et dimensions face aux futons français (coton, latex), et l'angle face à des fabricants français.",
+   "mesures": {
+    "volume_fr": 22200,
+    "cpc": 0.57,
+    "difficulte": 24,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 82 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": 199.0,
+    "cout_livre": 57.69,
+    "plancher_detail_fr": 33.23,
+    "frais_variables_ht": 24.0
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    },
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (médiane, Q1 104,97 €, Q3 327,53 €)",
+     "date": "2026-11-24"
+    },
+    "cout_livre": {
+     "outil": "aliexpress tri par ventes, item 1005003978292415, prix affiché, port non lu",
+     "date": "2026-11-24"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28 (prix le plus bas du bloc)",
+     "date": "2026-11-24"
+    },
+    "frais_variables_ht": {
+     "outil": "Epreuve_Economique_Amont § 5 (~24 € pour 200 €)",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "22 200",
+     "etat": "leve"
+    },
+    {
+     "code": "V2",
+     "libelle": "SERP de spécialistes",
+     "etat": "leve"
+    },
+    {
+     "code": "V3",
+     "libelle": "aucune allégation restreinte",
+     "etat": "leve"
+    },
+    {
+     "code": "V4",
+     "libelle": "délai non lu",
+     "etat": "en_attente"
+    },
+    {
+     "code": "V5",
+     "libelle": "contribution positive à 199 €",
+     "etat": "leve"
+    },
+    {
+     "code": "V6",
+     "libelle": "charge émotionnelle non testée",
+     "etat": "en_attente"
+    },
+    {
+     "code": "V7",
+     "libelle": "creux 82",
+     "etat": "leve"
+    },
+    {
+     "code": "HALAL",
+     "libelle": "licite ; visuels natifs de chambre à refaire sans femme",
+     "etat": "leve"
+    }
+   ],
+   "grille": null,
+   "concurrents": [
+    {
+     "domaine": "futon-factory.fr",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    },
+    {
+     "domaine": "futons.fr",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    },
+    {
+     "domaine": "futon-boutique.com",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    },
+    {
+     "domaine": "kumo-futon.fr",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    },
+    {
+     "domaine": "lematelas.fr",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    }
+   ],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "miroir-salle-de-bain",
+   "nom": "Miroir de salle de bain",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Hors profil : SERP sans spécialiste de DA < 25 dans le top 3 (Leroy Merlin, IKEA, masalledebain.com DA 45)",
+   "mesures": {
+    "volume_fr": 49500,
+    "cpc": 0.65,
+    "difficulte": 30,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G4",
+     "libelle": "Hors profil : SERP sans spécialiste de DA < 25 dans le top 3 (Leroy Merlin, IKEA, masalledebain.com DA 45)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "meuble-tv",
+   "nom": "Meuble TV",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Hors profil : SERP tenue par bobochicparis (DA 47), IKEA, made-in-meubles (34), et meuble mort au coefficient en c18",
+   "mesures": {
+    "volume_fr": 165000,
+    "cpc": 0.54,
+    "difficulte": 34,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G4",
+     "libelle": "Hors profil : SERP tenue par bobochicparis (DA 47), IKEA, made-in-meubles (34), et meuble mort au coefficient en c18",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "table-de-chevet",
+   "nom": "Table de chevet",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Hors profil : SERP tenue par sweeek (DA 45), IKEA, idmarket (49), et meuble mort au coefficient en c18",
+   "mesures": {
+    "volume_fr": 135000,
+    "cpc": 0.44,
+    "difficulte": 34,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G4",
+     "libelle": "Hors profil : SERP tenue par sweeek (DA 45), IKEA, idmarket (49), et meuble mort au coefficient en c18",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "meuble-vasque",
+   "nom": "Meuble vasque",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Hors profil : SERP tenue par IKEA, masalledebain.com (DA 45), Brico Dépôt ; meuble lourd en céramique",
+   "mesures": {
+    "volume_fr": 12100,
+    "cpc": 0.73,
+    "difficulte": 32,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 82 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G4",
+     "libelle": "Hors profil : SERP tenue par IKEA, masalledebain.com (DA 45), Brico Dépôt ; meuble lourd en céramique",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "table-a-repasser",
+   "nom": "Table à repasser",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Hors profil : SERP de marques et d'enseignes (Boulanger, Leifheit, Leclerc) ; la gamme à 100 € et plus est Laurastar",
+   "mesures": {
+    "volume_fr": 18100,
+    "cpc": 0.25,
+    "difficulte": 25,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G4",
+     "libelle": "Hors profil : SERP de marques et d'enseignes (Boulanger, Leifheit, Leclerc) ; la gamme à 100 € et plus est Laurastar",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "housse-de-canape",
+   "nom": "Housse de canapé",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 47,92 € (médiane 35,92 €)",
+   "mesures": {
+    "volume_fr": 27100,
+    "cpc": 0.47,
+    "difficulte": 23,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 47,92 € (médiane 35,92 €)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "sonnette-sans-fil",
+   "nom": "Sonnette sans fil",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 29,99 € (médiane 21,99 €), Amazon 54 fois dans le bloc",
+   "mesures": {
+    "volume_fr": 22200,
+    "cpc": 0.56,
+    "difficulte": 25,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 29,99 € (médiane 21,99 €), Amazon 54 fois dans le bloc",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "abattant-wc",
+   "nom": "Abattant WC",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 48,48 € (médiane 34,90 €)",
+   "mesures": {
+    "volume_fr": 27100,
+    "cpc": 0.31,
+    "difficulte": 35,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 48,48 € (médiane 34,90 €)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "colonne-de-douche",
+   "nom": "Colonne de douche",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 37 au-dessus de la butée 35",
+   "mesures": {
+    "volume_fr": 49500,
+    "cpc": 0.44,
+    "difficulte": 37,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 37 au-dessus de la butée 35",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "lit-cabane",
+   "nom": "Lit cabane",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 36 au-dessus de la butée 35",
+   "mesures": {
+    "volume_fr": 60500,
+    "cpc": 0.38,
+    "difficulte": 36,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 54 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 36 au-dessus de la butée 35",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "panier-a-linge",
+   "nom": "Panier à linge",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 36 au-dessus de la butée 35",
+   "mesures": {
+    "volume_fr": 14800,
+    "cpc": 0.28,
+    "difficulte": 36,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 36 au-dessus de la butée 35",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "meuble-salle-de-bain",
+   "nom": "Meuble de salle de bain",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 41",
+   "mesures": {
+    "volume_fr": 165000,
+    "cpc": 0.55,
+    "difficulte": 41,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 82 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 41",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "coffre-fort",
+   "nom": "Coffre-fort",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 48",
+   "mesures": {
+    "volume_fr": 40500,
+    "cpc": 0.8,
+    "difficulte": 48,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 48",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "store-enrouleur",
+   "nom": "Store enrouleur",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V7 : creux 45 (pic d'été), sous le plancher de 50",
+   "mesures": {
+    "volume_fr": 14800,
+    "cpc": 1.36,
+    "difficulte": 23,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 45 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V7",
+     "libelle": "V7 : creux 45 (pic d'été), sous le plancher de 50",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "bibliotheque",
+   "nom": "Bibliothèque",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Intention Informational, et SD 53",
+   "mesures": {
+    "volume_fr": 74000,
+    "cpc": 0.49,
+    "difficulte": 53,
+    "intention": "Informational",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G2",
+     "libelle": "Intention Informational, et SD 53",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "desserte",
+   "nom": "Desserte",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Intention Informational",
+   "mesures": {
+    "volume_fr": 14800,
+    "cpc": 0.27,
+    "difficulte": 21,
+    "intention": "Informational",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G2",
+     "libelle": "Intention Informational",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "etagere-metallique",
+   "nom": "Étagère métallique",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 6 600 sous 8 000",
+   "mesures": {
+    "volume_fr": 6600,
+    "cpc": 0.99,
+    "difficulte": 19,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 6 600 sous 8 000",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "judas-numerique",
+   "nom": "Judas numérique",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 880",
+   "mesures": {
+    "volume_fr": 880,
+    "cpc": 0.36,
+    "difficulte": 14,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 37 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview monthly_searches",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 880",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "poignee-de-meuble",
+   "nom": "Poignée de meuble",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 2 400 (boutique mono-produit millapoignees.fr vue en c24)",
+   "mesures": {
+    "volume_fr": 2400,
+    "cpc": 0.44,
+    "difficulte": 15,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest match_keywords",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 2 400 (boutique mono-produit millapoignees.fr vue en c24)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "bureau-assis-debout",
+   "nom": "Bureau assis-debout",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Déjà écarté en c3, non rouvert (mesure du 24/11 : 27 100, SD 34, CPC 1,96 €)",
+   "mesures": {
+    "volume_fr": 27100,
+    "cpc": 1.96,
+    "difficulte": 34,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest match_keywords",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "c3",
+     "libelle": "Déjà écarté en c3, non rouvert (mesure du 24/11 : 27 100, SD 34, CPC 1,96 €)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  }
+ ]
+}
