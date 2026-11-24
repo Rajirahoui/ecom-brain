@@ -128,11 +128,17 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N18 | `tabouret-exterieur-hdpe-noir-accoudoirs-70-cm` | 607162730422451 | D12 | brouillon créé `16403615383877`, 12 médias vérifiés |
 | N19 | `tabouret-coque-vert-olive-reglable` | 607479618445853 | D22 | brouillon créé `16403634979141`, 12 médias vérifiés |
 | N20 | `tabouret-velours-vert-fonce-capitonne-76-cm-lot-4` | 603871225203114 | D23 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411272544581 (10-12 faits le 24-11, compte 1) |
-| N21 | `tabouret-metal-bronze-dossier-haut-76-cm-lot-4` | 603668891989134 | D25 | en file (avis réel n° 3 en image 12) |
-| N22 | `tabouret-velours-gris-fonce-75-cm-lot-4` | 609273505539168 | D26 | en file (vraie vue de dos ; cotes 112 / 75,5 du dessin fournisseur galerie/08) |
-| N23 | `tabouret-coque-bleu-canard-pied-noir-reglable` | 609759910589891 | D3 | en file (24-11 ; pas de dos ni d'avis : 9-10 autres positions, 12 situation) |
+| N21 | `tabouret-metal-bronze-dossier-haut-76-cm-lot-4` | 603668891989134 | D25 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411436712261 (avis réel n° 3 en image 12) |
+| N22 | `tabouret-velours-gris-fonce-75-cm-lot-4` | 609273505539168 | D26 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411535769925 (image 12 refaite : velours trop foncé au 1er essai) |
+| N23 | `tabouret-coque-bleu-canard-pied-noir-reglable` | 609759910589891 | D3 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411545272645 |
+| N24 | `tabouret-industriel-fonte-rouge-assise-tracteur` | 603566550949973 | D24 | en file (24-11 ; sans dossier, réglable 50-68 cm, pas de dos ni d'avis) |
+| N25 | `tabouret-metal-argent-empilable-76-cm-lot-4` | 604059952058354 | D19 | en file (24-11 ; même dessin que le noir empilable v2, avis n° 2 « Magnifiques ! » en image 12) |
+| N26 | `tabouret-tissu-terracotta-pied-noir-reglable` | 609202370138178 | D20 | en file (24-11 ; vraie vue de dos detail/08, pas d'avis) |
+| N27 | `tabouret-bois-courbe-simili-noir-reglable` | 609404233608736 | D1 | en file (24-11 ; coloris noir, vraie vue de dos detail/21, pas d'avis) |
+| N28 | `tabouret-teck-rond-76-cm` | 606452752207338 | D14 | en file (24-11 ; sans dossier, à l'unité, pas de dos ni d'avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
 - `tabouret-cannage-simili-marron-cadre-noir` (608953262018971) : neuf photos, toutes en situation avec texte allemand, mains ou personnes ; pas de hauteur d'assise, seulement 96,5 cm au total.
 - `tabouret-bois-blanc-assise-beige-63-cm` (607494046860085) : les sept photos montrent des personnes ou des collages avec texte ; aucune vue propre du tabouret seul.
+- `tabouret-coque-blanche-pieds-bois-lot-4` (609759910582229, reporté le 24-11) : hauteur d'assise non donnée par le fournisseur (92 cm au total, dossier de 26 cm, soit ~66 cm estimés) ; la fiche interdit tout chiffre d'assise, or les images 3 et 5 en ont besoin.
