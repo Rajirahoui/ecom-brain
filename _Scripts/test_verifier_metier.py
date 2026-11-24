@@ -404,6 +404,8 @@ def test_campagne_meta_formules_fichiers_url_variable():
     f(lambda d: pub(d).update(fichier="statiques/absent.png"), "absent")
     f(lambda d: pub(d).update(fichier="refs/meta-cadeau.png"), "statiques/")
     f(lambda d: pub(d).update(fichier="statiques/../_index.md"), "statiques/")
+    f(lambda d: d["cellules"][1].update(nom=d["cellules"][0]["nom"]), "nom en double")
+    f(lambda d: pub(d).update(fichier="statiques/meta-cadeau.webp"), "extension png, jpg ou jpeg")
     f(lambda d: pub(d).update(url="//evil.com/x"), "chemin seulement")
     f(lambda d: pub(d).update(url="https://calinuage.com/x"), "chemin seulement, le domaine public est ajouté par Cortex")
     assert _cm("ok", lambda d: pub(d).update(url="/products/x")) == []

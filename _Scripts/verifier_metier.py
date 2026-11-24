@@ -550,9 +550,14 @@ def _regles_campagne_meta(d: dict, niche_dir, f: list):
             if c["budget_jour"] * jours + 1e-9 < bt * len(c["pubs"]):
                 f.append(f"cellule {c['nom']!r} : {c['budget_jour']} × {jours} j sous {bt} × {len(c['pubs'])} pubs, "
                          "réduire le nombre de cellules, pas le budget")
+    noms = [c["nom"] for c in cel]
+    for n in dict.fromkeys(x for x in noms if noms.count(x) > 1):
+        f.append(f"cellule {n!r} : nom en double (les ressources sont rangées par nom de cellule)")
     for c in cel:
         for p in c["pubs"]:
             fic, ident = p["fichier"], f"cellule {c['nom']!r} {p['fichier']}"
+            if not re.search(r"\.(png|jpe?g)$", fic, re.I):
+                f.append(f"{ident} : extension png, jpg ou jpeg exigée (Meta refuse le reste)")
             if ".." in Path(fic).parts or not fic.startswith(("statiques/", "creas-meta/sorties/")):
                 f.append(f"{ident} : fichier hors statiques/ ou creas-meta/sorties/")
             elif niche_dir:
