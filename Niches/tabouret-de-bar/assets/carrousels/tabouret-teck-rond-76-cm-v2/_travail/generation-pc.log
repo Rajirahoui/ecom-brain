@@ -5,3 +5,6 @@ QUOTA compte 1 -> compte 2
 03-cotes-base essai 2 compte 2 code 0 (308s)
 04-macro-teck essai 1 compte 2 code 124 (450s)
 04-macro-teck image reprise dans generated_images/01a20ea0-8e56-7c32-91b4-5227bc479c3e (Codex bloqué après la génération)
+07-gros-plan-assise essai 1 compte 2 code 0 (75s)
+06-profil essai 1 compte 2 code 0 (279s)
+09-vue-plongeante essai 1 compte 2 code 0 (90s)
