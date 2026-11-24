@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Vérifie les livrables JSON des huit métiers d'une niche (contrat partagé avec Cortex, le lecteur zod et les consignes).
+"""Vérifie les livrables JSON des neuf métiers d'une niche (contrat partagé avec Cortex, le lecteur zod et les consignes).
 
   python3 _Scripts/verifier_metier.py <metier> <Niches/niche> [--handle h]
-  metier : persona | angles | offre | copy | images | brouillon | merchant_motifs | indexation
+  metier : persona | angles | offre | copy | images | brouillon | merchant_motifs | indexation | campagne_google
   (--handle obligatoire pour images ; pour merchant_motifs et indexation il porte le jour AAAA-MM-JJ)
 
 Chaque lancement ecrit Niches/<niche>/verif-<metier>[-<handle>].json (hash sha256 du livrable, fautes, avertissements) ;
@@ -71,11 +71,31 @@ indexation-<jour>.json   (--handle <jour> ; `schema` facultatif ; trace verif-in
   jour "AAAA-MM-JJ" (= --handle)  propriete str
   urls[{url https str, etat "demandee"|"deja_demandee"|"non_indexable"|"quota"|"erreur", raison str|null, detail str|null}]
   fautes : plus de 10 URL, etat inconnu, non_indexable sans raison, URL non https.
+campagne-google.json   (métier sans handle ; trace verif-campagne_google.json ; euros HT, 2 décimales)
+  niche str  compte str (10 chiffres)  merchant_id str  feed_label str  tva_recuperable bool  budget_jour_total num
+  repartition{shopping num, search num, motif? str}   80/20 du budget total (à 0,01 près), sinon motif non vide
+  fenetre{debut_prevu "AAAA-MM-JJ", fin "AAAA-MM-JJ", perte_acceptee num}
+  shopping{produits[{offre str, handle str, titre str, prix, remise_max, cout, frais_paiement, provision_retours,
+                     marge_nette, enchere_depart, cpc_plafond, coupe : num}],
+           hors_campagne[{handle str, titre str, raison str}]}
+  search{groupes[{collection str, url str, produits[handle], mots[{texte str, correspondance "exact"|"expression", enchere num, plafond num}],
+                  annonce{titres[str], descriptions[str]}}]}
+  negatifs[str]  regles{jours_sans_toucher int, clics_min int, multiple_marge num, negatif_clics int, mention str}
+  formules (recalculées, les champs calculés ne sont jamais crus, tolérance 0,01) : k = 1 si tva_recuperable sinon 1,2 ;
+  marge_nette = prix - remise_max - cout - frais_paiement - provision_retours ; cpc_plafond = floor2(marge × 0,01 / k) ;
+  coupe = floor2(2 × marge / k) ; plafond d'un mot = floor2(médiane des marges des produits du groupe × 0,01 / k).
+  fautes : champ calculé différent du recalcul ; enchère > plafond ; produit retenu avec marge <= 0 ou plafond < 0,01 ;
+  répartition hors 80/20 sans motif ; fin hors [debut_prevu + 7 j, debut_prevu + 21 j] ;
+  budget_jour_total × jours > perte_acceptee ; perte_acceptee < somme(enchere_depart / 0,01) ;
+  budget Shopping × 7 < max(enchere_depart / 0,01) ; annonce hors 10 à 15 titres <= 30 car. / 2 à 4 descriptions <= 90 car.,
+  ou texte qui échoue regles_copy ou contient un mot interdit (miroir de MOTS_INTERDITS_ANNONCE de Cortex) ;
+  compte pas sur 10 chiffres ; groupe Search sans produit connu de shopping.produits.
 """
 
 import argparse
 import hashlib
 import json
+import math
 import re
 import sys
 import unicodedata
@@ -87,7 +107,13 @@ import regles_copy  # noqa: E402
 
 METIERS = ("persona", "angles", "offre", "copy", "images", "brouillon")
 JOUR_METIERS = {"merchant_motifs": "merchant-motifs", "indexation": "indexation"}  # fichier <préfixe>-<jour>.json
-TOUS = METIERS + tuple(JOUR_METIERS)
+UNIQUES = {"campagne_google": "campagne-google"}  # un seul fichier par niche, pas de handle
+TOUS = METIERS + tuple(JOUR_METIERS) + tuple(UNIQUES)
+# Miroir de MOTS_INTERDITS_ANNONCE (Cortex, src/lib/google/campagne.ts), comparé sans accents ni casse.
+MOTS_INTERDITS_ANNONCE = ("derniers jours", "dernier jour", "dernieres pieces", "derniere chance", "stock limite", "stock epuise", "plus que",
+                          "offre limitee", "edition limitee", "quantites limitees", "vente flash", "promo flash", "ne tardez pas", "depechez",
+                          "avant rupture", "fin de serie", "n°1", "numero 1", "meilleur prix", "le meilleur", "avis clients", "etoiles",
+                          "garanti a vie", "satisfait ou rembourse")
 SURFACES = ("gratuit", "annonces")
 ETATS_INDEX = ("demandee", "deja_demandee", "non_indexable", "quota", "erreur")
 URGENCES_LICITES = ("precommande_cloture", "date_limite_fournisseur", "stock_reel_verifie")
@@ -134,6 +160,18 @@ SCHEMAS = {
                         "merchant_api": {"gratuit": ({"refuses": int}, NUL), "annonces": ({"refuses": int}, NUL), "jour?": (S, NUL)}},
     "indexation": {"jour": S, "propriete": S,
                    "urls": [{"url": S, "etat": ETATS_INDEX, "raison": (S, NUL), "detail": (S, NUL)}]},
+    "campagne_google": {"niche": S, "compte": S, "merchant_id": S, "feed_label": S, "tva_recuperable": B, "budget_jour_total": N,
+                        "repartition": {"shopping": N, "search": N, "motif?": S},
+                        "fenetre": {"debut_prevu": S, "fin": S, "perte_acceptee": N},
+                        "shopping": {"produits": [{"offre": S, "handle": S, "titre": S, "prix": N, "remise_max": N, "cout": N,
+                                                   "frais_paiement": N, "provision_retours": N, "marge_nette": N,
+                                                   "enchere_depart": N, "cpc_plafond": N, "coupe": N}],
+                                     "hors_campagne": [{"handle": S, "titre": S, "raison": S}]},
+                        "search": {"groupes": [{"collection": S, "url": S, "produits": [S],
+                                                "mots": [{"texte": S, "correspondance": ("exact", "expression"), "enchere": N, "plafond": N}],
+                                                "annonce": {"titres": [S], "descriptions": [S]}}]},
+                        "negatifs": [S],
+                        "regles": {"jours_sans_toucher": int, "clics_min": int, "multiple_marge": N, "negatif_clics": int, "mention": S}},
     "brouillon": {"store": S, "etat_lu": {"mot_de_passe": B, "theme_role": B, "actifs": B},
                   "ecritures": [{"quoi": S, "handle": S, "resultat": S, "le": S}], "refus": [S],
                   "sauvegarde": (S, NUL)},
@@ -145,6 +183,8 @@ def chemin(niche_dir: Path, metier: str, handle: str | None = None) -> Path:
         if not handle:
             raise ValueError(f"{metier} demande un jour (--handle AAAA-MM-JJ)")
         return Path(niche_dir) / f"{JOUR_METIERS[metier]}-{handle}.json"
+    if metier in UNIQUES:
+        return Path(niche_dir) / f"{UNIQUES[metier]}.json"
     if metier == "images":
         if not handle:
             raise ValueError("images demande un handle")
@@ -375,7 +415,82 @@ def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date, hand
             a.append(f"{len(d['refus'])} refus : {'; '.join(d['refus'])}")
     elif metier in JOUR_METIERS:
         _regles_jour(metier, d, handle, f, a)
+    elif metier == "campagne_google":
+        _regles_campagne(d, f)
     return f, a
+
+
+def _floor2(x: float) -> float:
+    return math.floor(x * 100 + 1e-9) / 100
+
+
+def _mediane(v: list) -> float:
+    v = sorted(v)
+    m = len(v) // 2
+    return v[m] if len(v) % 2 else (v[m - 1] + v[m]) / 2
+
+
+def _regles_campagne(d: dict, f: list):
+    k = 1 if d["tva_recuperable"] else 1.2
+    if not re.fullmatch(r"\d{10}", d["compte"]):
+        f.append(f"compte {d['compte']!r} : 10 chiffres attendus")
+    prod, marges = d["shopping"]["produits"], {}
+    for p in prod:
+        h, e = p["handle"], 0.01
+        marge = round(p["prix"] - p["remise_max"] - p["cout"] - p["frais_paiement"] - p["provision_retours"], 2)
+        plafond, coupe = (_floor2(marge * 0.01 / k), _floor2(2 * marge / k)) if marge > 0 else (0, 0)
+        marges[h] = marge
+        if abs(marge - p["marge_nette"]) > e:
+            f.append(f"{h} : marge_nette {p['marge_nette']} recalculée {marge:.2f}")
+        if abs(plafond - p["cpc_plafond"]) > e:
+            f.append(f"{h} : cpc_plafond {p['cpc_plafond']} recalculé {plafond:.2f}")
+        if abs(coupe - p["coupe"]) > e:
+            f.append(f"{h} : coupe {p['coupe']} recalculée {coupe:.2f}")
+        if marge <= 0 or plafond < 0.01:
+            f.append(f"{h} : produit retenu avec marge {marge:.2f} et plafond {plafond:.2f}, à mettre en hors_campagne")
+        elif p["enchere_depart"] > plafond + 1e-9:
+            f.append(f"{h} : enchère de départ {p['enchere_depart']} au-dessus du plafond {plafond:.2f}")
+    for g in d["search"]["groupes"]:
+        connus = [marges[h] for h in g["produits"] if h in marges]
+        if not connus:
+            f.append(f"groupe {g['collection']!r} : aucun produit connu de shopping.produits")
+        else:
+            plafond = _floor2(_mediane(connus) * 0.01 / k)
+            for m in g["mots"]:
+                if abs(plafond - m["plafond"]) > 0.01:
+                    f.append(f"mot {m['texte']!r} : plafond {m['plafond']} recalculé {plafond:.2f}")
+                if m["enchere"] > plafond + 1e-9:
+                    f.append(f"mot {m['texte']!r} : enchère {m['enchere']} au-dessus du plafond {plafond:.2f}")
+        t, de = g["annonce"]["titres"], g["annonce"]["descriptions"]
+        if not 10 <= len(t) <= 15 or not 2 <= len(de) <= 4:
+            f.append(f"groupe {g['collection']!r} : {len(t)} titres (10 à 15) et {len(de)} descriptions (2 à 4)")
+        if any(len(x) > 30 for x in t) or any(len(x) > 90 for x in de):
+            f.append(f"groupe {g['collection']!r} : titre de plus de 30 car. ou description de plus de 90")
+        for x in t + de:
+            _texte_client(x, f"annonce {g['collection']}", [], f)
+            plat = regles_copy._sans_accent(x)
+            for mot in MOTS_INTERDITS_ANNONCE:
+                if mot in plat:
+                    f.append(f"annonce {g['collection']} : mot interdit « {mot} » ({x[:40]!r})")
+    r, tot = d["repartition"], d["budget_jour_total"]
+    if (abs(r["shopping"] - 0.8 * tot) > 0.01 or abs(r["search"] - 0.2 * tot) > 0.01) and not (r.get("motif") or "").strip():
+        f.append(f"répartition {r['shopping']}/{r['search']} différente de 80/20 sans motif")
+    try:
+        debut, fin = (datetime.strptime(d["fenetre"][c], "%Y-%m-%d").date() for c in ("debut_prevu", "fin"))
+    except ValueError:
+        f.append("fenetre : dates AAAA-MM-JJ attendues")
+        return
+    jours = (fin - debut).days
+    if not 7 <= jours <= 21:
+        f.append(f"fin à {jours} j de debut_prevu, entre 7 et 21 attendus")
+    perte = d["fenetre"]["perte_acceptee"]
+    if tot * jours > perte + 1e-9:
+        f.append(f"budget {tot} × {jours} j = {tot * jours:.2f} au-dessus de la perte acceptée {perte}")
+    departs = [p["enchere_depart"] / 0.01 for p in prod]
+    if departs and perte + 1e-9 < sum(departs):
+        f.append(f"perte acceptée {perte} sous la somme des enchères de départ ÷ 0,01 ({sum(departs):.2f})")
+    if departs and r["shopping"] * 7 + 1e-9 < max(departs):
+        f.append(f"budget Shopping {r['shopping']} × 7 sous la plus forte enchère ÷ 0,01 ({max(departs):.2f})")
 
 
 def _regles_jour(metier: str, d: dict, handle: str | None, f: list, a: list):

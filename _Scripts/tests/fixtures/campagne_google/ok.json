@@ -1,0 +1,166 @@
+{
+ "schema": 1,
+ "niche": "doudou-peluche",
+ "compte": "1234567890",
+ "merchant_id": "123456789",
+ "feed_label": "FR",
+ "tva_recuperable": false,
+ "budget_jour_total": 10.0,
+ "repartition": {
+  "shopping": 8.0,
+  "search": 2.0
+ },
+ "fenetre": {
+  "debut_prevu": "2026-11-26",
+  "fin": "2026-12-17",
+  "perte_acceptee": 220.0
+ },
+ "shopping": {
+  "produits": [
+   {
+    "offre": "Doudou et plaid",
+    "handle": "doudou-lapin-beige",
+    "titre": "Doudou lapin beige",
+    "prix": 24.9,
+    "remise_max": 2.49,
+    "cout": 7.09,
+    "frais_paiement": 0.58,
+    "provision_retours": 0.9,
+    "marge_nette": 13.84,
+    "enchere_depart": 0.09,
+    "cpc_plafond": 0.11,
+    "coupe": 23.06
+   },
+   {
+    "offre": "Doudou et plaid",
+    "handle": "plaid-bebe-tricot",
+    "titre": "Plaid bébé tricot coton",
+    "prix": 39.0,
+    "remise_max": 3.9,
+    "cout": 12.69,
+    "frais_paiement": 0.77,
+    "provision_retours": 1.4,
+    "marge_nette": 20.24,
+    "enchere_depart": 0.14,
+    "cpc_plafond": 0.16,
+    "coupe": 33.73
+   },
+   {
+    "offre": "Doudou et plaid",
+    "handle": "lange-mousseline-ours",
+    "titre": "Lange mousseline ours",
+    "prix": 19.0,
+    "remise_max": 1.9,
+    "cout": 7.39,
+    "frais_paiement": 0.51,
+    "provision_retours": 0.68,
+    "marge_nette": 8.52,
+    "enchere_depart": 0.06,
+    "cpc_plafond": 0.07,
+    "coupe": 14.2
+   }
+  ],
+  "hors_campagne": [
+   {
+    "handle": "attache-tetine-lapin",
+    "titre": "Attache-tétine lapin",
+    "raison": "Marge nette 1,02 €, le CPC plafond tombe sous 0,01 €"
+   }
+  ]
+ },
+ "search": {
+  "groupes": [
+   {
+    "collection": "Doudous",
+    "url": "/collections/doudous",
+    "produits": [
+     "doudou-lapin-beige"
+    ],
+    "mots": [
+     {
+      "texte": "doudou naissance",
+      "correspondance": "exact",
+      "enchere": 0.1,
+      "plafond": 0.11
+     },
+     {
+      "texte": "doudou bébé",
+      "correspondance": "expression",
+      "enchere": 0.09,
+      "plafond": 0.11
+     }
+    ],
+    "annonce": {
+     "titres": [
+      "Doudou bébé",
+      "Dès la naissance",
+      "Doudou lapin doux",
+      "Doudou lapin beige",
+      "Doudou en velours",
+      "Cadeau de naissance",
+      "Doudou pour bébé",
+      "Livraison en France",
+      "Doudou à offrir",
+      "Un doudou tout doux"
+     ],
+     "descriptions": [
+      "Une sélection de doudous doux pour bébé, livrée en France.",
+      "Un doudou lapin à offrir pour une naissance, retour sous 14 jours."
+     ]
+    }
+   },
+   {
+    "collection": "Plaids et langes",
+    "url": "/collections/plaids",
+    "produits": [
+     "plaid-bebe-tricot",
+     "lange-mousseline-ours"
+    ],
+    "mots": [
+     {
+      "texte": "plaid bébé tricot",
+      "correspondance": "exact",
+      "enchere": 0.1,
+      "plafond": 0.11
+     },
+     {
+      "texte": "lange mousseline",
+      "correspondance": "exact",
+      "enchere": 0.08,
+      "plafond": 0.11
+     }
+    ],
+    "annonce": {
+     "titres": [
+      "Plaid bébé tricot",
+      "Lange mousseline",
+      "Plaid en tricot",
+      "Lange pour bébé",
+      "Plaid doux pour bébé",
+      "Cadeau de naissance",
+      "Couverture bébé",
+      "Livraison en France",
+      "Lange en mousseline",
+      "Plaid pour poussette"
+     ],
+     "descriptions": [
+      "Plaids en tricot et langes en mousseline pour bébé, livrés en France.",
+      "Retour sous 14 jours sur les plaids et les langes."
+     ]
+    }
+   }
+  ]
+ },
+ "negatifs": [
+  "gratuit",
+  "patron",
+  "tuto"
+ ],
+ "regles": {
+  "jours_sans_toucher": 7,
+  "clics_min": 100,
+  "multiple_marge": 2,
+  "negatif_clics": 10,
+  "mention": "valeur de passage"
+ }
+}

@@ -297,6 +297,66 @@ def test_jour_metier_trace_et_jour_different():
         _a(vm.verifier(n, "indexation", "2026-11-25")[0], "différent du jour")
 
 
+CG = Path(__file__).resolve().parent / "tests" / "fixtures" / "campagne_google"
+
+
+def _cg(nom="ok", modif=None):
+    d = json.loads((CG / f"{nom}.json").read_text(encoding="utf-8"))
+    if modif:
+        modif(d)
+    return vm.verifier_donnees("campagne_google", d)
+
+
+def test_campagne_google_ok_et_fautes():
+    assert _cg() == ([], [])
+    _a(_cg("faute_plafond")[0], "plafond")
+    _a(_cg("faute_budget")[0], "perte acceptée")
+
+
+def test_campagne_google_marge_negative_retenue_ou_hors_campagne():
+    def neg(d):
+        d["shopping"]["produits"].append({**d["shopping"]["produits"][0], "handle": "mini", "prix": 4.9, "remise_max": 0, "cout": 4.9,
+                                          "frais_paiement": 0.1, "provision_retours": 0.1, "marge_nette": -0.2, "cpc_plafond": 0, "coupe": 0})
+    _a(_cg("ok", neg)[0], "marge -0.20")
+    def hors(d):
+        neg(d)
+        d["shopping"]["hors_campagne"].append({"handle": "mini", "titre": "Mini", "raison": "Marge nette négative"})
+        d["shopping"]["produits"].pop()
+    assert _cg("ok", hors) == ([], [])
+
+
+def test_campagne_google_calculs_repartition_fenetre_annonce():
+    def f(modif, *morceaux):
+        _a(_cg("ok", modif)[0], *morceaux)
+    f(lambda d: d["shopping"]["produits"][0].update(marge_nette=14.5), "marge_nette")
+    f(lambda d: d["shopping"]["produits"][0].update(coupe=30), "coupe")
+    f(lambda d: d["search"]["groupes"][0]["mots"][0].update(enchere=0.2), "au-dessus du plafond")
+    f(lambda d: d.update(compte="12345"), "10 chiffres")
+    f(lambda d: d["repartition"].update(shopping=5.0, search=5.0), "80/20")
+    assert _cg("ok", lambda d: d["repartition"].update(shopping=5.0, search=5.0, motif="test Search seul"))[0] == []
+    f(lambda d: d["fenetre"].update(fin="2026-12-01"), "entre 7 et 21")
+    f(lambda d: d["fenetre"].update(fin="2026-12-31"), "entre 7 et 21")
+    f(lambda d: d["fenetre"].update(perte_acceptee=20), "perte acceptée")
+    f(lambda d: d.update(budget_jour_total=10.0) or d["repartition"].update(shopping=0.8, search=0.2) or d["fenetre"].update(perte_acceptee=210), "plus forte")
+    f(lambda d: d["search"]["groupes"][0].update(produits=["inconnu"]), "aucun produit connu")
+    f(lambda d: d["search"]["groupes"][0]["annonce"]["titres"].pop(), "titres")
+    f(lambda d: d["search"]["groupes"][0]["annonce"]["titres"].__setitem__(0, "Derniers jours pour bébé"), "mot interdit")
+    f(lambda d: d["search"]["groupes"][0]["annonce"]["titres"].__setitem__(0, "Un titre beaucoup trop long pour Google"), "30 car")
+    d = json.loads((CG / "ok.json").read_text(encoding="utf-8"))
+    d["tva_recuperable"] = True  # k = 1 : plafond 0,13 pour 13,84
+    _a(vm.verifier_donnees("campagne_google", d)[0], "cpc_plafond 0.11 recalculé 0.13")
+
+
+def test_campagne_google_trace_sans_handle():
+    with tempfile.TemporaryDirectory() as t:
+        n = Path(t)
+        shutil.copy(CG / "ok.json", n / "campagne-google.json")
+        r = subprocess.run([sys.executable, str(SCRIPT), "campagne_google", str(n)], capture_output=True, text=True)
+        assert r.returncode == 0, r.stdout
+        v = json.loads((n / "verif-campagne_google.json").read_text())
+        assert v["fautes"] == [] and "cible" not in v
+
+
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
     for nom, f in sorted(globals().items()):
