@@ -135,7 +135,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N25 | `tabouret-metal-argent-empilable-76-cm-lot-4` | 604059952058354 | D19 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411584266565 (avis réel n° 2 « Magnifiques ! […] » en image 12) |
 | N26 | `tabouret-tissu-terracotta-pied-noir-reglable` | 609202370138178 | D20 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411589771589 (collection tabouret-de-bar-tissu : 1er tag chaise-de-bar-terracotta refusé, titre en « tabouret ») |
 | N27 | `tabouret-bois-courbe-simili-noir-reglable` | 609404233608736 | D1 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411604910405 (coloris noir, vraie vue de dos) |
-| N28 | `tabouret-teck-rond-76-cm` | 606452752207338 | D14 | en file (24-11 ; sans dossier, à l'unité, pas de dos ni d'avis) |
+| N28 | `tabouret-teck-rond-76-cm` | 606452752207338 | D14 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411630698821 (titre « en bois de teck » pour la collection bois) |
 | N29 | `tabouret-coque-blanche-pieds-bois-lot-4` | 609759910582229 | D6 | en file (24-11 ; assise « environ 66 cm » non donnée par le fournisseur, retenue avec l'accord de Raji le 24-11) |
 | N30 | `tabouret-velours-cotele-beige-65-cm` | 609323434528432 | D21 | en file (24-11 ; avis réel n° 1 en image 12, pas de dos) |
 | N31 | `tabouret-velours-bleu-roi-dossier-coquille-reglable` | 607551257176381 | D2 | en file (24-11 ; vraie vue de dos galerie/09, pas d'avis) |
