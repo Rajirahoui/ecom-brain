@@ -154,6 +154,10 @@
     }
     window.tbGlisser = function (s) { var g = document.getElementById('galerie'); g.scrollBy({ left: s * g.clientWidth, behavior: 'smooth' }); };
     document.querySelectorAll('.vignettes button').forEach(function (v, i) { v.addEventListener('click', function () { var g = document.getElementById('galerie'); g.scrollTo({ left: i * g.clientWidth, behavior: 'smooth' }); }); });
+    /* Miniature de la photo affichée (Raji, 2026-11-24) */
+    var gal = document.getElementById('galerie'), vigs = document.querySelectorAll('.vignettes button');
+    function marquer() { var n = Math.round(gal.scrollLeft / Math.max(1, gal.clientWidth)); vigs.forEach(function (v, k) { v.classList.toggle('actif', k === n); }); }
+    if (gal && vigs.length) { gal.addEventListener('scroll', function () { requestAnimationFrame(marquer); }, { passive: true }); marquer(); }
   })();
 </script>
 
