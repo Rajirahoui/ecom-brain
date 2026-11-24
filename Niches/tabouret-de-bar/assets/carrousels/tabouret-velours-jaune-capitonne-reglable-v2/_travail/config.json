@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en velours jaune moutarde capitonné en carrés, coque d'une pièce (dossier bas de 26 cm), vérin à gaz, manette, repose-pieds en boucle et socle rond de 39 cm noirs mats, assise réglable de 62 à 83 cm, hauteur totale 85 à 106 cm, lot de 2 (Temu 603566550923120). PC, 24-11. Décor D18 (marbre noir veiné, îlot blanc : le jaune et le noir ressortent). Références : 1 = galerie/01 (deux tabourets sur fond blanc), 2 = galerie/02 (face), 3 = galerie/03 (profil), 4 = galerie/04 (vraie vue de dos), 5 = galerie/08 (cotes : 40 x 40 cm, dossier 26 cm, assise 37 cm, 62-83 cm, 85-106 cm, socle 39 cm), 6 = galerie/05 (capitonnage de près), 7 = galerie/06 (repose-pieds de près, gardée). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Pivot éventuel : NON repris (règle de Raji).",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them, only the stools matter. Image 1 = supplier picture of two of these stools on white: the exact shape of the quilted yellow velvet shell, the black column with its lever, the black footrest loop and the round black base. Image 2 = supplier picture of the same stool from the front. Image 3 = supplier picture of the same stool from the side: the low backrest rising from the seat.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool with a ONE-PIECE padded SHELL upholstered in YELLOW VELVET (a warm golden mustard yellow with a soft sheen), like images 1 to 3. Not lemon yellow, not orange, not green, not beige;\n- a LOW BACKREST (about 26 cm high) rising from the back of the seat, a softly rounded rectangle, gently curved around the back;\n- the front of the backrest and the seat are QUILTED in SQUARES by stitched seams: three columns of padded squares on the backrest, a grid of three by three squares on the seat; piped seams along the edges;\n- the back of the backrest is PLAIN smooth velvet, without quilting;\n- under the seat, a single matte BLACK gas-lift COLUMN and a small matte black height-adjustment LEVER sticking out under one side of the seat;\n- a matte black tubular FOOTREST: a U-shaped loop fixed to the column by a collar, about one third of the way up, reaching toward the front;\n- a round matte black DISC BASE (39 cm), gently domed toward the column, with a small black collar at the foot of the column.\nHeight adjustable by gas lift: seat height from 62 to 83 cm, total height from 85 to 106 cm; seat about 40 x 37 cm.\nNo legs, no armrests, no chrome, no gold, no wood, no buttons, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the backrest is PLAIN yellow velvet with NO quilting, softly rounded at the top corners; under the seat, the black column with its lever, the footrest loop and the round black base.",
+ "fini": "Real photograph look: golden mustard-yellow velvet with a soft sheen and padded quilted squares, matte black powder-coated metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "base",
+ "face01": "so the quilted yellow backrests and the seats face the camera",
+ "decor": "D18",
+ "h": 95,
+ "ecart": 28,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the top of each backrest stays a little above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few eucalyptus branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the black marble backsplash just above the back worktop, on the right",
+ "lumiere": "RIGHT",
+ "contraste": "The golden yellow velvet and the black bases stand out clearly against the white island and the black marble.",
+ "vues": {
+  "02-gauche": ", the quilted yellow shell with its low backrest, the small black lever, the black column, the footrest loop and the round black base",
+  "02-droite": ": the quilted yellow backrest seen from the front, the quilted seat, the black column, the footrest loop and the round black base",
+  "06": ": the profile of the yellow shell (low backrest rising from the seat, thick padded seat), the small lever, the straight black column, the footrest loop seen from the side reaching forward, the round black base flat on the floor",
+  "08": ": the quilted yellow backrest centered, the quilted seat, the black column, the footrest loop and the round black base"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black column",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours-capitonne",
+  "refs": [
+   "refs/6-fournisseur-capitonnage.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the quilted yellow velvet shell seen close. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the quilted squares of the backrest.\n\nCOMPOSITION\n- Two or three padded quilted squares fill the frame, seen slightly from the side so the padding between the stitched seams reads in soft relief.\n- Macro lens, shallow depth of field: the central seam is sharp, the edges melt into blur. Soft directional light from the upper right, grazing the velvet so its pile and soft sheen read, with lighter and darker zones where the nap turns.\n\nTHE MATERIAL\n- Golden mustard-yellow velvet, soft short pile with a gentle sheen; tone-on-tone stitching. NOT lemon yellow, NOT orange, NOT green.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural pile. Not a 3D render."
+ }
+}
