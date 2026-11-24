@@ -73,7 +73,7 @@ indexation-<jour>.json   (--handle <jour> ; `schema` facultatif ; trace verif-in
   fautes : plus de 10 URL, etat inconnu, non_indexable sans raison, URL non https.
 campagne-google.json   (métier sans handle ; trace verif-campagne_google.json ; euros HT, 2 décimales)
   niche str  compte str (10 chiffres)  merchant_id str  feed_label str  tva_recuperable bool  budget_jour_total num
-  repartition{shopping num, search num, motif? str}   80/20 du budget total (à 0,01 près), sinon motif non vide
+  repartition{shopping num, search num, motif? str}   euros/jour, somme = budget_jour_total ; 80/20 (à 0,01 près), sinon motif non vide
   fenetre{debut_prevu "AAAA-MM-JJ", fin "AAAA-MM-JJ", perte_acceptee num}
   shopping{produits[{offre str, handle str, titre str, prix, remise_max, cout, frais_paiement, provision_retours,
                      marge_nette, enchere_depart, cpc_plafond, coupe : num}],
@@ -81,7 +81,7 @@ campagne-google.json   (métier sans handle ; trace verif-campagne_google.json ;
   search{groupes[{collection str, url str, produits[handle], mots[{texte str, correspondance "exact"|"expression", enchere num, plafond num}],
                   annonce{titres[str], descriptions[str]}}]}
   negatifs[str]  regles{jours_sans_toucher int, clics_min int, multiple_marge num, negatif_clics int, mention str}
-  formules (recalculées, les champs calculés ne sont jamais crus, tolérance 0,01) : k = 1 si tva_recuperable sinon 1,2 ;
+  formules (recalculées, les champs calculés ne sont jamais crus, tolérance 0,01 inclus) : k = 1 si tva_recuperable sinon 1,2 ;
   marge_nette = prix - remise_max - cout - frais_paiement - provision_retours ; cpc_plafond = floor2(marge × 0,01 / k) ;
   coupe = floor2(2 × marge / k) ; plafond d'un mot = floor2(médiane des marges des produits du groupe × 0,01 / k).
   fautes : champ calculé différent du recalcul ; enchère > plafond ; produit retenu avec marge <= 0 ou plafond < 0,01 ;
@@ -89,7 +89,7 @@ campagne-google.json   (métier sans handle ; trace verif-campagne_google.json ;
   budget_jour_total × jours > perte_acceptee ; perte_acceptee < somme(enchere_depart / 0,01) ;
   budget Shopping × 7 < max(enchere_depart / 0,01) ; annonce hors 10 à 15 titres <= 30 car. / 2 à 4 descriptions <= 90 car.,
   ou texte qui échoue regles_copy ou contient un mot interdit (miroir de MOTS_INTERDITS_ANNONCE de Cortex) ;
-  compte pas sur 10 chiffres ; groupe Search sans produit connu de shopping.produits.
+  compte pas sur 10 chiffres ; groupe Search sans produit connu de shopping.produits ; offre ou handle en double ; titres ou descriptions en double (normalisés).
 """
 
 import argparse
@@ -435,8 +435,13 @@ def _regles_campagne(d: dict, f: list):
     if not re.fullmatch(r"\d{10}", d["compte"]):
         f.append(f"compte {d['compte']!r} : 10 chiffres attendus")
     prod, marges = d["shopping"]["produits"], {}
+    for cle, vus_, lst in (("offre", [], prod), ("handle", [], prod + d["shopping"]["hors_campagne"])):
+        for p in lst:
+            if p[cle] in vus_:
+                f.append(f"{cle} {p[cle]!r} en double dans shopping")
+            vus_.append(p[cle])
     for p in prod:
-        h, e = p["handle"], 0.01
+        h, e = p["handle"], 0.01 + 1e-9
         marge = round(p["prix"] - p["remise_max"] - p["cout"] - p["frais_paiement"] - p["provision_retours"], 2)
         plafond, coupe = (_floor2(marge * 0.01 / k), _floor2(2 * marge / k)) if marge > 0 else (0, 0)
         marges[h] = marge
@@ -457,7 +462,7 @@ def _regles_campagne(d: dict, f: list):
         else:
             plafond = _floor2(_mediane(connus) * 0.01 / k)
             for m in g["mots"]:
-                if abs(plafond - m["plafond"]) > 0.01:
+                if abs(plafond - m["plafond"]) > 0.01 + 1e-9:
                     f.append(f"mot {m['texte']!r} : plafond {m['plafond']} recalculé {plafond:.2f}")
                 if m["enchere"] > plafond + 1e-9:
                     f.append(f"mot {m['texte']!r} : enchère {m['enchere']} au-dessus du plafond {plafond:.2f}")
@@ -466,6 +471,9 @@ def _regles_campagne(d: dict, f: list):
             f.append(f"groupe {g['collection']!r} : {len(t)} titres (10 à 15) et {len(de)} descriptions (2 à 4)")
         if any(len(x) > 30 for x in t) or any(len(x) > 90 for x in de):
             f.append(f"groupe {g['collection']!r} : titre de plus de 30 car. ou description de plus de 90")
+        nm = lambda x: regles_copy._sans_accent(x).strip()
+        if len({nm(x) for x in t}) < len(t) or len({nm(x) for x in de}) < len(de):
+            f.append(f"groupe {g['collection']!r} : titres ou descriptions en double")
         for x in t + de:
             _texte_client(x, f"annonce {g['collection']}", [], f)
             plat = regles_copy._sans_accent(x)
@@ -473,7 +481,9 @@ def _regles_campagne(d: dict, f: list):
                 if mot in plat:
                     f.append(f"annonce {g['collection']} : mot interdit « {mot} » ({x[:40]!r})")
     r, tot = d["repartition"], d["budget_jour_total"]
-    if (abs(r["shopping"] - 0.8 * tot) > 0.01 or abs(r["search"] - 0.2 * tot) > 0.01) and not (r.get("motif") or "").strip():
+    if abs(r["shopping"] + r["search"] - tot) > 0.01 + 1e-9:  # euros par jour, pas des pourcentages
+        f.append(f"répartition {r['shopping']} + {r['search']} différente du budget_jour_total {tot}")
+    if (abs(r["shopping"] - 0.8 * tot) > 0.01 + 1e-9 or abs(r["search"] - 0.2 * tot) > 0.01 + 1e-9) and not (r.get("motif") or "").strip():
         f.append(f"répartition {r['shopping']}/{r['search']} différente de 80/20 sans motif")
     try:
         debut, fin = (datetime.strptime(d["fenetre"][c], "%Y-%m-%d").date() for c in ("debut_prevu", "fin"))

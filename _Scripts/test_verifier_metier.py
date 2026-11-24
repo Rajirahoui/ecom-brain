@@ -347,6 +347,21 @@ def test_campagne_google_calculs_repartition_fenetre_annonce():
     _a(vm.verifier_donnees("campagne_google", d)[0], "cpc_plafond 0.11 recalculé 0.13")
 
 
+def test_campagne_google_doublons_tolerance_repartition():
+    def f(modif, *morceaux):
+        _a(_cg("ok", modif)[0], *morceaux)
+    f(lambda d: d["shopping"]["produits"][1].update(offre=d["shopping"]["produits"][0]["offre"]), "offre", "en double")
+    f(lambda d: d["shopping"]["hors_campagne"][0].update(handle="doudou-lapin-beige"), "handle", "en double")
+    a = lambda d: d["search"]["groupes"][0]["annonce"]
+    f(lambda d: a(d)["titres"].__setitem__(1, " DOUDOU bébé "), "en double")
+    f(lambda d: a(d)["descriptions"].__setitem__(1, a(d)["descriptions"][0].upper()), "en double")
+    # exactement 0,01 d'écart : pas de faute (marge 13,84 déclarée 13,83)
+    assert _cg("ok", lambda d: d["shopping"]["produits"][0].update(marge_nette=13.83))[0] == []
+    assert _cg("ok", lambda d: d["search"]["groupes"][0]["mots"][0].update(plafond=0.12))[0] == []
+    assert _cg("ok", lambda d: d["search"]["groupes"][0]["mots"][0].update(plafond=0.13))[0] != []
+    f(lambda d: d["repartition"].update(shopping=5.0, search=4.0, motif="test"), "différente du budget_jour_total")
+
+
 def test_campagne_google_trace_sans_handle():
     with tempfile.TemporaryDirectory() as t:
         n = Path(t)
