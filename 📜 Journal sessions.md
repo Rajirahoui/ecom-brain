@@ -8,6 +8,15 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-24] — Tabouret de bar : produit du jour après l'article (soir, PC)
+
+- **Ordre de Raji** : chaque jour, après l'article, un brouillon dont le carrousel est fait passe en ligne, avec contrôle SEO, une seule collection et maillage. Ordre choisi : la collection la plus vide d'abord (option A). Aucun brouillon prêt : rien.
+- **Outil** : `_Scripts/tb_produit_du_jour.py` (`etat`, `choisir`, `controler`, `publier`, `mailler`), 19 tests. Étape 12 de `blog/Recette robot blog.md`. Design : `docs/superpowers/specs/2026-11-24-produit-du-jour-design.md`.
+- **Premier produit** : tabouret tissu bleu canard à accoudoirs (`tabouret-de-bar-bleu-canard`). Description de 210 à 288 mots ; devinettes 1/6 puis 5/6 puis 6/6 (le juge oubliait la couleur : « le ███-vert des reflets du colvert », « doit son nom au ███ colvert »). Accroche et 1re question de FAQ réécrites, puces intactes.
+- **Vitrine** : `/collections/*` et `/products/*` répondent 429 (`local_rate_limited`, `retry-after: 60`) même à curl, encore après 6 min. Maillage noté « à refaire » ; le robot le relance demain avant le produit suivant.
+- **Rendez-vous quotidien** : la session qui le tenait était morte. Recréé dans la session du PC : cron `efc2a962`, 10 h 47, recette étapes 1 à 12 (meurt avec la session, expire dans 30 jours).
+- **Prochain** : 34 brouillons éligibles (bois et métal, vert, bleu canard d'abord).
+
 ## [2026-11-24] — Tabouret de bar : article n° 2 du robot blog (matin, PC)
 
 - **Publié** : « Quelle hauteur de tabouret de bar pour un bar de 90 cm ? » (`/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-pour-un-bar-de-90-cm`), lien vers la collection 65 cm, 2 produits (chenille terracotta, noir polypropylène). Angle propre : le faux ami « tabouret de bar 90 cm », les cotes à 88/92/93 cm, la place sous le plateau, la hauteur totale qui décide du rangement. Sans devinettes, signé Lucka Tart.
