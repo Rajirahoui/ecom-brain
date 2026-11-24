@@ -158,8 +158,10 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N48 | `tabouret-velours-beige-enveloppant-65-cm` | 603346165435291 | D16 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412068970821 (étiquette à logo effacée sur 1, 2, 8 et cotes) |
 | N49 | `tabouret-selle-bois-noir-60-cm` | 605951381848032 | D23 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412099641669 (sans dossier ; carte avis « Top facile à monter ») |
 | N50 | `tabouret-velours-jaune-capitonne-reglable` | 603566550923120 | D18 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412119171397 (réglable 62-83 ; vrai dos) |
-| N51 | `tabouret-velours-moutarde-sans-dossier-78-cm` | 609216060357533 | D25 | en file (24-11 ; sans dossier, à l'unité ; 3 photos utiles ; aucun avis) |
+| N51 | `tabouret-velours-moutarde-sans-dossier-78-cm` | 609216060357533 | D25 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412149186885 (sans dossier, à l'unité ; prix et assise à vérifier) |
 | N52 | `tabouret-velours-rose-pieds-chene-76-cm` | 603566550946187 | D14 | en file (24-11 ; à l'unité ; 3 photos, pas de dos ; étiquette à surveiller ; aucun avis) |
+| N53 | `tabouret-velours-tresse-rose-dore-reglable` | 601099979264347 | D2 | en file (24-11 ; réglable 61,5-82,5 ; pas de dos propre ; carte avis n° 3 Rose « Honnêtement magnifiques / Comme sur la photo ») |
+| N54 | `tabouret-coque-transparente-pieds-dores-65-cm-lot-4` | 609305449328652 | D9 | en file (24-11 ; photos en scène recadrées ; pas de dos ; aucun avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.

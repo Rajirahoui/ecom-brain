@@ -1,0 +1,938 @@
+{
+ "goodsId": "601099979264347",
+ "total": 77,
+ "lus": 77,
+ "avis": [
+  {
+   "id": "74649896241598811",
+   "score": 5,
+   "texte": "TRES SATISFAITE TRES BEAU TABOURETS TRES BONNE QUALITE",
+   "nom": "Liliane Brune",
+   "date": "le 15 juin 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74390209432654171",
+   "score": 5,
+   "texte": "hyper ravie de la qualité de ces tabourets et du rendu dans cuusine.\nconfortable !\nn'hésitez pas!",
+   "nom": "65***57",
+   "date": "le 22 oct. 2025",
+   "variante": "Noir",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2066d90b94/6f2ddba3-9a88-4832-9e4f-d4150c2a20e7.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2066d90b94/b22685f1-a659-4dab-a2c9-cd948f4dd02a.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2066d90b94/20e0f4dd-a0b4-4525-b4b9-78bd52b5e763.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74527205803168091",
+   "score": 5,
+   "texte": "Honnêtement magnifiques\nComme sur la photo",
+   "nom": "ly***ng",
+   "date": "le 24 févr. 2026",
+   "variante": "Rose",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/212a0c4c30/ee169d70-6f43-4abd-ac3c-7ff4841e7c55_675x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74461296761770331",
+   "score": 5,
+   "texte": "Magnifique rien a dire c’est super jolis",
+   "nom": "Demagalio Doña Beja",
+   "date": "le 26 déc. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74297582003687771",
+   "score": 5,
+   "texte": "sublime j adore",
+   "original": "",
+   "nom": "el***-e",
+   "date": "le 30 juil. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74297393176121691",
+   "score": 5,
+   "texte": "Ils sont vraiment beau et semble de bonne qualité",
+   "original": "",
+   "nom": "j.***33",
+   "date": "le 30 juil. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74382731961700699",
+   "score": 5,
+   "texte": "￼ Vraiment c’est magnifique, je vous la recommande 😍😍😍Merci Temu❤️￼",
+   "original": "",
+   "nom": "Alisha Yatabar",
+   "date": "le 16 oct. 2025",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74329555501846875",
+   "score": 5,
+   "texte": "super beau magnifique facile a monter agréable assise",
+   "original": "",
+   "nom": "fefe",
+   "date": "le 28 août 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74582232672506203",
+   "score": 5,
+   "texte": "magnifique",
+   "original": "",
+   "nom": "pa***81",
+   "date": "le 15 avr. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74549520607744347",
+   "score": 5,
+   "texte": "the chair is nice",
+   "original": "",
+   "nom": "Angela Tony",
+   "date": "le 16 mars 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74359265048924507",
+   "score": 5,
+   "texte": "Magnifique 😍",
+   "original": "",
+   "nom": "Michelle Nefti",
+   "date": "le 24 sept. 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74659005531689307",
+   "score": 5,
+   "texte": "Magnifique je ne pensais pas que c'était une tels qualité j'ai été agréablement surprise 💖💕",
+   "original": "",
+   "nom": "Li***ni",
+   "date": "le 23 juin 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74583772468613467",
+   "score": 1,
+   "texte": "C’est beaucoup plus foncé que blanc ! C’est un beige !!!",
+   "original": "",
+   "nom": "Susan Melikian",
+   "date": "le 16 avr. 2026",
+   "variante": "Blanc laiteux",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21140d60000/f92884e9-3042-45f8-affc-caf9ef6610a8_675x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74538107436798299",
+   "score": 5,
+   "texte": "belle couleur. le colis semble complet.",
+   "original": "",
+   "nom": "62***40",
+   "date": "le 6 mars 2026",
+   "variante": "Rose",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/211a2a43278/8d801303-24ca-4f05-98bf-9f4d1ea31518.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74681929651196251",
+   "score": 5,
+   "texte": "precioso todo calidad volvería a compralo sin duda vienen completos",
+   "original": "",
+   "nom": "Xika Cortes",
+   "date": "le 14 juil. 2026",
+   "variante": "Rose",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/217a7c6468/bf2e4b97-374c-4884-8ff5-dbfcb55aecbc.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/217a7c6468/104b701e-1f78-4f23-b98f-e5da6e2f99ee.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74405637307502939",
+   "score": 5,
+   "texte": "Geniales!",
+   "original": "",
+   "nom": "be***pa",
+   "date": "le 5 nov. 2025",
+   "variante": "Rose",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20add701c8/61575494-c823-4aa0-a1fe-44e1eecaff18_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20add701c8/8f4b6d89-ca9e-4c77-946c-8f9bad41cb0e_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20add701c8/286c2089-06d0-4856-b9d1-542b52739a15_675x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74683639970926939",
+   "score": 5,
+   "texte": "Sgabelli stupendi! Mi ha stupita perché dal vivo sono ancora più belli. Ottimo materiale, finiture perfette..Devo ancora togliere qualche pellicola di protezione. Sono soddisfatta!",
+   "original": "",
+   "nom": "ki***of",
+   "date": "le 16 juil. 2026",
+   "variante": "Noir",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/217a7c0000/91547633-3e4d-4f31-8169-d0066750407e_675x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74407682097811803",
+   "score": 4,
+   "texte": "ottima qualità direi stupenda 🥰",
+   "original": "",
+   "nom": "tr***la",
+   "date": "le 7 nov. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20add70087/eef037fa-d801-46a6-ac25-15f87bad25aa.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74320990078767451",
+   "score": 5,
+   "texte": "wunderschön",
+   "original": "",
+   "nom": "erika L",
+   "date": "le 21 août 2025",
+   "variante": "Blanc laiteux",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/8d251499-7b37-42b1-9d19-dc65500c59c0.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/39ccc774-fd7d-4123-889c-6b89920eea51.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74491555846558043",
+   "score": 5,
+   "texte": "Bellissimi! Ottima qualità!",
+   "original": "",
+   "nom": "is***91",
+   "date": "le 22 janv. 2026",
+   "variante": "Gris foncé",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21a4886834/5437e591-b0d4-4468-a401-d513206d557a_892x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74320707164574043",
+   "score": 5,
+   "texte": "Быстрая доставка, очень быстрая и легкая сборка, все детали на месте. Они идеальны, как на фото😍😍😍",
+   "original": "",
+   "nom": "Inna Gedz",
+   "date": "le 20 août 2025",
+   "variante": "Gris foncé",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/7eefa346-21a7-45e6-aa5a-96120a2ba2d5_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/f20e817b-af21-4dda-88b4-b9c7e3bae690_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/7858c791-59a9-4881-abaf-8cd28e91e230_675x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74372611743682907",
+   "score": 5,
+   "texte": "Super Stuhl kann ihn nur weiterempfehlen\nSieht echt elegant aus und ist sehr bequem",
+   "original": "",
+   "nom": "Daniela Jovanovic",
+   "date": "le 6 oct. 2025",
+   "variante": "Noir",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2066d906e8/e44c0b95-a390-4adc-94ca-9b17a2287c64.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74446120545161563",
+   "score": 5,
+   "texte": "Todo correcto,llegaron rápido,desde Alemania. Me da pena de quitar él folio 😬😜",
+   "original": "",
+   "nom": "ta***ca",
+   "date": "le 12 déc. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2019505e2c8/c22642fe-f17f-4bd8-8e50-d4a97e076195_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2019505e2c8/978f6fd0-cfc9-4445-b4f1-6e143d5163ed_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2019505e2c8/4277d6bc-4465-4511-a1c5-17c9b65e2967_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2019505e2c8/11309e00-ac28-47e0-b71b-2c0d63d411cd_675x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74345421882790235",
+   "score": 5,
+   "texte": "Sono meravigliosi",
+   "original": "",
+   "nom": "ce***02",
+   "date": "le 11 sept. 2025",
+   "variante": "Rose",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20150c219a6/13b1637d-b996-4b1f-a225-8028f62b11f2_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20150c219a6/8e06e125-a416-4b55-b038-64f9435173a1_900x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74487019941663067",
+   "score": 5,
+   "texte": "Bellissimi e facili da montare! Dal vivo sono ancora più belli che in foto ! Consiglio assolutamente l’acquisto.\nOttimo rapporto qualità prezzo:)",
+   "original": "",
+   "nom": "fe***05",
+   "date": "le 18 janv. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74491940950774107",
+   "score": 5,
+   "texte": "Molto belle e comode. La consegna è stata rapida e precisa.\nGrazie 🥰",
+   "original": "",
+   "nom": "Tsaghik Galstyan",
+   "date": "le 23 janv. 2026",
+   "variante": "Gris foncé",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21a4885502/1486d048-5bf4-405c-8938-693e817a3a40.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21a4885502/f75fd1ba-a1ef-4e34-ab52-21872f6f7f61.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74304247105065307",
+   "score": 5,
+   "texte": "Muy bueno, muy bonito, muy cómodo.",
+   "original": "",
+   "nom": "22***75",
+   "date": "le 5 août 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74415060683854171",
+   "score": 1,
+   "texte": "Vergonzoso ! Me enviaron los taburetes faltándole el resorte de gas a ambos taburetes sin poder montarlos. Me pongo en contacto con el vendedor y me ofrece darme 30 euros y me quedase la mercancía, obviamente lo rechazo.\nMe dicen que me han reenviado las piezas faltantes con un número de seguimiento y mi sorpresa es que supuestamente la habían enviado hace tres días y aún con el número de seguimiento la empresa de mensajería dice que no no a recibido aún la mercancía del remitente .\nY ya no hablar de hacer que te entiendan por el chat del vendedor, una completa odisea.\nPrecisamente no es un producto barato lo que eh comprado y la atención del vendedor es\nhorrible. A día de hoy 14/11 no tengo solución y siguen diciendo que el vendedor lo a reenviado las piezas faltantes y la empresa de reparto asegura que no lo a recibido aún. Con hoy ya son 4 días . Los taburetes llegaron muy rápido en tan solo 5 días , pero al faltarle las piezas a ambos taburetes , el vendedor está mareando la perdiz dice que lo reenvía y la empresa de reparto asegura que no . Espero solución ya , ya que para los problemas de los clientes , al menos en mi caso , no dan solución, y ya son 4 días , va a tardar más la solución que la entrega cuando se compró . Cabe decir que en el mismo momento que los recibí y comprobé me puse en contacto con el vendedor para mandarle la comprobación de que faltaban las piezas de ambos taburetes",
+   "original": "",
+   "nom": "Pa***pa",
+   "date": "le 14 nov. 2025",
+   "variante": "Rose",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20add702f4/757a6519-4e07-4720-9d6b-a07f34b04e9f_659x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20add702f4/fdefbfd4-3fb4-4d1f-8807-2f2f750d9cca_763x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74556311957672283",
+   "score": 5,
+   "texte": "Schnelle Lieferung und richtig gute Qualität. Einfach Top",
+   "original": "",
+   "nom": "ma***11",
+   "date": "le 22 mars 2026",
+   "variante": "Blanc laiteux",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/211a2a4549c/1658856f-f667-4efb-99e4-09e6dcb67b8b_675x1200.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74357255071338843",
+   "score": 5,
+   "texte": "Für meine Küchentheke sehr schön sehr schick",
+   "original": "",
+   "nom": "Su***ün",
+   "date": "le 22 sept. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74624563316527451",
+   "score": 5,
+   "texte": "preciosas",
+   "original": "",
+   "nom": "or***21",
+   "date": "le 23 mai 2026",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74336458386706779",
+   "score": 5,
+   "texte": "Preciososssss!!!!!!",
+   "original": "",
+   "nom": "nu***11",
+   "date": "le 3 sept. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74145192034177371",
+   "score": 5,
+   "texte": "Ich empfehle weiter bin sehr zufrieden und werde dem nächst noch mal 2 bestellen 👍👍👍danke an temo und auch alle die sich die mühe für Kundenzufriedenheit 👍👍👍👍",
+   "original": "",
+   "nom": "Neval Ayan",
+   "date": "le 13 mars 2025",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74678300403831131",
+   "score": 5,
+   "texte": "rapporto qualitá prezzo 100/100",
+   "original": "",
+   "nom": "Federico Buono",
+   "date": "le 11 juil. 2026",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74745792509776219",
+   "score": 5,
+   "texte": "super",
+   "original": "",
+   "nom": "Simon Koky",
+   "date": "le 10 sept. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74149689854792027",
+   "score": 3,
+   "texte": "очен даволно ❤️",
+   "original": "",
+   "nom": "Anna Suleymanova",
+   "date": "le 17 mars 2025",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74355176089063771",
+   "score": 4,
+   "texte": "Reall good",
+   "original": "",
+   "nom": "Palwasha Ghanishaheen",
+   "date": "le 20 sept. 2025",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74376811584164187",
+   "score": 5,
+   "texte": "Fatti da Dio, arrivati ben imballati !!!",
+   "original": "",
+   "nom": "Alice Ravanello",
+   "date": "le 10 oct. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74516920262463835",
+   "score": 5,
+   "texte": "tolle hocker",
+   "original": "",
+   "nom": "Erika Pohlchristoph",
+   "date": "le 14 févr. 2026",
+   "variante": "Rose",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74790292649152859",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "a.***fy",
+   "date": "le 21 oct. 2026",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74784956974371163",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "62***49",
+   "date": "le 16 oct. 2026",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74772970492399963",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Mé***yy",
+   "date": "le 5 oct. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74747979403104603",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Valene Rouyar Regent",
+   "date": "le 12 sept. 2026",
+   "variante": "Rose",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74374342430953819",
+   "score": 1,
+   "texte": "VENDITORE TERRIBILE ,Certo dopo tutta l'attesa arrivano anche del colore sbagliato ,non è un gran che ,e poi parte l'odissea del rimborso ,dove cerchi di capire se effettivamente il robot capirà mai le tue richieste ,ti offrono 20 euro per cercare di farti tenere un articolo inviato SBAGLIATO da loro . Pessimo ,se va tutto bene, bene,se invece ci sono dei problemi, preparatevi a perdere del tempo",
+   "original": "",
+   "nom": "al***92",
+   "date": "le 8 oct. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74681359964049755",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "63***41",
+   "date": "le 14 juil. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74628247777710427",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Juanito Gimenez",
+   "date": "le 26 mai 2026",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74546906767823195",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "me***ta",
+   "date": "le 14 mars 2026",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74538061148459355",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "st***00",
+   "date": "le 5 mars 2026",
+   "variante": "Rose",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74536724910313819",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "61***22",
+   "date": "le 4 mars 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74323497584693595",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Anne Djoulfoian",
+   "date": "le 22 août 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74312666901909851",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "77***29",
+   "date": "le 12 août 2025",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74213660607648091",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Kani Diarra",
+   "date": "le 14 mai 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74809641292271963",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "te***19",
+   "date": "le 7 nov. 2026",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74756971135242587",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Yazmin S.B",
+   "date": "le 21 sept. 2026",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74737166856491355",
+   "score": 4,
+   "texte": "Sehr edele Optik alerdings leider schon kleine Kratzer bei Lieferung trotz sehr liebevoller Polsterung",
+   "original": "",
+   "nom": "Da***ck",
+   "date": "le 3 sept. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74741970844520795",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Em***ic",
+   "date": "le 7 sept. 2026",
+   "variante": "Rose",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74730068701614427",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ek***13",
+   "date": "le 27 août 2026",
+   "variante": "Rose",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74664363268510043",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Josef Engels",
+   "date": "le 28 juin 2026",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74498328137568603",
+   "score": 1,
+   "texte": "nicht gut so🤨🤨",
+   "original": "",
+   "nom": "im***44",
+   "date": "le 28 janv. 2026",
+   "variante": "Blanc laiteux",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21a488e82c/6883dbce-0e3b-49c3-9ce0-6a465265131e.jpeg"
+   ],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74663683992588635",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Josef Engels",
+   "date": "le 28 juin 2026",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74643571096949083",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Martina Panini",
+   "date": "le 9 juin 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74638631616123227",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Alexa GI",
+   "date": "le 5 juin 2026",
+   "variante": "Rose",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74615654665163099",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Francesco Pezzuto",
+   "date": "le 15 mai 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74489559022309723",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "john chelu",
+   "date": "le 20 janv. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74382878007365979",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "a***m",
+   "date": "le 15 oct. 2025",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74367042513277275",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ma***79",
+   "date": "le 1 oct. 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74349848601563483",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ta***06",
+   "date": "le 15 sept. 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74324901468574043",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ta***06",
+   "date": "le 24 août 2025",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74259886099140955",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "15***62",
+   "date": "le 25 juin 2025",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74216884802687323",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "fd***17",
+   "date": "le 17 mai 2025",
+   "variante": "Rose",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74155403318923611",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "isamar muñoz gonzalez",
+   "date": "le 22 mars 2025",
+   "variante": "Gris foncé",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74140828246741339",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "So***83",
+   "date": "le 9 mars 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74139046338629979",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "vl***23",
+   "date": "le 8 mars 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74540823634514267",
+   "score": 1,
+   "texte": "È difettoso un pezzo",
+   "original": "",
+   "nom": "Valentina",
+   "date": "le 8 mars 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74713465918329179",
+   "score": 2,
+   "texte": "confortable et jolie rendu3 semaine après achat la barrette pour monter et descendre flotte dans le vide",
+   "original": "",
+   "nom": "Cindy David",
+   "date": "le 12 août 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74530133091815771",
+   "score": 4,
+   "texte": "carini ok",
+   "original": "",
+   "nom": "ch***se",
+   "date": "le 26 févr. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601099979264347"
+  },
+  {
+   "id": "74787440052670811",
+   "score": 3,
+   "texte": "Belli esteticamente ma dopo un po’ la parte dorata si sta togliendo",
+   "original": "",
+   "nom": "io***8_",
+   "date": "le 18 oct. 2026",
+   "variante": "Blanc laiteux",
+   "photos": [],
+   "goodsId": "601099979264347"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/2066d90b94/b22685f1-a659-4dab-a2c9-cd948f4dd02a.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2066d90b94/20e0f4dd-a0b4-4525-b4b9-78bd52b5e763.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2066d90b94/6f2ddba3-9a88-4832-9e4f-d4150c2a20e7.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/212a0c4c30/ee169d70-6f43-4abd-ac3c-7ff4841e7c55_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21140d60000/f92884e9-3042-45f8-affc-caf9ef6610a8_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/217a7c6468/bf2e4b97-374c-4884-8ff5-dbfcb55aecbc.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/8d251499-7b37-42b1-9d19-dc65500c59c0.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/217a7c6468/104b701e-1f78-4f23-b98f-e5da6e2f99ee.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/211a2a43278/8d801303-24ca-4f05-98bf-9f4d1ea31518.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20add701c8/8f4b6d89-ca9e-4c77-946c-8f9bad41cb0e_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/217a7c0000/91547633-3e4d-4f31-8169-d0066750407e_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/39ccc774-fd7d-4123-889c-6b89920eea51.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20add70087/eef037fa-d801-46a6-ac25-15f87bad25aa.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20add701c8/61575494-c823-4aa0-a1fe-44e1eecaff18_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20add701c8/286c2089-06d0-4856-b9d1-542b52739a15_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21a4886834/5437e591-b0d4-4468-a401-d513206d557a_892x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/7eefa346-21a7-45e6-aa5a-96120a2ba2d5_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20150c219a6/13b1637d-b996-4b1f-a225-8028f62b11f2_900x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2019505e2c8/978f6fd0-cfc9-4445-b4f1-6e143d5163ed_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21a4885502/f75fd1ba-a1ef-4e34-ab52-21872f6f7f61.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2066d906e8/e44c0b95-a390-4adc-94ca-9b17a2287c64.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20150c219a6/8e06e125-a416-4b55-b038-64f9435173a1_900x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2019505e2c8/11309e00-ac28-47e0-b71b-2c0d63d411cd_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/f20e817b-af21-4dda-88b4-b9c7e3bae690_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2019505e2c8/c22642fe-f17f-4bd8-8e50-d4a97e076195_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2019505e2c8/4277d6bc-4465-4511-a1c5-17c9b65e2967_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20ef5f1c20/7858c791-59a9-4881-abaf-8cd28e91e230_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/211a2a4549c/1658856f-f667-4efb-99e4-09e6dcb67b8b_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20add702f4/fdefbfd4-3fb4-4d1f-8807-2f2f750d9cca_763x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21a4885502/1486d048-5bf4-405c-8938-693e817a3a40.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20add702f4/757a6519-4e07-4720-9d6b-a07f34b04e9f_659x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21a488e82c/6883dbce-0e3b-49c3-9ce0-6a465265131e.jpeg"
+ ]
+}
