@@ -131,7 +131,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N21 | `tabouret-metal-bronze-dossier-haut-76-cm-lot-4` | 603668891989134 | D25 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411436712261 (avis réel n° 3 en image 12) |
 | N22 | `tabouret-velours-gris-fonce-75-cm-lot-4` | 609273505539168 | D26 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411535769925 (image 12 refaite : velours trop foncé au 1er essai) |
 | N23 | `tabouret-coque-bleu-canard-pied-noir-reglable` | 609759910589891 | D3 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411545272645 |
-| N24 | `tabouret-industriel-fonte-rouge-assise-tracteur` | 603566550949973 | D24 | en file (24-11 ; sans dossier, réglable 50-68 cm, pas de dos ni d'avis) |
+| N24 | `tabouret-industriel-fonte-rouge-assise-tracteur` | 603566550949973 | D24 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411562705221 (sans dossier, guide table 75 / îlot 90) |
 | N25 | `tabouret-metal-argent-empilable-76-cm-lot-4` | 604059952058354 | D19 | en file (24-11 ; même dessin que le noir empilable v2, avis n° 2 « Magnifiques ! » en image 12) |
 | N26 | `tabouret-tissu-terracotta-pied-noir-reglable` | 609202370138178 | D20 | en file (24-11 ; vraie vue de dos detail/08, pas d'avis) |
 | N27 | `tabouret-bois-courbe-simili-noir-reglable` | 609404233608736 | D1 | en file (24-11 ; coloris noir, vraie vue de dos detail/21, pas d'avis) |
