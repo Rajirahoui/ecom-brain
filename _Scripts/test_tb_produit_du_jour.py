@@ -96,3 +96,64 @@ def test_ordre_html_sans_grille_est_vide():
 
 def test_pages_html():
     assert p.pages_html(GRILLE) == 3 and p.pages_html("<div></div>") == 1
+
+
+# --- commandes Shopify (simulées, aucun appel réseau) ------------------------------
+
+def test_publier_refuse_un_deuxieme_produit_le_meme_jour(monkeypatch, tmp_path):
+    monkeypatch.setattr(p, "REGISTRE", tmp_path / "r.json")
+    (tmp_path / "r.json").write_text('[{"date": "2026-11-25", "slug": "a"}]', encoding="utf-8")
+    with pytest.raises(RuntimeError, match="déjà"):
+        p.publier("b", "2026-11-25")
+
+
+def test_publier_refuse_une_fiche_qui_rate_le_controle(monkeypatch, tmp_path):
+    monkeypatch.setattr(p, "REGISTRE", tmp_path / "r.json")
+    monkeypatch.setattr(p, "_elig_par_slug", lambda: {"b": {"slug": "b", "handle": "h-b", "collection": "c"}})
+    monkeypatch.setattr(p, "erreurs_fiche", lambda f, en_ligne: ["mots : 138 (220 à 500)"])
+    monkeypatch.setattr(p, "_fiche", lambda slug: {"slug": slug})
+    monkeypatch.setattr(p, "_en_ligne", lambda: set())
+    with pytest.raises(RuntimeError, match="mots"):
+        p.publier("b", "2026-11-25")
+    assert not (tmp_path / "r.json").exists() or "h-b" not in (tmp_path / "r.json").read_text(encoding="utf-8")
+
+
+def test_publier_refuse_un_brouillon_non_eligible(monkeypatch, tmp_path):
+    monkeypatch.setattr(p, "REGISTRE", tmp_path / "r.json")
+    monkeypatch.setattr(p, "_elig_par_slug", lambda: {})
+    with pytest.raises(RuntimeError, match="éligible"):
+        p.publier("b", "2026-11-25")
+
+
+def test_mailler_chaine_les_actifs_dans_l_ordre_de_la_vitrine(monkeypatch):
+    pousses = []
+    monkeypatch.setattr(p, "ordre_vitrine_html", lambda c: ["h-un", "h-deux", "h-trois"])
+    monkeypatch.setattr(p, "_pousser_fiche", lambda f, suivant: pousses.append((f["handle"], suivant)))
+    monkeypatch.setattr(p, "_fiches_actives_de", lambda c: [F("trois", c), F("un", c), F("deux", c)])
+    assert p.mailler("tabouret-de-bar-vert") == ["h-un", "h-deux", "h-trois"]
+    assert pousses == [("h-un", "h-deux"), ("h-deux", "h-trois"), ("h-trois", None)]
+
+
+def test_mailler_ignore_un_produit_de_la_vitrine_sans_fiche_active(monkeypatch):
+    pousses = []
+    monkeypatch.setattr(p, "ordre_vitrine_html", lambda c: ["h-un", "h-autre", "h-deux"])
+    monkeypatch.setattr(p, "_pousser_fiche", lambda f, suivant: pousses.append((f["handle"], suivant)))
+    monkeypatch.setattr(p, "_fiches_actives_de", lambda c: [F("un", c), F("deux", c)])
+    assert p.mailler("tabouret-de-bar-vert") == ["h-un", "h-deux"]
+    assert pousses == [("h-un", "h-deux"), ("h-deux", None)]
+
+
+def test_vitrine_bloquee_apres_les_essais(monkeypatch):
+    appels = []
+    monkeypatch.setattr(p, "_get", lambda url: appels.append(url) or (429, "", 0))
+    monkeypatch.setattr(p, "_attendre", lambda s: None)
+    with pytest.raises(p.VitrineBloquee):
+        p.ordre_vitrine_html("tabouret-de-bar-vert")
+    assert len(appels) == p.ESSAIS_VITRINE
+
+
+def test_vitrine_lit_toutes_les_pages(monkeypatch):
+    pages = {1: GRILLE.replace("h-deux", "h-deux"), 2: '<div class="tb-coll-grille"><a class="pc" href="/products/h-trois">3</a></div>',
+             3: '<div class="tb-coll-grille"><a class="pc" href="/products/h-quatre">4</a></div>'}
+    monkeypatch.setattr(p, "_get", lambda url: (200, pages[int(url.split("page=")[1]) if "page=" in url else 1], 0))
+    assert p.ordre_vitrine_html("tabouret-de-bar-vert") == ["h-un", "h-deux", "h-trois", "h-quatre"]
