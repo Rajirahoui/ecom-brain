@@ -1,0 +1,6 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a20f7a-0e78-78a3-a50c-e82107781c14"}
+2026-11-24T21:33:07.462116Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
+2026-11-24T21:33:07.764090Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://ubersuggest-mcp.neilpatelapi.com/.well-known/oauth-protected-resource/mcp\"" })
+2026-11-24T21:33:07.889107Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
+{"type":"turn.started"}
