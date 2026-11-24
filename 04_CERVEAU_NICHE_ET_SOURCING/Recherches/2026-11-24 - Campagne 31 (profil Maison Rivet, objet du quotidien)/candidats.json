@@ -1,0 +1,1266 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 31,
+    "dossier": "2026-11-24 - Campagne 31 (profil Maison Rivet, objet du quotidien)",
+    "date": "2026-11-24",
+    "titre": "Campagne 31 : le profil Maison Rivet sur un objet du quotidien × Google",
+    "canal": "google",
+    "canal_source": "declare",
+    "marche": "FR"
+  },
+  "candidats": [
+    {
+      "id": "housse-de-couette",
+      "nom": "Housse de couette",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G3 : SD 43 > 35 (creux 30 aussi sous 50)",
+      "mesures": {
+        "volume_fr": 74000.0,
+        "cpc": 0.7,
+        "difficulte": 43.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 30 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 140.0,
+        "cac_prevu_2": 35.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G3",
+          "libelle": "G3 : SD 43 > 35 (creux 30 aussi sous 50)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "parure-de-lit",
+      "nom": "Parure de lit",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G3 : SD 36 > 35 (creux 25 aussi sous 50)",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.7,
+        "difficulte": 36.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 25 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 140.0,
+        "cac_prevu_2": 35.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G3",
+          "libelle": "G3 : SD 36 > 35 (creux 25 aussi sous 50)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "couette",
+      "nom": "Couette",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G3 : SD 39 > 35 (creux 16 aussi sous 50)",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 1.08,
+        "difficulte": 39.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 16 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 216.0,
+        "cac_prevu_2": 54.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G3",
+          "libelle": "G3 : SD 39 > 35 (creux 16 aussi sous 50)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "serviette-de-bain",
+      "nom": "Serviette de bain",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 19,99 € sous 100 € (médiane 12,16 €)",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.77,
+        "difficulte": 34.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 12.16,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 1.74,
+        "frais_variables_ht": null,
+        "pv_ht": 10.13,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 154.0,
+        "cac_prevu_2": 38.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-24"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (prix le plus bas, Q1 7,99 €, médiane 12,16 €, Q3 19,99 €)",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 19,99 € sous 100 € (médiane 12,16 €)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "menagere-couverts",
+      "nom": "Ménagère (couverts)",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 1600 recherches/mois, sous 8 000",
+      "mesures": {
+        "volume_fr": 1600.0,
+        "cpc": 0.46,
+        "difficulte": 29.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 30 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 92.0,
+        "cac_prevu_2": 23.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 1600 recherches/mois, sous 8 000",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "service-de-vaisselle",
+      "nom": "Service de vaisselle",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 1000 recherches/mois, sous 8 000",
+      "mesures": {
+        "volume_fr": 1000.0,
+        "cpc": 0.26,
+        "difficulte": 18.0,
+        "intention": "Commercial",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 38 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 52.0,
+        "cac_prevu_2": 13.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 1000 recherches/mois, sous 8 000",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "moulin-a-poivre",
+      "nom": "Moulin à poivre",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 6600 recherches/mois, sous 8 000",
+      "mesures": {
+        "volume_fr": 6600.0,
+        "cpc": 0.48,
+        "difficulte": 17.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 44 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 96.0,
+        "cac_prevu_2": 24.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 6600 recherches/mois, sous 8 000",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "boite-a-pain",
+      "nom": "Boîte à pain",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 3600 recherches/mois, sous 8 000",
+      "mesures": {
+        "volume_fr": 3600.0,
+        "cpc": 0.2,
+        "difficulte": 15.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 44 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 40.0,
+        "cac_prevu_2": 10.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 3600 recherches/mois, sous 8 000",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "egouttoir-vaisselle",
+      "nom": "Égouttoir à vaisselle",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 0 recherches/mois, sous 8 000",
+      "mesures": {
+        "volume_fr": 0.0,
+        "cpc": 0.0,
+        "difficulte": 19.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 0.0,
+        "cac_prevu_2": 0.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 0 recherches/mois, sous 8 000",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tabouret-de-bar",
+      "nom": "Tabouret de bar",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V7 : creux à 45 % du pic, plancher 50",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": 0.78,
+        "difficulte": 33.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 45 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 156.0,
+        "cac_prevu_2": 39.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V7",
+          "libelle": "V7 : creux à 45 % du pic, plancher 50",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "chaise-salle-a-manger",
+      "nom": "Chaise de salle à manger",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G3 : SD 38 > 35 (creux 45 aussi sous 50)",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.66,
+        "difficulte": 38.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 45 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 132.0,
+        "cac_prevu_2": 33.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G3",
+          "libelle": "G3 : SD 38 > 35 (creux 45 aussi sous 50)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "chariot-de-courses",
+      "nom": "Chariot de courses",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 86,90 € sous 100 € (médiane 59,99 €) ; le mono-produit « Mon chariot de courses » vend 63,99-89,99 €, seules les marques (Rolser, Andersen, Playmarket) passent 100 €",
+      "mesures": {
+        "volume_fr": 18100.0,
+        "cpc": 0.34,
+        "difficulte": 17.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 82 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 59.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 14.99,
+        "frais_variables_ht": null,
+        "pv_ht": 49.99,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 68.0,
+        "cac_prevu_2": 17.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-24"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (prix le plus bas, Q1 39,45 €, médiane 59,99 €, Q3 86,90 €)",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 86,90 € sous 100 € (médiane 59,99 €) ; le mono-produit « Mon chariot de courses » vend 63,99-89,99 €, seules les marques (Rolser, Andersen, Playmarket) passent 100 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "paillasson",
+      "nom": "Paillasson",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Intention : Informational (27100/mois)",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 0.45,
+        "difficulte": 34.0,
+        "intention": "Informational",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 90.0,
+        "cac_prevu_2": 22.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Intention",
+          "libelle": "Intention : Informational (27100/mois)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "escabeau",
+      "nom": "Escabeau",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Intention : Informational (33100/mois)",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 0.35,
+        "difficulte": 18.0,
+        "intention": "Informational",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 82 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 70.0,
+        "cac_prevu_2": 17.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Intention",
+          "libelle": "Intention : Informational (33100/mois)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "sac-a-dos-ordinateur",
+      "nom": "Sac à dos ordinateur",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 2900 recherches/mois, sous 8 000",
+      "mesures": {
+        "volume_fr": 2900.0,
+        "cpc": 0.7,
+        "difficulte": 19.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 35 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 140.0,
+        "cac_prevu_2": 35.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 2900 recherches/mois, sous 8 000",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lampe-de-bureau",
+      "nom": "Lampe de bureau",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V7 : creux à 24 % du pic, plancher 50",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 0.47,
+        "difficulte": 21.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 24 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 94.0,
+        "cac_prevu_2": 23.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V7",
+          "libelle": "V7 : creux à 24 % du pic, plancher 50",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "support-ecran",
+      "nom": "Support d'écran",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 2900 recherches/mois, sous 8 000",
+      "mesures": {
+        "volume_fr": 2900.0,
+        "cpc": 0.52,
+        "difficulte": 26.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 43 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 104.0,
+        "cac_prevu_2": 26.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 2900 recherches/mois, sous 8 000",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "osmoseur",
+      "nom": "Osmoseur",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G3 : SD 65 > 35 (intention non qualifiée par Ubersuggest, tête de 12 100 sous 15 000 sans grappe mesurée)",
+      "mesures": {
+        "volume_fr": 12100.0,
+        "cpc": 0.97,
+        "difficulte": 65.0,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 194.0,
+        "cac_prevu_2": 48.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-24"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G3",
+          "libelle": "G3 : SD 65 > 35 (intention non qualifiée par Ubersuggest, tête de 12 100 sous 15 000 sans grappe mesurée)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "poele-inox",
+      "nom": "Poêle inox (référence, niche ouverte)",
+      "canal": "google",
+      "reference": true,
+      "pays": "FR",
+      "verdict": "reserve",
+      "rang": null,
+      "raison": "Référence, niche ouverte depuis le 16/09 (statut brief). Objet du quotidien qui garde le profil : 74 000/mois, SD 17, SERP tenue par atmakitchenware.fr et des spécialistes DA 13-27 (relevé de c10). Relu au Shopping le 24/11 : Q1 35,97 €, médiane 54,42 €, Q3 91,22 €, parce que le bloc mêle la poêle seule et les sets. Les sets de 3 poêles inox s'y vendent de 119,99 € (Mathon) à 213,90 € (Maison Vayrou), ce qui tient le panier construit de 179-215 € validé par Raji le 16/09. La lecture de c29 (offre sous le Q3 de la tête) la tuerait : écart de règle à trancher.",
+      "mesures": {
+        "volume_fr": 74000.0,
+        "cpc": 1.17,
+        "difficulte": 17.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": 55.99,
+        "coefficient": null,
+        "plancher_detail_fr": 14.58,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 234.0,
+        "cac_prevu_2": 58.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview (fiche Niches/poele-inox)",
+          "date": "2026-09-16"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview (fiche Niches/poele-inox)",
+          "date": "2026-09-16"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview (fiche Niches/poele-inox)",
+          "date": "2026-09-16"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview (fiche Niches/poele-inox)",
+          "date": "2026-09-16"
+        },
+        "cout_livre": {
+          "outil": "aliexpress item 1005006943108856, set 3 poêles inox 304 livré (fiche Niches/poele-inox)",
+          "date": "2026-09-16"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 35,97 €, médiane 54,42 €, Q3 91,22 €)",
+          "date": "2026-11-24"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "panier construit 179-215 € (décision du 16/09) ; Q3 de la tête 91,22 €",
+          "etat": "en_attente"
+        },
+        {
+          "code": "V4",
+          "libelle": "délai fournisseur réel non relevé",
+          "etat": "en_attente"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

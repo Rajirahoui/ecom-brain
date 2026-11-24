@@ -8,6 +8,14 @@ updated: 2026-11-24
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-24] : Campagne 31, le profil Maison Rivet sur un objet du quotidien
+
+- **Consigne de Raji** en réponse au futon : « on est en France, prends un produit utilisé assez souvent ». Le futon sort.
+- **18 têtes du quotidien jamais mesurées** (literie, linge de bain, table, cuisine, courses, entrée, poste de travail) : **18 mortes**. Le chariot de courses est passé le plus près (18 100/mois, SD 17, creux 82, mono-produit « Mon chariot de courses » en Shopping), puis il meurt au panier : Q3 Shopping 86,90 €, le no-name plafonne à 90 €.
+- **Constat** : l'objet qu'on utilise souvent est bon marché ; chariot, poêle inox et portant ont tous un Q3 Shopping entre 85 et 92 €.
+- **Recommandation** : reprendre la **poêle inox**, niche ouverte depuis le 16/09, objet du quotidien qui garde le profil (74 000/mois, SD 17, spécialistes en SERP). Les sets de 3 poêles se vendent 119,99-213,90 € au Shopping (relu le 24/11), ce qui tient le panier construit de la décision du 16/09. La lecture de G8 faite en c29 (sous le Q3 de la tête) la tuerait : à corriger.
+- **Prochaine étape** : GO de Raji sur la reprise de la poêle inox (délai fournisseur réel, barreau d'entrée de gamme, puis persona et BRIEF).
+
 ## [2026-11-24] : Campagne 30, le profil Maison Rivet sans la saison
 
 - **Consigne de Raji** après c29 : « ce genre de niche, il faut l'analyser pour trouver la bonne niche ». Le porte-manteau devient un profil à chercher : petits spécialistes en tête de SERP, Shopify mono-produit en Shopping, gamme à 100 € et plus, sans saison.

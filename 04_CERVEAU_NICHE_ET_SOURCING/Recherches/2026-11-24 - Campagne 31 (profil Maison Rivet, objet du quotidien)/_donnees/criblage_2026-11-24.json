@@ -1,0 +1,371 @@
+{
+ "date": "2026-11-24",
+ "outil": "ubersuggest keyword_overview locId 2250 fr",
+ "tetes": {
+  "housse de couette": {
+   "volume": 74000,
+   "cpc": 0.7,
+   "sd": 43,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    135000,
+    110000,
+    90500,
+    60500,
+    49500,
+    40500,
+    49500,
+    40500,
+    49500,
+    60500,
+    60500,
+    74000
+   ],
+   "creux_sur_pic": 30
+  },
+  "parure de lit": {
+   "volume": 40500,
+   "cpc": 0.7,
+   "sd": 36,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    33100,
+    40500,
+    90500,
+    60500,
+    60500,
+    33100,
+    60500,
+    22200,
+    27100,
+    27100,
+    33100,
+    40500
+   ],
+   "creux_sur_pic": 25
+  },
+  "couette": {
+   "volume": 40500,
+   "cpc": 1.08,
+   "sd": 39,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    60500,
+    40500,
+    40500,
+    110000,
+    27100,
+    22200,
+    22200,
+    18100,
+    18100,
+    22200,
+    33100,
+    49500
+   ],
+   "creux_sur_pic": 16
+  },
+  "serviette de bain": {
+   "volume": 22200,
+   "cpc": 0.77,
+   "sd": 34,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    33100,
+    27100,
+    27100,
+    18100,
+    18100,
+    18100,
+    18100,
+    22200,
+    22200,
+    22200,
+    27100,
+    22200
+   ],
+   "creux_sur_pic": 55
+  },
+  "ménagère couverts": {
+   "volume": 1600,
+   "cpc": 0.46,
+   "sd": 29,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    1000,
+    2900,
+    2900,
+    1900,
+    1300,
+    1000,
+    1000,
+    1000,
+    880,
+    1000,
+    1000,
+    1300
+   ],
+   "creux_sur_pic": 30
+  },
+  "service de vaisselle": {
+   "volume": 1000,
+   "cpc": 0.26,
+   "sd": 18,
+   "intention": "Commercial",
+   "serie_12_mois": [
+    1900,
+    1900,
+    1600,
+    1300,
+    1000,
+    880,
+    880,
+    720,
+    720,
+    880,
+    880,
+    1000
+   ],
+   "creux_sur_pic": 38
+  },
+  "moulin à poivre": {
+   "volume": 6600,
+   "cpc": 0.48,
+   "sd": 17,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    9900,
+    9900,
+    6600,
+    6600,
+    6600,
+    5400,
+    5400,
+    4400,
+    4400,
+    5400,
+    5400,
+    6600
+   ],
+   "creux_sur_pic": 44
+  },
+  "boite à pain": {
+   "volume": 3600,
+   "cpc": 0.2,
+   "sd": 15,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    4400,
+    5400,
+    4400,
+    5400,
+    3600,
+    3600,
+    2900,
+    2900,
+    2400,
+    2900,
+    4400,
+    4400
+   ],
+   "creux_sur_pic": 44
+  },
+  "égouttoir vaisselle": {
+   "volume": 0,
+   "cpc": 0,
+   "sd": 19,
+   "intention": "Transactional",
+   "serie_12_mois": [],
+   "creux_sur_pic": null
+  },
+  "tabouret de bar": {
+   "volume": 60500,
+   "cpc": 0.78,
+   "sd": 33,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    60500,
+    60500,
+    74000,
+    60500,
+    90500,
+    60500,
+    60500,
+    49500,
+    49500,
+    40500,
+    49500,
+    49500
+   ],
+   "creux_sur_pic": 45
+  },
+  "chaise salle à manger": {
+   "volume": 40500,
+   "cpc": 0.66,
+   "sd": 38,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    60500,
+    49500,
+    60500,
+    40500,
+    40500,
+    33100,
+    33100,
+    27100,
+    33100,
+    40500,
+    40500,
+    49500
+   ],
+   "creux_sur_pic": 45
+  },
+  "chariot de courses": {
+   "volume": 18100,
+   "cpc": 0.34,
+   "sd": 17,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    22200,
+    22200,
+    18100,
+    18100,
+    18100,
+    18100,
+    18100,
+    18100,
+    18100,
+    18100,
+    22200,
+    18100
+   ],
+   "creux_sur_pic": 82
+  },
+  "paillasson": {
+   "volume": 27100,
+   "cpc": 0.45,
+   "sd": 34,
+   "intention": "Informational",
+   "serie_12_mois": [
+    27100,
+    33100,
+    33100,
+    33100,
+    27100,
+    27100,
+    22200,
+    33100,
+    18100,
+    18100,
+    22200,
+    33100
+   ],
+   "creux_sur_pic": 55
+  },
+  "escabeau": {
+   "volume": 33100,
+   "cpc": 0.35,
+   "sd": 18,
+   "intention": "Informational",
+   "serie_12_mois": [
+    33100,
+    33100,
+    27100,
+    33100,
+    33100,
+    33100,
+    33100,
+    33100,
+    33100,
+    27100,
+    33100,
+    33100
+   ],
+   "creux_sur_pic": 82
+  },
+  "sac à dos ordinateur": {
+   "volume": 2900,
+   "cpc": 0.7,
+   "sd": 19,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    4400,
+    3600,
+    5400,
+    3600,
+    2900,
+    2900,
+    2900,
+    1900,
+    1900,
+    1900,
+    1900,
+    2400
+   ],
+   "creux_sur_pic": 35
+  },
+  "lampe de bureau": {
+   "volume": 27100,
+   "cpc": 0.47,
+   "sd": 21,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    33100,
+    49500,
+    40500,
+    33100,
+    27100,
+    22200,
+    14800,
+    14800,
+    12100,
+    14800,
+    22200,
+    27100
+   ],
+   "creux_sur_pic": 24
+  },
+  "support écran": {
+   "volume": 2900,
+   "cpc": 0.52,
+   "sd": 26,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    3600,
+    3600,
+    4400,
+    3600,
+    3600,
+    3600,
+    4400,
+    2400,
+    2400,
+    1900,
+    2400,
+    2400
+   ],
+   "creux_sur_pic": 43
+  },
+  "osmoseur": {
+   "volume": 12100,
+   "cpc": 0.97,
+   "sd": 65,
+   "intention": null,
+   "serie_12_mois": [
+    14800,
+    12100,
+    9900,
+    12100,
+    12100,
+    9900,
+    9900,
+    9900,
+    9900,
+    9900,
+    9900,
+    9900
+   ],
+   "creux_sur_pic": 67
+  }
+ }
+}
