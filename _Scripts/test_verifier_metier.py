@@ -275,6 +275,17 @@ def test_motifs_divergence_est_un_avertissement():
     assert f == [] and a and "divergent" in a[0], (f, a)
 
 
+def test_motifs_surface_absente_et_motif_sans_nombre():
+    d = json.loads((FIX / "merchant_motifs-ok.json").read_text())
+    d["merchant_api"]["annonces"] = {"refuses": 5}
+    d["surfaces"] = [x for x in d["surfaces"] if x["surface"] != "annonces"]
+    f, a = _jour("merchant_motifs", d)
+    assert f == [] and any("divergent" in x and "annonces" in x for x in a), (f, a)
+    d = json.loads((FIX / "merchant_motifs-ok.json").read_text())
+    del d["surfaces"][0]["motifs"][0]["produits"]
+    _a(_jour("merchant_motifs", d)[0], "produits")
+
+
 def test_jour_metier_trace_et_jour_different():
     with tempfile.TemporaryDirectory() as t:
         n = Path(t)

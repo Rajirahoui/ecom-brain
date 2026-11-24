@@ -394,6 +394,10 @@ def _regles_jour(metier: str, d: dict, handle: str | None, f: list, a: list):
             if u["etat"] == "non_indexable" and not (u["raison"] or "").strip():
                 f.append(f"url {u['url']} : non_indexable sans raison")
         return
+    vues = {s["surface"] for s in d["surfaces"]}
+    for nom, api in d["merchant_api"].items():
+        if api and api["refuses"] > 0 and nom not in vues:
+            a.append(f"l'interface et l'API divergent ({nom} : aucune surface lue, {api['refuses']} refusés côté API)")
     for s in d["surfaces"]:
         total = 0
         for m in s["motifs"]:

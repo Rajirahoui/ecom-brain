@@ -13,6 +13,8 @@ tags: [search-console, indexation, mac, metier]
 
 ## Gestes
 
+Le Mac pilote la Search Console avec les outils navigateur du relais (MCP Playwright sur le Chrome 9444, seul pilote de ce Chrome), jamais avec `_Scripts/gsc_indexer.py` : un second client CDP sur le même Chrome entre en collision.
+
 1. Avant toute demande, servir chaque URL deux fois : avec l'agent Googlebot, puis avec celui de Chrome. Une URL en 404, ou avec `noindex`, est sautée et notée `non_indexable` avec sa raison.
 2. Ouvrir la propriété voulue, cliquer dans le champ « Inspecter n'importe quelle URL », saisir l'URL, valider avec Entrée envoyée comme événement `rawKeyDown`.
 3. Quand l'inspection est finie, cliquer « Demander une indexation » et attendre la confirmation.
@@ -20,6 +22,8 @@ tags: [search-console, indexation, mac, metier]
 5. URL déjà demandée : `deja_demandee`. Échec technique : `erreur` avec `detail`.
 
 ## Interdits
+
+Sur search.google.com, un clic dont la cible se lit « Demander un examen », « Contester », « Enregistrer », « Confirmer », « Valider », « Supprimer », « Envoyer », « Soumettre », ou une case à cocher, demande l'accord de Raji, jamais donné seul. « Demander une indexation » et la saisie dans « Inspecter n'importe quelle URL » restent libres.
 
 Ne jamais cliquer « Demander un examen » ni « Contester », ne cocher aucune attestation, ne rien faire sur les sitemaps.
 
