@@ -134,7 +134,7 @@
 .tb .tb-defile-groupe span::after{content:"";width:4px;height:4px;margin:0 32px;border-radius:50%;background:currentColor;opacity:.55}
 .tb .annonce-defile:hover .tb-defile-piste{animation-play-state:paused}
 @keyframes tb-defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.tb .tb-defile-piste{animation:none}}
+@media (prefers-reduced-motion:reduce){.tb .tb-defile-piste{animation-duration:70s}}
 @media (max-width:767px){.tb .tb-defile{height:30px}.tb .tb-defile-groupe span{font-size:12px}.tb .tb-defile-groupe span::after{margin:0 22px}}
 
 /* ---- Bouton du texte SEO des collections : fin et discret, plus de gros rectangle noir (Raji, 2026-11-24) ---- */

@@ -52,7 +52,10 @@ def test_bandeau_sur_une_ligne_qui_defile():
     """Raji, 24/11 : le bandeau du haut sur une seule ligne qui défile."""
     assert 'class="tb-defile-piste"' in ENTETE and "tb-msg" not in ENTETE
     assert "@keyframes tb-defile" in CSS and re.search(r"\.tb \.annonce\.annonce-defile\{[^}]*white-space:nowrap", CSS)
-    assert re.search(r"prefers-reduced-motion:reduce\)\{[^}]*\.tb-defile-piste\{animation:none", CSS)
+    # Raji, 24/11 : « elle défile pas, fais-la défiler ». Son Windows coupe les animations (prefers-reduced-motion:
+    # reduce) : le bandeau doit défiler quand même, plus lentement.
+    assert not re.search(r"\.tb-defile-piste\{animation:none", CSS)
+    assert re.search(r"prefers-reduced-motion:reduce\)\{[^}]*\.tb-defile-piste\{animation-duration:\d+s", CSS)
 
 
 def test_bouton_du_texte_seo_fin_et_discret():

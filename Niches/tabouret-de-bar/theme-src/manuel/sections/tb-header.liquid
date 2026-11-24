@@ -10,8 +10,8 @@
 <div class="tb tb-hdr">
   {%- if section.settings.annonce != blank -%}
     {%- comment -%} Bandeau sur une seule ligne qui défile (Raji, 2026-11-24). Plusieurs messages : les séparer par « | ».
-      Deux groupes identiques, la piste glisse de la moitié de sa largeur : la boucle ne se voit pas. Pause au survol,
-      immobile si l'appareil demande moins d'animations. Le texte lu par les lecteurs d'écran est dans .tb-vh. {%- endcomment -%}
+      Deux groupes identiques, la piste glisse de la moitié de sa largeur : la boucle ne se voit pas. Pause au survol ; il défile aussi, plus lentement,
+      quand l'appareil demande moins d'animations (Raji, 24/11 : son Windows les coupe). Le texte lu par les lecteurs d'écran est dans .tb-vh. {%- endcomment -%}
     {%- assign messages = section.settings.annonce | split: '|' -%}
     <div class="annonce annonce-defile">
       <p class="tb-vh">{%- for m in messages -%}{{ m | strip }}{%- unless forloop.last -%} · {% endunless -%}{%- endfor -%}</p>
