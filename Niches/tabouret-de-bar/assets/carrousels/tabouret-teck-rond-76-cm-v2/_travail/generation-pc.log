@@ -3,3 +3,5 @@
 QUOTA compte 1 -> compte 2
 02-fond-blanc-deux-angles essai 1 compte 1 code 0 (142s)
 03-cotes-base essai 2 compte 2 code 0 (308s)
+04-macro-teck essai 1 compte 2 code 124 (450s)
+04-macro-teck image reprise dans generated_images/01a20ea0-8e56-7c32-91b4-5227bc479c3e (Codex bloqué après la génération)
