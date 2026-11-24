@@ -139,9 +139,10 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N29 | `tabouret-coque-blanche-pieds-bois-lot-4` | 609759910582229 | D6 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411649704261 (assise « environ 66 cm », accord de Raji le 24-11) |
 | N30 | `tabouret-velours-cotele-beige-65-cm` | 609323434528432 | D21 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411660255557 (avis réel n° 1 en image 12) |
 | N31 | `tabouret-velours-bleu-roi-dossier-coquille-reglable` | 607551257176381 | D2 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411675623749 (vraie vue de dos galerie/09) |
-| N32 | `tabouret-pin-blanc-assise-chene-80-cm` | 608990037665220 | D9 | en file (24-11 ; sans dossier, à l'unité ; titre corrigé « en bois blanc » pour la collection blanc-et-bois) |
+| N32 | `tabouret-pin-blanc-assise-chene-80-cm` | 608990037665220 | D9 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411682996549 (titre « en bois blanc » pour la collection blanc-et-bois) |
 | N33 | `tabouret-bouclette-blanc-casse-75-cm` | 604171671544422 | D14 | en file (24-11 ; vraie vue de dos galerie/06 ; avis sans texte → situation) |
 | N34 | `tabouret-simili-noir-pied-dore-reglable` | 609305449331390 | D17 | en file (24-11 ; même modèle que le B6 bordeaux, en noir ; hauteur d'assise non donnée → guide du B6) |
+| N35 | `tabouret-simili-blanc-pieds-chromes-68-cm` | 608914607294307 | D19 | en file (24-11 ; vraie vue de dos detail/18, pas d'avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
