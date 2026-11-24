@@ -63,7 +63,7 @@ merchant-motifs-<jour>.json   (--handle <jour> ; `schema` facultatif, 1 s'il est
   surfaces[{surface "gratuit"|"annonces",
             motifs[{libelle str non vide, produits int >= 0, exemples[{titre str, id str}] (<= 3), aide https url|null}]}]
   identite{requise bool, texte str|null}
-  merchant_api{gratuit {refuses int}|null, annonces {refuses int}|null}
+  merchant_api{gratuit {refuses int}|null, annonces {refuses int}|null, jour "AAAA-MM-JJ"|null (facultatif : jour de la photo API)}
   fautes : forme, motif sans surface ou sans nombre, produits < 0, plus de 3 exemples, aide non https.
   avertissement « l'interface et l'API divergent » si la somme des produits d'une surface s'écarte de
   merchant_api.<surface>.refuses de plus de 10 % (jamais une faute).
@@ -131,7 +131,7 @@ SCHEMAS = {
                                       "motifs": [{"libelle": S, "produits": int,
                                                   "exemples": [{"titre": S, "id": S}], "aide": (S, NUL)}]}],
                         "identite": {"requise": B, "texte": (S, NUL)},
-                        "merchant_api": {"gratuit": ({"refuses": int}, NUL), "annonces": ({"refuses": int}, NUL)}},
+                        "merchant_api": {"gratuit": ({"refuses": int}, NUL), "annonces": ({"refuses": int}, NUL), "jour?": (S, NUL)}},
     "indexation": {"jour": S, "propriete": S,
                    "urls": [{"url": S, "etat": ETATS_INDEX, "raison": (S, NUL), "detail": (S, NUL)}]},
     "brouillon": {"store": S, "etat_lu": {"mot_de_passe": B, "theme_role": B, "actifs": B},
@@ -395,7 +395,7 @@ def _regles_jour(metier: str, d: dict, handle: str | None, f: list, a: list):
                 f.append(f"url {u['url']} : non_indexable sans raison")
         return
     vues = {s["surface"] for s in d["surfaces"]}
-    for nom, api in d["merchant_api"].items():
+    for nom, api in ((n, d["merchant_api"].get(n)) for n in SURFACES):
         if api and api["refuses"] > 0 and nom not in vues:
             a.append(f"l'interface et l'API divergent ({nom} : aucune surface lue, {api['refuses']} refusés côté API)")
     for s in d["surfaces"]:
