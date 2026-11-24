@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar d'extérieur en technopolymère (plastique technique) BLANC, monobloc : dossier rectangulaire percé d'une grille de petits trous carrés, porté par les pieds arrière qui montent, assise plate carrée, quatre pieds droits de section carrée, barres repose-pieds basses, assise fixe à 75 cm, hauteur totale 108,5 cm, 47,5 x 48,5 cm, vendu À L'UNITÉ, empilable (Temu 609393764580134). PC, 24-11. Décor D21 (vert forêt laqué : le blanc ressort). Références (trois photos sur fond blanc ; detail/01 = galerie/01) : 1 = galerie/01 (trois-quarts avant), 2 = galerie/03 (face), 3 = galerie/02 (trois-quarts arrière), 4 = galerie/02 (vraie vue arrière, pour le dos), 6 = galerie/01 recadrée sur le dossier percé (macro). Vraie vue de dos (trois-quarts arrière) : 9 = dos, 10 = gros plan du dos. Pas de photo de cotes : cotes de la fiche (108,5 cm, 75 cm). Aucun avis : 12 = situation. Prix fournisseur très élevé : à revoir (fiche, a_valider). Usage : intérieur et extérieur abrité, ne rien promettre de plus.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool in a three-quarter front view on white: the exact shape of the white backrest with its grid of small square holes, the flat seat, the four straight legs and the low footrest bars. Image 2 = supplier picture of the same stool from the front. Image 3 = supplier picture of the same stool from the back left: the back legs rising into the backrest and the footrest bars.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a one-piece moulded bar stool in matte WHITE technical plastic (technopolymer), like images 1 to 3. Not glossy, not grey, not wood, not metal;\n- the BACKREST is a flat rectangular panel with slightly rounded top corners, PERFORATED with a regular grid of small SQUARE holes, carried by the two BACK LEGS that rise straight up above the seat;\n- a flat thin SQUARE SEAT;\n- FOUR straight vertical LEGS of square section, the same white;\n- low FOOTREST BARS of the same white plastic joining the legs about one quarter of the way up: a front bar and two side bars, like images 1 and 3;\n- small pads under the feet.\nSeat height 75 cm, fixed; total height 108.5 cm; footprint about 47.5 x 48.5 cm. No cushion, no armrests, no metal, no chrome, no wood, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the perforated backrest with the same grid of small square holes, the two back legs rising into it, the seat edge, the four straight white legs and the footrest bars.",
+ "fini": "Real photograph look: matte white technical plastic with crisp edges and soft grey shading on its sides so it reads clearly even against a white background. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the perforated white backrests and the seats face the camera",
+ "decor": "D21",
+ "h": 102,
+ "ecart": 26,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top of each backrest rises above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few eucalyptus branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the light marble backsplash just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The white stools stand out clearly against the deep forest-green cabinets and the warm oak slats of the island.",
+ "vues": {
+  "02-gauche": ", the perforated white backrest carried by the back legs, the flat seat, the four straight legs and the low footrest bars",
+  "02-droite": ": the perforated backrest seen from the front, the seat, the four straight legs and the front footrest bar",
+  "06": ": the back leg rising straight up into the backrest seen edge-on, the flat seat edge-on, the front leg, and the side footrest bar low down",
+  "08": ": the perforated backrest centered above the seat, the four straight legs symmetrical and the front footrest bar"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "white legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-dossier-perfore",
+  "refs": [
+   "refs/6-fournisseur-dossier.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the perforated white backrest seen close. Image 2 = the stool. That is the exact material to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the perforated backrest.\n\nCOMPOSITION\n- The matte white plastic panel fills the frame with its regular grid of small square holes, a soft blurred background visible through them; the rounded top corner of the backrest crosses one corner of the frame.\n- Macro lens, shallow depth of field: the holes at the center are sharp, the edges melt into blur. Soft directional light from the upper left so the thickness of the panel shows in each hole.\n\nTHE MATERIAL\n- Matte white technical plastic. NOT glossy, NOT grey, NOT metal.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look. Not a 3D render."
+ }
+}

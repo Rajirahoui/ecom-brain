@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar noir et bois : assise carrée en lattes d'acacia massif (bois miel), dossier bas en résine tressée noire (rotin synthétique), piètement carré en acier gainé de résine tressée noire, repose-pieds sur les quatre côtés, assise fixe à 76 cm, hauteur totale 86 cm, 40 x 44 cm, lot de 2 (Temu 607461901701810). PC, 24-11. Décor D22 (enduit beige et rotin : le noir et l'acacia ressortent). Toutes les photos fournisseur sont des mises en scène avec personnes ou texte : 1 = galerie/04 recadrée (les deux tabourets entre les colonnes de texte), 2 = galerie/05 côté gauche (deux tabourets en situation, sans les vignettes), 3 = galerie/05 vignettes (résine, acacia, piètement), 5 = galerie/07 (schéma : 86 cm, 40 x 44 cm), 6 = vignette de la résine tressée (macro). Cotes contradictoires chez le fournisseur (infographie 40 x 40 x 76, schéma 40 x 44 x 86) : assise 76 cm des deux côtés, 86 cm au total (fiche). Pas de vue de dos : 9 = trois-quarts depuis l'autre côté, 10 = gros plan des pieds. Aucun avis : 12 = situation. La table de bar des photos n'est pas fournie : jamais montrée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (text, people, the bar table, decor), only the stools matter. Image 1 = supplier picture of two of these stools: the exact shape, the square acacia seat, the low black woven backrest and the black woven frame with footrests on four sides. Image 2 = supplier picture of two of these stools in a three-quarter view. Image 3 = supplier close-ups: the black woven resin, the acacia seat corner and the frame.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a simple square bar stool;\n- the SEAT is a flat SQUARE top in solid ACACIA wood (warm honey-orange with a visible grain), framed by a thin black edge;\n- a LOW BACKREST: a narrow horizontal band of hand-woven BLACK synthetic RATTAN (flat woven PE resin) rising about 10 cm above the back edge of the seat, between the two back legs;\n- FOUR straight square LEGS and the RAILS, all WRAPPED in the same black woven resin (the weave texture visible on them), with small brass-colored screw caps at the joints;\n- FOOTREST RAILS on all four sides, about one quarter of the way up, like images 1 and 2;\n- small pads under the feet.\nSeat height 76 cm, fixed; total height 86 cm; footprint about 40 x 44 cm. No cushion, no armrests, no chrome, no gold legs, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: warm honey acacia with a visible grain and a satin finish, black woven PE rattan with its tight weave texture. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the acacia seats and the low woven backrests face the camera",
+ "decor": "D22",
+ "h": 102,
+ "ecart": 25,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 40,
+ "dossier_plan": "the low backrests stay well below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream stoneware jug with a few olive branches",
+  "an empty round walnut board"
+ ],
+ "prise": "on the beige plastered wall just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The black woven frames and the honey acacia seats stand out clearly against the beige lime plaster island.",
+ "vues": {
+  "02-gauche": ", the square acacia seat, the low black woven backrest, the four black woven legs and the footrest rails on four sides",
+  "02-droite": ": the low woven backrest and the acacia seat seen from the front, two black woven legs in front and the footrest rail",
+  "06": ": the acacia seat edge-on, the low woven backrest rising at the back, two black woven legs in front covering the two behind, and the side footrest rail",
+  "08": ": the low black woven backrest above the acacia seat, the four black woven legs symmetrical and the footrest rails"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black woven legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four square legs wrapped in black woven resin, the footrest rails on four sides with their small brass screw caps, and the pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-resine-acacia",
+  "refs": [
+   "refs/6-fournisseur-resine.jpg",
+   "refs/3-fournisseur-details.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier close-ups of the stool. Image 1 = the black woven resin. Image 2 = the acacia seat corner and the frame. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the back corner of the seat where the acacia meets the black woven backrest.\n\nCOMPOSITION\n- The honey acacia seat with its grain fills the lower part of the frame, the black woven resin band of the backrest rises behind it, its tight weave clearly visible.\n- Macro lens, shallow depth of field: the meeting line is sharp, the edges melt into blur. Soft directional light from the upper left.\n\nTHE MATERIAL\n- Solid acacia wood, warm honey-orange, satin finish; black flat woven PE rattan. NOT dark wood, NOT natural light rattan.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look. Not a 3D render."
+ }
+}
