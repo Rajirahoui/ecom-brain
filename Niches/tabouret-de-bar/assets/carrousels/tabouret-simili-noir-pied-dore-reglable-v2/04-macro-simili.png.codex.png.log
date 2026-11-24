@@ -17,3 +17,8 @@ Reading additional input from stdin...
 2026-11-24T18:42:12.767818Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
 2026-11-24T18:42:13.239732Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
 2026-11-24T18:42:14.486634Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
+2026-11-24T18:43:01.202222Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
+2026-11-24T18:43:02.813350Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
+2026-11-24T18:43:04.086657Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"fait"}}
+{"type":"turn.completed","usage":{"input_tokens":63224,"cached_input_tokens":51840,"cache_write_input_tokens":0,"output_tokens":1097,"reasoning_output_tokens":557}}
