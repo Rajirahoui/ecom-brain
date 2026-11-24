@@ -10,6 +10,8 @@ tags: [tabouret-de-bar, blog, robot]
 > **Ordre de Raji (2026-11-23)** : chaque jour, un article sur le blog « Actualités » de le-tabouret-de-bar.com. On prend la PAA suivante de la file, on écrit, on fait l'image avec ChatGPT dans le Chrome connecté, on publie. Le PC reste allumé ; c'est la session Claude ouverte qui le fait, une fois par jour.
 >
 > Stratégie et ordre : `Blog — Stratégie PAA (2026-11-23).md`. File : `blog/file-paa.json`. Outils : `_Scripts/tb_blog.py`, `_Scripts/chatgpt_image_blog.mjs`.
+>
+> **Puis, étape 12 (2026-11-24)** : un brouillon prêt passe en ligne, un par jour (`_Scripts/tb_produit_du_jour.py`).
 
 Toutes les commandes se lancent depuis la racine du vault, avec `PYTHONIOENCODING=utf-8`.
 
@@ -39,3 +41,36 @@ Toutes les commandes se lancent depuis la racine du vault, avec `PYTHONIOENCODIN
 9. **Image** : `prompt-image.txt` (le vrai produit mis en avant joint en référence, scène liée à la question, mains sans visage si une personne apparaît, 16:9, ni texte ni logo), puis `node _Scripts/chatgpt_image_blog.mjs <url photo produit> <dossier>/prompt-image.txt <dossier>/image.png`. Contrôler l'image à l'œil (produit fidèle, anatomie, aucun texte), puis la convertir en `image.webp` (Pillow, qualité 82, 1600 px de large). Code 2 = ChatGPT déconnecté : prévenir Raji, ne rien publier sans image. Code 4 alors que `curl http://127.0.0.1:9282/json/version` répond (vu le 24/11) : Chrome est figé, pas fermé. Tuer le processus du profil `chrome-robot-blog` et le relancer (`chrome.exe --remote-debugging-port=9282 --user-data-dir="%USERPROFILE%\.claude\chrome-robot-blog" --no-first-run --lang=fr-FR https://chatgpt.com/`) : la session ChatGPT survit.
 10. **Publier** : `python _Scripts/tb_blog.py publier <dossier>` (pose les espaces insécables avant « : ; ? ! », refait le lint, refuse un 2e article du jour ou un titre en double, met la file à jour).
 11. **Vérifier** l'article en ligne (HTTP 200, titre, image), puis ajouter une ligne au `📜 Journal sessions` et dans `_index.md` de la niche.
+
+## 12. Le produit du jour (ordre de Raji, 2026-11-24)
+
+Juste après l'article, un brouillon dont le carrousel est fait passe en ligne. Un seul par jour, jamais de rattrapage. S'il n'y a aucun brouillon prêt, on ne fait rien. L'étape se fait même si l'article du jour a échoué. Outil : `_Scripts/tb_produit_du_jour.py`. Registre : `blog/produits-du-jour.json`. Design : `docs/superpowers/specs/2026-11-24-produit-du-jour-design.md`.
+
+1. **État** : `python -I _Scripts/tb_produit_du_jour.py etat`.
+   - Si `fait_aujourdhui` est vrai, l'étape s'arrête.
+   - Chaque collection de `a_remailler` se refait d'abord : `python -I _Scripts/tb_produit_du_jour.py mailler <collection>`. Code 3 : la vitrine bloque toujours (429), on réessaie demain.
+2. **Choix** : `python -I _Scripts/tb_produit_du_jour.py choisir`.
+   - Le robot prend le 1er de la liste : la collection qui a le moins de produits actifs (choix A de Raji), puis l'ordre de `assets/carrousels/_production-v2.md`.
+   - Est éligible un brouillon qui a 12 images, un carrousel v2, une collection du menu et un titre qui porte le mot de cette collection.
+   - S'il n'y en a aucun, la commande note la journée et on s'arrête.
+3. **Description**, si `choisir` affiche des erreurs. On réécrit `description_html` dans `fiches-produits/<slug>.json`.
+   - Skill `copywriting` ; base : `Persona et verbatims (2026-11-11).md`, la fiche de la collection (`collections-seo/<collection>.md`) et sa sémantique.
+   - Règles :
+     - 220 à 500 mots, même sans la phrase du produit suivant ;
+     - 4 à 10 `<strong>` différents ;
+     - « tabouret de bar » dans chaque H2/H3 ;
+     - 4 mots sémantiques au moins ;
+     - un seul lien, vers `/collections/<collection>` ;
+     - le repère `{{PRODUIT_SUIVANT}}` reste dans sa phrase ;
+     - aucun mot de `INTERDITS` (livraison, gratuit, garantie, fait main) ;
+     - aucune cote inventée : elles viennent de la fiche.
+   - **Les puces, l'accroche, la FAQ et les caractéristiques ne bougent pas** (Raji, 18/11).
+   - Contrôles : `python .claude/skills/copy-qa-voice/scripts/voice-lint.py <texte sans balises>` (0 signal), puis le jeu des devinettes, puis `python -I _Scripts/tb_produit_du_jour.py controler <slug>` jusqu'à `0 erreur(s)`.
+     - Pour les devinettes : `python -I _Scripts/tb_devinettes.py prep-fiches <dossier> <slug>`, puis un juge neutre.
+4. **Publication** : `python -I _Scripts/tb_produit_du_jour.py publier <slug>`. La commande :
+   - refuse un 2e produit le même jour, un brouillon non éligible ou une fiche en erreur ;
+   - réaligne les tags (une seule collection), passe le produit en ACTIVE et le publie ;
+   - rechaîne les liens de sa collection dans l'ordre de la vitrine ;
+   - vérifie, puis écrit le registre.
+   - Codes de sortie : 0 = tout est bon. 3 = le maillage est à refaire demain (la vitrine bloque) ou la vérification a relevé un écart : lire le champ `verification`.
+5. **Trace** : une ligne au `📜 Journal sessions` et dans `_index.md` de la niche (produit, collection, maillage).
