@@ -2,13 +2,15 @@
 <section class="tb-coll">
   <div class="tb-coll-tete">
     <h1>{%- if collection.handle == 'all' -%}Tous nos tabourets de bar{%- else -%}{{ collection.title }}{%- endif -%}</h1>
-    {%- if collection.description != blank -%}<div class="rte">{{ collection.description }}</div>{%- endif -%}
+    {%- comment -%} Texte sous le H1 replié à 2 lignes sur mobile (Raji, 2026-11-24) : la 1re rangée de produits reste visible sans défiler. Le texte entier est dans la page, lu par Google. {%- endcomment -%}
+    {%- if collection.description != blank -%}<div class="tb-coll-intro"><div class="rte">{{ collection.description }}</div><button type="button" class="tb-coll-plus" onclick="this.parentNode.classList.add('ouvert')">Lire la suite</button></div>{%- endif -%}
   </div>
   {%- paginate collection.products by 24 -%}
     {%- if collection.products.size > 0 -%}
       <div class="tb-coll-grille">
         {%- for p in collection.products -%}{% render 'tb-carte-produit', produit: p %}{%- endfor -%}
       </div>
+      <p class="tb-coll-notes">Notes : avis d'acheteurs du même modèle, recueillis sur une autre plateforme de vente.</p>
       {%- if paginate.pages > 1 -%}<nav class="tb-pagination" aria-label="Pages" style="text-align:center;margin-top:32px">{{ paginate | default_pagination }}</nav>{%- endif -%}
     {%- else -%}
       <p class="tb-coll-vide">Les modèles de cette collection arrivent bientôt. En attendant, <a href="/collections/all">voir tous nos tabourets</a>.</p>

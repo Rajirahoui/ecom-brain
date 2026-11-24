@@ -1,17 +1,28 @@
-{%- comment -%} Carte produit au format .pc des maquettes. Paramètre : produit. Pas d'étoiles : aucun avis réel au lancement. {%- endcomment -%}
+{%- comment -%} Carte produit (collections, « Vous aimerez aussi »). Paramètre : produit.
+  Épurée (Raji, 2026-11-24) : photo aux coins arrondis, nom, étoiles, prix.
+  Étoiles = note réelle du même modèle chez le fournisseur (metafields tbar.note / tbar.nb_avis, poussés par
+  _Scripts/tb_notes_avis.py). Sans note, pas d'étoiles. {%- endcomment -%}
 {%- assign p = produit -%}
 {%- assign alt1 = p.featured_media.alt | default: p.title -%}
+{%- assign note = p.metafields.tbar.note.value -%}
+{%- assign nb_avis = p.metafields.tbar.nb_avis.value -%}
 <a class="pc" href="{{ p.url }}">
   <div class="pc-img">
     {%- if p.featured_media -%}
-      {{ p.featured_media | image_url: width: 900 | image_tag: alt: alt1, loading: 'lazy', widths: '400, 600, 900' }}
-      {%- if p.media[1] -%}{{ p.media[1] | image_url: width: 900 | image_tag: alt: '', loading: 'lazy', widths: '400, 600, 900' }}{%- endif -%}
+      {{ p.featured_media | image_url: width: 900 | image_tag: alt: alt1, loading: 'lazy', widths: '400, 600, 900', sizes: '(min-width: 1024px) 25vw, 50vw' }}
+      {%- if p.media[1] -%}{{ p.media[1] | image_url: width: 900 | image_tag: alt: '', loading: 'lazy', widths: '400, 600, 900', sizes: '(min-width: 1024px) 25vw, 50vw' }}{%- endif -%}
     {%- else -%}
       <div class="tb-vide"></div>
     {%- endif -%}
   </div>
   <div class="pc-txt">
-    <div class="pc-ligne"><p class="pc-nom">{{ p.title }}</p><p class="pc-prix">{{ p.price | money_without_currency }} €</p></div>
-    {%- if p.metafields.tbar.accroche != blank -%}<p class="pc-desc">{{ p.metafields.tbar.accroche }}</p>{%- endif -%}
+    <p class="pc-nom">{{ p.title }}</p>
+    {%- if note and nb_avis > 0 -%}
+      {%- assign note_txt = note | round: 1 | append: '' | replace: '.', ',' -%}
+      <p class="pc-avis"><span class="pc-etoiles" style="--note:{{ note | times: 20 }}%" role="img" aria-label="Note de {{ note_txt }} sur 5"></span><span class="pc-note">{{ note_txt }}</span><span class="pc-nb">({{ nb_avis }} avis)</span></p>
+    {%- else -%}
+      <p class="pc-avis pc-avis-vide" aria-hidden="true"></p>
+    {%- endif -%}
+    <p class="pc-prix">{{ p.price | money_without_currency }} €</p>
   </div>
 </a>

@@ -4,7 +4,7 @@
  "lot": 2,
  "prix_fournisseur": 201.12,
  "prix_provisoire": 509.9,
- "carrousel": "tabouret-tissu-terracotta-pied-noir-reglable-v1",
+ "carrousel": "tabouret-tissu-terracotta-pied-noir-reglable-v2",
  "titre": "Tabouret de bar terracotta en tissu texturé, pied noir réglable",
  "handle": "tabouret-de-bar-terracotta-tissu-texture-pied-noir-lot-de-2",
  "seo_titre": "Tabouret de bar terracotta en tissu, réglable",
@@ -40,8 +40,8 @@
  ],
  "description_html": "<p><strong>Un tabouret de bar terracotta</strong> en tissu texturé, au dossier surpiqué en éventail, sur un pied noir réglable de 63 à 84 cm. Vendu par lot de 2.</p><h2>Le tabouret de bar terracotta en tissu texturé</h2><ul><li>Un tissu texturé 100 % polyester, couleur terre cuite.</li><li>Un dossier de 37 cm, surpiqué en éventail.</li><li>Une mousse de 28 kg/m³ dans l'assise et le dossier.</li></ul><h2>Un tabouret de bar réglable de 63 à 84 cm</h2><p>Une manette commande le vérin : de 63 à 84 cm, pour un <strong>plan de 90 à 110 cm</strong>. Le pied, l'anneau repose-pieds et le socle rond sont en <strong>métal noir</strong>. Le fabricant annonce 110 kg.</p><h2>Un tabouret de bar chaleureux pour la cuisine</h2><p>Le terracotta réchauffe un plan en bois ou une cuisine blanc cassé. Le noir du pied le pose net.</p><p>Voyez toutes nos <a href=\"/collections/chaise-de-bar-terracotta\">chaises de bar terracotta</a>. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.</p>",
  "tags": [
-  "chaise-de-bar-terracotta",
   "tabouret-de-bar-tissu",
+  "chaise-de-bar-terracotta",
   "chaise-de-bar-tissu",
   "tabouret-de-bar-reglable",
   "chaise-de-bar-reglable",
@@ -53,15 +53,18 @@
   "chaise-de-bar-confortable"
  ],
  "alts": [
-  "Lot de 2 tabourets de bar terracotta en tissu texturé sur fond blanc",
-  "Tabourets de bar terracotta devant un îlot",
-  "Tabouret de bar terracotta réglable, assise de 63 à 84 cm",
-  "Gros plan sur le tissu texturé terracotta du tabouret de bar",
-  "Manette, repose-pieds et socle noirs du tabouret de bar terracotta",
-  "Tabouret de bar terracotta avec dossier, manette et repose-pieds",
-  "Dossier surpiqué du tabouret de bar terracotta",
-  "Cotes du tabouret de bar terracotta en tissu",
-  "Avis client, tabouret de bar velours marron"
+  "Deux tabourets de bar en tissu terracotta devant un îlot bleu nuit à plan en marbre blanc",
+  "Tabourets de bar terracotta à dossier surpiqué en éventail, pied noir réglable, sur fond blanc",
+  "Dimensions du tabouret de bar terracotta : assise réglable de 63 à 84 cm, hauteur de 96 à 117 cm",
+  "Gros plan sur le tissu texturé terracotta et ses surpiqûres en éventail",
+  "Guide pour choisir la hauteur du tabouret de bar terracotta : îlot de 90 cm ou table haute de 105 cm",
+  "Tabouret de bar en tissu terracotta vu de profil, manette, repose-pieds et socle noirs",
+  "Gros plan sur le dossier surpiqué en éventail et l'assise rembourrée terracotta",
+  "Tabouret de bar terracotta à dossier en éventail vu de face",
+  "Tabouret de bar en tissu terracotta vu de dos, dos lisse",
+  "Gros plan sur le dos lisse en tissu terracotta du tabouret de bar",
+  "Tabouret de bar en tissu terracotta réglable vu de trois-quarts avant",
+  "Tabourets de bar terracotta le long d'un îlot bleu nuit, parquet en chevrons"
  ],
  "a_valider": [
   "CHER : 201,12 € les 2 chez le fournisseur, 15 lots en stock, 0 vente et 0 avis le 14/11. Prix provisoire à revoir.",
