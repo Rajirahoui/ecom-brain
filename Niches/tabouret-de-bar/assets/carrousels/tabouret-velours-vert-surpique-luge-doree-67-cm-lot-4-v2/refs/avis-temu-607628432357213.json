@@ -1,0 +1,23 @@
+{
+ "goodsId": "607628432357213",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74815096655755101",
+   "score": 5,
+   "texte": "parfait magnifique rien super bien dans ma cuisine blanche et bois",
+   "nom": "be***76",
+   "date": "le 12 nov. 2026",
+   "variante": "Blanc",
+   "photos": [],
+   "goodsId": "607628432357213"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

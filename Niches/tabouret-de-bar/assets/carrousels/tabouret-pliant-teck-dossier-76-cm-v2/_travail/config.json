@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar PLIANT en teck massif (séché au four, poncé) : dossier à lattes verticales dans un cadre, assise à lattes, piètement en X (pieds avant et arrière croisés comme une chaise pliante), repose-pieds avant, assise fixe à 76 cm, hauteur totale 114 cm, 39,5 x 61 cm déplié, lot de 2 (Temu 603574889226832). PC, 25-11. Décor D24 (pierre grise brute : le teck miel ressort). Références : 1 = galerie/01 (deux tabourets sur fond blanc), 2 = galerie/02 (trois-quarts, cotes ignorées), 3 = galerie/06 (dossier de près), 4 = galerie/03 (vraie vue de dos, trois-quarts arrière), 5 = galerie/02 (cotes : 114 cm au total, 76 cm d'assise, assise 44,5 cm, 39,5 x 61 cm), 6 = galerie/05 (assise de près, macro). galerie/04 (démonstration du pliage) : pas jointe. Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (measurement lines, text), only the stools matter. Image 1 = supplier picture of two of these folding teak stools on white: the exact shape of the slatted backrest, the slatted seat, the crossed X legs and the front footrest. Image 2 = supplier picture of one stool in a three-quarter view. Image 3 = supplier close-up of the slatted backrest in its frame.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a FOLDING bar stool made entirely of solid TEAK wood with a warm honey-golden color, a visible grain and a smooth sanded matte finish, like images 1 to 3. Not dark, not grey weathered, not painted;\n- the BACKREST: a rectangular frame filled with narrow VERTICAL SLATS, at the top of the two back legs, which rise straight above the seat;\n- the SEAT: a square frame filled with parallel SLATS;\n- the LEGS cross in an X like a folding chair (scissor frame seen from the side): the back legs go from the backrest down to the front of the footprint, the front legs from under the front of the seat down to the back, joined by a pivot;\n- a flat teak FOOTREST rail at the front, about one quarter of the way up, and thin stretchers between the legs, like images 1 and 2;\n- no metal visible except small pivot bolts.\nSeat height 76 cm, fixed; total height 114 cm; footprint 39.5 x 61 cm unfolded; seat 44.5 cm wide. No cushion, no armrests, no paint, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the slatted backrest in its frame, the two back legs, the slatted seat behind it, the crossed legs and the stretchers.",
+ "fini": "Real photograph look: honey teak with a fine visible grain and a smooth sanded matte surface. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the slatted teak backrests and the seats face the camera",
+ "decor": "D24",
+ "h": 102,
+ "ecart": 26,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top of each backrest rises well above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a dark stoneware jug with a few olive branches",
+  "an empty rough oak board"
+ ],
+ "prise": "on the oak slat wall just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The honey teak stools stand out clearly against the rough grey stone island.",
+ "vues": {
+  "02-gauche": ", the slatted backrest, the slatted seat, the crossed X legs and the front footrest rail",
+  "02-droite": ": the slatted backrest and seat seen from the front, the two front legs and the footrest rail",
+  "06": ": the folding X frame seen exactly from the side: the back leg rising straight into the backrest, the front leg crossing it under the seat at the pivot, the slatted seat edge-on and the footrest rail",
+  "08": ": the slatted backrest centered above the slatted seat, the legs symmetrical and the front footrest rail"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "teak legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-teck",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/3-fournisseur-dossier.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier close-ups of the stool. Image 1 = the teak seat slats. Image 2 = the teak backrest. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the slatted seat.\n\nCOMPOSITION\n- The parallel teak slats of the seat run diagonally across the frame with narrow gaps between them, the seat frame crossing one corner, the honey grain clearly visible.\n- Macro lens, shallow depth of field: the corner is sharp, the far slats melt into blur. Soft directional light from the upper left, grazing the wood so its fine grain and sanded surface read.\n\nTHE MATERIAL\n- Solid teak, warm honey-golden, smooth sanded matte. NOT dark, NOT grey, NOT varnished glossy.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
