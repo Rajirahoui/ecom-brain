@@ -2,7 +2,7 @@
 """Vérifie les livrables JSON des neuf métiers d'une niche (contrat partagé avec Cortex, le lecteur zod et les consignes).
 
   python3 _Scripts/verifier_metier.py <metier> <Niches/niche> [--handle h]
-  metier : persona | angles | offre | copy | images | brouillon | merchant_motifs | indexation | campagne_google
+  metier : persona | angles | offre | copy | images | brouillon | merchant_motifs | indexation | campagne_google | campagne_meta
   (--handle obligatoire pour images ; pour merchant_motifs et indexation il porte le jour AAAA-MM-JJ)
 
 Chaque lancement ecrit Niches/<niche>/verif-<metier>[-<handle>].json (hash sha256 du livrable, fautes, avertissements) ;
@@ -90,6 +90,19 @@ campagne-google.json   (métier sans handle ; trace verif-campagne_google.json ;
   budget Shopping × 7 < max(enchere_depart / 0,01) ; annonce hors 10 à 15 titres <= 30 car. / 2 à 4 descriptions <= 90 car.,
   ou texte qui échoue regles_copy ou contient un mot interdit (miroir de MOTS_INTERDITS_ANNONCE de Cortex) ;
   compte pas sur 10 chiffres ; groupe Search sans produit connu de shopping.produits ; offre ou handle en double ; titres ou descriptions en double (normalisés).
+campagne-meta.json   (métier sans handle ; trace verif-campagne_meta.json ; euros TTC, 2 décimales)
+  niche str  compte str  pixel str  page str  tva_recuperable bool  marge_nette num  cpa_cible num  budget_test_par_crea num
+  budget_jour_total num  fenetre{debut_prevu, fin "AAAA-MM-JJ", perte_acceptee num}  variable_testee "angle"|"visuel"|"texte"
+  coffret_reel? bool  cellules[{nom str, angle str, budget_jour num, pubs[{fichier str, sha256 str, texte str, titre str, url str, cta "SHOP_NOW"}]}]
+  regles{ctr_bas num, duree_min_jours int, achats_min int, stabilisation_jours int, mention str}
+  formules (recalculées) : k = 1 si tva_recuperable sinon 1,2 ; cpa_cible = floor2(marge_nette / k) (tolérance 0,01 inclus) ;
+  budget_test_par_crea dans [2 ; 3] × cpa_cible.
+  fautes : cpa_cible différent du recalcul ; budget_test_par_crea hors [2 ; 3] × cpa ; somme des budget_jour != budget_jour_total ;
+  cellule dont budget_jour × jours < budget_test_par_crea × nombre de pubs (réduire le nombre de cellules, pas le budget) ;
+  budget_jour_total × jours > perte_acceptee ; fichier hors statiques/ ou creas-meta/sorties/, absent ou sha256 faux (recalculé sur le disque) ;
+  meta-coffret sans coffret_reel true ; url ni chemin ni https sur le domaine store_url de _index.md ; texte ou titre qui échoue
+  regles_copy ou contient un mot interdit ; plus d'une variable testée (angle : angles distincts ; visuel : même texte, titre, url, angle ;
+  texte : même fichier, angle).
 """
 
 import argparse
@@ -107,7 +120,7 @@ import regles_copy  # noqa: E402
 
 METIERS = ("persona", "angles", "offre", "copy", "images", "brouillon")
 JOUR_METIERS = {"merchant_motifs": "merchant-motifs", "indexation": "indexation"}  # fichier <préfixe>-<jour>.json
-UNIQUES = {"campagne_google": "campagne-google"}  # un seul fichier par niche, pas de handle
+UNIQUES = {"campagne_google": "campagne-google", "campagne_meta": "campagne-meta"}  # un seul fichier par niche, pas de handle
 TOUS = METIERS + tuple(JOUR_METIERS) + tuple(UNIQUES)
 # Miroir de MOTS_INTERDITS_ANNONCE (Cortex, src/lib/google/campagne.ts), comparé sans accents ni casse.
 MOTS_INTERDITS_ANNONCE = ("derniers jours", "dernier jour", "dernieres pieces", "derniere chance", "stock limite", "stock epuise", "plus que",
@@ -172,6 +185,12 @@ SCHEMAS = {
                                                 "annonce": {"titres": [S], "descriptions": [S]}}]},
                         "negatifs": [S],
                         "regles": {"jours_sans_toucher": int, "clics_min": int, "multiple_marge": N, "negatif_clics": int, "mention": S}},
+    "campagne_meta": {"niche": S, "compte": S, "pixel": S, "page": S, "tva_recuperable": B, "marge_nette": N, "cpa_cible": N,
+                      "budget_test_par_crea": N, "budget_jour_total": N,
+                      "fenetre": {"debut_prevu": S, "fin": S, "perte_acceptee": N}, "variable_testee": S, "coffret_reel?": B,
+                      "cellules": [{"nom": S, "angle": S, "budget_jour": N,
+                                    "pubs": [{"fichier": S, "sha256": S, "texte": S, "titre": S, "url": S, "cta": ("SHOP_NOW",)}]}],
+                      "regles": {"ctr_bas": N, "duree_min_jours": int, "achats_min": int, "stabilisation_jours": int, "mention": S}},
     "brouillon": {"store": S, "etat_lu": {"mot_de_passe": B, "theme_role": B, "actifs": B},
                   "ecritures": [{"quoi": S, "handle": S, "resultat": S, "le": S}], "refus": [S],
                   "sauvegarde": (S, NUL)},
@@ -417,6 +436,8 @@ def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date, hand
         _regles_jour(metier, d, handle, f, a)
     elif metier == "campagne_google":
         _regles_campagne(d, f)
+    elif metier == "campagne_meta":
+        _regles_campagne_meta(d, niche_dir, f)
     return f, a
 
 
@@ -501,6 +522,80 @@ def _regles_campagne(d: dict, f: list):
         f.append(f"perte acceptée {perte} sous la somme des enchères de départ ÷ 0,01 ({sum(departs):.2f})")
     if departs and r["shopping"] * 7 + 1e-9 < max(departs):
         f.append(f"budget Shopping {r['shopping']} × 7 sous la plus forte enchère ÷ 0,01 ({max(departs):.2f})")
+
+
+def _domaine_boutique(niche_dir) -> str | None:
+    try:
+        t = (Path(niche_dir) / "_index.md").read_text(encoding="utf-8")
+    except (OSError, TypeError):
+        return None
+    m = re.search(r'^store_url:\s*"?([^"\s]+)"?', t, re.M)
+    return re.sub(r"^https?://|/.*$", "", m.group(1)).lower() if m else None
+
+
+def _regles_campagne_meta(d: dict, niche_dir, f: list):
+    k = 1 if d["tva_recuperable"] else 1.2
+    cpa, e = _floor2(d["marge_nette"] / k), 0.01 + 1e-9
+    if abs(cpa - d["cpa_cible"]) > e:
+        f.append(f"cpa_cible {d['cpa_cible']} recalculé {cpa:.2f}")
+    bt = d["budget_test_par_crea"]
+    if bt < 2 * cpa - 1e-9 or bt > 3 * cpa + 1e-9:
+        f.append(f"budget_test_par_crea {bt} hors [{2 * cpa:.2f} ; {3 * cpa:.2f}] (2 à 3 × cpa {cpa:.2f})")
+    cel, tot = d["cellules"], d["budget_jour_total"]
+    if abs(sum(c["budget_jour"] for c in cel) - tot) > e:
+        f.append(f"somme des budget_jour des cellules différente de budget_jour_total {tot}")
+    try:
+        debut, fin = (datetime.strptime(d["fenetre"][c], "%Y-%m-%d").date() for c in ("debut_prevu", "fin"))
+        jours = (fin - debut).days
+    except ValueError:
+        f.append("fenetre : dates AAAA-MM-JJ attendues")
+        jours = None
+    if jours is not None:
+        if jours <= 0:
+            f.append("fenetre : fin après debut_prevu attendue")
+        if tot * jours > d["fenetre"]["perte_acceptee"] + 1e-9:
+            f.append(f"budget {tot} × {jours} j = {tot * jours:.2f} au-dessus de la perte acceptée {d['fenetre']['perte_acceptee']}")
+        for c in cel:
+            if c["budget_jour"] * jours + 1e-9 < bt * len(c["pubs"]):
+                f.append(f"cellule {c['nom']!r} : {c['budget_jour']} × {jours} j sous {bt} × {len(c['pubs'])} pubs, "
+                         "réduire le nombre de cellules, pas le budget")
+    domaine = _domaine_boutique(niche_dir)
+    for c in cel:
+        for p in c["pubs"]:
+            fic, ident = p["fichier"], f"cellule {c['nom']!r} {p['fichier']}"
+            if ".." in Path(fic).parts or not fic.startswith(("statiques/", "creas-meta/sorties/")):
+                f.append(f"{ident} : fichier hors statiques/ ou creas-meta/sorties/")
+            elif niche_dir:
+                src = Path(niche_dir) / fic
+                if not src.is_file():
+                    f.append(f"{ident} : fichier absent")
+                elif hashlib.sha256(src.read_bytes()).hexdigest() != p["sha256"]:
+                    f.append(f"{ident} : sha256 différent du fichier sur le disque")
+            if "meta-coffret" in fic and d.get("coffret_reel") is not True:
+                f.append(f"{ident} : meta-coffret sans coffret_reel true (coffret réellement expédié)")
+            u = p["url"]
+            if not u.startswith("/") and not (u.startswith("https://") and domaine and re.sub(r"^https://|[/?#].*$", "", u).lower() == domaine):
+                f.append(f"{ident} : url {u!r} ni chemin ni https sur le domaine de la boutique ({domaine})")
+            for x in (p["texte"], p["titre"]):
+                _texte_client(x, ident, [], f)
+                plat = regles_copy._sans_accent(x)
+                for mot in MOTS_INTERDITS_ANNONCE:
+                    if mot in plat:
+                        f.append(f"{ident} : mot interdit « {mot} » ({x[:40]!r})")
+    v = d["variable_testee"]
+    pubs = [p for c in cel for p in c["pubs"]]
+    uniq = lambda cles: all(len({p[x] for p in pubs}) == 1 for x in cles)
+    if v == "angle":
+        if len({c["angle"] for c in cel}) < len(cel):
+            f.append("variable_testee angle : angles de cellules en double")
+    elif v == "visuel":
+        if not uniq(("texte", "titre", "url")) or len({c["angle"] for c in cel}) > 1:
+            f.append("plus d'une variable testée : visuel annoncé, mais texte, titre, url ou angle diffèrent")
+    elif v == "texte":
+        if not uniq(("fichier", "url")) or len({c["angle"] for c in cel}) > 1:
+            f.append("plus d'une variable testée : texte annoncé, mais fichier, url ou angle diffèrent")
+    else:
+        f.append(f"variable_testee {v!r} : angle, visuel ou texte attendu")
 
 
 def _regles_jour(metier: str, d: dict, handle: str | None, f: list, a: list):

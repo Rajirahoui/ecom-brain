@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "niche": "doudou-peluche",
+ "compte": "act_1234567890",
+ "pixel": "1122334455667788",
+ "page": "9988776655",
+ "tva_recuperable": false,
+ "marge_nette": 13.84,
+ "cpa_cible": 11.53,
+ "budget_test_par_crea": 25.0,
+ "budget_jour_total": 3.0,
+ "fenetre": {
+  "debut_prevu": "2026-11-26",
+  "fin": "2026-12-03",
+  "perte_acceptee": 90.0
+ },
+ "variable_testee": "angle",
+ "cellules": [
+  {
+   "nom": "Cellule 1",
+   "angle": "Le cadeau adopté",
+   "budget_jour": 1.0,
+   "pubs": [
+    {
+     "fichier": "statiques/meta-cadeau.png",
+     "sha256": "5ba9afa98d36a6f7f9be8c8463fe409894699e58f4e32d0831299fc5732bc58b",
+     "texte": "Le paquet s'ouvre, ses yeux brillent, et il ne le lâche plus. Des peluches toutes douces à offrir, livraison offerte.",
+     "titre": "Le cadeau qu'il ne lâchera plus",
+     "url": "/products/peluche-ours-beige-tout-boucle",
+     "cta": "SHOP_NOW"
+    }
+   ]
+  },
+  {
+   "nom": "Cellule 2",
+   "angle": "En double",
+   "budget_jour": 1.0,
+   "pubs": [
+    {
+     "fichier": "statiques/meta-double.png",
+     "sha256": "e637a0a114fd56e48d5a88360af2afd7b0fc3dce3c9889b7250949253e187168",
+     "texte": "Doudou oublié à la crèche ? Son jumeau l'attend à la maison. Formule 1 + 1 : 5 € de moins sur le second.",
+     "titre": "Un doudou, et son jumeau",
+     "url": "/products/doudou-plat-lapin-tetes-d-ours",
+     "cta": "SHOP_NOW"
+    }
+   ]
+  },
+  {
+   "nom": "Cellule 3",
+   "angle": "Le rituel du soir",
+   "budget_jour": 1.0,
+   "pubs": [
+    {
+     "fichier": "statiques/meta-soir.png",
+     "sha256": "4d69accba15483e5c30cf125b0ebc0a3fbe0a47028dcb30b8ca8479098a1d136",
+     "texte": "Le câlin du soir, le gardien de ses nuits. Peluches toutes douces, livraison offerte, retours 14 jours.",
+     "titre": "Le câlin du soir",
+     "url": "/products/peluche-chien-westie-42-cm",
+     "cta": "SHOP_NOW"
+    }
+   ]
+  }
+ ],
+ "regles": {
+  "ctr_bas": 0.8,
+  "duree_min_jours": 4,
+  "achats_min": 3,
+  "stabilisation_jours": 3,
+  "mention": "valeur de passage"
+ }
+}

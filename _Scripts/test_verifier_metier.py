@@ -372,6 +372,56 @@ def test_campagne_google_trace_sans_handle():
         assert v["fautes"] == [] and "cible" not in v
 
 
+CM = Path(__file__).resolve().parent / "tests" / "fixtures" / "campagne_meta"
+NICHE_DP = Path(__file__).resolve().parent.parent / "Niches" / "doudou-peluche"
+
+
+def _cm(nom="ok", modif=None):
+    d = json.loads((CM / f"{nom}.json").read_text(encoding="utf-8"))
+    if modif:
+        modif(d)
+    return vm.verifier_donnees("campagne_meta", d, NICHE_DP)[0]
+
+
+def test_campagne_meta_ok_et_fautes():
+    assert _cm() == []
+    _a(_cm("faute_budget"), "réduire le nombre de cellules")
+    _a(_cm("faute_coffret"), "coffret_reel")
+    assert _cm("faute_coffret", lambda d: d.update(coffret_reel=True)) == []
+
+
+def test_campagne_meta_formules_fichiers_url_variable():
+    def f(modif, *morceaux):
+        _a(_cm("ok", modif), *morceaux)
+    pub = lambda d: d["cellules"][0]["pubs"][0]
+    f(lambda d: d.update(cpa_cible=11.0), "cpa_cible")
+    assert _cm("ok", lambda d: d.update(cpa_cible=11.52)) == []  # 0,01 inclus
+    f(lambda d: d.update(budget_test_par_crea=40.0), "budget_test_par_crea")
+    f(lambda d: d.update(budget_test_par_crea=20.0), "budget_test_par_crea")
+    f(lambda d: d.update(budget_jour_total=13.0), "somme des budget_jour")
+    f(lambda d: d["fenetre"].update(perte_acceptee=50.0), "perte acceptée")
+    f(lambda d: pub(d).update(sha256="0" * 64), "sha256")
+    f(lambda d: pub(d).update(fichier="statiques/absent.png"), "absent")
+    f(lambda d: pub(d).update(fichier="refs/meta-cadeau.png"), "statiques/")
+    f(lambda d: pub(d).update(fichier="statiques/../_index.md"), "statiques/")
+    f(lambda d: pub(d).update(url="https://autre-site.fr/x"), "domaine")
+    assert _cm("ok", lambda d: pub(d).update(url="https://016bth-kb.myshopify.com/x")) == []
+    f(lambda d: pub(d).update(texte="Derniers jours pour offrir"), "mot interdit")
+    f(lambda d: pub(d).update(texte="Un doudou — tout doux"), "cadratin")
+    f(lambda d: d.update(variable_testee="visuel"), "variable")
+    f(lambda d: d.update(variable_testee="prix"), "variable_testee")
+
+
+def test_campagne_meta_trace_sans_handle():
+    with tempfile.TemporaryDirectory() as t:
+        n = Path(t)
+        shutil.copy(CM / "ok.json", n / "campagne-meta.json")
+        r = subprocess.run([sys.executable, str(SCRIPT), "campagne_meta", str(n)], capture_output=True, text=True)
+        assert "faute: campagne_meta" in r.stdout  # sans _index.md ni fichiers, la niche temporaire échoue : preuve que les fichiers sont lus
+        v = json.loads((n / "verif-campagne_meta.json").read_text())
+        assert v["metier"] == "campagne_meta" and "cible" not in v
+
+
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
     for nom, f in sorted(globals().items()):
