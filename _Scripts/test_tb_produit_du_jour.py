@@ -157,3 +157,76 @@ def test_vitrine_lit_toutes_les_pages(monkeypatch):
              3: '<div class="tb-coll-grille"><a class="pc" href="/products/h-quatre">4</a></div>'}
     monkeypatch.setattr(p, "_get", lambda url: (200, pages[int(url.split("page=")[1]) if "page=" in url else 1], 0))
     assert p.ordre_vitrine_html("tabouret-de-bar-vert") == ["h-un", "h-deux", "h-trois", "h-quatre"]
+
+
+# --- relecture finale (2026-11-24) : écriture du registre avant l'étape irréversible, marquage vérifié, repère ------
+
+def _publier_simule(monkeypatch, tmp_path, mailler):
+    monkeypatch.setattr(p, "REGISTRE", tmp_path / "r.json")
+    monkeypatch.setattr(p, "_elig_par_slug", lambda: {"b": {"slug": "b", "handle": "h-b", "collection": "c"}})
+    monkeypatch.setattr(p, "_fiche", lambda slug: {"slug": slug, "handle": "h-b", "tags": ["c"]})
+    monkeypatch.setattr(p, "_en_ligne", lambda: set())
+    monkeypatch.setattr(p, "erreurs_fiche", lambda f, en_ligne: [])
+    monkeypatch.setattr(p, "_envoyer_fiche", lambda f: None)
+    monkeypatch.setattr(p, "_activer", lambda f: None)
+    monkeypatch.setattr(p, "_verifier", lambda f: [])
+    monkeypatch.setattr(p, "mailler", mailler)
+
+
+def test_publier_ecrit_la_ligne_du_jour_meme_si_le_maillage_casse(monkeypatch, tmp_path):
+    def casse(c):
+        raise RuntimeError("HTTP 503")
+    _publier_simule(monkeypatch, tmp_path, casse)
+    ligne = p.publier("b", "2026-11-25")
+    assert ligne["maillage"] == "a_refaire" and "503" in ligne["erreur"]
+    assert p.deja_fait(p._registre(), "2026-11-25")
+    with pytest.raises(RuntimeError, match="déjà"):
+        p.publier("b", "2026-11-25")
+
+
+def test_publier_ecrit_la_ligne_avant_d_activer(monkeypatch, tmp_path):
+    _publier_simule(monkeypatch, tmp_path, lambda c: ["h-b"])
+    vu = []
+    monkeypatch.setattr(p, "_activer", lambda f: vu.append(p.deja_fait(p._registre(), "2026-11-25")))
+    assert p.publier("b", "2026-11-25")["maillage"] == "fait"
+    assert vu == [True] and len(p._registre()) == 1
+
+
+def test_publier_vitrine_bloquee_donne_a_refaire(monkeypatch, tmp_path):
+    def bloque(c):
+        raise p.VitrineBloquee("429")
+    _publier_simule(monkeypatch, tmp_path, bloque)
+    assert p.publier("b", "2026-11-25")["maillage"] == "a_refaire"
+
+
+def test_commande_mailler_ne_marque_fait_que_les_produits_retrouves(monkeypatch, tmp_path):
+    monkeypatch.setattr(p, "REGISTRE", tmp_path / "r.json")
+    p._ecrire_registre([{"date": "2026-11-24", "handle": "h-x", "collection": "c", "maillage": "a_refaire"},
+                        {"date": "2026-11-25", "handle": "h-y", "collection": "c", "maillage": "a_refaire"}])
+    monkeypatch.setattr(p, "mailler", lambda c: ["h-x"])
+    monkeypatch.setattr(p, "_sa", lambda: type("S", (), {"assert_shop": staticmethod(lambda: None)}))
+    assert p.main(["mailler", "c"]) == 3
+    assert [r["maillage"] for r in p._registre()] == ["fait", "a_refaire"]
+
+
+def test_erreurs_fiche_exige_le_repere_du_produit_suivant(monkeypatch):
+    import tb_descriptions_seo as ds
+    monkeypatch.setattr(p, "_menu", lambda: {"c"})
+    monkeypatch.setattr(ds, "controler", lambda *a, **k: [])
+    f = {"tags": ["c"], "titre": "Tabouret de bar", "description_html": "<p>Sans repère.</p>"}
+    assert any("repère" in e for e in p.erreurs_fiche(f, set()))
+    f["description_html"] = "<p>Voyez le " + ds.REPERE + ", en <strong>velours</strong>.</p>"
+    assert any("repère" in e for e in p.erreurs_fiche(f, set()))
+    f["description_html"] = "<p>Texte. Vous aimerez peut-être aussi le " + ds.REPERE + ".</p>"
+    assert not any("repère" in e for e in p.erreurs_fiche(f, set()))
+
+
+def test_get_lit_la_vitrine_avec_un_vrai_chrome(monkeypatch):
+    import json, subprocess
+    vu = {}
+    def faux_run(cmd, **k):
+        vu["cmd"] = cmd
+        return subprocess.CompletedProcess(cmd, 0, json.dumps({"status": 429, "html": "x", "retryAfter": 30}), "")
+    monkeypatch.setattr(subprocess, "run", faux_run)
+    assert p._get("https://le-tabouret-de-bar.com/collections/c") == (429, "x", 30)
+    assert vu["cmd"][0] == "node" and vu["cmd"][1].endswith("vitrine_html.mjs") and vu["cmd"][2].endswith("/collections/c")

@@ -108,19 +108,14 @@ class VitrineBloquee(RuntimeError):
 
 
 def _get(url: str) -> tuple[int, str, int]:
-    """(code HTTP, corps, retry-after en s). curl sans faux User-Agent : la vitrine renvoie 429 au faux Chrome et au
-    client Python (journal du 2026-11-12), curl passe tant qu'on ne l'assaille pas."""
+    """(code HTTP, page rendue, retry-after en s), lue par un vrai Chrome (`vitrine_html.mjs`) : la vitrine répond 429
+    à curl et au client Python, 200 à Chrome (constaté le 24-11)."""
+    import json
     import subprocess
-    import tempfile
-    with tempfile.TemporaryDirectory() as d:
-        corps, tetes = Path(d) / "corps", Path(d) / "tetes"
-        r = subprocess.run(["curl", "-s", "-o", str(corps), "-D", str(tetes), "-w", "%{http_code}", url],
-                           capture_output=True, text=True, timeout=60)
-        code = int(r.stdout.strip() or 0)
-        t = tetes.read_text(encoding="utf-8", errors="replace") if tetes.exists() else ""
-        ra = re.search(r"(?im)^retry-after:\s*(\d+)", t)
-        texte = corps.read_text(encoding="utf-8", errors="replace") if corps.exists() else ""
-        return code, texte, int(ra.group(1)) if ra else 60
+    r = subprocess.run(["node", str(ICI / "vitrine_html.mjs"), url], capture_output=True, text=True, encoding="utf-8",
+                       timeout=120)
+    d = json.loads(r.stdout or "{}")
+    return int(d.get("status", 0)), d.get("html", ""), int(d.get("retryAfter", 60))
 
 
 def _attendre(s: float) -> None:
@@ -205,6 +200,11 @@ def erreurs_fiche(f: dict, en_ligne: set[str]) -> list[str]:
     n = len(ds._visible(f["description_html"].replace(ds.REPERE, "produit suivant")).split())
     if n > ds.MOTS_MAX:
         err.append(f"mots avec la phrase du produit suivant : {n} ({ds.MOTS_MAX} maximum)")
+    # Sans repère, le produit ne liera jamais son suivant ; une balise dans sa phrase empêche rendre() de la retirer.
+    if f["description_html"].count(ds.REPERE) != 1:
+        err.append(f"repère {ds.REPERE} : {f['description_html'].count(ds.REPERE)} au lieu de 1")
+    elif ds.REPERE in seule:
+        err.append(f"repère {ds.REPERE} : sa phrase contient une balise, elle ne peut pas être retirée")
     return err
 
 
@@ -248,10 +248,11 @@ def _ajouter_au_registre(ligne: dict) -> None:
     _ecrire_registre(_registre() + [ligne])
 
 
-def _marquer_maille(collection: str) -> None:
+def _marquer_maille(collection: str, membres: list[str]) -> None:
+    """« fait » seulement pour un produit retrouvé dans la grille de la vitrine et donc chaîné."""
     lignes = _registre()
     for r in lignes:
-        if r.get("collection") == collection and r.get("maillage") == "a_refaire":
+        if r.get("collection") == collection and r.get("maillage") == "a_refaire" and r.get("handle") in membres:
             r["maillage"] = "fait"
     _ecrire_registre(lignes)
 
@@ -292,28 +293,52 @@ def _verifier(f: dict) -> list[str]:
     return err
 
 
+class Refus(RuntimeError):
+    """Refus AVANT toute étape irréversible : rien n'a été publié, la journée reste libre."""
+
+
+def _activer(f: dict) -> None:
+    import tb_descriptions_seo as ds
+    pid = next(p["id"] for p in produits_shopify() if p["handle"] == f["handle"])
+    ds.activer(pid, ds.publication_boutique())
+
+
+def _maj_ligne(jour: str, maj: dict) -> None:
+    lignes = _registre()
+    next(r for r in lignes if r.get("date") == jour).update(maj)
+    _ecrire_registre(lignes)
+
+
 def publier(slug: str, jour: str) -> dict:
+    """La ligne du jour est écrite AVANT l'étape irréversible (activation, ou envoi d'une copie qui s'active elle-même) :
+    quoi qu'il arrive ensuite, la journée est prise et aucun 2e produit ne part (relecture finale du 24/11)."""
     if deja_fait(_registre(), jour):
-        raise RuntimeError(f"produit du jour déjà fait le {jour}")
+        raise Refus(f"produit du jour déjà fait le {jour}")
     e = _elig_par_slug().get(slug)
     if e is None:
-        raise RuntimeError(f"{slug} : brouillon non éligible (DRAFT, 12 images, carrousel v2, collection du menu)")
+        raise Refus(f"{slug} : brouillon non éligible (DRAFT, 12 images, carrousel v2, collection du menu)")
     f = _fiche(slug)
     err = erreurs_fiche(f, _en_ligne())
     if err:
-        raise RuntimeError(f"{slug} : contrôle SEO en échec : " + " ; ".join(err))
-    _envoyer_fiche(f)
-    if not f.get("copie_de"):
-        import tb_descriptions_seo as ds
-        pid = next(p["id"] for p in produits_shopify() if p["handle"] == f["handle"])
-        ds.activer(pid, ds.publication_boutique())
+        raise Refus(f"{slug} : contrôle SEO en échec : " + " ; ".join(err))
+    ligne = {"date": jour, "slug": slug, "handle": f["handle"], "collection": e["collection"], "maillage": "a_refaire",
+             "verification": "en_cours"}
+    if f.get("copie_de"):
+        _ajouter_au_registre(ligne)
+        _envoyer_fiche(f)
+    else:
+        _envoyer_fiche(f)  # tags et description, le statut reste DRAFT
+        _ajouter_au_registre(ligne)
+        _activer(f)
     try:
-        maillage = "fait" if f["handle"] in mailler(e["collection"]) else "a_refaire"
-    except VitrineBloquee:
-        maillage = "a_refaire"
-    ligne = {"date": jour, "slug": slug, "handle": f["handle"], "collection": e["collection"], "maillage": maillage,
-             "verification": _verifier(f) or "ok"}
-    _ajouter_au_registre(ligne)
+        ligne["maillage"] = "fait" if f["handle"] in mailler(e["collection"]) else "a_refaire"
+    except Exception as x:  # noqa: BLE001 — le produit est en ligne : on note, le robot remaille demain
+        ligne["erreur"] = f"maillage : {x}"
+    try:
+        ligne["verification"] = _verifier(f) or "ok"
+    except Exception as x:  # noqa: BLE001
+        ligne["verification"] = [f"vérification impossible : {x}"]
+    _maj_ligne(jour, ligne)
     return ligne
 
 
@@ -354,19 +379,26 @@ def main(argv: list[str]) -> int:
     if cmd == "publier":
         try:
             ligne = publier(args[0], jour)
-        except RuntimeError as e:
+        except Refus as e:
             print(f"refus : {e}")
             return 1
+        except Exception as e:  # noqa: BLE001 — après l'écriture du registre : la journée est prise, ne rien relancer
+            print(f"publication interrompue, ligne du jour écrite, à vérifier à la main : {e}")
+            return 3
         print(json.dumps(ligne, ensure_ascii=False, indent=2))
         return 3 if ligne["maillage"] == "a_refaire" or ligne["verification"] != "ok" else 0
     if cmd == "mailler":
         try:
-            print("\n".join(mailler(args[0])))
+            membres = mailler(args[0])
         except VitrineBloquee as e:
             print(f"vitrine bloquée : {e}")
             return 3
-        _marquer_maille(args[0])
-        return 0
+        print("\n".join(membres))
+        _marquer_maille(args[0], membres)
+        reste = [r["handle"] for r in _registre() if r.get("collection") == args[0] and r.get("maillage") == "a_refaire"]
+        if reste:
+            print(f"pas encore dans la grille de la vitrine : {', '.join(reste)}")
+        return 3 if reste else 0
     print(__doc__)
     return 1
 

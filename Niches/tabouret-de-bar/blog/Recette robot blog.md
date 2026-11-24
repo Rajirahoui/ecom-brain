@@ -73,5 +73,6 @@ Juste après l'article, un brouillon dont le carrousel est fait passe en ligne. 
    - réaligne les tags (une seule collection), passe le produit en ACTIVE et le publie ;
    - rechaîne les liens de sa collection dans l'ordre de la vitrine ;
    - vérifie, puis écrit le registre.
+   - La vitrine se lit avec un vrai Chrome (`_Scripts/vitrine_html.mjs`) : elle répond 429 à curl. La ligne du jour est écrite avant l'activation : un 2e produit ne peut pas partir le même jour.
    - Codes de sortie : 0 = tout est bon. 3 = le maillage est à refaire demain (la vitrine bloque) ou la vérification a relevé un écart : lire le champ `verification`.
 5. **Trace** : une ligne au `📜 Journal sessions` et dans `_index.md` de la niche (produit, collection, maillage).
