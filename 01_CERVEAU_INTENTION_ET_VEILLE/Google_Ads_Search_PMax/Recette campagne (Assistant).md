@@ -12,7 +12,7 @@ tags: [google-ads, shopping, search, campagne-google, assistant]
 > Une niche, un plan de campagne chiffré que le vérificateur contrôle et que Cortex lit pour créer la campagne en pause. Cette recette produit le fichier, rien d'autre.
 >
 > **Entrées** : le [[BRIEF NICHE]], la fiche de marge (`04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges.md`), `Niches/<niche>/SEO menu et collections.md`, l'étude de la niche, les produits Shopify lus en lecture seule (`~/.shopify-<niche>.env`).
-> **Sortie** : `Niches/<niche>/campagne-google.json` (euros HT, 2 décimales), trace `Niches/<niche>/verif-campagne_google.json`.
+> **Sortie** : `Niches/<niche>/campagne-google.json` (euros, 2 décimales : seuils et dépenses en HT, `prix` = prix de vente affiché TTC), trace `Niches/<niche>/verif-campagne_google.json`.
 > **Cerveau de rattachement** : [[01_CERVEAU_INTENTION_ET_VEILLE/00_Cerveau INTENTION|Cerveau INTENTION & VEILLE]].
 
 > [!danger] Interdit
@@ -25,8 +25,11 @@ tags: [google-ads, shopping, search, campagne-google, assistant]
 3. `SEO menu et collections` : les collections qui deviennent des groupes Search, leurs URL, leurs produits.
 4. L'étude de la niche : mots de départ et mots à exclure.
 5. Shopify en lecture : handles, titres, prix réels. Un handle absent de la boutique ne va pas dans le plan.
+6. La balise `<!-- params:{…} -->` de la consigne : `compte` (identifiant client Google Ads, 10 chiffres), `adresse` (adresse Google de la connexion), `merchant_id` et `offres` (liste `{offre, feed_label, titre}` lue par Cortex dans le Merchant Center). **Recopier ces valeurs telles quelles** : `compte` et `merchant_id` dans le plan, et pour chaque produit retenu l'`offre` et le `feed_label` de la ligne de `offres` dont le titre correspond. Jamais d'identifiant déduit ou inventé ; une `offre` ou un `feed_label` absent de `offres` : le produit n'entre pas dans le plan (Cortex refuse « offre inconnue du Merchant » à la création).
 
-## 2. Calculer (euros HT)
+## 2. Calculer (euros)
+
+Le plan porte le **prix de vente affiché** (TTC ; identique au HT tant que le store est en franchise en base). Les seuils (`coupe`, `perte_acceptee`) et la dépense se comptent en euros HT.
 
 `k = 1,2` si `tva_recuperable` est faux (franchise en base, défaut), `1` sinon. `floor2(x)` arrondit vers le bas au centime.
 
