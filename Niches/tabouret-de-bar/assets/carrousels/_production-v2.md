@@ -154,8 +154,8 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N44 | `tabouret-teddy-creme-bois-accoudoirs-dores` | 604043023847068 | D20 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411950973253 (coloris crème) |
 | N45 | `tabouret-peau-chevre-teck-76-cm` | 609463557820317 | D6 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411973550405 (sans dossier, à l'unité ; chaque peau diffère) |
 | N46 | `tabouret-rustique-corde-tressee-bois-64-cm` | 606347844234612 | D11 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412031516997 (coloris brun ; prix à revoir) |
-| N47 | `tabouret-velours-beige-pieds-dores-67-cm` | 603577036727991 | D19 | en file (24-11 ; dos de la coque visible sur galerie/04 ; aucun avis) |
-| N48 | `tabouret-velours-beige-enveloppant-65-cm` | 603346165435291 | D16 | en file (24-11 ; à l'unité ; vraie vue de dos ; aucun avis) |
+| N47 | `tabouret-velours-beige-pieds-dores-67-cm` | 603577036727991 | D19 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412047868229 (vrai dos) |
+| N48 | `tabouret-velours-beige-enveloppant-65-cm` | 603346165435291 | D16 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412068970821 (étiquette à logo effacée sur 1, 2, 8 et cotes) |
 | N49 | `tabouret-selle-bois-noir-60-cm` | 605951381848032 | D23 | en file (24-11 ; sans dossier ; avis 5 étoiles « Top facile à monter » : carte) |
 | N50 | `tabouret-velours-jaune-capitonne-reglable` | 603566550923120 | D18 | en file (24-11 ; réglable 62-83 cm ; vraie vue de dos ; aucun avis) |
 
