@@ -1,5 +1,5 @@
 {
- "titre": "CAMPAGNE 31 : 2026-11-24 : profil Maison Rivet sur un objet du quotidien × Google. Aucune niche neuve ; reprise de la poêle inox recommandée.",
+ "titre": "CAMPAGNE 31 : 2026-11-24 : profil Maison Rivet sur un objet du quotidien × Google. Aucune niche neuve ; poêle inox écartée pour la concurrence.",
  "canal": "google",
  "colonnes_ajoutees": [
   "SD UBERSUGGEST",
@@ -438,7 +438,7 @@
    "N": "atmakitchenware.fr (DA 34) n°1, spécialistes DA 13-27 (relevé c10)",
    "O": "référence",
    "P": "RÉFÉRENCE",
-   "Q": "Niche ouverte, à reprendre : délai fournisseur réel et barreau d'entrée de gamme",
+   "Q": "Trop de concurrents (consigne de Raji, 24/11) : 70 marchands au Shopping, ~10 marques en direct",
    "R": 17,
    "S": "Transactional",
    "T": "non relu",
@@ -456,7 +456,7 @@
    "concurrence": "sans objet",
    "note": "sans objet",
    "pourquoi": "18 têtes du quotidien, 18 mortes",
-   "ordre": "reprendre la poêle inox"
+   "ordre": "choix de Raji : quelle contrainte lâcher"
   },
   {
    "rang": "#2",
@@ -464,16 +464,16 @@
    "marge": "×3,20 à ×3,84 (55,99 € → 179-215 €)",
    "volume": "74 000",
    "concurrence": "atmakitchenware.fr DA 34, spécialistes DA 13-27",
-   "note": "référence",
+   "note": "référence, écartée",
    "pourquoi": "objet du quotidien qui garde le profil, panier construit en set",
-   "ordre": "délai fournisseur réel, barreau d'entrée, puis BRIEF"
+   "ordre": "écartée : trop de concurrents (70 marchands, ~10 marques en direct)"
   },
   {
    "rang": "#3",
    "nom": "Chariot de courses",
    "marge": "non sourcé",
    "volume": "18 100",
-   "concurrence": "Mon chariot de courses (mono-produit), Rolser, Andersen",
+   "concurrence": "1 spécialiste (boutique de la marque Sidebag, max 89,99 €)",
    "note": "0 (G8)",
    "pourquoi": "profil complet sauf le panier : Q3 86,90 €",
    "ordre": "aucun : le no-name plafonne à 90 €"

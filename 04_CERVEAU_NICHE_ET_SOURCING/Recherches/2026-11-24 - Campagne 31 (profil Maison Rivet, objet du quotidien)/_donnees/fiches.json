@@ -635,7 +635,7 @@
    "pays": "FR",
    "verdict": "ecarte",
    "rang": null,
-   "raison": "G8 : Q3 Shopping 86,90 € sous 100 € (médiane 59,99 €) ; le mono-produit « Mon chariot de courses » vend 63,99-89,99 €, seules les marques (Rolser, Andersen, Playmarket) passent 100 €",
+   "raison": "G8 : Q3 Shopping 86,90 € sous 100 € (médiane 59,99 €) ; le mono-produit « Mon chariot de courses » vend 63,99-89,99 €, seules les marques (Rolser, Andersen, Playmarket) passent 100 € Le mono-produit est la boutique de la marque française Sidebag (mon-chariot-de-courses.fr, 62 produits, aucun à 100 € ou plus, meilleures ventes : pièces de rechange) ; en face, des chariots chinois à 24-40 € (Vounot, Sekey, tectake). Un seul spécialiste, mais pas de panier à 100 €.",
    "mesures": {
     "volume_fr": 18100,
     "cpc": 0.34,
@@ -1031,7 +1031,7 @@
    "pays": "FR",
    "verdict": "reserve",
    "rang": null,
-   "raison": "Référence, niche ouverte depuis le 16/09 (statut brief). Objet du quotidien qui garde le profil : 74 000/mois, SD 17, SERP tenue par atmakitchenware.fr et des spécialistes DA 13-27 (relevé de c10). Relu au Shopping le 24/11 : Q1 35,97 €, médiane 54,42 €, Q3 91,22 €, parce que le bloc mêle la poêle seule et les sets. Les sets de 3 poêles inox s'y vendent de 119,99 € (Mathon) à 213,90 € (Maison Vayrou), ce qui tient le panier construit de 179-215 € validé par Raji le 16/09. La lecture de c29 (offre sous le Q3 de la tête) la tuerait : écart de règle à trancher.",
+   "raison": "Référence, niche ouverte depuis le 16/09 (statut brief). Objet du quotidien qui garde le profil : 74 000/mois, SD 17, SERP tenue par atmakitchenware.fr et des spécialistes DA 13-27 (relevé de c10). Relu au Shopping le 24/11 : Q1 35,97 €, médiane 54,42 €, Q3 91,22 €, parce que le bloc mêle la poêle seule et les sets. Les sets de 3 poêles inox s'y vendent de 119,99 € (Mathon) à 213,90 € (Maison Vayrou), ce qui tient le panier construit de 179-215 € validé par Raji le 16/09. La lecture de c29 (offre sous le Q3 de la tête) la tuerait : écart de règle à trancher. Consigne de Raji du 24/11, « il ne faut pas trop de concurrents » : au Shopping du 24/11, 70 marchands, dont une dizaine de marques en direct (Maison Vayrou, Cookut, Purinox, Purcook, Titanox, Our Place, Slood, siraatskitchen) ; en septembre, atmakitchenware était seul. Trop de concurrents : la reprise n'est plus recommandée.",
    "mesures": {
     "ads_actives": null,
     "ads_plus_un_mois": null,
@@ -1082,6 +1082,11 @@
      "code": "V4",
      "libelle": "délai fournisseur réel non relevé",
      "etat": "en_attente"
+    },
+    {
+     "code": "Concurrence",
+     "libelle": "70 marchands, ~10 marques en direct au Shopping (24/11)",
+     "etat": "tombe"
     }
    ],
    "grille": null,
