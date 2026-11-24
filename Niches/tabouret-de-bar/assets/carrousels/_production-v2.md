@@ -149,7 +149,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N39 | `tabouret-velours-rose-fonce-surpique-76-cm` | 603640370673252 | D13 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411882553669 (même châssis que N20/N38, surpiqûres verticales) |
 | N40 | `tabouret-velours-gris-argente-capitonne-76-cm` | 603640370672800 | D5 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411895693637 (= N20 en gris argenté, lot de 2) |
 | N41 | `tabouret-velours-noir-surpique-76-cm` | 603640370669256 | D12 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411902968133 (= N39 en noir ; avis sans texte : pas de carte) |
-| N42 | `tabouret-velours-cotele-moutarde-structure-blanche-63-cm` | 606802221618532 | D14 | en file (24-11 ; piètement en tube blanc particulier ; pas de vue de dos ; aucun avis) |
+| N42 | `tabouret-velours-cotele-moutarde-structure-blanche-63-cm` | 606802221618532 | D14 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411918369093 (image 9 refaite puis miroir ; prix à revoir) |
 | N43 | `tabouret-cannage-bois-boucle-blanc-65-cm` | 605913649931127 | D10 | en file (24-11 ; pas de vue de dos ; 1 avis 4 étoiles, coloris Beige, réserve sur la couleur du bois : pas de carte) |
 | N44 | `tabouret-teddy-creme-bois-accoudoirs-dores` | 604043023847068 | D20 | en file (24-11 ; coloris crème seulement, gros plans du coloris marron écartés ; pas de vue de dos ; aucun avis) |
 | N45 | `tabouret-peau-chevre-teck-76-cm` | 609463557820317 | D6 | en file (24-11 ; sans dossier, à l'unité ; chaque peau diffère ; aucun avis) |
