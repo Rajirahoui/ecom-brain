@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en bois clair (couleur miel) : dossier ovale en cannage de rotin dans un cadre en bois cintré, porté par les deux pieds arrière qui montent, assise rembourrée en tissu bouclé blanc, quatre pieds en bois, traverses en H et repose-pieds avant à 19,5 cm, assise fixe à 65 cm, hauteur totale 93 cm, lot de 2 (Temu 605913649931127, coloris « Blanc »). PC, 24-11. Décor D10 (zellige vert d'eau : le bois miel et le blanc ressortent). Références : 1 = galerie/02 (deux tabourets à un îlot, trois-quarts), 2 = galerie/04 côté gauche (face sur fond blanc, cotes ignorées), 3 = galerie/04 côté droit (profil), 5 = galerie/04 (cotes : 93 cm au total, 65 cm d'assise, assise 45,5 x 40 cm, dossier 40 x 31,5 cm, repose-pieds à 19,5 cm, 45,5 x 50,5 cm au sol), 6 = galerie/06 (vignette du cannage). Pas de vue de dos : 9 = trois-quarts depuis l'autre côté, 10 = gros plan des pieds et traverses. Un seul avis (4 étoiles, coloris Beige) avec une réserve sur la couleur du bois : ne se coupe pas sans changer le sens → pas de carte, 12 = situation. Bois couleur miel comme sur les photos (l'avis le trouve « un peu jaune »). Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (measurement lines, text, decor), only the stools matter. Image 1 = supplier picture of two of these stools at a kitchen island, three-quarter view: the exact shape, the honey wood color, the cane backrest and the white boucle seat. Image 2 = supplier picture of the same stool from the front on white. Image 3 = supplier picture of the same stool from the side on white: the back legs rising into the backrest posts, the seat and the stretchers.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool in solid LIGHT WOOD with a warm HONEY finish and a visible straight grain, like images 1 to 3. Not dark walnut, not white-washed, not black;\n- the BACKREST: a rounded-rectangle (stadium-shaped) frame of bent honey wood, about 40 cm wide and 31.5 cm high, filled with natural RATTAN CANE webbing (the classic open octagonal weave, light beige, see-through), held by the two BACK LEGS that rise straight up as posts behind the seat;\n- the SEAT: a thick padded cushion upholstered in WHITE BOUCLE fabric (soft curly loops, off-white), slightly rounded, sitting on a wooden seat frame with a plain wooden apron;\n- FOUR square wooden LEGS, the front ones slightly splayed; flat wooden STRETCHERS joining them: a FRONT FOOTREST bar about 19.5 cm above the floor, side stretchers and a back stretcher a little higher, like images 1 to 3; small pads under the feet.\nSeat height 65 cm, fixed; total height 93 cm; seat about 45.5 x 40 cm. No metal legs, no chrome, no gold, no armrests, no buttons, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: satin honey-colored solid wood with a straight grain, natural light beige rattan cane, soft off-white boucle with visible curly loops. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the cane backrests and the white boucle seats face the camera",
+ "decor": "D10",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the top of each backrest stays at about the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream stoneware jug with a few olive branches",
+  "an empty round walnut board"
+ ],
+ "prise": "on the cream wall just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The honey wood, the light cane and the white boucle stand out clearly against the aqua-green zellige.",
+ "vues": {
+  "02-gauche": ", the cane backrest in its rounded wooden frame, the white boucle seat, the four wooden legs, the stretchers and the front footrest bar",
+  "02-droite": ": the whole cane backrest seen from the front, the white boucle seat, the four wooden legs and the front footrest bar",
+  "06": ": the back legs rising straight up into the backrest posts with the cane backrest edge-on, the boucle seat edge-on on its wooden apron, the front leg, and the side stretchers",
+  "08": ": the cane backrest centered above the white boucle seat, the four wooden legs symmetrical, the front footrest bar and the stretcher above it"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "wooden legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four honey wooden legs, the flat front footrest bar, the side stretchers and the small pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-cannage",
+  "refs": [
+   "refs/6-fournisseur-cannage.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the rattan cane backrest seen close. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the cane backrest.\n\nCOMPOSITION\n- The natural rattan cane webbing fills most of the frame: the classic open octagonal weave of flat light beige strands, with small see-through holes; the bent honey wood frame of the backrest crosses one corner, with its straight grain.\n- Macro lens, shallow depth of field: the cane at the center is sharp, the edges melt into blur; a soft out-of-focus light background shows through the holes. Soft directional light from the upper right, small highlights on the strands.\n\nTHE MATERIAL\n- Natural light beige rattan cane, honey-colored solid wood. NOT plastic, NOT dark, NOT painted.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

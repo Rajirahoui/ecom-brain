@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise en tambour (cylindre épais) gainée de peau de chèvre à poil, brun roux et blanc crème, quatre pieds en branches de teck brut légèrement courbes et évasés, quatre barreaux en branches formant un carré, assise fixe à 76 cm, 35 x 35 cm au sol, vendu À L'UNITÉ (Temu 609463557820317, coloris « Marron »). PC, 24-11. Décor D6 (bois foncé : le teck clair et la peau ressortent). Références : 1 = galerie/01 (trois-quarts, peau brun roux et blanc), 2 = galerie/02 (autre pièce, peau brune), 3 = galerie/05 (peau de près), 5 = galerie/07 (cotes : 76 cm, 35 x 35 cm), 6 = galerie/05 (peau, pour la macro), 7 = galerie/06 (pied et barreau de près, gardée). galerie/03 (peau noire et beige) et galerie/04 (quatre pièces différentes) : montrent que chaque peau diffère, pas jointes au moteur. Pas de vue de dos (sans dossier, presque identique de tous côtés) : 9 = vue plongeante, 10 = gros plan des pieds. Aucun avis : 12 = situation. Chaque peau est unique : sur l'image 1, les deux tabourets ont des taches différentes (fiche, a_valider).",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool in a three-quarter view on white: the tall drum-shaped seat covered in goat hide, the four rustic teak branch legs and the square of rungs. Image 2 = supplier picture of another piece of the same stool: the hide pattern changes from one stool to another. Image 3 = supplier close-up of the hide on the seat: the short glossy hair and the seams between the patches.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a rustic BACKLESS bar stool; the SEAT is a tall round DRUM (a thick cylinder about 30 cm tall and 35 cm across, flat on top), entirely covered in natural GOAT HIDE WITH ITS HAIR ON: short glossy hair in patches of warm reddish-brown and creamy white, sewn together with visible seams, like images 1 to 3. Each stool has its own natural pattern: no two hides are identical. Not cowhide with black spots, not fake fur, not smooth leather, not fabric;\n- FOUR LEGS made of raw natural TEAK BRANCHES: pale beige-grey wood, round, slightly curved and irregular, thicker at the top, fixed under the drum and splayed outward toward the floor;\n- FOUR round branch RUNGS forming a SQUARE that joins the four legs about one third of the way up, used as a footrest;\n- no metal visible, no pads.\nSeat height 76 cm, fixed; footprint about 35 x 35 cm. No backrest, no armrests, no cushion, no paint, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: short glossy goat hair with soft sheen and natural variations, visible seams between the patches, raw matte pale teak branches with a natural irregular surface. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the hide-covered drum seats and the splayed branch legs face the camera; the two stools have different natural hide patterns, one mostly reddish-brown with a white top, the other brown and white in large patches",
+ "decor": "D6",
+ "h": 102,
+ "ecart": 26,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 40,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream stoneware jug with a few dried grasses",
+  "an empty round light oak board"
+ ],
+ "prise": "on the beige tiled backsplash just above the back worktop, on the right",
+ "lumiere": "RIGHT",
+ "contraste": "The pale teak legs and the brown and white hides stand out clearly against the dark smoked-oak island.",
+ "vues": {
+  "02-gauche": ", the tall drum seat covered in brown and white goat hide, the four splayed teak branch legs and the square of rungs",
+  "02-droite": ": the drum seat seen from the front with its hide patches and seams, two splayed branch legs in front and the rung between them",
+  "06": ": the tall drum seat seen from the side, two splayed teak branch legs in front covering the two behind, and the rung between them",
+  "08": ": the tall drum seat with its hide patches, the four splayed branch legs and the square of rungs"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "branch legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four raw teak branch legs splaying to the floor, with their natural irregular surface, and the square of round branch rungs.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-peau",
+  "refs": [
+   "refs/6-fournisseur-peau.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the goat hide on the seat seen close. Image 2 = the whole stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the top edge of the drum seat.\n\nCOMPOSITION\n- The rounded top edge of the drum crosses the frame: above it the flat top covered in creamy white hair, below it the side with a reddish-brown patch; a straight sewn seam between a brown and a white patch runs down the side.\n- Macro lens, shallow depth of field: the edge and the seam are sharp, the far part melts into blur. Soft directional light from the upper left, so the short glossy hair shows its direction and sheen.\n\nTHE MATERIAL\n- Natural goat hide with its short glossy hair on, warm reddish-brown and creamy white. NOT cowhide, NOT fake fur, NOT smooth leather.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

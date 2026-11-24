@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar rustique en bois massif ton noyer : pieds arrière qui montent en montants de dossier, dossier en corde de papier torsadée tressée (motif de paillage à triangles sur les côtés) enroulée sur deux traverses, assise en corde tressée en paillage (quatre triangles vers le centre) sur un cadre dont les longerons dépassent devant avec des bouts arrondis, traverses basses en H, repose-pieds avant à 22 cm, assise fixe à 64,5 cm, hauteur totale 89 cm, lot de 2 (Temu 606347844234612, coloris brun). PC, 24-11. Décor D11 (blanc lumineux : le noyer et la corde cannelle ressortent). Références (coloris brun seulement ; le coloris naturel clair des autres photos est écarté) : 1 = galerie/02 (deux tabourets, face et trois-quarts), 2 = galerie/04 recadrée (fond blanc, cotes ignorées), 3 = galerie/03 (deux tabourets de trois-quarts), 5 = galerie/04 (cotes : 89 cm au total, 64,5 cm d'assise, assise 43 x 39,5 cm, repose-pieds à 22 cm, 44 x 42 cm au sol), 6 = galerie/06 (dossier tressé de près), 7 = galerie/07 (assise tressée de près, gardée). Pas de vue de dos : 9 = trois-quarts depuis l'autre côté, 10 = gros plan des pieds et traverses. Aucun avis : 12 = situation. Nature de la corde non précisée : le prompt dit « twisted paper cord ». Bouteilles d'alcool des photos fournisseur : jamais reprises.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (bottles, decor, text, measurement lines), only the stools matter. Image 1 = supplier picture of two of these stools, one from the front and one in a three-quarter view: the exact walnut-toned wooden frame, the woven cord backrest and the woven cord seat. Image 2 = supplier picture of one stool on white. Image 3 = supplier picture of two of these stools in a three-quarter view: the rails between the legs.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a rustic bar stool in SOLID WOOD with a warm medium WALNUT-brown finish, square-section legs and rails with softly rounded edges, small round wooden plugs at the joints, like images 1 to 3. Not black, not light natural wood, not painted;\n- the two BACK LEGS rise straight up above the seat as backrest posts;\n- the BACKREST is a wide rectangular panel of hand-woven TWISTED PAPER CORD in a warm CINNAMON / rust-brown color, wrapped around two horizontal wooden rails between the posts, with the classic rush-weave pattern: triangles of cord on the left and right sides meeting a horizontal band in the middle;\n- the SEAT is woven in the same twisted cord in the classic rush-seat pattern (four triangles of cord meeting at the center), on a wooden frame whose side rails stick out a little past the front legs with rounded ends;\n- FOUR straight square wooden legs; low wooden rails joining them like an H, with a FRONT FOOTREST rail about 22 cm above the floor;\n- small pads under the feet.\nSeat height 64.5 cm, fixed; total height 89 cm; seat about 43 x 39.5 cm. No cushion, no metal legs, no armrests, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: satin walnut-toned solid wood with a visible grain, tightly twisted cinnamon paper cord with its strands and woven pattern clearly visible. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the woven cord backrests and seats face the camera",
+ "decor": "D11",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the top of each backrest stays at about the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the plain white wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The walnut wood and the cinnamon woven cord stand out clearly against the bright white island and wall.",
+ "vues": {
+  "02-gauche": ", the woven cord backrest between the two back posts, the woven cord seat, the four walnut legs, the low rails and the front footrest rail",
+  "02-droite": ": the woven cord backrest seen from the front, the woven seat with its rounded rail ends, the four walnut legs and the front footrest rail",
+  "06": ": the back leg rising straight up into the backrest post with the woven backrest edge-on, the woven seat edge-on on its wooden frame, the front leg, and the low side rails",
+  "08": ": the woven cord backrest centered above the woven seat, the four walnut legs symmetrical, the front footrest rail"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "walnut legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four square walnut legs, the low side rails and the front footrest rail with their small round plugs, and the pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-corde",
+  "refs": [
+   "refs/6-fournisseur-dossier.jpg",
+   "refs/7-fournisseur-assise.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier close-ups of the stool. Image 1 = the woven cord backrest. Image 2 = the woven cord seat. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the woven cord of the backrest.\n\nCOMPOSITION\n- The tightly twisted cords fill the frame: parallel twisted strands meeting at an angle where a woven triangle joins the middle band, so the rush-weave pattern reads; the walnut wooden post crosses one edge.\n- Macro lens, shallow depth of field: the cords at the center are sharp, the edges melt into blur. Soft directional light from the upper left, grazing the twists so each strand shows its spiral.\n\nTHE MATERIAL\n- Twisted paper cord in a warm cinnamon / rust-brown, satin walnut-toned wood. NOT plastic, NOT light natural straw, NOT dark brown.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

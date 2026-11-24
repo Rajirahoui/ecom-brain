@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar industriel SANS DOSSIER : assise en selle (plateau rectangulaire épais creusé en arc d'avant en arrière) en bois finition noire à grain visible, 40 x 30 cm, piètement en tube carré d'acier noir mat, quatre pieds légèrement évasés, traverses à deux hauteurs (12 et 17 cm du sol), assise fixe à 60 cm, 44 x 34 cm au sol, lot de 2 (Temu 605951381848032, coloris noir). PC, 24-11. Décor D23 (poutres et blanc chaulé : le noir ressort). Références : 1 = galerie/03 (deux tabourets sur fond blanc, trois-quarts ; galerie/09 = même photo), 2 = galerie/05 (deux tabourets en situation), 3 = galerie/08 recadrée sous le texte (assise de près), 5 = galerie/04 (cotes en pouces : assise 23,7\" = 60 cm, plateau 15,7 x 11,8\" = 40 x 30 cm et 1,6\" = 4 cm d'épaisseur, traverses 4,8\" et 6,7\" = 12 et 17 cm, sol 17,2 x 13,3\" = 44 x 34 cm), 6 = galerie/08 recadrée (macro). Sans dossier : 9 = vue plongeante, 10 = gros plan des pieds. Avis n° 1, le seul, 5 étoiles, coloris noir : « Top facile à monter » → 12 = fond d'avis + carte. Bouteilles d'alcool des photos fournisseur : jamais reprises.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (bottles, decor, text, measurement lines), only the stools matter. Image 1 = supplier picture of two of these stools on white, three-quarter view: the exact shape of the black saddle seat, the square black steel legs and the rails. Image 2 = supplier picture of two of these stools in a room. Image 3 = supplier close-up of the seat: the scooped top and the black wood grain.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a simple industrial BACKLESS bar stool;\n- the SEAT is a thick rectangular WOODEN slab (about 40 x 30 cm, 4 cm thick) with a BLACK finish showing a fine visible wood grain, its top SCOOPED in a gentle arc from front to back (lower in the middle, raised at the front and back edges), like a saddle; square corners, straight sides;\n- FOUR straight legs in SQUARE-SECTION matte BLACK steel tube, slightly splayed outward toward the floor;\n- square black steel RAILS joining the legs low down, at two slightly different heights (about 12 and 17 cm above the floor), forming the footrest, like images 1 and 2;\n- small black caps under the feet.\nSeat height 60 cm, fixed; footprint about 44 x 34 cm. No backrest, no cushion, no round tubes, no wood legs, no chrome, no gold, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: black-stained wood with a fine visible grain on the seat, matte black powder-coated square steel. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the black saddle seats and the square black legs face the camera",
+ "decor": "D23",
+ "h": 88,
+ "ecart": 25,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the whitewashed wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The black stools stand out clearly against the white limewashed island and the terracotta floor.",
+ "vues": {
+  "02-gauche": ", the scooped black saddle seat, the four square black legs and the rails at two heights",
+  "02-droite": ": the black saddle seat seen from its long side with its arc, two square legs in front and the rails between them",
+  "06": ": the black seat seen from its short side, its scooped top making a gentle arc, two square black legs in front covering the two behind, and the rail between them",
+  "08": ": the black saddle seat seen from its long side, the four square black legs and the rails"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "black legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four square black steel legs, the rails at two slightly different heights and the small caps on the floor.",
+ "img12": "12-fond-avis",
+ "macro": {
+  "nom": "04-macro-bois-noir",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the black wooden seat seen close. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat.\n\nCOMPOSITION\n- The front corner of the thick black seat fills the frame: the scooped top curving gently, the straight edge 4 cm thick, the fine wood grain visible on the top and on the edge.\n- Macro lens, shallow depth of field: the corner is sharp, the far part melts into blur. Soft directional light from the upper left, grazing the wood so its fine grain reads in relief.\n\nTHE MATERIAL\n- Black-stained wood with a fine visible grain, satin. NOT glossy plastic, NOT brown, NOT grey.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

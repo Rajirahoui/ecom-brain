@@ -145,8 +145,18 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N35 | `tabouret-simili-blanc-pieds-chromes-68-cm` | 608914607294307 | D19 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411709505861 (vraie vue de dos detail/18) |
 | N36 | `tabouret-simili-blanc-pietement-luge-chrome-63-cm` | 609342225005509 | D24 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411771437381 (piètement luge) |
 | N37 | `tabouret-rotin-noir-boheme-66-cm` | 603999822560866 | D8 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411792834885 (avis réel n° 3 en image 12) |
-| N38 | `tabouret-velours-rose-fonce-capitonne-76-cm-lot-4` | 604190126480424 | D21 | en file (24-11 ; = N20 en rose : config, guide et cotes repris ; vraie vue de dos) |
-| N39 | `tabouret-velours-rose-fonce-surpique-76-cm` | 603640370673252 | D13 | en file (24-11 ; même châssis que N20/N38, surpiqûres verticales ; vraie vue de dos) |
+| N38 | `tabouret-velours-rose-fonce-capitonne-76-cm-lot-4` | 604190126480424 | D21 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411832516933 (= N20 en rose) |
+| N39 | `tabouret-velours-rose-fonce-surpique-76-cm` | 603640370673252 | D13 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411882553669 (même châssis que N20/N38, surpiqûres verticales) |
+| N40 | `tabouret-velours-gris-argente-capitonne-76-cm` | 603640370672800 | D5 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411895693637 (= N20 en gris argenté, lot de 2) |
+| N41 | `tabouret-velours-noir-surpique-76-cm` | 603640370669256 | D12 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411902968133 (= N39 en noir ; avis sans texte : pas de carte) |
+| N42 | `tabouret-velours-cotele-moutarde-structure-blanche-63-cm` | 606802221618532 | D14 | en file (24-11 ; piètement en tube blanc particulier ; pas de vue de dos ; aucun avis) |
+| N43 | `tabouret-cannage-bois-boucle-blanc-65-cm` | 605913649931127 | D10 | en file (24-11 ; pas de vue de dos ; 1 avis 4 étoiles, coloris Beige, réserve sur la couleur du bois : pas de carte) |
+| N44 | `tabouret-teddy-creme-bois-accoudoirs-dores` | 604043023847068 | D20 | en file (24-11 ; coloris crème seulement, gros plans du coloris marron écartés ; pas de vue de dos ; aucun avis) |
+| N45 | `tabouret-peau-chevre-teck-76-cm` | 609463557820317 | D6 | en file (24-11 ; sans dossier, à l'unité ; chaque peau diffère ; aucun avis) |
+| N46 | `tabouret-rustique-corde-tressee-bois-64-cm` | 606347844234612 | D11 | en file (24-11 ; coloris brun seulement ; pas de vue de dos ; aucun avis) |
+| N47 | `tabouret-velours-beige-pieds-dores-67-cm` | 603577036727991 | D19 | en file (24-11 ; dos de la coque visible sur galerie/04 ; aucun avis) |
+| N48 | `tabouret-velours-beige-enveloppant-65-cm` | 603346165435291 | D16 | en file (24-11 ; à l'unité ; vraie vue de dos ; aucun avis) |
+| N49 | `tabouret-selle-bois-noir-60-cm` | 605951381848032 | D23 | en file (24-11 ; sans dossier ; avis 5 étoiles « Top facile à monter » : carte) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
