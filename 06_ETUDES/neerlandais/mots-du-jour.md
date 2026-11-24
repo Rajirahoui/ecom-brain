@@ -35,6 +35,10 @@ Le chapitre 1 (saluer, dire au revoir, merci) est **déjà connu** : dit par Raj
 | 8 | 2026-11-06 | U spreekt met …, natuurlijk, kosten, de prijs, bedragen, duur, goedkoop, hoog · laag, gratis (= het kost niets), de ketting |
 | 9 | 2026-11-07 | spellen, doorverbinden, de voornaam · de achternaam, zeggen, helpen, bedanken, het boek, ziek, de verkoper, honderd · duizend |
 | 10 | 2026-11-10 | de bloes ⚠️, de vraag · een vraag stellen, zeker, het adres, over, weten (≠ kunnen), de trein, de vriendin ⚠️, de broer · de zus ⚠️, een paar |
+| 11 | 2026-11-24 | opstaan, ontbijten, stofzuigen, poetsen · kuisen, winkelen, wandelen, een bad nemen, ontmoeten, de vrije tijd, de trui |
+| 12 | 2026-11-24 | rennen · lopen, fietsen, tellen, tot, zoeken · vinden, de hele avond · de hele dag, elk jaar · elke morgen, praten (met), meekomen, staan |
+
+Jour 11 donné dans le chat le 2026-11-24 : le cours le plus récent (chapitre 10, *Hoe ziet je dag eruit?*, § 5.1 et § 6). Les verbes très courants du cours (eten, drinken, slapen, gaan, zien) ne sont pas donnés. werken, reizen, de jongen et goedkoop sont déjà aux jours 1, 6 et 8.
 
 Jour 10 donné dans le chat le 2026-11-10, pas sur la page : Raji a reçu la liste des jours 1 à 9 et a répondu « connais ». Composé avec le reste du cours du 3 novembre (de bloes), le jour « poser des questions » de la file et une partie du reste du cours du 20 octobre.
 
@@ -53,6 +57,11 @@ La page a aussi un pack « Tout revoir » : tous les mots déjà donnés, mélan
 ## File d'attente
 
 Dans l'ordre. Chaque ligne donne environ un jour. Le cours le plus récent passe devant.
+
+Source : le cours du chapitre 10 ([[06_ETUDES/neerlandais/10-pronoms-complements-et-hoe-ziet-je-dag-eruit]], § 6). Donné en partie au jour 11.
+
+- Reste du chapitre 10 : donné au jour 12 (de gsm laissé de côté, même mot qu'en français).
+- Ensuite : le vocabulaire des chapitres 09 (jours, mois, saisons, démonstratifs) et 08 (la date et l'heure), § 8 de chaque note.
 
 Source : le cours du 2026-11-06 ([[06_ETUDES/neerlandais/07-telephone-age-et-prix]], § 3 et § 8). Donné au jour 8.
 
