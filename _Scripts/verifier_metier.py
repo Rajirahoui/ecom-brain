@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Vérifie les livrables JSON des six métiers d'une niche (contrat partagé avec Cortex, le lecteur zod et les consignes).
+"""Vérifie les livrables JSON des huit métiers d'une niche (contrat partagé avec Cortex, le lecteur zod et les consignes).
 
   python3 _Scripts/verifier_metier.py <metier> <Niches/niche> [--handle h]
-  metier : persona | angles | offre | copy | images | brouillon   (--handle obligatoire pour images)
+  metier : persona | angles | offre | copy | images | brouillon | merchant_motifs | indexation
+  (--handle obligatoire pour images ; pour merchant_motifs et indexation il porte le jour AAAA-MM-JJ)
 
 Chaque lancement ecrit Niches/<niche>/verif-<metier>[-<handle>].json (hash sha256 du livrable, fautes, avertissements) ;
 Cortex le lit et bloque Valider si la trace manque, est perimee (hash different) ou porte une faute.
@@ -57,6 +58,19 @@ brouillon.json
   (ecrit par pousser_brouillon seul : agregat des traces brouillon-<quoi>.json, + lecture{mot_de_passe, actifs int,
    theme_role, theme_id, lu_le} = valeurs brutes lues, null = non lu, + passes{<quoi>: trace})
   ecritures[{quoi str, handle str, resultat str, le str}]  refus[str] (non vide : avertissement)  sauvegarde str|null
+merchant-motifs-<jour>.json   (--handle <jour> ; `schema` facultatif, 1 s'il est présent ; trace verif-merchant_motifs-<jour>.json)
+  jour "AAAA-MM-JJ" (= --handle)  compte str
+  surfaces[{surface "gratuit"|"annonces",
+            motifs[{libelle str non vide, produits int >= 0, exemples[{titre str, id str}] (<= 3), aide https url|null}]}]
+  identite{requise bool, texte str|null}
+  merchant_api{gratuit {refuses int}|null, annonces {refuses int}|null}
+  fautes : forme, motif sans surface ou sans nombre, produits < 0, plus de 3 exemples, aide non https.
+  avertissement « l'interface et l'API divergent » si la somme des produits d'une surface s'écarte de
+  merchant_api.<surface>.refuses de plus de 10 % (jamais une faute).
+indexation-<jour>.json   (--handle <jour> ; `schema` facultatif ; trace verif-indexation-<jour>.json)
+  jour "AAAA-MM-JJ" (= --handle)  propriete str
+  urls[{url https str, etat "demandee"|"deja_demandee"|"non_indexable"|"quota"|"erreur", raison str|null, detail str|null}]
+  fautes : plus de 10 URL, etat inconnu, non_indexable sans raison, URL non https.
 """
 
 import argparse
@@ -72,6 +86,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import regles_copy  # noqa: E402
 
 METIERS = ("persona", "angles", "offre", "copy", "images", "brouillon")
+JOUR_METIERS = {"merchant_motifs": "merchant-motifs", "indexation": "indexation"}  # fichier <préfixe>-<jour>.json
+TOUS = METIERS + tuple(JOUR_METIERS)
+SURFACES = ("gratuit", "annonces")
+ETATS_INDEX = ("demandee", "deja_demandee", "non_indexable", "quota", "erreur")
 URGENCES_LICITES = ("precommande_cloture", "date_limite_fournisseur", "stock_reel_verifie")
 ROLES = ("cover", "benefice", "detail", "echelle", "contexte")
 ETATS = ("ok", "a_refaire", "manquante")
@@ -108,6 +126,14 @@ SCHEMAS = {
                "images": [{"n": int, "fichier": S, "role": ROLES, "fil_chatgpt": (S, NUL), "refs": [S],
                            "md5": (S, NUL), "halal": {"femme": B, "logo_concurrent": B, "texte": B},
                            "dimensions": [int], "etat": ETATS}]},
+    "merchant_motifs": {"jour": S, "compte": S,
+                        "surfaces": [{"surface": SURFACES,
+                                      "motifs": [{"libelle": S, "produits": int,
+                                                  "exemples": [{"titre": S, "id": S}], "aide": (S, NUL)}]}],
+                        "identite": {"requise": B, "texte": (S, NUL)},
+                        "merchant_api": {"gratuit": ({"refuses": int}, NUL), "annonces": ({"refuses": int}, NUL)}},
+    "indexation": {"jour": S, "propriete": S,
+                   "urls": [{"url": S, "etat": ETATS_INDEX, "raison": (S, NUL), "detail": (S, NUL)}]},
     "brouillon": {"store": S, "etat_lu": {"mot_de_passe": B, "theme_role": B, "actifs": B},
                   "ecritures": [{"quoi": S, "handle": S, "resultat": S, "le": S}], "refus": [S],
                   "sauvegarde": (S, NUL)},
@@ -115,6 +141,10 @@ SCHEMAS = {
 
 
 def chemin(niche_dir: Path, metier: str, handle: str | None = None) -> Path:
+    if metier in JOUR_METIERS:
+        if not handle:
+            raise ValueError(f"{metier} demande un jour (--handle AAAA-MM-JJ)")
+        return Path(niche_dir) / f"{JOUR_METIERS[metier]}-{handle}.json"
     if metier == "images":
         if not handle:
             raise ValueError("images demande un handle")
@@ -343,7 +373,42 @@ def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date, hand
                 f.append(f"etat_lu.{k} faux : l'état doit être lu avant toute écriture")
         if d["refus"]:
             a.append(f"{len(d['refus'])} refus : {'; '.join(d['refus'])}")
+    elif metier in JOUR_METIERS:
+        _regles_jour(metier, d, handle, f, a)
     return f, a
+
+
+def _regles_jour(metier: str, d: dict, handle: str | None, f: list, a: list):
+    try:
+        datetime.strptime(d["jour"], "%Y-%m-%d")
+    except ValueError:
+        f.append("jour : date AAAA-MM-JJ attendue")
+    if handle and d["jour"] != handle:
+        f.append(f"jour {d['jour']!r} différent du jour demandé {handle!r}")
+    if metier == "indexation":
+        if len(d["urls"]) > 10:
+            f.append(f"{len(d['urls'])} URL au lieu de 10 au plus")
+        for u in d["urls"]:
+            if not u["url"].startswith("https://"):
+                f.append(f"url {u['url']!r} : https attendu")
+            if u["etat"] == "non_indexable" and not (u["raison"] or "").strip():
+                f.append(f"url {u['url']} : non_indexable sans raison")
+        return
+    for s in d["surfaces"]:
+        total = 0
+        for m in s["motifs"]:
+            if not m["libelle"].strip():
+                f.append(f"{s['surface']} : motif sans libellé")
+            if m["produits"] < 0:
+                f.append(f"{s['surface']} : motif {m['libelle']!r} produits < 0")
+            if len(m["exemples"]) > 3:
+                f.append(f"{s['surface']} : motif {m['libelle']!r} {len(m['exemples'])} exemples au lieu de 3 au plus")
+            if m["aide"] is not None and not m["aide"].startswith("https://"):
+                f.append(f"{s['surface']} : motif {m['libelle']!r} aide non https")
+            total += max(m["produits"], 0)
+        api = d["merchant_api"].get(s["surface"])
+        if api and abs(total - api["refuses"]) > 0.1 * max(api["refuses"], 1):
+            a.append(f"l'interface et l'API divergent ({s['surface']} : {total} produits en motifs, {api['refuses']} refusés côté API)")
 
 
 def _texte_client(t: str, ident: str, bannis, f: list):
@@ -360,12 +425,12 @@ def _nombres(t: str, autorises: set, ident: str, f: list):
 
 
 def verifier_donnees(metier: str, d: dict, niche_dir: Path | None = None, aujourdhui: date | None = None, handle: str | None = None) -> tuple[list[str], list[str]]:
-    if metier not in METIERS:
+    if metier not in TOUS:
         return [f"faute: {metier} : métier inconnu"], []
     if not isinstance(d, dict):
         return [f"faute: {metier} : objet JSON attendu"], []
     brut = []
-    if d.get("schema") != 1:
+    if d.get("schema") != 1 and not (metier in JOUR_METIERS and "schema" not in d):
         brut.append("schema : 1 attendu")
     _check(d, SCHEMAS[metier], "", brut)
     if brut:  # sans schéma valide, les règles de cohérence liraient des clés absentes
@@ -396,15 +461,16 @@ def ecrire_verif(niche_dir: Path, metier: str, handle: str | None, fautes: list,
     nu = lambda L: [x.split(" : ", 1)[-1] for x in L]
     d = {"metier": metier, "hash": hashlib.sha256(src.read_bytes()).hexdigest(), "fautes": nu(fautes),
          "avertissements": nu(avert), "le": datetime.now().isoformat(timespec="seconds")}
-    if metier == "images":
+    cible = metier == "images" or metier in JOUR_METIERS
+    if cible:
         d["cible"] = handle
-    nom = f"verif-{metier}-{handle}.json" if metier == "images" else f"verif-{metier}.json"
+    nom = f"verif-{metier}-{handle}.json" if cible else f"verif-{metier}.json"
     (Path(niche_dir) / nom).write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("metier", choices=METIERS)
+    ap.add_argument("metier", choices=TOUS)
     ap.add_argument("niche", type=Path)
     ap.add_argument("--handle")
     a = ap.parse_args(argv)

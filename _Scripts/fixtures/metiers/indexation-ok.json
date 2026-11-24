@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "jour": "2026-11-24",
+  "propriete": "sc-domain:chateliers.com",
+  "urls": [
+    {
+      "url": "https://chateliers.com/products/plaid",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "https://chateliers.com/old",
+      "etat": "non_indexable",
+      "raison": "404",
+      "detail": null
+    }
+  ]
+}

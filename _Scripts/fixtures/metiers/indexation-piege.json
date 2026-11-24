@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "jour": "2026-11-24",
+  "propriete": "sc-domain:chateliers.com",
+  "urls": [
+    {
+      "url": "http://x.fr/0",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/1",
+      "etat": "non_indexable",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/2",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/3",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/4",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/5",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/6",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/7",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/8",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/9",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    },
+    {
+      "url": "http://x.fr/10",
+      "etat": "demandee",
+      "raison": null,
+      "detail": null
+    }
+  ]
+}

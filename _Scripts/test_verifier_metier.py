@@ -235,6 +235,57 @@ def test_cli_codes_de_sortie():
         assert ok.returncode == 0 and ok.stdout == "", ok.stdout
 
 
+def _jour(metier, d=None, jour="2026-11-24"):
+    with tempfile.TemporaryDirectory() as t:
+        n = Path(t)
+        shutil.copy(FIX / f"{metier}-ok.json", vm.chemin(n, metier, jour))
+        if d is not None:
+            vm.chemin(n, metier, jour).write_text(json.dumps(d))
+        return vm.verifier(n, metier, jour)
+
+
+def test_jour_metiers_ok_et_pieges():
+    for m in vm.JOUR_METIERS:
+        assert _jour(m) == ([], []), m
+    for m in vm.JOUR_METIERS:
+        d = json.loads((FIX / f"{m}-piege.json").read_text())
+        f, _ = _jour(m, d)
+        assert f, m
+    f, _ = _jour("merchant_motifs", json.loads((FIX / "merchant_motifs-piege.json").read_text()))
+    _a(f, "surface")  # le schéma coupe avant les règles
+    d = json.loads((FIX / "merchant_motifs-ok.json").read_text())
+    d["surfaces"][0]["motifs"][1]["produits"] = -1
+    _a(_jour("merchant_motifs", d)[0], "produits < 0")
+    d = json.loads((FIX / "merchant_motifs-ok.json").read_text())
+    d["surfaces"][0]["motifs"][0]["exemples"] = [{"titre": "t", "id": str(i)} for i in range(4)]
+    _a(_jour("merchant_motifs", d)[0], "4 exemples")
+    f, _ = _jour("indexation", json.loads((FIX / "indexation-piege.json").read_text()))
+    _a(f, "11 URL", "https attendu", "non_indexable sans raison")
+    d = json.loads((FIX / "indexation-ok.json").read_text())
+    d["urls"][0]["etat"] = "inconnu"
+    _a(_jour("indexation", d)[0], "etat")
+
+
+def test_motifs_divergence_est_un_avertissement():
+    d = json.loads((FIX / "merchant_motifs-ok.json").read_text())
+    d["merchant_api"]["gratuit"]["refuses"] = 11  # 10 vs 11 : dans les 10 %
+    assert _jour("merchant_motifs", d) == ([], [])
+    d["merchant_api"]["gratuit"]["refuses"] = 30
+    f, a = _jour("merchant_motifs", d)
+    assert f == [] and a and "divergent" in a[0], (f, a)
+
+
+def test_jour_metier_trace_et_jour_different():
+    with tempfile.TemporaryDirectory() as t:
+        n = Path(t)
+        shutil.copy(FIX / "indexation-ok.json", n / "indexation-2026-11-24.json")
+        r = subprocess.run([sys.executable, str(SCRIPT), "indexation", str(n), "--handle", "2026-11-24"], capture_output=True, text=True)
+        assert r.returncode == 0, r.stdout
+        assert json.loads((n / "verif-indexation-2026-11-24.json").read_text())["cible"] == "2026-11-24"
+        shutil.copy(FIX / "indexation-ok.json", n / "indexation-2026-11-25.json")
+        _a(vm.verifier(n, "indexation", "2026-11-25")[0], "différent du jour")
+
+
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
     for nom, f in sorted(globals().items()):

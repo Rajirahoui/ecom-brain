@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "jour": "2026-11-24",
+  "compte": "5897640354",
+  "surfaces": [
+    {
+      "surface": "gratuit",
+      "motifs": [
+        {
+          "libelle": "Page de destination non conforme",
+          "produits": 8,
+          "exemples": [
+            {
+              "titre": "Plaid laine",
+              "id": "shopify_FR_1"
+            }
+          ],
+          "aide": "https://support.google.com/merchants/answer/6098296"
+        },
+        {
+          "libelle": "Prix manquant",
+          "produits": 2,
+          "exemples": [],
+          "aide": null
+        }
+      ]
+    },
+    {
+      "surface": "annonces",
+      "motifs": []
+    }
+  ],
+  "identite": {
+    "requise": false,
+    "texte": null
+  },
+  "merchant_api": {
+    "gratuit": {
+      "refuses": 10
+    },
+    "annonces": null
+  }
+}

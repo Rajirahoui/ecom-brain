@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "jour": "2026-11-24",
+  "compte": "5897640354",
+  "surfaces": [
+    {
+      "surface": "gratuit",
+      "motifs": [
+        {
+          "libelle": "Page de destination non conforme",
+          "produits": 8,
+          "exemples": [
+            {
+              "titre": "t",
+              "id": "0"
+            },
+            {
+              "titre": "t",
+              "id": "1"
+            },
+            {
+              "titre": "t",
+              "id": "2"
+            },
+            {
+              "titre": "t",
+              "id": "3"
+            }
+          ],
+          "aide": "https://support.google.com/merchants/answer/6098296"
+        },
+        {
+          "libelle": "Prix manquant",
+          "produits": -1,
+          "exemples": [],
+          "aide": null
+        }
+      ]
+    },
+    {
+      "motifs": []
+    }
+  ],
+  "identite": {
+    "requise": false,
+    "texte": null
+  },
+  "merchant_api": {
+    "gratuit": {
+      "refuses": 10
+    },
+    "annonces": null
+  }
+}

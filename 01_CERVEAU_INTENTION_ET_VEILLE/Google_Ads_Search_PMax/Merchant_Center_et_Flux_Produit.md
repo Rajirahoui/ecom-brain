@@ -228,3 +228,33 @@ Un compte GMC approuvé rend le catalogue éligible aux **fiches produit gratuit
 - [ ] Produits en statut approuvé, zéro refus non traité — **avant** toute liaison de comptes.
 - [ ] Fiches gratuites activées.
 - [ ] Liaison GMC ↔ Google Ads faite **en dernier**, une fois les produits approuvés — passage de relais à [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google]].
+
+---
+
+## Recette métiers Google (Assistant) : lire les motifs de refus
+
+Métier Mac `merchant_motifs` (Cortex : chantier Suivi Google). L'Assistant lit, il n'écrit jamais dans Merchant Center.
+
+**Gestes**
+- Surface « fiches gratuites » : URL directe avec `marketingMethod=1`. Surface « annonces » : `marketingMethod=16`.
+- Motifs détaillés : `/mc/products/diagnostics/accountissues` (liste des problèmes de compte et de produits, avec le nombre de produits touchés).
+- Le compte Google se choisit par l'e-mail du compte : `authuser=<email>` dans l'URL, jamais en cliquant sur le sélecteur de comptes.
+- Tout clic dans l'interface (hors lecture d'une URL directe) demande d'abord l'accord de Raji.
+- Relever pour chaque motif : libellé exact, nombre de produits, jusqu'à 3 exemples (titre et id), lien d'aide https s'il existe. Relever aussi si une vérification d'identité est demandée et son texte.
+- Comparer ensuite avec le total de refusés lu par l'API Merchant, par surface.
+
+**Interdits**
+- Ne jamais cliquer « Demander un examen », « Contester », ni cocher une attestation ou une déclaration.
+- Ne jamais toucher aux sitemaps, aux liaisons de comptes ni aux règles du flux.
+
+**Livrable** : `Niches/<niche>/merchant-motifs-<jour>.json`, vérifié par `python3 _Scripts/verifier_metier.py merchant_motifs Niches/<niche> --handle <jour>` (écrit `verif-merchant_motifs-<jour>.json`).
+
+```json
+{ "jour": "AAAA-MM-JJ", "compte": "<id>",
+  "surfaces": [{ "surface": "gratuit|annonces",
+                 "motifs": [{ "libelle": "str", "produits": 0, "exemples": [{ "titre": "str", "id": "str" }], "aide": "https://... ou null" }] }],
+  "identite": { "requise": false, "texte": null },
+  "merchant_api": { "gratuit": { "refuses": 0 }, "annonces": null } }
+```
+
+Fautes : forme, motif sans surface ou sans nombre, plus de 3 exemples. Avertissement « l'interface et l'API divergent » quand la somme des produits d'une surface s'écarte de `merchant_api.<surface>.refuses` de plus de 10 % : jamais une faute, on le dit à Raji.
