@@ -157,7 +157,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N47 | `tabouret-velours-beige-pieds-dores-67-cm` | 603577036727991 | D19 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412047868229 (vrai dos) |
 | N48 | `tabouret-velours-beige-enveloppant-65-cm` | 603346165435291 | D16 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412068970821 (étiquette à logo effacée sur 1, 2, 8 et cotes) |
 | N49 | `tabouret-selle-bois-noir-60-cm` | 605951381848032 | D23 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412099641669 (sans dossier ; carte avis « Top facile à monter ») |
-| N50 | `tabouret-velours-jaune-capitonne-reglable` | 603566550923120 | D18 | en file (24-11 ; réglable 62-83 cm ; vraie vue de dos ; aucun avis) |
+| N50 | `tabouret-velours-jaune-capitonne-reglable` | 603566550923120 | D18 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412119171397 (réglable 62-83 ; vrai dos) |
 | N51 | `tabouret-velours-moutarde-sans-dossier-78-cm` | 609216060357533 | D25 | en file (24-11 ; sans dossier, à l'unité ; 3 photos utiles ; aucun avis) |
 | N52 | `tabouret-velours-rose-pieds-chene-76-cm` | 603566550946187 | D14 | en file (24-11 ; à l'unité ; 3 photos, pas de dos ; étiquette à surveiller ; aucun avis) |
 

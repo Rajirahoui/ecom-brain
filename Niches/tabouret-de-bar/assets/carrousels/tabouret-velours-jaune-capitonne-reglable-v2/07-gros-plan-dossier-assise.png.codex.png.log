@@ -20,3 +20,6 @@ Reading additional input from stdin...
 2026-11-24T21:58:53.426369Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
 2026-11-24T21:58:53.879451Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
 2026-11-24T21:58:55.068050Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("error decoding response body")))
+{"type":"error","message":"Reconnecting... 2/5 (stream disconnected before completion: idle timeout sending websocket request)"}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"fait"}}
+{"type":"turn.completed","usage":{"input_tokens":73219,"cached_input_tokens":57856,"cache_write_input_tokens":0,"output_tokens":1827,"reasoning_output_tokens":967}}
