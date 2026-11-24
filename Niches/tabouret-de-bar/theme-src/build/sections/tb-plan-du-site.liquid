@@ -1,0 +1,83 @@
+{%- comment -%}
+  Plan du site HTML (Raji, 2026-11-24 : « mets le sitemap dans le header »), page /pages/plan-du-site, liée depuis l'en-tête.
+  Méthode La Meute (SEO on-site, sitemap HTML) : un chemin vers chaque collection, chaque modèle, chaque article et chaque page d'aide,
+  pour qu'aucune page ne reste orpheline.
+  - Collections : celles du méga-menu (main-menu, niveaux 1 à 3). Les entrées « Hauteurs » et « Styles » répètent des collections déjà
+    listées : elles n'ont pas de 3e niveau et sont sautées.
+  - Modèles : tous les produits en ligne (collections.all), triés par nom, tabourets puis chaises (type du produit).
+  - Un seul H1 : règle de Raji, « tabouret de bar » dans chaque Hn. Les rubriques sont des intitulés en <p>, comme dans le pied de page.
+{%- endcomment -%}
+{%- assign menu = linklists[section.settings.menu] -%}
+<section class="tb-page tb-plan">
+  <h1>Plan du site : tabourets de bar et chaises de bar</h1>
+  <p class="tb-plan-intro">Toutes les pages de la boutique, rubrique par rubrique.</p>
+
+  {%- for l in menu.links -%}
+    {%- assign a_colonnes = false -%}
+    {%- for s in l.links -%}{%- if s.links.size > 0 -%}{%- assign a_colonnes = true -%}{%- endif -%}{%- endfor -%}
+    {%- if a_colonnes -%}
+      <div class="tb-plan-bloc">
+        <p class="tb-plan-t"><a href="{{ l.url }}">{{ l.title }}</a></p>
+        <div class="tb-plan-grille">
+          {%- for s in l.links -%}
+            {%- if s.links.size > 0 -%}
+              <div>
+                <p class="tb-plan-st">{{ s.title }}</p>
+                <ul>{%- for t in s.links -%}<li><a href="{{ t.url }}">{{ t.title }}</a></li>{%- endfor -%}</ul>
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </div>
+    {%- endif -%}
+  {%- endfor -%}
+
+  {%- paginate collections.all.products by 250 -%}
+    {%- assign modeles = collections.all.products | sort: 'title' -%}
+    <div class="tb-plan-bloc">
+      <p class="tb-plan-t">Nos modèles</p>
+      <p class="tb-plan-st">Tabourets de bar</p>
+      <ul class="tb-plan-liste">
+        {%- for p in modeles -%}{%- unless p.type == 'Chaise de bar' -%}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{%- endunless -%}{%- endfor -%}
+      </ul>
+      <p class="tb-plan-st">Chaises de bar</p>
+      <ul class="tb-plan-liste">
+        {%- for p in modeles -%}{%- if p.type == 'Chaise de bar' -%}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{%- endif -%}{%- endfor -%}
+      </ul>
+    </div>
+  {%- endpaginate -%}
+
+  <div class="tb-plan-bloc">
+    <p class="tb-plan-t">Conseils</p>
+    <ul class="tb-plan-liste">
+      <li><a href="/#hauteurs">Guide des hauteurs</a></li>
+      {%- paginate blogs.actualites.articles by 250 -%}
+        {%- for a in blogs.actualites.articles -%}<li><a href="{{ a.url }}">{{ a.title }}</a></li>{%- endfor -%}
+      {%- endpaginate -%}
+      <li><a href="/blogs/actualites">Toutes les actualités</a></li>
+    </ul>
+  </div>
+
+  <div class="tb-plan-bloc">
+    <p class="tb-plan-t">Informations</p>
+    <ul class="tb-plan-liste">
+      <li><a href="{{ routes.root_url }}">Accueil</a></li>
+      <li><a href="/pages/contact">Contact</a></li>
+      <li><a href="/pages/politique-d-expedition">Livraison</a></li>
+      <li><a href="/pages/politique-de-retour-et-remboursement">Retours et remboursements</a></li>
+      <li><a href="/#faq">Questions fréquentes</a></li>
+      <li><a href="/pages/mentions-legales">Mentions légales</a></li>
+      <li><a href="/pages/conditions-generales-de-vente">Conditions générales de vente</a></li>
+      <li><a href="/pages/politique-de-confidentialite">Politique de confidentialité</a></li>
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Plan du site",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Menu des collections", "default": "main-menu" }
+  ]
+}
+{% endschema %}

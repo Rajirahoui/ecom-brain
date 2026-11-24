@@ -167,3 +167,19 @@
   .tb .vignettes button{flex:0 0 60px;height:60px;border-radius:8px;overflow:hidden;padding:0;cursor:pointer}
   .tb .vignettes img{width:100%;height:100%;object-fit:cover}
 }
+
+/* ---- Plan du site (Raji, 2026-11-24), lié depuis l'en-tête : sections/tb-plan-du-site.liquid ---- */
+.tb .tb-plan{max-width:1100px}
+.tb .tb-plan-intro{color:var(--gris);margin:-12px 0 0}
+.tb .tb-plan-bloc{margin-top:36px;padding-top:28px;border-top:1px solid var(--trait)}
+.tb .tb-plan-t{font-family:var(--titre);font-size:24px;line-height:1.25;margin:0 0 18px}
+.tb .tb-plan-st{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gris);margin:0 0 8px}
+.tb .tb-plan-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:24px 32px}
+.tb .tb-plan ul{list-style:none;padding:0;margin:0}
+.tb .tb-plan li{break-inside:avoid}
+.tb .tb-plan li a{display:inline-block;padding:4px 0;font-size:14px;line-height:1.4}
+.tb .tb-plan a:hover{text-decoration:underline}
+.tb .tb-plan-liste{columns:3 240px;column-gap:32px}
+.tb .tb-plan-liste+.tb-plan-st{margin-top:22px}
+.tb .menu a.tb-plan-lien{white-space:nowrap}
+@media (max-width:767px){.tb .tb-plan-t{font-size:21px}.tb .tb-plan-grille{grid-template-columns:repeat(2,1fr);gap:20px 16px}}

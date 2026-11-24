@@ -153,7 +153,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N43 | `tabouret-cannage-bois-boucle-blanc-65-cm` | 605913649931127 | D10 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411924824389 (avis 4★ avec réserve : pas de carte) |
 | N44 | `tabouret-teddy-creme-bois-accoudoirs-dores` | 604043023847068 | D20 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411950973253 (coloris crème) |
 | N45 | `tabouret-peau-chevre-teck-76-cm` | 609463557820317 | D6 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411973550405 (sans dossier, à l'unité ; chaque peau diffère) |
-| N46 | `tabouret-rustique-corde-tressee-bois-64-cm` | 606347844234612 | D11 | en file (24-11 ; coloris brun seulement ; pas de vue de dos ; aucun avis) |
+| N46 | `tabouret-rustique-corde-tressee-bois-64-cm` | 606347844234612 | D11 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412031516997 (coloris brun ; prix à revoir) |
 | N47 | `tabouret-velours-beige-pieds-dores-67-cm` | 603577036727991 | D19 | en file (24-11 ; dos de la coque visible sur galerie/04 ; aucun avis) |
 | N48 | `tabouret-velours-beige-enveloppant-65-cm` | 603346165435291 | D16 | en file (24-11 ; à l'unité ; vraie vue de dos ; aucun avis) |
 | N49 | `tabouret-selle-bois-noir-60-cm` | 605951381848032 | D23 | en file (24-11 ; sans dossier ; avis 5 étoiles « Top facile à monter » : carte) |
