@@ -16,6 +16,12 @@ updated: 2026-11-16
 - **Vitrine** : `/collections/*` et `/products/*` répondent 429 (`local_rate_limited`, `retry-after: 60`) même à curl, encore après 6 min. Maillage noté « à refaire » ; le robot le relance demain avant le produit suivant.
 - **Rendez-vous quotidien** : la session qui le tenait était morte. Recréé dans la session du PC : cron `efc2a962`, 10 h 47, recette étapes 1 à 12 (meurt avec la session, expire dans 30 jours).
 - **Prochain** : 34 brouillons éligibles (bois et métal, vert, bleu canard d'abord).
+- **Maillage refait le soir même** : la vitrine répond 429 à curl mais 200 à un vrai Chrome. `tb_produit_du_jour` lit maintenant la grille avec `_Scripts/vitrine_html.mjs` (playwright-core + Chrome). Chaîne bleu canard : accoudoirs → velours → collection.
+- **Relecture du code** (agent neuf) : 1 critique corrigé (ligne du jour écrite AVANT l'activation, sinon un 2e produit pouvait partir le même jour après une erreur), 2 importants corrigés (marquage « fait » vérifié, repère `{{PRODUIT_SUIVANT}}` contrôlé). 25 tests.
+- **Collections épurées (demande de Raji)** : coins arrondis, carte photo + nom + étoiles + prix, en-tête compact (texte replié à 2 lignes + « Lire la suite » sur mobile). 1re rangée visible avec ses étoiles : bas à 513 px sur 844 (mobile), 700 px sur 900 (PC).
+  - Étoiles = note réelle du même modèle chez le fournisseur (Raji : « mets juste les avis des prods, pas via Judge.me »). `_Scripts/tb_notes_avis.py` → metafields `tbar.note` / `tbar.nb_avis` sur 119 produits sur 167 ; sans note, pas d'étoiles. Ligne discrète sous la grille : « Notes : avis d'acheteurs du même modèle, recueillis sur une autre plateforme de vente. » Pas de JSON-LD aggregateRating (Google refuse les avis venus d'ailleurs).
+  - Sur le thème dupliqué **« Collections arrondies + étoiles (2026-11-24) »** (`212278772037`, non publié), MD5 vérifiés. **En attente du feu vert de Raji.**
+  - ⚠️ `tb_theme_build.py` effacerait le blog : `tb-blog.css`, `tb-article`, `tb-blog` et le layout du 23/11 ne sont que dans `theme-src/build/`, pas dans `manuel/`. Ne pas lancer le build complet avant de les y reporter.
 
 ## [2026-11-24] — Tabouret de bar : article n° 2 du robot blog (matin, PC)
 
