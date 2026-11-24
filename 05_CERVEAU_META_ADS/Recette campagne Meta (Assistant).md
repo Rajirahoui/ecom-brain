@@ -42,7 +42,7 @@ Chaque cellule finance son test : `budget_jour × jours >= budget_test_par_crea 
 ## 3. Structurer
 
 - Une seule variable testée (`variable_testee` : `angle`, `visuel` ou `texte`). Avec `angle`, chaque cellule porte un angle différent ; avec `visuel`, tout le reste est identique d'une pub à l'autre ; avec `texte`, le fichier et l'URL le sont.
-- Pub : `fichier` relatif à la niche (`statiques/…`), `sha256` du fichier (recalculé par le vérificateur), `texte`, `titre`, `url` (chemin `/products/…` ou https sur le domaine de la boutique), `cta` `SHOP_NOW`.
+- Pub : `fichier` relatif à la niche (`statiques/…`), `sha256` du fichier (recalculé par le vérificateur), `texte`, `titre`, `url` (chemin `/products/…` seulement, sans schéma ni domaine : Cortex ajoute le domaine public de la boutique), `cta` `SHOP_NOW`.
 - Textes : aucune fausse urgence ni fausse rareté, aucun avis ou chiffre inventé, aucune femme à l'image, zéro cadratin ; le vérificateur applique `_Scripts/regles_copy.py` et la liste de mots interdits.
 - `regles` : valeurs de passage `ctr_bas` 0,8, `duree_min_jours` 4, `achats_min` 3, `stabilisation_jours` 3, `mention` « valeur de passage ».
 

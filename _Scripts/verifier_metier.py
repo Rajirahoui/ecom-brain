@@ -100,8 +100,8 @@ campagne-meta.json   (métier sans handle ; trace verif-campagne_meta.json ; eur
   fautes : cpa_cible différent du recalcul ; budget_test_par_crea hors [2 ; 3] × cpa ; somme des budget_jour != budget_jour_total ;
   cellule dont budget_jour × jours < budget_test_par_crea × nombre de pubs (réduire le nombre de cellules, pas le budget) ;
   budget_jour_total × jours > perte_acceptee ; fichier hors statiques/ ou creas-meta/sorties/, absent ou sha256 faux (recalculé sur le disque) ;
-  meta-coffret sans coffret_reel true ; url ni chemin ni https sur le domaine store_url de _index.md ; texte ou titre qui échoue
-  regles_copy ou contient un mot interdit ; plus d'une variable testée (angle : angles distincts ; visuel : même texte, titre, url, angle ;
+  meta-coffret sans coffret_reel true ; url autre qu'un chemin (commence par /, pas //, ni schéma ni domaine : Cortex ajoute le domaine public) ; texte ou titre qui échoue
+  regles_copy ou contient un mot interdit ; plus d'une variable testée (angle : seulement des angles distincts, un angle = une créa entière ; visuel : même texte, titre, url, angle ;
   texte : même fichier, angle).
 """
 
@@ -524,15 +524,6 @@ def _regles_campagne(d: dict, f: list):
         f.append(f"budget Shopping {r['shopping']} × 7 sous la plus forte enchère ÷ 0,01 ({max(departs):.2f})")
 
 
-def _domaine_boutique(niche_dir) -> str | None:
-    try:
-        t = (Path(niche_dir) / "_index.md").read_text(encoding="utf-8")
-    except (OSError, TypeError):
-        return None
-    m = re.search(r'^store_url:\s*"?([^"\s]+)"?', t, re.M)
-    return re.sub(r"^https?://|/.*$", "", m.group(1)).lower() if m else None
-
-
 def _regles_campagne_meta(d: dict, niche_dir, f: list):
     k = 1 if d["tva_recuperable"] else 1.2
     cpa, e = _floor2(d["marge_nette"] / k), 0.01 + 1e-9
@@ -559,7 +550,6 @@ def _regles_campagne_meta(d: dict, niche_dir, f: list):
             if c["budget_jour"] * jours + 1e-9 < bt * len(c["pubs"]):
                 f.append(f"cellule {c['nom']!r} : {c['budget_jour']} × {jours} j sous {bt} × {len(c['pubs'])} pubs, "
                          "réduire le nombre de cellules, pas le budget")
-    domaine = _domaine_boutique(niche_dir)
     for c in cel:
         for p in c["pubs"]:
             fic, ident = p["fichier"], f"cellule {c['nom']!r} {p['fichier']}"
@@ -574,8 +564,8 @@ def _regles_campagne_meta(d: dict, niche_dir, f: list):
             if "meta-coffret" in fic and d.get("coffret_reel") is not True:
                 f.append(f"{ident} : meta-coffret sans coffret_reel true (coffret réellement expédié)")
             u = p["url"]
-            if not u.startswith("/") and not (u.startswith("https://") and domaine and re.sub(r"^https://|[/?#].*$", "", u).lower() == domaine):
-                f.append(f"{ident} : url {u!r} ni chemin ni https sur le domaine de la boutique ({domaine})")
+            if not u.startswith("/") or u.startswith("//") or re.match(r"[a-z][a-z0-9+.-]*:", u, re.I):
+                f.append(f"{ident} : url {u!r} : chemin seulement, le domaine public est ajouté par Cortex")
             for x in (p["texte"], p["titre"]):
                 _texte_client(x, ident, [], f)
                 plat = regles_copy._sans_accent(x)

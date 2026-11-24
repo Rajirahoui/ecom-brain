@@ -404,12 +404,21 @@ def test_campagne_meta_formules_fichiers_url_variable():
     f(lambda d: pub(d).update(fichier="statiques/absent.png"), "absent")
     f(lambda d: pub(d).update(fichier="refs/meta-cadeau.png"), "statiques/")
     f(lambda d: pub(d).update(fichier="statiques/../_index.md"), "statiques/")
-    f(lambda d: pub(d).update(url="https://autre-site.fr/x"), "domaine")
-    assert _cm("ok", lambda d: pub(d).update(url="https://016bth-kb.myshopify.com/x")) == []
+    f(lambda d: pub(d).update(url="//evil.com/x"), "chemin seulement")
+    f(lambda d: pub(d).update(url="https://calinuage.com/x"), "chemin seulement, le domaine public est ajouté par Cortex")
+    assert _cm("ok", lambda d: pub(d).update(url="/products/x")) == []
     f(lambda d: pub(d).update(texte="Derniers jours pour offrir"), "mot interdit")
     f(lambda d: pub(d).update(texte="Un doudou — tout doux"), "cadratin")
     f(lambda d: d.update(variable_testee="visuel"), "variable")
     f(lambda d: d.update(variable_testee="prix"), "variable_testee")
+
+    def un_seul(d, cle):  # une seule différence entre cellules : tout le reste de la première pub
+        base = d["cellules"][0]["pubs"][0]
+        for c in d["cellules"]:
+            c["angle"] = d["cellules"][0]["angle"]
+            c["pubs"][0].update({k: v for k, v in base.items() if k not in (cle, "sha256" if cle == "fichier" else cle)})
+    assert _cm("ok", lambda d: (un_seul(d, "fichier"), d.update(variable_testee="visuel"))) == []
+    assert _cm("ok", lambda d: (un_seul(d, "texte"), d.update(variable_testee="texte"))) == []
 
 
 def test_campagne_meta_trace_sans_handle():
@@ -417,7 +426,7 @@ def test_campagne_meta_trace_sans_handle():
         n = Path(t)
         shutil.copy(CM / "ok.json", n / "campagne-meta.json")
         r = subprocess.run([sys.executable, str(SCRIPT), "campagne_meta", str(n)], capture_output=True, text=True)
-        assert "faute: campagne_meta" in r.stdout  # sans _index.md ni fichiers, la niche temporaire échoue : preuve que les fichiers sont lus
+        assert r.returncode == 1 and "fichier absent" in r.stdout  # niche temporaire sans statiques/ : les fichiers sont bien lus sur le disque
         v = json.loads((n / "verif-campagne_meta.json").read_text())
         assert v["metier"] == "campagne_meta" and "cible" not in v
 
