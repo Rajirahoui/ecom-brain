@@ -164,7 +164,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N54 | `tabouret-coque-transparente-pieds-dores-65-cm-lot-4` | 609305449328652 | D9 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16412195717445 (photos en scène recadrées ; lot de 4 à confirmer) |
 | N55 | `tabouret-exterieur-blanc-empilable-75-cm` | 609393764580134 | D21 | brouillon créé (2026-11-25, PC), 12 médias vérifiés, gid 16412203155781 (image 10 refaite ; prix à revoir) |
 | N56 | `tabouret-noir-bois-acacia-dossier-tresse-76-cm` | 607461901701810 | D22 | brouillon créé (2026-11-25, PC), 12 médias vérifiés, gid 16412215443781 (piètement gainé de résine ; photos en scène recadrées) |
-| N57 | `tabouret-pliant-teck-dossier-76-cm` | 603574889226832 | D24 | en file (25-11 ; pliant, piètement en X ; vrai dos ; aucun avis) |
+| N57 | `tabouret-pliant-teck-dossier-76-cm` | 603574889226832 | D24 | brouillon créé (2026-11-25, PC), 12 médias vérifiés, gid 16412220686661 (pliant ; vrai dos) |
 | N58 | `tabouret-velours-vert-surpique-luge-doree-67-cm-lot-4` | 607628432357213 | D3 | en file (25-11 ; luge dorée ; carte avis 5★ coloris blanc ; prix à revoir) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
