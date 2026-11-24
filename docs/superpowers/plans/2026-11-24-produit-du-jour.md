@@ -37,7 +37,7 @@
 
 ---
 
-### Tâche 1 : fonctions pures (choix, garde-fou, lecture de grille)
+### Task 1: fonctions pures (choix, garde-fou, lecture de grille)
 
 **Fichiers :**
 - Créer : `_Scripts/tb_produit_du_jour.py`
@@ -144,7 +144,7 @@ git add _Scripts/tb_produit_du_jour.py _Scripts/test_tb_produit_du_jour.py
 git commit -m "feat(tabouret): choix du produit du jour, garde-fou quotidien, lecture de la grille vitrine"
 ```
 
-### Tâche 2 : commandes Shopify (etat, choisir, controler, publier, mailler)
+### Task 2: commandes Shopify (etat, choisir, controler, publier, mailler)
 
 **Fichiers :**
 - Modifier : `_Scripts/tb_produit_du_jour.py`
@@ -210,7 +210,7 @@ git add _Scripts/tb_produit_du_jour.py _Scripts/test_tb_produit_du_jour.py
 git commit -m "feat(tabouret): commandes Shopify du produit du jour (publier, mailler, etat)"
 ```
 
-### Tâche 3 : étape 12 de la recette et rendez-vous quotidien
+### Task 3: étape 12 de la recette et rendez-vous quotidien
 
 **Fichiers :**
 - Modifier : `Niches/tabouret-de-bar/blog/Recette robot blog.md` (ajouter l'étape 12 après l'étape 11, et une ligne dans le bandeau)
@@ -232,7 +232,7 @@ git add "Niches/tabouret-de-bar/blog/Recette robot blog.md" Niches/tabouret-de-b
 git commit -m "docs(tabouret): étape 12 du robot blog, un produit par jour"
 ```
 
-### Tâche 4 : premier passage réel (2026-11-24)
+### Task 4: premier passage réel (2026-11-24)
 
 L'article du jour est déjà en ligne (n° 2). Le premier produit part donc aujourd'hui.
 
