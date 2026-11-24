@@ -57,3 +57,10 @@ def test_lien_dans_l_entete_pc_et_mobile():
 
 def test_style_du_plan():
     assert re.search(r"\.tb \.tb-plan\{", CSS)
+
+
+def test_entete_tient_de_1024_a_1599_px():
+    """6 liens dans le menu : sans resserrer, l'en-tête dépasse l'écran sous 1280 px et colle à la recherche à 1366 px (mesuré le 24/11)."""
+    bloc = re.search(r"@media \(min-width:1024px\) and \(max-width:1599px\)\{/\* entete-6-liens \*/(.*?)\n\}", CSS, re.S)
+    assert bloc and "grid-template-columns:auto 1fr auto" in bloc.group(1) and "clamp(" in bloc.group(1)
+    assert re.search(r"@media \(min-width:1024px\) and \(max-width:1279px\)\{/\* entete-etroit \*/", CSS)
