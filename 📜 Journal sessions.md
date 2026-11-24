@@ -8,6 +8,13 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-24] — Tabouret de bar : article n° 2 du robot blog (matin, PC)
+
+- **Publié** : « Quelle hauteur de tabouret de bar pour un bar de 90 cm ? » (`/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-pour-un-bar-de-90-cm`), lien vers la collection 65 cm, 2 produits (chenille terracotta, noir polypropylène). Angle propre : le faux ami « tabouret de bar 90 cm », les cotes à 88/92/93 cm, la place sous le plateau, la hauteur totale qui décide du rangement. Sans devinettes, signé Lucka Tart.
+- **Image** : ChatGPT, 2e essai (le 1er glissait sous le plan un dossier de 93 cm, contraire au texte ; gardé en `image-v1-dossier-sous-le-plan.png`).
+- **Incident** : le Chrome du robot (port 9282) répondait en HTTP mais la connexion CDP restait bloquée, le script disait « absent ». Tué et relancé sur son profil : ChatGPT toujours connecté.
+- **Prochain** : n° 15 « Comment bien choisir son tabouret de bar ? ».
+
 ## [2026-11-23] — Tabouret de bar : stratégie de blog par les PAA et premier article du robot blog (soir, PC)
 
 - **Stratégie** : relevé des « Autres questions » de google.fr (71 recherches, 34 avec bloc, 848 questions uniques), triées en 51 articles avec leur collection liée et leur ordre. `Niches/tabouret-de-bar/Blog — Stratégie PAA (2026-11-23).md`, file `blog/file-paa.json`.
