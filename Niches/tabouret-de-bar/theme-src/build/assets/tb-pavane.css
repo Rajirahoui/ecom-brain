@@ -28,14 +28,14 @@
 /* ---- 2. Boutons : double balayage de gauche à droite (leur .btn::before / ::after) ----
    Fond foncé : la couche blanche balaie, le texte passe en #281C12, bordure #281C12.
    Fond clair (.btn-sec) : couche #6E4D32 puis couche #281C12 décalée de 0,175 s, texte blanc. */
-.tb .btn,.tb .tb-coll-seo>summary{position:relative;overflow:hidden;isolation:isolate;border:1px solid var(--noir);background-color:var(--noir);color:var(--blanc);border-radius:4px;
+.tb .btn{position:relative;overflow:hidden;isolation:isolate;border:1px solid var(--noir);background-color:var(--noir);color:var(--blanc);border-radius:4px;
   transition:color .3s,background-color .3s,border-color .3s,box-shadow .3s,opacity .3s}
-.tb .btn::before,.tb .btn::after,.tb .tb-coll-seo>summary::before{content:"";position:absolute;top:-5px;bottom:-5px;left:-5px;right:-5px;z-index:-1;font-size:0;
+.tb .btn::before,.tb .btn::after{content:"";position:absolute;top:-5px;bottom:-5px;left:-5px;right:-5px;z-index:-1;font-size:0;
   transform:translate(-100%);transition:transform .3s cubic-bezier(.75,0,.125,1)}
-.tb .btn::before,.tb .tb-coll-seo>summary::before{background-color:var(--blanc)}
+.tb .btn::before{background-color:var(--blanc)}
 .tb .btn::after{background-color:var(--blanc);transition-delay:0s}
-.tb .btn:not([disabled]):hover,.tb .tb-coll-seo>summary:hover{background-color:var(--blanc);color:var(--noir);border-color:var(--noir)}
-.tb .btn:not([disabled]):hover::before,.tb .btn:not([disabled]):hover::after,.tb .tb-coll-seo>summary:hover::before{transform:translate(0)}
+.tb .btn:not([disabled]):hover{background-color:var(--blanc);color:var(--noir);border-color:var(--noir)}
+.tb .btn:not([disabled]):hover::before,.tb .btn:not([disabled]):hover::after{transform:translate(0)}
 .tb .btn:not([disabled]):hover::after{transition-delay:.175s}
 .tb .btn-sec{background-color:var(--blanc);color:var(--noir);border-color:var(--noir)}
 .tb .btn-sec::before{background-color:var(--tb-balayage)}

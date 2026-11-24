@@ -10,7 +10,6 @@
       <div class="tb-coll-grille">
         {%- for p in collection.products -%}{% render 'tb-carte-produit', produit: p %}{%- endfor -%}
       </div>
-      <p class="tb-coll-notes">Notes : avis d'acheteurs du même modèle, recueillis sur une autre plateforme de vente.</p>
       {%- if paginate.pages > 1 -%}<nav class="tb-pagination" aria-label="Pages" style="text-align:center;margin-top:32px">{{ paginate | default_pagination }}</nav>{%- endif -%}
     {%- else -%}
       <p class="tb-coll-vide">Les modèles de cette collection arrivent bientôt. En attendant, <a href="/collections/all">voir tous nos tabourets</a>.</p>

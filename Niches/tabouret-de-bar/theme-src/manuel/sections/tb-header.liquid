@@ -9,14 +9,17 @@
 {%- assign menu = linklists[section.settings.menu] -%}
 <div class="tb tb-hdr">
   {%- if section.settings.annonce != blank -%}
-    {%- comment -%} Plusieurs messages : les séparer par « | » dans le réglage. Ils défilent toutes les 5 s (assets/tb-pavane.js). {%- endcomment -%}
+    {%- comment -%} Bandeau sur une seule ligne qui défile (Raji, 2026-11-24). Plusieurs messages : les séparer par « | ».
+      Deux groupes identiques, la piste glisse de la moitié de sa largeur : la boucle ne se voit pas. Pause au survol,
+      immobile si l'appareil demande moins d'animations. Le texte lu par les lecteurs d'écran est dans .tb-vh. {%- endcomment -%}
     {%- assign messages = section.settings.annonce | split: '|' -%}
-    <div class="annonce">
-      <button type="button" aria-label="Message précédent" data-tb-annonce="-1"{% if messages.size < 2 %} hidden{% endif %}>‹</button>
-      <div class="tb-msgs" aria-live="polite">
-        {%- for m in messages -%}<span class="tb-msg" aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}">{{ m | strip }}</span>{%- endfor -%}
+    <div class="annonce annonce-defile">
+      <p class="tb-vh">{%- for m in messages -%}{{ m | strip }}{%- unless forloop.last -%} · {% endunless -%}{%- endfor -%}</p>
+      <div class="tb-defile" aria-hidden="true">
+        <div class="tb-defile-piste">
+          {%- for g in (1..2) -%}<div class="tb-defile-groupe">{%- for r in (1..4) -%}{%- for m in messages -%}<span>{{ m | strip }}</span>{%- endfor -%}{%- endfor -%}</div>{%- endfor -%}
+        </div>
       </div>
-      <button type="button" aria-label="Message suivant" data-tb-annonce="1"{% if messages.size < 2 %} hidden{% endif %}>›</button>
     </div>
   {%- endif -%}
   <header class="entete">

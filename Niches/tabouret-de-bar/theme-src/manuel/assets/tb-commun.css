@@ -123,3 +123,23 @@
   .tb .pc-txt{padding-top:10px}
   .tb .pc-nom,.tb .pc-prix{font-size:14px}
 }
+
+/* ---- Bandeau du haut : une ligne qui défile (Raji, 2026-11-24) ---- */
+.tb .tb-vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.tb .annonce.annonce-defile{display:block;min-height:0;padding:0;overflow:hidden;white-space:nowrap}
+.tb .tb-defile{height:32px;display:flex;align-items:center;overflow:hidden}
+.tb .tb-defile-piste{display:flex;flex:none;width:max-content;animation:tb-defile 45s linear infinite}
+.tb .tb-defile-groupe{display:flex;flex:none}
+.tb .tb-defile-groupe span{display:inline-flex;align-items:center;font-size:13px;letter-spacing:.02em}
+.tb .tb-defile-groupe span::after{content:"";width:4px;height:4px;margin:0 32px;border-radius:50%;background:currentColor;opacity:.55}
+.tb .annonce-defile:hover .tb-defile-piste{animation-play-state:paused}
+@keyframes tb-defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tb .tb-defile-piste{animation:none}}
+@media (max-width:767px){.tb .tb-defile{height:30px}.tb .tb-defile-groupe span{font-size:12px}.tb .tb-defile-groupe span::after{margin:0 22px}}
+
+/* ---- Bouton du texte SEO des collections : fin et discret, plus de gros rectangle noir (Raji, 2026-11-24) ---- */
+.tb .tb-coll-seo>summary{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:8px 22px;border:1px solid var(--trait);border-radius:999px;background:transparent;color:var(--noir);font-weight:500;font-size:14px;letter-spacing:.01em;cursor:pointer;list-style:none;transition:border-color .25s,background-color .25s}
+.tb .tb-coll-seo>summary:hover,.tb .tb-coll-seo>summary:focus-visible{border-color:var(--noir);background:rgba(23,23,23,.03)}
+.tb .tb-coll-seo>summary::after{content:"";width:6px;height:6px;margin:0 0 3px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);font-size:0;transition:transform .25s}
+.tb .tb-coll-seo[open]>summary::after{content:"";margin:3px 0 0;transform:rotate(-135deg)}
+@media (max-width:767px){.tb .tb-coll-seo>summary{font-size:13px;padding:8px 18px}}

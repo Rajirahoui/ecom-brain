@@ -6,6 +6,8 @@ MANUEL = Path(__file__).resolve().parent.parent / "Niches/tabouret-de-bar/theme-
 CARTE = (MANUEL / "snippets/tb-carte-produit.liquid").read_text(encoding="utf-8")
 SECTION = (MANUEL / "sections/tb-collection.liquid").read_text(encoding="utf-8")
 CSS = (MANUEL / "assets/tb-commun.css").read_text(encoding="utf-8")
+PAVANE = (MANUEL / "assets/tb-pavane.css").read_text(encoding="utf-8")
+ENTETE = (MANUEL / "sections/tb-header.liquid").read_text(encoding="utf-8")
 
 
 def test_carte_etoiles_sous_le_nom_et_avant_le_prix():
@@ -27,12 +29,14 @@ def test_coins_arrondis_des_photos():
 
 def test_intro_repliee_a_deux_lignes_sur_mobile():
     assert 'class="tb-coll-intro"' in SECTION and 'class="tb-coll-plus"' in SECTION
-    mobile = CSS[CSS.rindex("@media (max-width:767px){"):]
-    assert ".tb .tb-coll-intro .rte{" in mobile and "max-height:calc(2 * 1.55em)" in mobile
+    assert re.search(r"@media \(max-width:767px\)\{[^@]*\.tb \.tb-coll-intro \.rte\{[^}]*max-height:calc\(2 \* 1\.55em\)", CSS)
 
 
-def test_origine_des_notes_annoncee_sous_la_grille():
-    assert SECTION.index('class="tb-coll-notes"') > SECTION.index('class="tb-coll-grille"')
+def test_aucune_mention_sur_l_origine_des_notes():
+    """Raji, 24/11 : « supprime-le dans tout le site, je t'ai jamais demandé de le mettre »."""
+    for f in MANUEL.rglob("*.liquid"):
+        t = f.read_text(encoding="utf-8")
+        assert "tb-coll-notes" not in t and "autre plateforme" not in t, f.name
 
 
 def test_carte_sans_note_garde_la_place_des_etoiles_pour_aligner_les_prix():
@@ -42,3 +46,18 @@ def test_carte_sans_note_garde_la_place_des_etoiles_pour_aligner_les_prix():
 
 def test_nom_sur_deux_lignes_reservees():
     assert re.search(r"\.tb \.pc-nom\{[^}]*min-height:calc\(2 \* 1\.35em\)", CSS)
+
+
+def test_bandeau_sur_une_ligne_qui_defile():
+    """Raji, 24/11 : le bandeau du haut sur une seule ligne qui défile."""
+    assert 'class="tb-defile-piste"' in ENTETE and "tb-msg" not in ENTETE
+    assert "@keyframes tb-defile" in CSS and re.search(r"\.tb \.annonce\.annonce-defile\{[^}]*white-space:nowrap", CSS)
+    assert re.search(r"prefers-reduced-motion:reduce\)\{[^}]*\.tb-defile-piste\{animation:none", CSS)
+
+
+def test_bouton_du_texte_seo_fin_et_discret():
+    """Raji, 24/11 : le bouton du bas plus beau, plus discret, plus fin, pas un gros rectangle noir."""
+    regles = re.findall(r"\.tb \.tb-coll-seo>summary\{([^}]*)\}", CSS)
+    assert any("background:transparent" in r and "border:1px solid var(--trait)" in r and "border-radius:999px" in r for r in regles)
+    assert not any("background:var(--noir)" in r for r in regles[regles.index(next(r for r in regles if "background:transparent" in r)):])
+    assert "tb-coll-seo" not in PAVANE
