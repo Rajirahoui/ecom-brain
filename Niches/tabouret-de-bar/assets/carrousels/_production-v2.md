@@ -143,6 +143,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N33 | `tabouret-bouclette-blanc-casse-75-cm` | 604171671544422 | D14 | en file (24-11 ; vraie vue de dos galerie/06 ; avis sans texte → situation) |
 | N34 | `tabouret-simili-noir-pied-dore-reglable` | 609305449331390 | D17 | en file (24-11 ; même modèle que le B6 bordeaux, en noir ; hauteur d'assise non donnée → guide du B6) |
 | N35 | `tabouret-simili-blanc-pieds-chromes-68-cm` | 608914607294307 | D19 | en file (24-11 ; vraie vue de dos detail/18, pas d'avis) |
+| N36 | `tabouret-simili-blanc-pietement-luge-chrome-63-cm` | 609342225005509 | D24 | en file (24-11 ; piètement luge, pas de dos propre, pas d'avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
