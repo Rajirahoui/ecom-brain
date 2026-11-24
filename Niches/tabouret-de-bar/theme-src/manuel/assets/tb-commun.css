@@ -143,3 +143,6 @@
 .tb .tb-coll-seo>summary::after{content:"";width:6px;height:6px;margin:0 0 3px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);font-size:0;transition:transform .25s}
 .tb .tb-coll-seo[open]>summary::after{content:"";margin:3px 0 0;transform:rotate(-135deg)}
 @media (max-width:767px){.tb .tb-coll-seo>summary{font-size:13px;padding:8px 18px}}
+
+/* ---- Fiche produit : photos du carrousel carrées aussi sur mobile (Raji, 2026-11-24). La maquette imposait 280 px de haut ---- */
+@media (max-width:767px){.tb .galerie img{aspect-ratio:1/1;height:auto}}
