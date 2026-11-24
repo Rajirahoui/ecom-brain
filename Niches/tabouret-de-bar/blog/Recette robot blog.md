@@ -64,9 +64,10 @@ Juste après l'article, un brouillon dont le carrousel est fait passe en ligne. 
      - le repère `{{PRODUIT_SUIVANT}}` reste dans sa phrase ;
      - aucun mot de `INTERDITS` (livraison, gratuit, garantie, fait main) ;
      - aucune cote inventée : elles viennent de la fiche.
-   - **Les puces, l'accroche, la FAQ et les caractéristiques ne bougent pas** (Raji, 18/11).
+   - **Les puces et les caractéristiques ne bougent jamais** (Raji, 18/11). Le jeu des devinettes se gagne dans la description, l'accroche et la FAQ.
    - Contrôles : `python .claude/skills/copy-qa-voice/scripts/voice-lint.py <texte sans balises>` (0 signal), puis le jeu des devinettes, puis `python -I _Scripts/tb_produit_du_jour.py controler <slug>` jusqu'à `0 erreur(s)`.
-     - Pour les devinettes : `python -I _Scripts/tb_devinettes.py prep-fiches <dossier> <slug>`, puis un juge neutre.
+     - Pour les devinettes : `python -I _Scripts/tb_devinettes.py prep-fiches <dossier> <slug>`, puis un juge neutre par texte (une conversation neuve chacun), réponses dans `<texte>.reponse.txt`, puis `tb_devinettes.py juge <dossier>` jusqu'à « devine » partout.
+     - Le juge oublie souvent la couleur ou la matière de la collection : la faire porter au texte par un trou (« le ███-vert des reflets du colvert » pour le bleu canard), sans empiler les indices.
 4. **Publication** : `python -I _Scripts/tb_produit_du_jour.py publier <slug>`. La commande :
    - refuse un 2e produit le même jour, un brouillon non éligible ou une fiche en erreur ;
    - réaligne les tags (une seule collection), passe le produit en ACTIVE et le publie ;
