@@ -115,6 +115,7 @@ IA autorisée pour préparer le guide **selon le protocole du cours** (générer
 - **Questions d'interview préparées en atelier** : **10** (séance 1 : rôles et étapes) · **6** (séance 2 : besoins, désirs, motivations, freins) · **6 à 8** (séance 3 : influences externes) · **guide final** (séance 4). La prof garde une copie des fiches comme trace d'authenticité anti-IA : en garder une soi-même.
 - **Synthèses documentaires d'équipe** : besoins / désirs et motivations / freins (séance 2) ; influences externes (séance 3). Elles servent de base à la vidéo.
 - **À faire par Raji** : les **6 questions** d'interview de l'atelier 1 de la séance 2 (la note de Raji s'arrête au titre « Préparation interview »).
+- **To-do partagée de la vidéo** (créée le 2026-11-24, Google Docs du compte tahraouir0) : [To-do vidéo Expérience client · Meubles Mailleux](https://docs.google.com/document/d/1FuJ1I2J4supMQtXlpV26kQ7fUua4lQBHy0EZ0RUcPFI/edit). Dates calculées sur le pire cas (défense le 8 déc., dépôt le 6). Membre connu de l'équipe : Louis (adresse mail pas encore notée).
 - **Ressource utile pour l'équipe meubles** : le **cycle de vie familial** (séance 3, slide 22) prend le mobilier comme exemple.
 
 **Programme annoncé :**
