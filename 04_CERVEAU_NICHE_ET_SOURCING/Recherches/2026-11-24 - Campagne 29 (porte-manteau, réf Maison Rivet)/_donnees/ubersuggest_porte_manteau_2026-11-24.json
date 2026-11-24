@@ -1,0 +1,234 @@
+{
+ "outil": "ubersuggest keyword_suggestions",
+ "date": "2026-11-24",
+ "locId": 2250,
+ "language": "fr",
+ "intention_codes": "1 info, 2 nav, 3 commercial, 4 transactionnel",
+ "note": "extrait de 300 suggestions ; grappe totale non sommée ici",
+ "lignes": [
+  {
+   "keyword": "porte manteau",
+   "volume": 49500,
+   "sd": 33,
+   "cpc_eur": 0.32,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte-manteau",
+   "volume": 49500,
+   "sd": 76,
+   "cpc_eur": 0.35,
+   "intention": null
+  },
+  {
+   "keyword": "porte manteau mural",
+   "volume": 33100,
+   "sd": 23,
+   "cpc_eur": 0.28,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau en pied",
+   "volume": 18100,
+   "sd": 41,
+   "cpc_eur": 0.29,
+   "intention": null
+  },
+  {
+   "keyword": "ikea porte manteau",
+   "volume": 9900,
+   "sd": 26,
+   "cpc_eur": 0.23,
+   "intention": "2,3"
+  },
+  {
+   "keyword": "porte manteau ikea",
+   "volume": 8100,
+   "sd": 26,
+   "cpc_eur": 0.13,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau en bois",
+   "volume": 5400,
+   "sd": 21,
+   "cpc_eur": 0.35,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau pour porte",
+   "volume": 5400,
+   "sd": 35,
+   "cpc_eur": 0.29,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau porte",
+   "volume": 5400,
+   "sd": 23,
+   "cpc_eur": 0.18,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau bois murale",
+   "volume": 4400,
+   "sd": 20,
+   "cpc_eur": 0.34,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau sur porte",
+   "volume": 4400,
+   "sd": 21,
+   "cpc_eur": 0.19,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau patère",
+   "volume": 2900,
+   "sd": 44,
+   "cpc_eur": 0.42,
+   "intention": null
+  },
+  {
+   "keyword": "design porte manteau",
+   "volume": 2900,
+   "sd": 44,
+   "cpc_eur": 0.61,
+   "intention": null
+  },
+  {
+   "keyword": "porte manteau sur pied en bois",
+   "volume": 2400,
+   "sd": 21,
+   "cpc_eur": 0.42,
+   "intention": "4,3"
+  },
+  {
+   "keyword": "porte manteau sans percer",
+   "volume": 2400,
+   "sd": 13,
+   "cpc_eur": 0.19,
+   "intention": "4"
+  },
+  {
+   "keyword": "meubles chaussures porte manteau",
+   "volume": 2400,
+   "sd": 21,
+   "cpc_eur": 0.3,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau perroquet",
+   "volume": 2400,
+   "sd": 17,
+   "cpc_eur": 0.32,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau design",
+   "volume": 2400,
+   "sd": 17,
+   "cpc_eur": 0.84,
+   "intention": "4"
+  },
+  {
+   "keyword": "crochet porte manteau",
+   "volume": 1900,
+   "sd": 23,
+   "cpc_eur": 0.4,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau mural design",
+   "volume": 1900,
+   "sd": 29,
+   "cpc_eur": 0.37,
+   "intention": "4"
+  },
+  {
+   "keyword": "maison du monde porte manteau",
+   "volume": 1900,
+   "sd": 22,
+   "cpc_eur": 0.22,
+   "intention": "2,4"
+  },
+  {
+   "keyword": "porte manteau action",
+   "volume": 1900,
+   "sd": 21,
+   "cpc_eur": 0.17,
+   "intention": "4"
+  },
+  {
+   "keyword": "gifi porte manteau",
+   "volume": 1900,
+   "sd": 19,
+   "cpc_eur": 0.16,
+   "intention": "4"
+  },
+  {
+   "keyword": "leroy merlin porte manteau",
+   "volume": 1900,
+   "sd": 21,
+   "cpc_eur": 0.08,
+   "intention": "4,2"
+  },
+  {
+   "keyword": "porte manteau pour entrée",
+   "volume": 1900,
+   "sd": 21,
+   "cpc_eur": 0.28,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau salle de bain",
+   "volume": 1600,
+   "sd": 19,
+   "cpc_eur": 0.27,
+   "intention": "4"
+  },
+  {
+   "keyword": "conforama porte manteau",
+   "volume": 1600,
+   "sd": 20,
+   "cpc_eur": 0.14,
+   "intention": "4,2"
+  },
+  {
+   "keyword": "porte manteau but",
+   "volume": 1600,
+   "sd": 20,
+   "cpc_eur": 0.07,
+   "intention": "4"
+  },
+  {
+   "keyword": "banc porte manteau",
+   "volume": 880,
+   "sd": 21,
+   "cpc_eur": 0.27,
+   "intention": "4"
+  },
+  {
+   "keyword": "porte manteau vitra",
+   "volume": 260,
+   "sd": 19,
+   "cpc_eur": 1.44,
+   "intention": "4"
+  },
+  {
+   "keyword": "hay porte manteau",
+   "volume": 170,
+   "sd": 16,
+   "cpc_eur": 2.24,
+   "intention": "4"
+  },
+  {
+   "keyword": "eames porte manteau",
+   "volume": 170,
+   "sd": 16,
+   "cpc_eur": 1.77,
+   "intention": "4"
+  }
+ ]
+}

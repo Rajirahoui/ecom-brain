@@ -1,0 +1,49 @@
+{
+ "outil": "Google Shopping udm=28 (même relevé que shopping_porte_manteau)",
+ "date": "2026-11-24",
+ "mural": [
+  {
+   "marchand": "Leroy Merlin",
+   "produit": "Portemanteau Olga 4 patères",
+   "prix": 11.9
+  },
+  {
+   "marchand": "But",
+   "produit": "Porte manteaux HERCULE",
+   "prix": 12.99
+  },
+  {
+   "marchand": "IKEA",
+   "produit": "TJUSIG patère",
+   "prix": 19.99
+  }
+ ],
+ "sur_pied": [
+  {
+   "marchand": "joybuy.fr",
+   "produit": "JOYFURNOS vestiaire métal",
+   "prix": 14.02
+  },
+  {
+   "marchand": "edihome (Amazon)",
+   "produit": "Porte manteau sur pieds bois",
+   "prix": 23.99
+  },
+  {
+   "marchand": "VASAGLE",
+   "produit": "Porte-manteau sur pied",
+   "prix": 25.07
+  },
+  {
+   "marchand": "IKEA",
+   "produit": "EKRAR portemanteau",
+   "prix": 29.99
+  },
+  {
+   "marchand": "Leroy Merlin",
+   "produit": "SPACEO NATURO bois",
+   "prix": 31.9
+  }
+ ],
+ "lecture": "Plancher sur pied 23,99-31,90 € chez les enseignes et marques en direct (VASAGLE, SONGMICS, HOMCOM). Le rayon à 100 € et plus est tenu par les Shopify nichés en annonces Shopping (Bentivana, Votre Porte Manteau, Mon Porte Manteau, Maison Rivet, Zenido, Sulvida)."
+}

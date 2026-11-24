@@ -1,0 +1,75 @@
+{
+ "outil": "ubersuggest domain_overview",
+ "date": "2026-11-24",
+ "locId": 2250,
+ "domaine": "maison-rivet.com",
+ "organic_keywords": 54,
+ "traffic_organique_mensuel": 7,
+ "domain_authority": 6,
+ "backlinks": 98,
+ "ref_domains": 95,
+ "paidKeywords_ubersuggest": 0,
+ "note": "Ubersuggest aveugle sur le payant (paidTraffic 0 ≠ pas de pub)",
+ "serie": {
+  "2026-09": {
+   "searchKw": 23,
+   "searchTraffic": 5
+  },
+  "2026-10": {
+   "searchKw": 54,
+   "searchTraffic": 7
+  }
+ },
+ "top_positions": [
+  {
+   "keyword": "crochet mural",
+   "volume": 9900,
+   "position": 29
+  },
+  {
+   "keyword": "porte manteau sur pied",
+   "volume": 18100,
+   "position": 29
+  },
+  {
+   "keyword": "porte manteaux original",
+   "volume": 880,
+   "position": 37
+  },
+  {
+   "keyword": "porte manteau vintage année 50",
+   "volume": 210,
+   "position": 9
+  },
+  {
+   "keyword": "patère salle de bains",
+   "volume": 3600,
+   "position": 33
+  },
+  {
+   "keyword": "petit crochet mural",
+   "volume": 170,
+   "position": 10
+  },
+  {
+   "keyword": "patere salle de bain",
+   "volume": 4400,
+   "position": 32
+  },
+  {
+   "keyword": "penderie murale",
+   "volume": 1300,
+   "position": 18
+  },
+  {
+   "keyword": "porte manteau perroquet",
+   "volume": 2400,
+   "position": 32
+  },
+  {
+   "keyword": "porte manteau design",
+   "volume": 2400,
+   "position": 28
+  }
+ ]
+}

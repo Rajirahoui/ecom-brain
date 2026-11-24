@@ -1,0 +1,29 @@
+{
+ "outil": "Google Ads Transparency (cdp_headless.py, headless)",
+ "date": "2026-11-24",
+ "url": "https://adstransparency.google.com/?region=FR&domain=maison-rivet.com",
+ "annonces_fr": 2,
+ "annonceur": "compte individuel validé (personne physique, nom non recopié)",
+ "advertiser_id": "AR16570847090624692225",
+ "creas": [
+  {
+   "id": "CR03281515860669235201",
+   "format": "Image",
+   "premiere": "2026-10-29",
+   "derniere": "2026-11-19",
+   "duree_j": 22,
+   "variantes": 3,
+   "theme": "Maison et jardin"
+  },
+  {
+   "id": "CR03078632738161426433",
+   "format": "Image",
+   "premiere": "2026-11-19",
+   "derniere": "2026-11-23",
+   "duree_j": 5,
+   "variantes": 1,
+   "theme": "Maison et jardin"
+  }
+ ],
+ "lecture": "Format Image = annonces produit (Shopping / Performance Max), pas de Search texte visible. Diffusion depuis le 29/10 : moins d'un mois, pas une preuve de rentabilité au sens de nature-des-campagnes-google (modèles prouvés 130-618 j)."
+}

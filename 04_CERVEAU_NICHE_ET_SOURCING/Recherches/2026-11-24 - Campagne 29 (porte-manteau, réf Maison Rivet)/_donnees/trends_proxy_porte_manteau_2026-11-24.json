@@ -1,0 +1,40 @@
+{
+ "outil": "ubersuggest keyword_overview monthly_searches (proxy Trends nommé comme tel : Trends bloqué par IP depuis c20-c21)",
+ "date": "2026-11-24",
+ "series": {
+  "porte manteau": {
+   "2025-09": 49500,
+   "2025-10": 60500,
+   "2025-11": 74000,
+   "2025-12": 74000,
+   "2026-01": 74000,
+   "2026-02": 60500,
+   "2026-03": 49500,
+   "2026-04": 40500,
+   "2026-05": 33100,
+   "2026-06": 27100,
+   "2026-07": 27100,
+   "2026-08": 40500
+  },
+  "porte manteau sur pied": {
+   "2025-10": 22200,
+   "2025-11": 27100,
+   "2025-12": 27100,
+   "2026-01": 27100,
+   "2026-02": 22200,
+   "2026-03": 18100,
+   "2026-04": 14800,
+   "2026-05": 14800,
+   "2026-06": 9900,
+   "2026-07": 9900,
+   "2026-08": 14800,
+   "2026-09": 14800
+  }
+ },
+ "13e_point_ecarte": "le 13e point de chaque série est la moyenne, pas un mois",
+ "creux_sur_pic": {
+  "porte manteau": 37,
+  "porte manteau sur pied": 37
+ },
+ "plancher_V7": 50
+}

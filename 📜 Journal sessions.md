@@ -1,12 +1,20 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-10-05
+updated: 2026-11-24
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-11-24] : Campagne 29, porte-manteau (réf. Maison Rivet) et déco fonctionnelle × Google
+
+- **Demande** : analyser le porte-manteau en niche seule, puis les niches déco du même genre. Déclencheur : un ami de Raji vend des porte-manteaux en Ads + SEO (`maison-rivet.com`, 1 200 € de CA en 18 jours, déclaré).
+- **Démontage Maison Rivet** : Shopify de 386 produits ouvert le 05/09, 2 annonces Image (Shopping/PMax) depuis le 29/10, 7 visites SEO par mois. Ses ventes viennent des annonces.
+- **Verdict** : 26 têtes instruites, 26 mortes. Porte-manteau : V7 (creux d'été à 37 % du pic). Le reste passe : 49 500/mois, 4 spécialistes dans la SERP. Déco fonctionnelle : G8 partout (Q3 Shopping sous 100 €), sinon intention, SD ou volume.
+- **À trancher par Raji** : accepter un store saisonnier (porte-manteau) ou ramener G8 au seul panier construit (le portant à vêtements se rouvrirait). Écrit dans `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-24 - Campagne 29 (porte-manteau, réf Maison Rivet)/Synthèse.md`.
+- **Outillage** : Playwright absent, Claude in Chrome muet : tout est passé par `_Scripts/cdp_headless.py`. 32 rapports Ubersuggest sur 60.
 
 ## [2026-10-29] : Calinuage, six statiques Meta répliques concurrents (méthode Qamar 055/067)
 

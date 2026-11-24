@@ -1,0 +1,1555 @@
+{
+ "schema": 1,
+ "campagne": {
+  "titre": "Campagne 29 : porte-manteau (réf. Maison Rivet) et déco fonctionnelle × Google",
+  "canal": "google",
+  "marche": "FR",
+  "date": "2026-11-24"
+ },
+ "fiches": [
+  {
+   "id": "porte-manteau",
+   "nom": "Porte-manteau (référence Maison Rivet)",
+   "canal": "google",
+   "reference": true,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V7 : creux d'été à 37 % du pic (27 100 en juin-juillet contre 74 000 de novembre à janvier, série Ubersuggest en proxy de Trends), sous le plancher de 50. Même mort que la lampe solaire en c25. Le reste passe : 49 500/mois transactionnel, SD 33, quatre spécialistes Shopify dans les SERP (patere-murale.fr, le-porte-manteau.com, votreportemanteau.com, portemanteauxfactory.com), offre à 119 € dans le Q3 du Shopping, coefficient ×3,0 (marbre doré) à ×7,6 (branche). Marge : le modèle marbre doré à 119 € ne tient pas 45 % nets (contribution 43,98 €, CAC max −0,65 €) ; le modèle branche à 15,59 € d'achat les tiendrait. Contradiction à trancher par Raji : Maison Rivet vend, mais il a ouvert en septembre, sur la pente montante, et vend au plateau d'hiver ; l'été perd 63 % de la demande.",
+   "mesures": {
+    "volume_fr": 49500,
+    "cpc": 0.35,
+    "difficulte": 33,
+    "intention": "Transactional",
+    "ads_actives": 1,
+    "ads_plus_un_mois": 0,
+    "ads_inactives": 1,
+    "courbe_4_semaines": "saisonnière : plateau novembre-janvier, creux juin-juillet à 37 % du pic",
+    "prix_vente_ttc": 119.0,
+    "cout_livre": 39.19,
+    "plancher_detail_fr": 23.99,
+    "frais_variables_ht": 16.0
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "ads_actives": {
+     "outil": "google ads transparency (maison-rivet.com)",
+     "date": "2026-11-24"
+    },
+    "ads_plus_un_mois": {
+     "outil": "google ads transparency (maison-rivet.com)",
+     "date": "2026-11-24"
+    },
+    "ads_inactives": {
+     "outil": "google ads transparency (maison-rivet.com)",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest monthly_searches (proxy Trends)",
+     "date": "2026-11-24"
+    },
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (offre construite ≤ Q3 120,96 €)",
+     "date": "2026-11-24"
+    },
+    "cout_livre": {
+     "outil": "aliexpress tri par ventes, item 1005013021607195",
+     "date": "2026-11-24"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28",
+     "date": "2026-11-24"
+    },
+    "frais_variables_ht": {
+     "outil": "Epreuve_Economique_Amont § 5 (~14 € pour 100 €, mis à l'échelle)",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "tête ≥ seuil (49 500)",
+     "etat": "leve"
+    },
+    {
+     "code": "V2",
+     "libelle": "SERP ouverte : 4 spécialistes indépendants",
+     "etat": "leve"
+    },
+    {
+     "code": "V3",
+     "libelle": "aucune allégation restreinte",
+     "etat": "leve"
+    },
+    {
+     "code": "V4",
+     "libelle": "délai fournisseur non lu",
+     "etat": "en_attente"
+    },
+    {
+     "code": "V5",
+     "libelle": "contribution positive à 119 €",
+     "etat": "leve"
+    },
+    {
+     "code": "V6",
+     "libelle": "charge émotionnelle non testée",
+     "etat": "en_attente"
+    },
+    {
+     "code": "V7",
+     "libelle": "creux 37 sur 100, plancher 50",
+     "etat": "tombe"
+    },
+    {
+     "code": "HALAL",
+     "libelle": "licite ; copies d'éditeur (Vitra, Eames, Thonet, HAY) à écarter au sourcing",
+     "etat": "leve"
+    }
+   ],
+   "grille": null,
+   "concurrents": [
+    {
+     "domaine": "maison-rivet.com",
+     "pays": "FR",
+     "ads_actives": 1,
+     "ads_plus_un_mois": 0,
+     "ads_inactives": 1,
+     "visites": null
+    },
+    {
+     "domaine": "votreportemanteau.com",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    },
+    {
+     "domaine": "patere-murale.fr",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    },
+    {
+     "domaine": "le-porte-manteau.com",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    },
+    {
+     "domaine": "portemanteauxfactory.com",
+     "pays": "FR",
+     "ads_actives": null,
+     "ads_plus_un_mois": null,
+     "ads_inactives": null,
+     "visites": null
+    }
+   ],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "portant-vetement",
+   "nom": "Portant à vêtements",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 84,03 € (médiane 49,95 €), sous 100 €. Meilleur perdant : volume, SD et stabilité passent. C'est le n°2 des ventes de Maison Rivet à 148,90 €. Se rouvre seulement si G8 revient au seul panier construit.",
+   "mesures": {
+    "volume_fr": 49500,
+    "cpc": 0.35,
+    "difficulte": 26,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 84,03 € (médiane 49,95 €), sous 100 €",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "penderie",
+   "nom": "Penderie",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 36 au-dessus de la butée 35",
+   "mesures": {
+    "volume_fr": 33100,
+    "cpc": 0.34,
+    "difficulte": 36,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 36 au-dessus de la butée 35",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "banc-entree",
+   "nom": "Banc d'entrée",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 6 600 sous 8 000, et SD 50",
+   "mesures": {
+    "volume_fr": 6600,
+    "cpc": 0.6,
+    "difficulte": 50,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 44 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 6 600 sous 8 000, et SD 50",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "paravent",
+   "nom": "Paravent",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Intention Informational, et SD 38",
+   "mesures": {
+    "volume_fr": 33100,
+    "cpc": 0.42,
+    "difficulte": 38,
+    "intention": "Informational",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G2",
+     "libelle": "Intention Informational, et SD 38",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "horloge-murale",
+   "nom": "Horloge murale",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 36 au-dessus de la butée 35",
+   "mesures": {
+    "volume_fr": 22200,
+    "cpc": 0.33,
+    "difficulte": 36,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 36 au-dessus de la butée 35",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "porte-serviette",
+   "nom": "Porte-serviette",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 52,72 € (médiane 30,80 €). IKEA présent 13 fois dans le bloc.",
+   "mesures": {
+    "volume_fr": 12100,
+    "cpc": 0.26,
+    "difficulte": 23,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 52,72 € (médiane 30,80 €)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "porte-cle-mural",
+   "nom": "Porte-clés mural",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 4 400 sous 8 000, et SD 45",
+   "mesures": {
+    "volume_fr": 4400,
+    "cpc": 0.37,
+    "difficulte": 45,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 4 400 sous 8 000, et SD 45",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "porte-parapluie",
+   "nom": "Porte-parapluie",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 6 600 sous 8 000, et V7 creux 36",
+   "mesures": {
+    "volume_fr": 6600,
+    "cpc": 0.36,
+    "difficulte": 27,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 36 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 6 600 sous 8 000, et V7 creux 36",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "boite-aux-lettres",
+   "nom": "Boîte aux lettres",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Intention Navigational (La Poste, bureaux), quel que soit le volume",
+   "mesures": {
+    "volume_fr": 90500,
+    "cpc": 0.28,
+    "difficulte": 23,
+    "intention": "Navigational",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 45 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G2",
+     "libelle": "Intention Navigational (La Poste, bureaux), quel que soit le volume",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "support-velo-mural",
+   "nom": "Support vélo mural",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 4 400 sous 8 000",
+   "mesures": {
+    "volume_fr": 4400,
+    "cpc": 0.36,
+    "difficulte": 19,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 4 400 sous 8 000",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "claustra",
+   "nom": "Claustra",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Intention Informational (déjà mort en c24, reconfirmé)",
+   "mesures": {
+    "volume_fr": 33100,
+    "cpc": 0.26,
+    "difficulte": 14,
+    "intention": "Informational",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G2",
+     "libelle": "Intention Informational (déjà mort en c24, reconfirmé)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "valet-de-chambre",
+   "nom": "Valet de chambre",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V7 : creux 45 sous le plancher de 50",
+   "mesures": {
+    "volume_fr": 14800,
+    "cpc": 0.3,
+    "difficulte": 23,
+    "intention": "Commercial",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 45 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V7",
+     "libelle": "V7 : creux 45 sous le plancher de 50",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "vide-poche",
+   "nom": "Vide-poche",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 37,50 € (médiane 22 €)",
+   "mesures": {
+    "volume_fr": 9900,
+    "cpc": 0.34,
+    "difficulte": 19,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 37,50 € (médiane 22 €)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "porte-bouteille",
+   "nom": "Porte-bouteilles",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 5 400 sous 8 000",
+   "mesures": {
+    "volume_fr": 5400,
+    "cpc": 0.3,
+    "difficulte": 29,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 82 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 5 400 sous 8 000",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "porte-papier-toilette",
+   "nom": "Porte-papier toilette",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 30,50 € (médiane 19,99 €)",
+   "mesures": {
+    "volume_fr": 8100,
+    "cpc": 0.37,
+    "difficulte": 18,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 30,50 € (médiane 19,99 €)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "cache-pot",
+   "nom": "Cache-pot",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 26,50 € (médiane 11,50 €). IKEA, JYSK, H&M dans le bloc.",
+   "mesures": {
+    "volume_fr": 14800,
+    "cpc": 0.26,
+    "difficulte": 32,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 26,50 € (médiane 11,50 €)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "porte-bijoux",
+   "nom": "Porte-bijoux",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V7 : creux 24, pic de Noël (cadeau)",
+   "mesures": {
+    "volume_fr": 9900,
+    "cpc": 0.19,
+    "difficulte": 17,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 24 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V7",
+     "libelle": "V7 : creux 24, pic de Noël (cadeau)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "etagere-salle-de-bain",
+   "nom": "Étagère de salle de bain",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 41 au-dessus de la butée 35",
+   "mesures": {
+    "volume_fr": 18100,
+    "cpc": 0.57,
+    "difficulte": 41,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 41 au-dessus de la butée 35",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "dressing",
+   "nom": "Dressing",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Intention Informational, quel que soit le volume",
+   "mesures": {
+    "volume_fr": 165000,
+    "cpc": 0.33,
+    "difficulte": 32,
+    "intention": "Informational",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G2",
+     "libelle": "Intention Informational, quel que soit le volume",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "porte-revue",
+   "nom": "Porte-revues",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V7 : creux 36 sous le plancher de 50",
+   "mesures": {
+    "volume_fr": 9900,
+    "cpc": 0.35,
+    "difficulte": 30,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 36 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V7",
+     "libelle": "V7 : creux 36 sous le plancher de 50",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "meuble-entree",
+   "nom": "Meuble d'entrée",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G3 : SD 53, et meuble mort au coefficient en c18",
+   "mesures": {
+    "volume_fr": 14800,
+    "cpc": 0.46,
+    "difficulte": 53,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G3",
+     "libelle": "G3 : SD 53, et meuble mort au coefficient en c18",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "echelle-decorative",
+   "nom": "Échelle décorative",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 720",
+   "mesures": {
+    "volume_fr": 720,
+    "cpc": 0.23,
+    "difficulte": 21,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 720",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "support-plante",
+   "nom": "Support à plantes",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "V1 : 5 400 sous 8 000",
+   "mesures": {
+    "volume_fr": 5400,
+    "cpc": 0.19,
+    "difficulte": 21,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "V1",
+     "libelle": "V1 : 5 400 sous 8 000",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "patere",
+   "nom": "Patère",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Intention Informational, quel que soit le volume",
+   "mesures": {
+    "volume_fr": 18100,
+    "cpc": 0.47,
+    "difficulte": 17,
+    "intention": "Informational",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G2",
+     "libelle": "Intention Informational, quel que soit le volume",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "crochet-mural",
+   "nom": "Crochet mural",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 26,82 € (médiane 12,99 €). Le 1er type du catalogue Maison Rivet (132 fiches).",
+   "mesures": {
+    "volume_fr": 9900,
+    "cpc": 0.21,
+    "difficulte": 24,
+    "intention": "Transactional",
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "volume_fr": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "cpc": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "difficulte": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "courbe_4_semaines": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    },
+    "intention": {
+     "outil": "ubersuggest keyword_overview",
+     "date": "2026-11-24"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 26,82 € (médiane 12,99 €)",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  }
+ ]
+}

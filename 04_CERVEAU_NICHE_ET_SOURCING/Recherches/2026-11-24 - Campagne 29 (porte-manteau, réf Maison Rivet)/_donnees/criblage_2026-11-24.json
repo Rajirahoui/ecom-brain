@@ -1,0 +1,282 @@
+{
+ "outil": "ubersuggest keyword_overview (FR, locId 2250, fr) + google shopping udm=28 pour G8",
+ "date": "2026-11-24",
+ "note": "creux/pic sur les 12 premiers points de monthly_searches (le 13e est la moyenne)",
+ "lignes": [
+  {
+   "tete": "portant vetement",
+   "volume": 49500,
+   "sd": 26,
+   "cpc": 0.35,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G8 : Q3 Shopping 84,03 € (médiane 49,95 €), sous 100 €"
+  },
+  {
+   "tete": "penderie",
+   "volume": 33100,
+   "sd": 36,
+   "cpc": 0.34,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G3 : SD 36 au-dessus de la butée 35"
+  },
+  {
+   "tete": "banc entree",
+   "volume": 6600,
+   "sd": 50,
+   "cpc": 0.6,
+   "intention": null,
+   "creux_sur_pic": 44,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V1 : 6 600 sous 8 000, et SD 50"
+  },
+  {
+   "tete": "paravent",
+   "volume": 33100,
+   "sd": 38,
+   "cpc": 0.42,
+   "intention": "Informational",
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "Intention Informational, et SD 38"
+  },
+  {
+   "tete": "horloge murale",
+   "volume": 22200,
+   "sd": 36,
+   "cpc": 0.33,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G3 : SD 36 au-dessus de la butée 35"
+  },
+  {
+   "tete": "porte serviette",
+   "volume": 12100,
+   "sd": 23,
+   "cpc": 0.26,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G8 : Q3 Shopping 52,72 € (médiane 30,80 €)"
+  },
+  {
+   "tete": "porte cle mural",
+   "volume": 4400,
+   "sd": 45,
+   "cpc": 0.37,
+   "intention": null,
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V1 : 4 400 sous 8 000, et SD 45"
+  },
+  {
+   "tete": "porte parapluie",
+   "volume": 6600,
+   "sd": 27,
+   "cpc": 0.36,
+   "intention": "Transactional",
+   "creux_sur_pic": 36,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V1 : 6 600 sous 8 000, et V7 creux 36"
+  },
+  {
+   "tete": "boite aux lettres",
+   "volume": 90500,
+   "sd": 23,
+   "cpc": 0.28,
+   "intention": "Navigational",
+   "creux_sur_pic": 45,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "Intention Navigational (La Poste, bureaux), quel que soit le volume"
+  },
+  {
+   "tete": "support velo mural",
+   "volume": 4400,
+   "sd": 19,
+   "cpc": 0.36,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V1 : 4 400 sous 8 000"
+  },
+  {
+   "tete": "claustra",
+   "volume": 33100,
+   "sd": 14,
+   "cpc": 0.26,
+   "intention": "Informational",
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "Intention Informational (déjà mort en c24, reconfirmé)"
+  },
+  {
+   "tete": "valet de chambre",
+   "volume": 14800,
+   "sd": 23,
+   "cpc": 0.3,
+   "intention": "Commercial",
+   "creux_sur_pic": 45,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V7 : creux 45 sous le plancher de 50"
+  },
+  {
+   "tete": "vide poche",
+   "volume": 9900,
+   "sd": 19,
+   "cpc": 0.34,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G8 : Q3 Shopping 37,50 € (médiane 22 €)"
+  },
+  {
+   "tete": "porte bouteille",
+   "volume": 5400,
+   "sd": 29,
+   "cpc": 0.3,
+   "intention": "Transactional",
+   "creux_sur_pic": 82,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V1 : 5 400 sous 8 000"
+  },
+  {
+   "tete": "porte papier toilette",
+   "volume": 8100,
+   "sd": 18,
+   "cpc": 0.37,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G8 : Q3 Shopping 30,50 € (médiane 19,99 €)"
+  },
+  {
+   "tete": "cache pot",
+   "volume": 14800,
+   "sd": 32,
+   "cpc": 0.26,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G8 : Q3 Shopping 26,50 € (médiane 11,50 €)"
+  },
+  {
+   "tete": "porte bijoux",
+   "volume": 9900,
+   "sd": 17,
+   "cpc": 0.19,
+   "intention": "Transactional",
+   "creux_sur_pic": 24,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V7 : creux 24, pic de Noël (cadeau)"
+  },
+  {
+   "tete": "etagere salle de bain",
+   "volume": 18100,
+   "sd": 41,
+   "cpc": 0.57,
+   "intention": null,
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G3 : SD 41 au-dessus de la butée 35"
+  },
+  {
+   "tete": "dressing",
+   "volume": 165000,
+   "sd": 32,
+   "cpc": 0.33,
+   "intention": "Informational",
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "Intention Informational, quel que soit le volume"
+  },
+  {
+   "tete": "porte revue",
+   "volume": 9900,
+   "sd": 30,
+   "cpc": 0.35,
+   "intention": "Transactional",
+   "creux_sur_pic": 36,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V7 : creux 36 sous le plancher de 50"
+  },
+  {
+   "tete": "meuble entree",
+   "volume": 14800,
+   "sd": 53,
+   "cpc": 0.46,
+   "intention": null,
+   "creux_sur_pic": 55,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G3 : SD 53, et meuble mort au coefficient en c18"
+  },
+  {
+   "tete": "echelle decorative",
+   "volume": 720,
+   "sd": 21,
+   "cpc": 0.23,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V1 : 720"
+  },
+  {
+   "tete": "support plante",
+   "volume": 5400,
+   "sd": 21,
+   "cpc": 0.19,
+   "intention": "Transactional",
+   "creux_sur_pic": 67,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "V1 : 5 400 sous 8 000"
+  },
+  {
+   "tete": "patere",
+   "volume": 18100,
+   "sd": 17,
+   "cpc": 0.47,
+   "intention": "Informational",
+   "creux_sur_pic": 55,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "Intention Informational, quel que soit le volume"
+  },
+  {
+   "tete": "crochet mural",
+   "volume": 9900,
+   "sd": 24,
+   "cpc": 0.21,
+   "intention": "Transactional",
+   "creux_sur_pic": 55,
+   "forme": "sans accent",
+   "passe": false,
+   "motif": "G8 : Q3 Shopping 26,82 € (médiane 12,99 €)"
+  }
+ ]
+}
