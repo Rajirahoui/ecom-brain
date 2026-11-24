@@ -142,7 +142,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N32 | `tabouret-pin-blanc-assise-chene-80-cm` | 608990037665220 | D9 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411682996549 (titre « en bois blanc » pour la collection blanc-et-bois) |
 | N33 | `tabouret-bouclette-blanc-casse-75-cm` | 604171671544422 | D14 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411689976133 (vraie vue de dos galerie/06) |
 | N34 | `tabouret-simili-noir-pied-dore-reglable` | 609305449331390 | D17 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411696070981 (= B6 en noir, guide du B6 repris) |
-| N35 | `tabouret-simili-blanc-pieds-chromes-68-cm` | 608914607294307 | D19 | en file (24-11 ; vraie vue de dos detail/18, pas d'avis) |
+| N35 | `tabouret-simili-blanc-pieds-chromes-68-cm` | 608914607294307 | D19 | brouillon créé (2026-11-24, PC), 12 médias vérifiés, gid 16411709505861 (vraie vue de dos detail/18) |
 | N36 | `tabouret-simili-blanc-pietement-luge-chrome-63-cm` | 609342225005509 | D24 | en file (24-11 ; piètement luge, pas de dos propre, pas d'avis) |
 | N37 | `tabouret-rotin-noir-boheme-66-cm` | 603999822560866 | D8 | en file (24-11 ; avis réel n° 3 en image 12, pas de dos) |
 
