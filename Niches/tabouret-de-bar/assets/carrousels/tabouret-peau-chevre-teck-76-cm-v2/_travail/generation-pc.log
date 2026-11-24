@@ -13,3 +13,17 @@ QUOTA compte 1 -> compte 2
 08-face image reprise dans generated_images/01a20f5a-9160-79c0-9dd0-14086ad833e8 (Codex bloqué après la génération)
 09-vue-plongeante essai 1 compte 2 code 0 (193s)
 10-gros-plan-pieds essai 1 compte 2 code 0 (195s)
+12-situation essai 1 compte 2 code 0 (201s)
+11-trois-quarts-avant essai 1 compte 2 code 124 (450s)
+11-trois-quarts-avant image reprise dans generated_images/01a20f61-a579-7792-ba57-7aa927509810 (Codex bloqué après la génération)
+01-ilot-deux-tabourets OK
+02-fond-blanc-deux-angles OK
+03-cotes-base OK
+04-macro-peau OK
+06-profil OK
+07-gros-plan-assise OK
+08-face OK
+09-vue-plongeante OK
+10-gros-plan-pieds OK
+11-trois-quarts-avant OK
+12-situation OK
