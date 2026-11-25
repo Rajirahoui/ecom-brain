@@ -175,7 +175,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N65 | `tabouret-similicuir-noir-dossier-haut-65-cm-lot-4` | 608866557367536 | D16 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412820767045 (dossier haut surpiqué, repose-pieds en H ; vrai dos ; aucun avis ; cotes du texte fournisseur) |
 | N66 | `tabouret-tissu-bleu-matelasse-accoudoirs-67-cm` | 603566550946066 | D5 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413003481413 (coque enveloppante à accoudoirs ; vrai dos ; aucun avis) |
 | N67 | `tabouret-reglable-similicuir-anthracite-62-83-cm` | 601099681894997 | D12 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413243441477 (sans dossier, réglable 62,5-83,5 ; guide deux panneaux ; carte avis 5★ coloris brun en haut) |
-| N68 | `tabouret-blanc-assise-ronde-effet-bois-64-cm` | 603390742500900 | D20 | en file (25-11 ; sans dossier, cadre blanc ; pas de photo sur fond blanc ; carte avis 5★ en 4 lignes) |
+| N68 | `tabouret-blanc-assise-ronde-effet-bois-64-cm` | 603390742500900 | D20 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413411770693 (sans dossier, cadre blanc ; pas de photo fournisseur sur fond blanc ; carte avis 5★ en 4 lignes en haut) |
 | N69 | `tabouret-exterieur-accoudoirs-resine-noire-62-cm` | 603602789749557 | D22 | en file (25-11 ; même modèle que le B2 gris, en noir ; dos d'après le gris ; aucun avis) |
 | N70 | `tabouret-pliant-plastique-gris-effet-rotin-80-cm` | 604041161595902 | D26 | en file (25-11 ; pliant sans dossier, pieds en X ; logo galerie/11 jamais utilisé ; aucun avis) |
 
