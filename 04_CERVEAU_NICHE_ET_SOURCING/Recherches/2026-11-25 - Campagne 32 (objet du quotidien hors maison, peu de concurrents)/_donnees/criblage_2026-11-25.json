@@ -1,0 +1,574 @@
+{
+ "date": "2026-11-25",
+ "outil": "ubersuggest keyword_overview locId 2250 fr",
+ "tetes": {
+  "housse siège voiture": {
+   "volume": 2900,
+   "cpc": 0.59,
+   "sd": 33,
+   "intention": "Commercial",
+   "serie_12_mois": [
+    3600,
+    2900,
+    2900,
+    2900,
+    3600,
+    3600,
+    2900,
+    2400,
+    2900,
+    2900,
+    2900,
+    2900
+   ],
+   "creux_sur_pic": 67
+  },
+  "housse siege auto": {
+   "volume": 3600,
+   "cpc": 0.33,
+   "sd": 26,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    3600,
+    3600,
+    2900,
+    3600,
+    3600,
+    4400,
+    2900,
+    3600,
+    2900,
+    3600,
+    2900,
+    2900
+   ],
+   "creux_sur_pic": 66
+  },
+  "dashcam": {
+   "volume": 33100,
+   "cpc": 0.43,
+   "sd": 27,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    27100,
+    33100,
+    49500,
+    49500,
+    40500,
+    33100,
+    27100,
+    33100,
+    27100,
+    27100,
+    27100,
+    27100
+   ],
+   "creux_sur_pic": 55
+  },
+  "caméra de recul": {
+   "volume": 8100,
+   "cpc": 0.22,
+   "sd": 17,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    8100,
+    8100,
+    22200,
+    8100,
+    9900,
+    8100,
+    6600,
+    6600,
+    5400,
+    5400,
+    5400,
+    12100
+   ],
+   "creux_sur_pic": 24
+  },
+  "top case moto": {
+   "volume": 4400,
+   "cpc": 0.29,
+   "sd": 16,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    2900,
+    2400,
+    2400,
+    2900,
+    4400,
+    5400,
+    5400,
+    5400,
+    5400,
+    5400,
+    5400,
+    4400
+   ],
+   "creux_sur_pic": 44
+  },
+  "fauteuil releveur": {
+   "volume": 3600,
+   "cpc": 1.11,
+   "sd": 22,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    5400,
+    4400,
+    4400,
+    3600,
+    4400,
+    3600,
+    2900,
+    2900,
+    2900,
+    2900,
+    3600,
+    3600
+   ],
+   "creux_sur_pic": 54
+  },
+  "plateforme vibrante": {
+   "volume": 6600,
+   "cpc": 0.52,
+   "sd": 16,
+   "intention": "Informational",
+   "serie_12_mois": [
+    4400,
+    2900,
+    5400,
+    6600,
+    8100,
+    6600,
+    8100,
+    8100,
+    9900,
+    8100,
+    5400,
+    5400
+   ],
+   "creux_sur_pic": 29
+  },
+  "chaise de douche": {
+   "volume": 4400,
+   "cpc": 0.35,
+   "sd": 17,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    5400,
+    4400,
+    4400,
+    5400,
+    5400,
+    5400,
+    4400,
+    4400,
+    4400,
+    4400,
+    4400,
+    4400
+   ],
+   "creux_sur_pic": 81
+  },
+  "vélo d'appartement": {
+   "volume": 49500,
+   "cpc": 0.55,
+   "sd": 36,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    74000,
+    74000,
+    90500,
+    60500,
+    49500,
+    40500,
+    40500,
+    40500,
+    33100,
+    40500,
+    40500,
+    40500
+   ],
+   "creux_sur_pic": 37
+  },
+  "rameur": {
+   "volume": 27100,
+   "cpc": 0.85,
+   "sd": 33,
+   "intention": "Informational",
+   "serie_12_mois": [
+    33100,
+    27100,
+    33100,
+    33100,
+    27100,
+    22200,
+    27100,
+    22200,
+    18100,
+    22200,
+    27100,
+    22200
+   ],
+   "creux_sur_pic": 55
+  },
+  "vélo elliptique": {
+   "volume": 49500,
+   "cpc": 0.55,
+   "sd": 36,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    60500,
+    49500,
+    60500,
+    60500,
+    49500,
+    49500,
+    49500,
+    40500,
+    33100,
+    40500,
+    40500,
+    40500
+   ],
+   "creux_sur_pic": 55
+  },
+  "banc de musculation": {
+   "volume": 22200,
+   "cpc": 0.56,
+   "sd": 19,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    27100,
+    22200,
+    22200,
+    22200,
+    22200,
+    18100,
+    22200,
+    18100,
+    18100,
+    22200,
+    27100,
+    27100
+   ],
+   "creux_sur_pic": 67
+  },
+  "chaise haute": {
+   "volume": 27100,
+   "cpc": 0.66,
+   "sd": 19,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    33100,
+    27100,
+    33100,
+    27100,
+    27100,
+    22200,
+    27100,
+    22200,
+    27100,
+    27100,
+    27100,
+    27100
+   ],
+   "creux_sur_pic": 67
+  },
+  "trottinette enfant": {
+   "volume": 0,
+   "cpc": 0,
+   "sd": 17,
+   "intention": null,
+   "serie_12_mois": [],
+   "creux_sur_pic": null
+  },
+  "cuiseur à riz": {
+   "volume": 3600,
+   "cpc": 0.23,
+   "sd": 31,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    3600,
+    3600,
+    5400,
+    5400,
+    4400,
+    3600,
+    3600,
+    2900,
+    2900,
+    2900,
+    2400,
+    3600
+   ],
+   "creux_sur_pic": 44
+  },
+  "trancheuse": {
+   "volume": 6600,
+   "cpc": 0.56,
+   "sd": 15,
+   "intention": "Informational",
+   "serie_12_mois": [
+    6600,
+    8100,
+    8100,
+    6600,
+    5400,
+    6600,
+    5400,
+    5400,
+    4400,
+    4400,
+    5400,
+    5400
+   ],
+   "creux_sur_pic": 54
+  },
+  "pare baignoire": {
+   "volume": 14800,
+   "cpc": 0.26,
+   "sd": 23,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    18100,
+    18100,
+    14800,
+    18100,
+    18100,
+    18100,
+    14800,
+    14800,
+    12100,
+    12100,
+    14800,
+    12100
+   ],
+   "creux_sur_pic": 67
+  },
+  "cadre de lit": {
+   "volume": 9900,
+   "cpc": 0.48,
+   "sd": 21,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    9900,
+    9900,
+    12100,
+    9900,
+    12100,
+    9900,
+    9900,
+    8100,
+    8100,
+    6600,
+    8100,
+    9900
+   ],
+   "creux_sur_pic": 55
+  },
+  "horloge adhan": {
+   "volume": 3600,
+   "cpc": 0.395,
+   "sd": 50,
+   "intention": null,
+   "serie_12_mois": [
+    4400,
+    4400,
+    4400,
+    2400,
+    4400,
+    2900,
+    1600,
+    2900,
+    3600,
+    2900,
+    2900,
+    2900
+   ],
+   "creux_sur_pic": 36
+  },
+  "cage à squat": {
+   "volume": 260,
+   "cpc": 0.71,
+   "sd": 14,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    260,
+    260,
+    260,
+    320,
+    320,
+    260,
+    260,
+    260,
+    210,
+    210,
+    210,
+    260
+   ],
+   "creux_sur_pic": 66
+  },
+  "transat bébé": {
+   "volume": 0,
+   "cpc": 0,
+   "sd": 17,
+   "intention": null,
+   "serie_12_mois": [],
+   "creux_sur_pic": null
+  },
+  "écran portable": {
+   "volume": 4400,
+   "cpc": 0.38,
+   "sd": 22,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    5400,
+    5400,
+    6600,
+    5400,
+    5400,
+    5400,
+    5400,
+    4400,
+    4400,
+    4400,
+    4400,
+    3600
+   ],
+   "creux_sur_pic": 55
+  },
+  "moniteur portable": {
+   "volume": 880,
+   "cpc": 0.37,
+   "sd": 23,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    1300,
+    880,
+    1000,
+    880,
+    880,
+    720,
+    880,
+    720,
+    720,
+    720,
+    880,
+    880
+   ],
+   "creux_sur_pic": 55
+  },
+  "radiateur à inertie": {
+   "volume": 8100,
+   "cpc": 0.7,
+   "sd": 34,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    12100,
+    12100,
+    18100,
+    9900,
+    14800,
+    6600,
+    6600,
+    4400,
+    4400,
+    2900,
+    2900,
+    4400
+   ],
+   "creux_sur_pic": 16
+  },
+  "composteur électrique": {
+   "volume": 480,
+   "cpc": 0.23,
+   "sd": 21,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    390,
+    590,
+    590,
+    720,
+    480,
+    720,
+    390,
+    390,
+    390,
+    390,
+    480,
+    720
+   ],
+   "creux_sur_pic": 54
+  },
+  "bras écran": {
+   "volume": 1900,
+   "cpc": 0.41,
+   "sd": 20,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    1900,
+    1900,
+    2900,
+    2900,
+    2400,
+    1900,
+    1900,
+    1600,
+    1600,
+    1300,
+    1600,
+    2400
+   ],
+   "creux_sur_pic": 45
+  },
+  "draisienne électrique": {
+   "volume": 90500,
+   "cpc": 0.3,
+   "sd": 18,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    90500,
+    90500,
+    74000,
+    49500,
+    40500,
+    74000,
+    90500,
+    110000,
+    90500,
+    90500,
+    90500,
+    110000
+   ],
+   "creux_sur_pic": 37
+  },
+  "plancha électrique": {
+   "volume": 49500,
+   "cpc": 0.31,
+   "sd": 17,
+   "intention": "Transactional",
+   "serie_12_mois": [
+    27100,
+    18100,
+    27100,
+    22200,
+    22200,
+    27100,
+    49500,
+    90500,
+    110000,
+    90500,
+    110000,
+    74000
+   ],
+   "creux_sur_pic": 16
+  }
+ },
+ "match_keywords": [
+  "électrique",
+  "pliable",
+  "sans fil",
+  "voiture"
+ ]
+}

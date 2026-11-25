@@ -8,6 +8,13 @@ updated: 2026-11-24
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-25] : Campagne 32, objet du quotidien avec peu de concurrents
+
+- **Consigne de Raji** : « cherche encore », sans lâcher aucune condition (courant en France, utilisé souvent, peu de concurrents, panier à 100 € et plus).
+- **45 têtes, 45 mortes**, hors maison cette fois (voiture, deux-roues, seniors, sport, enfants, cuisine), avec le Shopping gratuit passé avant Ubersuggest pour compter les concurrents. Plus près : **table à langer** (49 500/mois, SD 21, creux 67, Q3 199 €, aucun mono-produit) morte sur la marge, le modèle AliExpress à 45-66 € étant déjà vendu 24,50-102,99 € en France ; **dashcam** et **banc de musculation** morts sur la concurrence.
+- **Constat** : sur un objet du quotidien, le modèle AliExpress est déjà en vente en France moins cher ; la gamme à 100 € et plus avec peu de concurrents est en bois ou fabriquée en Europe.
+- **Prochaine étape** : décision de Raji sur un sourcing hors AliExpress (fournisseur européen), seule porte qui rouvre la table à langer.
+
 ## [2026-11-24] : Campagne 31, le profil Maison Rivet sur un objet du quotidien
 
 - **Consigne de Raji** en réponse au futon : « on est en France, prends un produit utilisé assez souvent ». Le futon sort.

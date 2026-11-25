@@ -1,0 +1,2779 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 32,
+    "dossier": "2026-11-25 - Campagne 32 (objet du quotidien hors maison, peu de concurrents)",
+    "date": "2026-11-25",
+    "titre": "Campagne 32 : objet du quotidien hors maison, peu de concurrents × Google",
+    "canal": "google",
+    "canal_source": "declare",
+    "marche": "FR"
+  },
+  "candidats": [
+    {
+      "id": "housse-de-siege-voiture",
+      "nom": "Housse de siège voiture",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 2 900/mois (et 3 600 sur « housse siege auto »)",
+      "mesures": {
+        "volume_fr": 2900.0,
+        "cpc": 0.59,
+        "difficulte": 33.0,
+        "intention": "Commercial",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 118.0,
+        "cac_prevu_2": 29.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 2 900/mois (et 3 600 sur « housse siege auto »)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "dashcam",
+      "nom": "Dashcam",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : 51 marchands au Shopping, au moins 6 spécialistes (LaCaméraEmbarquée.fr, Dashcam Auto, Allcam.fr, DashPro, CarVizion, Cendura), plus Norauto, Garmin, Nextbase. Le reste passe : 33 100/mois, SD 27, creux 55, Q3 149,99 €",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 0.43,
+        "difficulte": 27.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 89.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 16.4,
+        "frais_variables_ht": null,
+        "pv_ht": 74.99,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 86.0,
+        "cac_prevu_2": 21.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 57,56 €, médiane 89,99 €, Q3 149,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : 51 marchands au Shopping, au moins 6 spécialistes (LaCaméraEmbarquée.fr, Dashcam Auto, Allcam.fr, DashPro, CarVizion, Cendura), plus Norau",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "camera-de-recul",
+      "nom": "Caméra de recul",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 8 100/mois, creux 24 aussi",
+      "mesures": {
+        "volume_fr": 8100.0,
+        "cpc": 0.22,
+        "difficulte": 17.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 24 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 44.0,
+        "cac_prevu_2": 11.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 8 100/mois, creux 24 aussi",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "top-case-moto",
+      "nom": "Top case moto",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 4 400/mois",
+      "mesures": {
+        "volume_fr": 4400.0,
+        "cpc": 0.29,
+        "difficulte": 16.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 44 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 58.0,
+        "cac_prevu_2": 14.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 4 400/mois",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "fauteuil-releveur",
+      "nom": "Fauteuil releveur",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 3 600/mois",
+      "mesures": {
+        "volume_fr": 3600.0,
+        "cpc": 1.11,
+        "difficulte": 22.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 54 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 222.0,
+        "cac_prevu_2": 55.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 3 600/mois",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "plateforme-vibrante",
+      "nom": "Plateforme vibrante",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 6 600/mois, Informational",
+      "mesures": {
+        "volume_fr": 6600.0,
+        "cpc": 0.52,
+        "difficulte": 16.0,
+        "intention": "Informational",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 29 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 104.0,
+        "cac_prevu_2": 26.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 6 600/mois, Informational",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "chaise-de-douche",
+      "nom": "Chaise de douche",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 4 400/mois",
+      "mesures": {
+        "volume_fr": 4400.0,
+        "cpc": 0.35,
+        "difficulte": 17.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 81 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 70.0,
+        "cac_prevu_2": 17.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 4 400/mois",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "velo-d-appartement",
+      "nom": "Vélo d'appartement",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G3 : SD 36 > 35 (creux 37 aussi)",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.55,
+        "difficulte": 36.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 37 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 110.0,
+        "cac_prevu_2": 27.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G3",
+          "libelle": "G3 : SD 36 > 35 (creux 37 aussi)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "rameur",
+      "nom": "Rameur",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Intention : Informational (27 100/mois)",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 0.85,
+        "difficulte": 33.0,
+        "intention": "Informational",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 170.0,
+        "cac_prevu_2": 42.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Intention",
+          "libelle": "Intention : Informational (27 100/mois)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "velo-elliptique",
+      "nom": "Vélo elliptique",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G3 : SD 36 > 35",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.55,
+        "difficulte": 36.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 110.0,
+        "cac_prevu_2": 27.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G3",
+          "libelle": "G3 : SD 36 > 35",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "banc-de-musculation",
+      "nom": "Banc de musculation",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : une quinzaine de marques de fitness au Shopping (REP Fitness, Powergym, Sportstech, FitnessBoutique, Gorilla Sports, Decathlon). Le reste passe : 22 200/mois, SD 19, creux 67, Q3 501 €",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.56,
+        "difficulte": 19.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 249.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 45.99,
+        "frais_variables_ht": null,
+        "pv_ht": 208.33,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 112.0,
+        "cac_prevu_2": 28.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 134,49 €, médiane 249,99 €, Q3 501,09 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : une quinzaine de marques de fitness au Shopping (REP Fitness, Powergym, Sportstech, FitnessBoutique, Gorilla Sports, Decathlon). Le reste ",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "chaise-haute",
+      "nom": "Chaise haute",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Tête ambiguë et occupée : la moitié du Shopping est des chaises de bar (Sklum, Themasie, NV Gallery), l'autre des magasins de puériculture (Made in Bébé, Allobébé, Orchestra, Smyths)",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 0.66,
+        "difficulte": 19.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 90.95,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 27.95,
+        "frais_variables_ht": null,
+        "pv_ht": 75.79,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 132.0,
+        "cac_prevu_2": 33.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 59,99 €, médiane 90,95 €, Q3 139,90 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Tête ambiguë et occupée : la moitié du Shopping est des chaises de bar (Sklum, Themasie, NV Gallery), l'autre des magasins de puériculture (Made in Bébé, Allobé",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "trottinette-enfant",
+      "nom": "Trottinette enfant",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : tête non reconnue (0)",
+      "mesures": {
+        "volume_fr": 0.0,
+        "cpc": 0.0,
+        "difficulte": 17.0,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 0.0,
+        "cac_prevu_2": 0.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : tête non reconnue (0)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "cuiseur-a-riz",
+      "nom": "Cuiseur à riz",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 3 600/mois",
+      "mesures": {
+        "volume_fr": 3600.0,
+        "cpc": 0.23,
+        "difficulte": 31.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 44 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 46.0,
+        "cac_prevu_2": 11.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 3 600/mois",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "trancheuse",
+      "nom": "Trancheuse",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 6 600/mois, Informational",
+      "mesures": {
+        "volume_fr": 6600.0,
+        "cpc": 0.56,
+        "difficulte": 15.0,
+        "intention": "Informational",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 54 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 112.0,
+        "cac_prevu_2": 28.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 6 600/mois, Informational",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "pare-baignoire",
+      "nom": "Pare-baignoire",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : Leroy Merlin tient 50 offres sur 190, plus 8 spécialistes du sanitaire (Océan Sanitaire, Livea, AICA, Banio…) ; tête de 14 800 sous 15 000",
+      "mesures": {
+        "volume_fr": 14800.0,
+        "cpc": 0.26,
+        "difficulte": 23.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 123.75,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 39.0,
+        "frais_variables_ht": null,
+        "pv_ht": 103.12,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 52.0,
+        "cac_prevu_2": 13.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 90,12 €, médiane 123,75 €, Q3 170,45 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : Leroy Merlin tient 50 offres sur 190, plus 8 spécialistes du sanitaire (Océan Sanitaire, Livea, AICA, Banio…) ; tête de 14 800 sous 15 000",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "cadre-de-lit",
+      "nom": "Cadre de lit",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 9 900/mois, sous 15 000 sans grappe mesurée (meuble, mort au coefficient en c18)",
+      "mesures": {
+        "volume_fr": 9900.0,
+        "cpc": 0.48,
+        "difficulte": 21.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 96.0,
+        "cac_prevu_2": 24.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 9 900/mois, sous 15 000 sans grappe mesurée (meuble, mort au coefficient en c18)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "horloge-adhan",
+      "nom": "Horloge adhan",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 3 600/mois (SD 50)",
+      "mesures": {
+        "volume_fr": 3600.0,
+        "cpc": 0.395,
+        "difficulte": 50.0,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 36 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 79.0,
+        "cac_prevu_2": 19.75,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 3 600/mois (SD 50)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "cage-a-squat",
+      "nom": "Cage à squat",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 260/mois",
+      "mesures": {
+        "volume_fr": 260.0,
+        "cpc": 0.71,
+        "difficulte": 14.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 66 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 142.0,
+        "cac_prevu_2": 35.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 260/mois",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "transat-bebe",
+      "nom": "Transat bébé",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : tête non reconnue (0)",
+      "mesures": {
+        "volume_fr": 0.0,
+        "cpc": 0.0,
+        "difficulte": 17.0,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 0.0,
+        "cac_prevu_2": 0.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : tête non reconnue (0)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "ecran-portable",
+      "nom": "Écran portable",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 4 400/mois (880 sur « moniteur portable ») ; le Shopping passait : 1 spécialiste, Q3 159,95 €",
+      "mesures": {
+        "volume_fr": 4400.0,
+        "cpc": 0.38,
+        "difficulte": 22.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 55 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 111.38,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 58.63,
+        "frais_variables_ht": null,
+        "pv_ht": 92.82,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 76.0,
+        "cac_prevu_2": 19.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 82,99 €, médiane 111,38 €, Q3 159,94 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 4 400/mois (880 sur « moniteur portable ») ; le Shopping passait : 1 spécialiste, Q3 159,95 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "radiateur-a-inertie",
+      "nom": "Radiateur à inertie",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 8 100/mois et V7 : creux à 16 % du pic",
+      "mesures": {
+        "volume_fr": 8100.0,
+        "cpc": 0.7,
+        "difficulte": 34.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 16 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 89.97,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 44.99,
+        "frais_variables_ht": null,
+        "pv_ht": 74.98,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 140.0,
+        "cac_prevu_2": 35.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 69,90 €, médiane 89,97 €, Q3 161,72 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 8 100/mois et V7 : creux à 16 % du pic",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "composteur-electrique",
+      "nom": "Composteur électrique",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 480/mois",
+      "mesures": {
+        "volume_fr": 480.0,
+        "cpc": 0.23,
+        "difficulte": 21.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 54 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 198.5,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 29.99,
+        "frais_variables_ht": null,
+        "pv_ht": 165.42,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 46.0,
+        "cac_prevu_2": 11.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 138,69 €, médiane 198,50 €, Q3 265,00 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 480/mois",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "bras-d-ecran",
+      "nom": "Bras d'écran",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 1 900/mois",
+      "mesures": {
+        "volume_fr": 1900.0,
+        "cpc": 0.41,
+        "difficulte": 20.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 45 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 57.58,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 16.99,
+        "frais_variables_ht": null,
+        "pv_ht": 47.98,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 82.0,
+        "cac_prevu_2": 20.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 31,83 €, médiane 57,58 €, Q3 131,74 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V1",
+          "libelle": "V1 : 1 900/mois",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "draisienne-electrique",
+      "nom": "Draisienne électrique",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V7 : creux à 37 % du pic (90 500/mois, SD 18)",
+      "mesures": {
+        "volume_fr": 90500.0,
+        "cpc": 0.3,
+        "difficulte": 18.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 37 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 60.0,
+        "cac_prevu_2": 15.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V7",
+          "libelle": "V7 : creux à 37 % du pic (90 500/mois, SD 18)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "plancha-electrique",
+      "nom": "Plancha électrique",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V7 : creux à 16 % du pic (pic de mai à juillet)",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.31,
+        "difficulte": 17.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 16 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 62.0,
+        "cac_prevu_2": 15.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V7",
+          "libelle": "V7 : creux à 16 % du pic (pic de mai à juillet)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "table-a-langer",
+      "nom": "Table à langer",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Marge : le modèle pliant à roulettes coûte 45 à 66 € sur AliExpress et se vend déjà 24,50-42,24 € (Cdiscount) à 102,99 € (Garvee) en France ; la gamme à 100-330 € est en bois de marques européennes (AT4, Petite Amélie, Charlie Crane). SERP tenue par IKEA (14 246 clics). Le reste passe : 49 500/mois, SD 21, creux 67, Q3 199 €, aucun spécialiste mono-produit",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.33,
+        "difficulte": 21.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": "creux à 67 % du pic sur 12 mois (proxy Ubersuggest)",
+        "prix_vente_ttc": 139.0,
+        "cout_livre": 56.99,
+        "coefficient": 2.44,
+        "plancher_detail_fr": 24.5,
+        "frais_variables_ht": null,
+        "pv_ht": 115.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 66.0,
+        "cac_prevu_2": 16.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest keyword_overview",
+          "date": "2026-11-25"
+        },
+        "courbe_4_semaines": {
+          "outil": "ubersuggest keyword_overview monthly_searches",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 97,99 €, médiane 139,00 €, Q3 199,00 €)",
+          "date": "2026-11-25"
+        },
+        "cout_livre": {
+          "outil": "aliexpress tri par ventes, item 1005012151144648 (table à langer pliable SucceBuy), prix affiché, port non lu",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "V5",
+          "libelle": "Marge : le modèle pliant à roulettes coûte 45 à 66 € sur AliExpress et se vend déjà 24,50-42,24 € (Cdiscount) à 102,99 € (Garvee) en France ; la gamme à 100-330",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "bague-connectee",
+      "nom": "Bague connectée",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 89,95 €",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 44.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 5.99,
+        "frais_variables_ht": null,
+        "pv_ht": 37.49,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 34,10 €, médiane 44,99 €, Q3 89,95 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 89,95 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "ecran-carplay",
+      "nom": "Écran CarPlay",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : My Carpplay (37 offres), Spark Auto, CarPlayAuto, TechVoyage, Junsun, CarTech, CarSphere, Carplay.fr",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 134.53,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 23.19,
+        "frais_variables_ht": null,
+        "pv_ht": 112.11,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 70,97 €, médiane 134,53 €, Q3 209,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : My Carpplay (37 offres), Spark Auto, CarPlayAuto, TechVoyage, Junsun, CarTech, CarSphere, Carplay.fr",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "mini-lave-vaisselle",
+      "nom": "Mini lave-vaisselle",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : une dizaine de boutiques de dropshipping au Shopping (Mksptzao, Solurexa, dagoroocase, Fafras, Uodteam, qokeycase…)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 189.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 29.09,
+        "frais_variables_ht": null,
+        "pv_ht": 158.33,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 72,21 €, médiane 189,99 €, Q3 239,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : une dizaine de boutiques de dropshipping au Shopping (Mksptzao, Solurexa, dagoroocase, Fafras, Uodteam, qokeycase…)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "mini-machine-a-laver",
+      "nom": "Mini machine à laver",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 95,49 €",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 61.64,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 6.94,
+        "frais_variables_ht": null,
+        "pv_ht": 51.37,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 41,37 €, médiane 61,64 €, Q3 95,49 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 95,49 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "siege-velo-enfant",
+      "nom": "Siège vélo enfant",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 90,98 €",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 67.19,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 4.9,
+        "frais_variables_ht": null,
+        "pv_ht": 55.99,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 52,54 €, médiane 67,19 €, Q3 90,98 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 90,98 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "casque-a-conduction-osseuse",
+      "nom": "Casque à conduction osseuse",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 99,99 €",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 64.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 11.89,
+        "frais_variables_ht": null,
+        "pv_ht": 54.16,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 38,82 €, médiane 64,99 €, Q3 99,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 99,99 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "hydropulseur",
+      "nom": "Hydropulseur",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 66,99 €",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 52.53,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 8.95,
+        "frais_variables_ht": null,
+        "pv_ht": 43.78,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 29,98 €, médiane 52,53 €, Q3 66,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 66,99 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "poubelle-automatique",
+      "nom": "Poubelle automatique",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 87,49 €",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 68.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 29.96,
+        "frais_variables_ht": null,
+        "pv_ht": 57.49,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 54,99 €, médiane 68,99 €, Q3 87,49 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 87,49 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "machine-a-lait-vegetal",
+      "nom": "Machine à lait végétal",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 89,10 €",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 54.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 28.79,
+        "frais_variables_ht": null,
+        "pv_ht": 45.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 39,31 €, médiane 54,99 €, Q3 89,10 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 89,10 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "aspirateur-laveur",
+      "nom": "Aspirateur laveur",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Marché de marques (Tineco, Dreame, Eureka, Vorwerk) : 178 offres sur 210 sans marchand lisible, toutes de marque",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 179.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 59.99,
+        "frais_variables_ht": null,
+        "pv_ht": 149.99,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 139,99 €, médiane 179,99 €, Q3 299,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Marché de marques (Tineco, Dreame, Eureka, Vorwerk) : 178 offres sur 210 sans marchand lisible, toutes de marque",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "distributeur-d-eau-chaude",
+      "nom": "Distributeur d'eau chaude",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "La tête sert le matériel de restauration (Metro, FourniResto, Chomette, GGM Gastro), pas le foyer",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 109.48,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 35.06,
+        "frais_variables_ht": null,
+        "pv_ht": 91.23,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 75,79 €, médiane 109,48 €, Q3 194,09 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Hors cible",
+          "libelle": "La tête sert le matériel de restauration (Metro, FourniResto, Chomette, GGM Gastro), pas le foyer",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lit-electrique",
+      "nom": "Lit électrique",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Panier hors plafond : Q3 1 337,50 €, au-dessus du plafond de 350-400 €",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 995.36,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 369.99,
+        "frais_variables_ht": null,
+        "pv_ht": 829.47,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 849,99 €, médiane 995,36 €, Q3 1 337,50 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "Panier hors plafond : Q3 1 337,50 €, au-dessus du plafond de 350-400 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lit-bebe-evolutif",
+      "nom": "Lit bébé évolutif",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : ~8 boutiques de puériculture (Mon Lit Cabane, Niña Bien, Petite Amélie, Made in Bébé, Allobébé, Nateo, Bébé9, Mokee), meuble lourd",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 284.54,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 59.99,
+        "frais_variables_ht": null,
+        "pv_ht": 237.12,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 215,75 €, médiane 284,54 €, Q3 399,00 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : ~8 boutiques de puériculture (Mon Lit Cabane, Niña Bien, Petite Amélie, Made in Bébé, Allobébé, Nateo, Bébé9, Mokee), meuble lourd",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tour-d-observation",
+      "nom": "Tour d'observation",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : ~15 boutiques Montessori (tuptiwood, Hêtrelle, L'atelier Montessori, Tendrinette, Hello Archie, deryan, Anticora…)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 115.9,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 38.99,
+        "frais_variables_ht": null,
+        "pv_ht": 96.58,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 86,93 €, médiane 115,90 €, Q3 129,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : ~15 boutiques Montessori (tuptiwood, Hêtrelle, L'atelier Montessori, Tendrinette, Hello Archie, deryan, Anticora…)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "paroi-de-douche-italienne",
+      "nom": "Paroi de douche italienne",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : spécialistes du sanitaire (Livea, Decorasalledebain, AICA, Océan Sanitaire, PlaneteBain, Banio) et enseignes",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 199.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 74.95,
+        "frais_variables_ht": null,
+        "pv_ht": 165.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 142,20 €, médiane 199,00 €, Q3 281,72 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : spécialistes du sanitaire (Livea, Decorasalledebain, AICA, Océan Sanitaire, PlaneteBain, Banio) et enseignes",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "porte-coulissante-interieure",
+      "nom": "Porte coulissante intérieure",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Leroy Merlin tient 47 offres sur 130, Vente-unique 23 ; produit lourd",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 219.5,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 39.4,
+        "frais_variables_ht": null,
+        "pv_ht": 182.92,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 129,00 €, médiane 219,50 €, Q3 310,29 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Leroy Merlin tient 47 offres sur 130, Vente-unique 23 ; produit lourd",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "parc-bebe",
+      "nom": "Parc bébé",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : Allobébé (26 offres), Made in Bébé, deryan, Joyeuse Planet, Royaume Montessori, Petite Amélie, Maison Kalin…",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 118.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 47.9,
+        "frais_variables_ht": null,
+        "pv_ht": 99.16,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 79,97 €, médiane 118,99 €, Q3 143,17 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : Allobébé (26 offres), Made in Bébé, deryan, Joyeuse Planet, Royaume Montessori, Petite Amélie, Maison Kalin…",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lit-cabane",
+      "nom": "Lit cabane",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : ~9 spécialistes (Luletto, Lit Cabane France, Mon Lit Cabane, Cabania, adekokids, Alfred & Compagnie, Kreabel…)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 239.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 76.51,
+        "frais_variables_ht": null,
+        "pv_ht": 199.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 119,99 €, médiane 239,00 €, Q3 346,81 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : ~9 spécialistes (Luletto, Lit Cabane France, Mon Lit Cabane, Cabania, adekokids, Alfred & Compagnie, Kreabel…)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}
