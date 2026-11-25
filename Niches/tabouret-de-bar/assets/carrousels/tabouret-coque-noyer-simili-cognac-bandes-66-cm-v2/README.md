@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar à coque en bois cintré teinte noyer, garniture en similicuir cognac à bandes surpiquées, quatre pieds en bois courbé teinte noyer, anneau repose-pieds en métal noir, assise fixe à 66 cm, hauteur totale 90 cm"
 fournisseur: "Temu 608958899186699"
 created: 2026-11-25
-statut: carrousel prêt (2026-11-25), fait sur le PC
+statut: sur la fiche en brouillon (2026-11-25), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar à coque noyer, similicuir cognac à bandes, 66 cm
@@ -45,3 +45,7 @@ Nouveau produit N106 : la fiche existait dans le vault, pas sur la boutique. Mê
 - garniture en similicuir cognac, trois bandes surpiquées au dossier, deux coutures sur l'assise ;
 - quatre pieds en bois courbé noyer, anneau repose-pieds noir vissé ;
 - aucune étiquette, aucune personne, aucune vue sur l'extérieur, prises françaises.
+
+## Sur la boutique (2026-11-25)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine) : `tabouret-de-bar-coque-noyer-similicuir-cognac-66-cm`, 12 images, `gid://shopify/Product/16417658962245`. Vérifié : DRAFT, 12 médias, alts identiques à la fiche.
