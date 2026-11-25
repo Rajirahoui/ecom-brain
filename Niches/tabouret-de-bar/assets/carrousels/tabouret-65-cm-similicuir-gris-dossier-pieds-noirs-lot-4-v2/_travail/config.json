@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar à petit DOSSIER : assise ronde rembourrée en similicuir GRIS posée sur une cuvette en métal noir ; petit dossier rectangulaire aux angles arrondis, incurvé et rembourré (20,5 cm de haut), en similicuir gris, tenu par deux tiges en métal NOIR qui partent sous l'assise ; quatre pieds fins en métal noir, fuselés et évasés ; repose-pieds en cadre carré de fines traverses noires ; assise fixe à 65 cm, hauteur totale 85,5 cm, 38 x 38 cm au sol, lot de 4 (Temu 609100633052155). PC, 25-11. Spécifications contradictoires chez le fournisseur (« flanelle ») : la fiche dit similicuir (titre, texte, photos). Décor D22 (îlot arrondi en enduit de chaux beige : le gris et le noir ressortent). Références : 1 à 4 = galerie/04 découpée en quatre (trois-quarts, face, profil, dos ; fond gris ignoré), 5 = galerie/02 (cotes, textes allemands ignorés : 65, 85,5, dossier 20,5, 38 x 38), 6 = galerie/06 recadrée (assise de près, macro, sans bandeau). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis propre : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore the grey background around the stools in them, only the stools matter. Image 1 = supplier picture of the stool in a three-quarter view: the round grey faux-leather seat on its black metal pan, the small rectangular grey backrest held by two thin black rods, the four thin splayed black legs and the square footrest frame. Image 2 = supplier picture of the same stool seen from the front. Image 3 = supplier picture of the same stool from the side, showing how the two rods curve up from under the seat.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool upholstered in smooth matte GREY faux leather (a medium cool grey), like images 1 to 3. Not black, not beige, not fabric;\n- a ROUND padded SEAT with a softly rounded edge, resting on a shallow round black metal pan;\n- a SMALL RECTANGULAR BACKREST with rounded corners, gently curved and padded, much narrower in height than a full backrest (about 20 cm), set well above the seat;\n- the backrest is held by TWO thin round black metal RODS that rise from under the back of the seat, curving up behind it, with an open gap between the seat and the backrest, like images 1 and 3;\n- FOUR thin black metal legs, tapered toward the floor and splayed outward;\n- a SQUARE footrest FRAME of four thin black rails joining the legs low down;\n- small black foot caps.\nSeat height 65 cm, fixed; total height 85.5 cm; footprint 38 x 38 cm. No swivel, no gas lift, no armrests, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the small rectangular backrest in the same grey faux leather, the two thin black rods running down behind it to under the seat, the round seat, the four thin black legs and the square footrest frame.",
+ "fini": "Real photograph look: smooth matte grey faux leather with a fine grain, thin matte black powder-coated steel. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the small grey backrests, the round seats and the thin black legs face the camera",
+ "decor": "D22",
+ "h": 92,
+ "ecart": 25,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 38,
+ "dossier_plan": "the tops of the small backrests stay a little below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few sprigs of olive",
+  "an empty round walnut board"
+ ],
+ "prise": "on the plastered wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The grey seats and backrests and the thin black legs stand out clearly against the warm beige lime-plaster island.",
+ "vues": {
+  "02-gauche": ", the round grey seat on its black pan, the small grey backrest held by two thin black rods, the four thin splayed black legs and the square footrest frame",
+  "02-droite": ": the stool seen from the front, the small backrest centered above the round seat, the two rods, the black legs and the footrest",
+  "06": ": the stool seen exactly from the side: the round seat edge-on on its black pan, the two black rods curving up from under the back of the seat to the small backrest, only TWO thin splayed legs (the far legs hidden exactly behind them) and the footrest rail low down",
+  "08": ": the small backrest centered above the round seat, the two rods, the four thin black legs symmetrical and the square footrest frame"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-similicuir",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the grey faux-leather seat seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the edge of the round seat.\n\nCOMPOSITION\n- The softly rounded edge of the padded grey seat fills the frame: the top of the seat above, the curved edge, the side below, and the rim of the black metal pan under it.\n- Macro lens, shallow depth of field: the rounded edge is sharp, the rest melts into blur. Soft directional light from the upper left, so the fine grain of the faux leather reads.\n\nTHE MATERIAL\n- Smooth matte GREY faux leather with a fine grain; matte black metal below. Not black, not beige, not fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

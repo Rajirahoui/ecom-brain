@@ -1,3 +1,31 @@
 01-ilot-deux-tabourets essai 1 compte 1 code 0 (277s)
 02-fond-blanc-deux-angles essai 1 compte 1 code 124 (450s)
 02-fond-blanc-deux-angles image reprise dans generated_images/01a2128a-0554-7381-8a19-8a5276e1c153 (Codex bloqué après la génération)
+03-cotes-base essai 1 compte 1 code 0 (281s)
+04-macro-similicuir essai 1 compte 1 code 124 (450s)
+04-macro-similicuir image reprise dans generated_images/01a21290-e4d2-75e0-86ab-3a44f5b53a89 (Codex bloqué après la génération)
+06-profil essai 1 compte 1 code 124 (450s)
+06-profil image reprise dans generated_images/01a21292-8bbc-7640-b07d-14d658fbc975 (Codex bloqué après la génération)
+07-gros-plan-assise essai 1 compte 1 code 124 (450s)
+07-gros-plan-assise image reprise dans generated_images/01a21297-c52b-7a61-a36d-769fdabc5e36 (Codex bloqué après la génération)
+08-face essai 1 compte 1 code 124 (450s)
+08-face image reprise dans generated_images/01a21299-6b69-74a3-9b49-4e892cac97d2 (Codex bloqué après la génération)
+09-vue-plongeante essai 1 compte 1 code 1 (323s)
+QUOTA compte 1 -> compte 2
+09-vue-plongeante essai 2 compte 2 code 0 (120s)
+11-trois-quarts-avant essai 1 compte 2 code 0 (70s)
+10-gros-plan-pieds essai 1 compte 1 code 124 (450s)
+QUOTA compte 1 -> compte 2
+12-situation essai 1 compte 2 code 0 (99s)
+10-gros-plan-pieds essai 2 compte 2 code 0 (78s)
+01-ilot-deux-tabourets OK
+02-fond-blanc-deux-angles OK
+03-cotes-base OK
+04-macro-similicuir OK
+06-profil OK
+07-gros-plan-assise OK
+08-face OK
+09-vue-plongeante OK
+10-gros-plan-pieds OK
+11-trois-quarts-avant OK
+12-situation OK
