@@ -1,8 +1,8 @@
 # Guide « quelle hauteur d'assise » du tabouret à coque transparente et coussin blanc, vérin et socle noirs, réglable de 60 à 80 cm (Temu 609239145763237).
-# PC, 25-11. Copie du guide du N67 : deux panneaux, îlot et table haute. CONSTANTES À REPRENDRE sur le profil (K = socle de 44,4 cm).
-# Échelle prise sur le socle rond, 38,5 cm (galerie/03) : x 348 à 903 sur _travail/06-profil-brut.png, soit 14,44 px/cm.
-# Mesures sur le profil : dessus de l'assise y = 134, levier jusqu'à y = 430 environ, repose-pieds y = 729 à 776 (fixé sur le fût bas :
-# il ne bouge pas avec l'assise), colonne nue au-dessus de 460 à 720, socle à partir de y = 1005, bas du socle y = 1136. Assise de la photo ~69 cm.
+# PC, 25-11. Copie du guide du N67 : deux panneaux, îlot et table haute.
+# Échelle prise sur le socle rond, 44,4 cm (texte fournisseur) : x 411 à 857 sur _travail/06-profil-brut.png, soit 10,05 px/cm.
+# Mesures : dessus du coussin y = 412, levier jusqu'à y = 616, repose-pieds y = 826 à 859 (fixé sur le fût bas), colonne nue 630-815 au-dessus,
+# socle à partir de y = 1040, bas du socle y = 1181. Assise de la photo ~76,5 cm. Coque transparente (~228) : remplissage au seuil 18, pas 28.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -19,20 +19,21 @@ def D(s, w='Regular'):
 src = Image.open(SRC).convert('RGB'); W, H = src.size; px = src.load()
 ff = src.copy()
 for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)]:
-    ImageDraw.floodfill(ff, c, (255, 0, 255), thresh=28)
+    ImageDraw.floodfill(ff, c, (255, 0, 255), thresh=18)   # N71 : coque transparente vers 225-231, à garder
 fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
+        if y > 1120 and max(px[x, y]) >= 120: mp[x, y] = 0   # N71 : près du sol, socle noir seul, pas son ombre grise
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1136         # sol = bas du socle (mesuré sur 06-profil-brut.png)
-SEAT = 134                                         # dessus de l'assise
-K = (903 - 348) / 38.5                             # px par cm : le socle mesure 38,5 cm (galerie/03)
+bb = m.getbbox(); TOP, SOL = bb[1], 1181         # sol = bas du socle (mesuré sur 06-profil-brut.png)
+SEAT = 412                                         # dessus du coussin
+K = (857 - 411) / 44.4                             # px par cm : le socle mesure 44,4 cm (texte fournisseur)
 PHOTO_CM = (SOL - SEAT) / K                        # hauteur d'assise de la photo (~64 cm)
 
 # Colonne seule, sans levier ni repose-pieds : 575-840 (sous le levier) puis 885-1075 (sous le repose-pieds).
-ZONES = [(460, 720)]                # colonne nue AU-DESSUS du repose-pieds : le repose-pieds reste à sa hauteur (fût bas)
-TRANCHE = (470, 710)                               # tranche de colonne nue au-dessus du repose-pieds, répétée pour rallonger
+ZONES = [(630, 815)]                # colonne nue AU-DESSUS du repose-pieds : le repose-pieds reste à sa hauteur (fût bas)
+TRANCHE = (640, 800)                               # tranche de colonne nue au-dessus du repose-pieds, répétée pour rallonger
 def silhouette(assise_cm):
     delta = int(round((assise_cm - PHOTO_CM) * K))
     if delta >= 0:                                   # rallonger : la tranche est insérée sous le repose-pieds

@@ -178,7 +178,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N68 | `tabouret-blanc-assise-ronde-effet-bois-64-cm` | 603390742500900 | D20 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413411770693 (sans dossier, cadre blanc ; pas de photo fournisseur sur fond blanc ; carte avis 5★ en 4 lignes en haut) |
 | N69 | `tabouret-exterieur-accoudoirs-resine-noire-62-cm` | 603602789749557 | D22 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413505126725 (même modèle que le B2 gris, en noir ; dos d'après le gris ; aucun avis) |
 | N70 | `tabouret-pliant-plastique-gris-effet-rotin-80-cm` | 604041161595902 | D26 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413541925189 (pliant sans dossier, pieds en X ; logo galerie/11 jamais utilisé ; quantité à vérifier ; aucun avis) |
-| N71 | `tabouret-transparent-coussin-blanc-pied-noir-60-80-cm` | 609239145763237 | D21 | en file (25-11 ; coque transparente, réglable 60-80 ; pas de dos ; aucun avis ; pas de schéma) |
+| N71 | `tabouret-transparent-coussin-blanc-pied-noir-60-80-cm` | 609239145763237 | D21 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413593796933 (coque transparente, réglable 60-80 ; guide deux panneaux ; aucun avis) |
 | N72 | `tabouret-coeur-velours-cotele-rouge-reglable` | 609773600766995 | D11 | en file (25-11 ; dossier cœur, réglable 61-82,5, chrome ; pas de dos ; aucun avis) |
 | N73 | `tabouret-coeur-velours-cotele-vert-reglable` | 609773600766995 | D2 | en file (25-11 ; dossier cœur, réglable 61-82,5, chrome ; pas de dos ; aucun avis) |
 | N74 | `tabouret-coeur-velours-cotele-beige-reglable` | 609773600766995 | D14 | en file (25-11 ; dossier cœur, réglable 61-82,5, chrome ; pas de dos ; aucun avis) |
