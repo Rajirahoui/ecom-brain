@@ -8,6 +8,13 @@ updated: 2026-11-24
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-25] : Campagne 34, le sur-mesure du quotidien
+
+- **Consigne de Raji** : continuer à chercher, règles et sourcing AliExpress inchangés.
+- **Hypothèse** : le sur-mesure échappe aux deux murs de c31-c33. **Elle tombe** : rideau, tapis et matelas sur mesure ont 7 à 10 spécialistes ; store, voilage et housse de canapé sur mesure sont sous 100 € de Q3. Porte de poulailler automatique : 6 spécialistes, AliExpress et Temu en direct.
+- **Captcha Google** au Shopping vers la 55e requête de la journée : arrêt, non résolu. Motorisation de portail et de porte de garage restent à relever.
+- **Prochaine étape** : reprendre le relevé Shopping après le captcha.
+
 ## [2026-11-25] : Campagne 33, entonnoir automatique sur AliExpress
 
 - **Choix de Raji** : rester sur AliExpress, sans changer les règles.

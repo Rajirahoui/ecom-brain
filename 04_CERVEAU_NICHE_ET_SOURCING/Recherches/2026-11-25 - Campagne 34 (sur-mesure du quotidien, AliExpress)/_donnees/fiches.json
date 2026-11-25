@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "campagne": {
+  "titre": "Campagne 34 : sur-mesure du quotidien, AliExpress × Google",
+  "canal": "google",
+  "marche": "FR",
+  "date": "2026-11-25"
+ },
+ "fiches": [
+  {
+   "id": "rideau-sur-mesure",
+   "nom": "Rideau sur mesure",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Trop de spécialistes : Sophora Déco, Moondream, Stores-et-Rideaux, Bonsoirs, Madura, Rideaux-sur-mesure.fr, schuette, Atelier Varenne…",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": 55.51,
+    "cout_livre": null,
+    "plancher_detail_fr": 10.97,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+     "date": "2026-11-25"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28 (Q1 39,76 €, médiane 55,51 €, Q3 124,62 €)",
+     "date": "2026-11-25"
+    }
+   },
+   "vetos": [
+    {
+     "code": "Concurrence",
+     "libelle": "Trop de spécialistes : Sophora Déco, Moondream, Stores-et-Rideaux, Bonsoirs, Madura, Rideaux-sur-mesure.fr, schuette, Atelier Varenne…",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "voilage-sur-mesure",
+   "nom": "Voilage sur mesure",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 99,00 € ; et Madura (27 offres), Sophora Déco, Stores-Discount, Stores-et-Rideaux",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": 49.08,
+    "cout_livre": null,
+    "plancher_detail_fr": 0.28,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+     "date": "2026-11-25"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28 (Q1 24,59 €, médiane 49,08 €, Q3 99,00 €)",
+     "date": "2026-11-25"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 99,00 € ; et Madura (27 offres), Sophora Déco, Stores-Discount, Stores-et-Rideaux",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "store-sur-mesure",
+   "nom": "Store sur mesure",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 40,01 € ; schuette (47 offres), Stores-et-Rideaux (44), Domondo",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": 26.99,
+    "cout_livre": null,
+    "plancher_detail_fr": 4.99,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+     "date": "2026-11-25"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28 (Q1 18,76 €, médiane 26,99 €, Q3 40,01 €)",
+     "date": "2026-11-25"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 40,01 € ; schuette (47 offres), Stores-et-Rideaux (44), Domondo",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "housse-de-canape-sur-mesure",
+   "nom": "Housse de canapé sur mesure",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "G8 : Q3 Shopping 77,01 € ; Temu, Housse Design, Le Coin Des Housses, Onekover, Mesuroo, My Housse, Maxihousses",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": 45.53,
+    "cout_livre": null,
+    "plancher_detail_fr": 0.03,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+     "date": "2026-11-25"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28 (Q1 34,00 €, médiane 45,53 €, Q3 77,01 €)",
+     "date": "2026-11-25"
+    }
+   },
+   "vetos": [
+    {
+     "code": "G8",
+     "libelle": "G8 : Q3 Shopping 77,01 € ; Temu, Housse Design, Le Coin Des Housses, Onekover, Mesuroo, My Housse, Maxihousses",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "tapis-sur-mesure",
+   "nom": "Tapis sur mesure",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Trop de spécialistes : Décorasol, floordirekt, Inspiration-Luxe, La Maison Bineau, Saint-Maclou, Rugvista, Wool & Wire, Nordic Knots…",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": 99.47,
+    "cout_livre": null,
+    "plancher_detail_fr": 1.0,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+     "date": "2026-11-25"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28 (Q1 35,78 €, médiane 99,47 €, Q3 260,00 €)",
+     "date": "2026-11-25"
+    }
+   },
+   "vetos": [
+    {
+     "code": "Concurrence",
+     "libelle": "Trop de spécialistes : Décorasol, floordirekt, Inspiration-Luxe, La Maison Bineau, Saint-Maclou, Rugvista, Wool & Wire, Nordic Knots…",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "matelas-sur-mesure",
+   "nom": "Matelas sur mesure",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Trop de spécialistes : Hevea Selection, Topfoams, Atelier de Morphée, Matelas No Stress, Litier Français, Coreme, Bultex, Tediber… ; Q3 706 € au-dessus du plafond",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": 297.0,
+    "cout_livre": null,
+    "plancher_detail_fr": 1.25,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+     "date": "2026-11-25"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28 (Q1 96,00 €, médiane 297,00 €, Q3 706,10 €)",
+     "date": "2026-11-25"
+    }
+   },
+   "vetos": [
+    {
+     "code": "Concurrence",
+     "libelle": "Trop de spécialistes : Hevea Selection, Topfoams, Atelier de Morphée, Matelas No Stress, Litier Français, Coreme, Bultex, Tediber… ; Q3 706 € au-dessus du plafo",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "porte-de-poulailler-automatique",
+   "nom": "Porte de poulailler automatique",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "ecarte",
+   "rang": null,
+   "raison": "Trop de spécialistes : Ferme de Beaumont (16 offres), Poulailler Sûr, Le Portier des Poules, Picorine, Galléo, Poulailler direct ; AliExpress et Temu vendent en direct au Shopping ; Q3 139 €",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": 79.74,
+    "cout_livre": null,
+    "plancher_detail_fr": 21.39,
+    "frais_variables_ht": null
+   },
+   "sources": {
+    "prix_vente_ttc": {
+     "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+     "date": "2026-11-25"
+    },
+    "plancher_detail_fr": {
+     "outil": "google shopping udm=28 (Q1 45,12 €, médiane 79,74 €, Q3 139,00 €)",
+     "date": "2026-11-25"
+    }
+   },
+   "vetos": [
+    {
+     "code": "Concurrence",
+     "libelle": "Trop de spécialistes : Ferme de Beaumont (16 offres), Poulailler Sûr, Le Portier des Poules, Picorine, Galléo, Poulailler direct ; AliExpress et Temu vendent en",
+     "etat": "tombe"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "motorisation-de-portail",
+   "nom": "Motorisation de portail",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "a_mesurer",
+   "rang": null,
+   "raison": "Non relevé : captcha Google au relevé Shopping (25/11), à reprendre",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {},
+   "vetos": [
+    {
+     "code": "Non relevé",
+     "libelle": "Non relevé : captcha Google au relevé Shopping (25/11), à reprendre",
+     "etat": "en_attente"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  },
+  {
+   "id": "motorisation-de-porte-de-garage",
+   "nom": "Motorisation de porte de garage",
+   "canal": "google",
+   "reference": false,
+   "pays": "FR",
+   "verdict": "a_mesurer",
+   "rang": null,
+   "raison": "Non relevé : captcha Google au relevé Shopping (25/11), à reprendre",
+   "mesures": {
+    "volume_fr": null,
+    "cpc": null,
+    "difficulte": null,
+    "intention": null,
+    "ads_actives": null,
+    "ads_plus_un_mois": null,
+    "ads_inactives": null,
+    "courbe_4_semaines": null,
+    "prix_vente_ttc": null,
+    "cout_livre": null,
+    "plancher_detail_fr": null,
+    "frais_variables_ht": null
+   },
+   "sources": {},
+   "vetos": [
+    {
+     "code": "Non relevé",
+     "libelle": "Non relevé : captcha Google au relevé Shopping (25/11), à reprendre",
+     "etat": "en_attente"
+    }
+   ],
+   "grille": null,
+   "concurrents": [],
+   "delai_fournisseur": null
+  }
+ ]
+}
