@@ -196,7 +196,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N86 | `tabouret-vintage-marron-sans-dossier-reglable-64-85-cm` | 609283169221702 | D8 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415108825413 ; sans dossier réglable, demi-anneau qui suit l'assise ; prise greffée sur 12 ; guide 2 panneaux ; aucun avis |
 | N87 | `tabouret-bois-noyer-sans-dossier-assise-creme-74-cm` | 606749474023879 | D1 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415209783621 ; sans dossier, bois noyer, anneau en bois ; prises greffées sur 01 et 12 ; cote 74 cm seule ; aucun avis |
 | N88 | `tabouret-sans-dossier-selle-similicuir-noir-71-cm` | 607161790875566 | D17 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415400067397 ; sans dossier, assise selle noire ; prises greffées sur 01 et 12 ; cote 71,5 cm seule ; aucun avis |
-| N89 | `tabouret-sans-dossier-similicuir-noir-assise-incurvee-61-cm-lot-4` | 607419589593618 | D13 | en file (25-11 ; N81 en tout noir ; repose-pieds en cadre, pas en H : fiche corrigée ; aucun avis) |
+| N89 | `tabouret-sans-dossier-similicuir-noir-assise-incurvee-61-cm-lot-4` | 607419589593618 | D13 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415461441861 ; N81 en noir ; repose-pieds en cadre (fiche corrigée) ; prises greffées sur 01 et 12 ; aucun avis |
 | N90 | `tabouret-accoudoirs-velours-gris-losanges-pieds-chromes-67-cm` | 604024250156590 | D20 | en file (25-11 ; accoudoirs, velours gris losanges, pieds chromés ; pas de vue de dos ; aucun avis) |
 | N91 | `tabouret-65-cm-similicuir-gris-dossier-pieds-noirs-lot-4` | 609100633052155 | D22 | en file (25-11 ; petit dossier sur deux tiges, pieds fins noirs ; vrai dos ; aucun avis) |
 
