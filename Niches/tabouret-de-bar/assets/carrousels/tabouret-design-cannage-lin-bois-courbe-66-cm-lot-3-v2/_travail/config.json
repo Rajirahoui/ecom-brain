@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar design : dossier horizontal arrondi (en forme de pilule) en cannage synthétique couleur naturelle encadré de bois cintré teinte noyer, tenu par deux montants plats en métal noir vissés au dos et coudés sous l'assise ; coussin rond épais en lin beige très clair ; quatre pieds en bois cintré teinte noyer, recourbés vers le centre en haut, évasés ; anneau repose-pieds en métal noir ; patins ; assise fixe à 66 cm (seule cote du fournisseur, plan conseillé de 86 à 91 cm), lot de 3 (Temu 608944672055327). PC, 25-11. Pivot du fournisseur : jamais montré ni décrit (règle de Raji). Décor D18 (îlot blanc à plan en marbre noir veiné d'or : le noyer, le cannage et le lin clair ressortent). Références : 1 = galerie/04 (trois-quarts sur fond blanc), 2 = galerie/02 (de face), 3 = galerie/05 (de profil), 4 = galerie/07 (de dos), 5 = galerie/02 (aucun schéma de cotes chez le fournisseur), 6 = detail/08 (cannage et cadre noyer de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque et référence du fournisseur : jamais citées.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; only the stool matters. Image 1 = supplier picture of the stool in a three-quarter view on white: the horizontal rounded cane backrest in its walnut bentwood frame, the two black metal uprights, the thick round light beige linen cushion, the four curved walnut bentwood legs and the black footrest ring. Image 2 = the stool seen from the front. Image 3 = the stool seen from the side.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: the back of the backrest is solid walnut wood with a smaller rectangular cane window in the middle, and the two flat black metal uprights are bolted onto it.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a HORIZONTAL BACKREST shaped like a wide rounded rectangle (a pill shape, wider than tall), slightly curved: a band of WALNUT bentwood framing a panel of natural honey-coloured CANE webbing (open hexagonal weave), like images 1 and 2;\n- TWO slim flat BLACK metal uprights bolted onto the back of the backrest, running down behind the seat and bending forward under it;\n- a THICK ROUND seat CUSHION upholstered in a very light BEIGE LINEN (off-white with a visible woven texture), with soft rounded edges;\n- FOUR WALNUT bentwood legs (warm reddish-brown walnut with a visible grain), each curving inward at the top to meet under the seat, splayed outward toward the floor;\n- a round matte BLACK metal FOOTREST RING bolted to the four legs, about a quarter of the way up from the floor;\n- small black foot caps.\nSeat height 66 cm, fixed. No armrests, no swivel shown, no gas lift, no chrome, no gold, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (like image 4): the back of the backrest in solid walnut wood with a smaller rectangular window of cane webbing in the middle, the two flat black metal uprights bolted onto it and bending forward under the seat, the light beige linen cushion edge, the four curved walnut legs and the black footrest ring.",
+ "fini": "Real photograph look: warm walnut bentwood with a satin finish and visible grain, natural cane webbing, softly woven light beige linen, matte black metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the cane backrests, the light linen cushions and the curved walnut legs face the camera",
+ "decor": "D18",
+ "h": 90,
+ "ecart": 24,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 46,
+ "dossier_plan": "the tops of the backrests reach about the level of the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few green olive branches",
+  "an empty round walnut board"
+ ],
+ "prise": "on the black marble backsplash just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The walnut, the natural cane and the light beige linen stand out clearly against the white island and the black marble.",
+ "vues": {
+  "02-gauche": ", the horizontal cane backrest in its walnut frame on its two black uprights, the thick light beige linen cushion, the four curved walnut legs and the black footrest ring",
+  "02-droite": ": the stool seen from the front, the cane backrest centered above the round cushion, the curved walnut legs and the black footrest ring",
+  "06": ": the stool seen exactly from the side: the backrest edge-on on its black upright bending forward under the seat, the thick cushion edge-on, only TWO curved walnut legs (the far legs hidden exactly behind them) and the black footrest ring seen edge-on",
+  "08": ": the cane backrest centered above the round linen cushion, the four curved walnut legs symmetrical and the round black footrest ring"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "walnut legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-cannage",
+  "refs": [
+   "refs/6-fournisseur-cannage.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the cane backrest in its walnut frame seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one upper corner of the backrest.\n\nCOMPOSITION\n- The rounded corner of the walnut bentwood frame fills the frame, the natural cane webbing inside it with its open hexagonal weave catching the light, a hint of the light beige linen cushion blurred below.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the walnut grain and the cane strands read.\n\nTHE MATERIAL\n- Warm reddish-brown WALNUT bentwood with a satin finish; natural honey-coloured CANE webbing. Not black, not white, not plastic-looking.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

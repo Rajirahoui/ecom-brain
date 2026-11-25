@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar à coque rembourrée (bouclette crème, arceau doré) : assise de 42 cm et dossier étroit et haut d'une seule pièce ; arceau en tube rond de métal qui fait le tour du dossier et forme les accoudoirs (54,7 cm), puis redescend sur les côtés de l'assise ; quatre pieds plats en bois cintré teinte noyer, inclinés ; repose-pieds en cadre carré du même métal à 25,5 cm du sol ; assise fixe à 67,5 cm, hauteur totale 88 cm, 48 x 44 cm au sol, lot de 2 (Temu 609494427878988 ; même annonce pour la bouclette crème / doré N99 et le similicuir marron / noir N100). PC, 25-11. Pivot éventuel : jamais montré ni décrit (règle de Raji). Décor D20 (îlot bleu nuit à plan en marbre blanc épais, parquet foncé en chevrons). Références : 1 = galerie/06.jpg, 2 = galerie/02.jpg, 3 = galerie/07.jpg, 5 = galerie/05.jpg, 6 = galerie/08.jpg (titre allemand du schéma ignoré). Pas de vue de dos chez le fournisseur : 9 = trois-quarts droite, 10 = gros plan du piètement. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the decor objects), only the stools matter. Image 1 = supplier picture of one stool on white in a three-quarter view: the cream bouclé shell with its narrow tall backrest, the thin gold hoop forming the back and the armrests, the four walnut legs and the gold square footrest. Image 2 = supplier picture of two of them at a kitchen island. Image 3 = supplier close-up of the gold hoop around the backrest.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a one-piece upholstered SHELL: a seat about 42 cm wide and, rising from its back edge, a NARROW TALL BACKREST band, slightly curved like a spoon, all covered in soft CREAM BOUCLÉ fabric (an off-white with small looped curls and a nubby texture), like images 1 to 3. Not white, not grey, not beige-brown;\n- a thin ROUND polished GOLD metal TUBE HOOP: it runs horizontally around the back at the height of the top of the backrest, a little behind it, comes forward on both sides as two slim armrests, then bends down to the sides of the seat; 54.7 cm wide at the armrests;\n- FOUR flat WALNUT bentwood legs (warm walnut with a visible grain), slightly splayed;\n- a SQUARE FOOTREST FRAME of thin round polished GOLD tube joining the four legs, 25.5 cm above the floor;\n- small black foot caps.\nSeat height 67.5 cm, fixed; total height 88 cm; footprint 48 x 44 cm. No swivel shown, no gas lift, no tufting, no buttons, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft cream bouclé fabric with its natural texture, polished gold metal tube, warm walnut bentwood. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the cream bouclé shells, the gold hoops and the walnut legs face the camera",
+ "decor": "D20",
+ "h": 92,
+ "ecart": 25,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 55,
+ "dossier_plan": "the tops of the backrests and of the hoops stay a little below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white tulips",
+  "an empty round light oak board"
+ ],
+ "prise": "on the white wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The cream bouclé, the gold hoops and the walnut legs stand out clearly against the navy island and the white marble.",
+ "vues": {
+  "02-gauche": ", the cream bouclé shell with its narrow tall backrest, the thin gold hoop around it forming the armrests, the four walnut legs and the gold square footrest",
+  "02-droite": ": the stool seen from the front, the narrow backrest centered, the gold hoop on both sides as armrests, the walnut legs and the footrest",
+  "06": ": the stool seen exactly from the side: the narrow backrest and the seat of the shell edge-on, the gold hoop seen from the side going from the back to the armrest and down to the seat, only TWO walnut legs (the far legs hidden exactly behind them) and the side rail of the footrest low down",
+  "08": ": the narrow backrest centered above the seat, the gold hoop symmetrical on both sides, the four walnut legs symmetrical and the front rail of the footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "walnut legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the four flat walnut legs, the square gold footrest frame joining them and the small black foot caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-bouclette",
+  "refs": [
+   "refs/6-fournisseur-bouclette.jpg",
+   "refs/3-fournisseur-arceau.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the seat seen closer. Image 2 = the gold hoop around the backrest. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the place where the backrest rises from the seat.\n\nCOMPOSITION\n- The curve where the narrow backrest rises from the seat fills the frame, the cream bouclé texture clearly visible, the thin gold hoop passing at one side, softly out of focus.\n- Macro lens, shallow depth of field: the curve is sharp, the rest melts into blur. Soft directional light from the upper left, so the texture reads.\n\nTHE MATERIAL\n- soft CREAM BOUCLÉ fabric (an off-white with small looped curls and a nubby texture); polished gold metal tube. Not white, not grey, not beige-brown.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

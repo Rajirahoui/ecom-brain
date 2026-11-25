@@ -203,8 +203,11 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N93 | `tabouret-cuir-noir-bois-barreaux-65-cm` | 609855205129271 | D11 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415863144773 ; N60 en cuir noir, barreaux tournés ; vrai dos ; prise greffée sur 12 ; cuir à confirmer ; aucun avis |
 | N94 | `tabouret-rond-noir-pieds-acier-noir-65-cm` | 603805206811746 | D10 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415985140037 ; rond noir effet bois ; prises greffées sur 01 et fond 12 ; carte avis « Bon produit. Merci » |
 | N95 | `tabouret-rond-bois-vieilli-pieds-acier-noir-65-cm` | 603805206811746 | D24 | brouillon créé (2026-11-25, PC), 12 médias, gid 16416104120645 ; rond bois vieilli effet bois ; prises greffées sur 01 et fond 12 ; carte avis « Parfait… » (accent corrigé) |
-| N96 | `tabouret-rond-chene-grege-pieds-acier-noir-65-cm` | 603805206811746 | D26 | en file (25-11 ; rond sans dossier, pieds acier carré noir ; effet bois ; avis réel → carte) |
+| N96 | `tabouret-rond-chene-grege-pieds-acier-noir-65-cm` | 603805206811746 | D26 | brouillon créé (2026-11-25, PC), 12 médias, gid 16417259946309 ; rond chêne grège effet bois ; prise greffée sur le fond 12 ; carte avis « Très bien » |
 | N97 | `tabouret-velours-gris-cadre-dore-65-cm-lot-6` | 605901167688913 | D14 | en file (25-11 ; velours gris, cadre doré, piètement en H ; pas de vue de dos ; aucun avis) |
+| N98 | `tabouret-design-cannage-lin-bois-courbe-66-cm-lot-3` | 608944672055327 | D18 | en file (25-11 ; dossier cannage cadre noyer, coussin lin beige, pieds bois courbé, anneau noir ; vrai dos ; aucun avis ; guide sur le plan de la fiche, 86 à 91 cm) |
+| N99 | `tabouret-bouclette-creme-arceau-dore-pieds-bois-67-cm` | 609494427878988 | D20 | en file (25-11 ; coque bouclette crème, arceau doré, pieds bois ; pas de vue de dos ; aucun avis) |
+| N100 | `tabouret-simili-marron-arceau-noir-pieds-bois-67-cm` | 609494427878988 | D17 | en file (25-11 ; coque similicuir marron, arceau noir, pieds bois ; pas de vue de dos ; aucun avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.

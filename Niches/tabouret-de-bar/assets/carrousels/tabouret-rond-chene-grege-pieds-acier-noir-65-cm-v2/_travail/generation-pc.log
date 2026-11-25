@@ -52,3 +52,43 @@ QUOTA compte 1 -> compte 2
 10-gros-plan-pieds QUOTA
 11-trois-quarts-avant QUOTA
 12-fond-avis QUOTA
+07-gros-plan-assise essai 1 compte 1 code 1 (210s)
+QUOTA compte 1 -> compte 2
+07-gros-plan-assise essai 2 compte 2 code 1 (60s)
+06-profil essai 1 compte 1 code 124 (450s)
+06-profil QUOTA
+07-gros-plan-assise QUOTA
+08-face QUOTA
+09-vue-plongeante QUOTA
+10-gros-plan-pieds QUOTA
+11-trois-quarts-avant QUOTA
+12-fond-avis QUOTA
+07-gros-plan-assise essai 1 compte 1 code 124 (450s)
+QUOTA compte 1 -> compte 2
+06-profil essai 1 compte 1 code 124 (450s)
+QUOTA compte 1 -> compte 2
+06-profil essai 2 compte 2 code 1 (59s)
+07-gros-plan-assise essai 2 compte 2 code 1 (62s)
+06-profil QUOTA
+07-gros-plan-assise QUOTA
+08-face QUOTA
+09-vue-plongeante QUOTA
+10-gros-plan-pieds QUOTA
+11-trois-quarts-avant QUOTA
+12-fond-avis QUOTA
+07-gros-plan-assise essai 1 compte 1 code 0 (268s)
+06-profil essai 1 compte 1 code 124 (450s)
+06-profil image reprise dans generated_images/01a213c1-063d-7593-8a4a-4a6c8c39287e (Codex bloqué après la génération)
+08-face essai 1 compte 1 code 0 (210s)
+09-vue-plongeante essai 1 compte 1 code 0 (216s)
+11-trois-quarts-avant essai 1 compte 1 code 0 (213s)
+10-gros-plan-pieds essai 1 compte 1 code 124 (450s)
+10-gros-plan-pieds image reprise dans generated_images/01a213c8-50b1-76e3-93eb-8a882ee2bbea (Codex bloqué après la génération)
+12-fond-avis essai 1 compte 1 code 0 (327s)
+06-profil OK
+07-gros-plan-assise OK
+08-face OK
+09-vue-plongeante OK
+10-gros-plan-pieds OK
+11-trois-quarts-avant OK
+12-fond-avis OK
