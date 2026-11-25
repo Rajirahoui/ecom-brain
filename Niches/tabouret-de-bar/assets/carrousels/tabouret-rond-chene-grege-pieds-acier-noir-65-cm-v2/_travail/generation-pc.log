@@ -30,3 +30,14 @@ QUOTA compte 1 -> compte 2
 10-gros-plan-pieds QUOTA
 11-trois-quarts-avant QUOTA
 12-fond-avis QUOTA
+06-profil essai 1 compte 1 code 1 (175s)
+QUOTA compte 1 -> compte 2
+06-profil essai 2 compte 2 code 1 (82s)
+07-gros-plan-assise essai 1 compte 1 code 124 (450s)
+06-profil QUOTA
+07-gros-plan-assise QUOTA
+08-face QUOTA
+09-vue-plongeante QUOTA
+10-gros-plan-pieds QUOTA
+11-trois-quarts-avant QUOTA
+12-fond-avis QUOTA
