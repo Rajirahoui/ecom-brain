@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en similicuir noir rembourré : dossier haut et droit (35 cm) à surpiqûres horizontales, assise 43 x 39 cm à surpiqûres, quatre pieds fins en métal noir, repose-pieds en H (barres latérales et traverse), assise fixe à 65 cm, hauteur totale 100 cm, 43 x 52 cm, lot de 4 (Temu 608866557367536). PC, 25-11. Décor D16 (îlot bleu ciel cannelé, marbre blanc : le noir ressort). Références : 1 = galerie/04 (trois-quarts sur fond blanc), 2 = galerie/03 (de face), 3 = galerie/02 (quatre tabourets), 4 = galerie/05 (trois-quarts arrière : vraie vue de dos), 5 = galerie/03 (pas de schéma : cotes du texte fournisseur, 100 cm et 65 cm), 6 = galerie/06 (assise de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque et nom de modèle de l'annonce : jamais cités.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; only the stools matter. Image 1 = supplier picture of the stool on white in a three-quarter view: its exact shape, the tall straight black faux-leather backrest with horizontal stitched lines, the padded seat, the thin black legs and the H-shaped footrest. Image 2 = supplier picture of the same stool seen from the front. Image 3 = supplier picture of four of these stools.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind in a three-quarter view: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool upholstered in smooth BLACK faux leather with a soft satin sheen, like images 1 to 3. Not glossy patent, not fabric, not brown;\n- a TALL, STRAIGHT, slightly reclined BACKREST (about 35 cm high), its front padded and divided by three or four HORIZONTAL stitched lines; the back of the backrest is plain smooth black faux leather;\n- a padded SEAT (43 x 39 cm) with a few stitched lines running from front to back, its front edge softly rounded;\n- FOUR thin straight BLACK matte metal legs joined low down by black footrest bars in an H (one bar on each side and one across the middle), like images 1 and 2; small black floor caps.\nSeat height 65 cm, fixed; total height 100 cm; footprint 43 x 52 cm. No armrests, no buttons, no wood, no chrome, no gold, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the plain smooth back of the tall backrest in black faux leather, the edge of the seat, the four thin black legs and the H-shaped footrest bars.",
+ "fini": "Real photograph look: smooth black faux leather with a soft satin sheen and padded stitched lines, thin matte black metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the tall stitched backrests and the seats face the camera",
+ "decor": "D16",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 43,
+ "dossier_plan": "the tall backrests rise clearly above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white roses",
+  "a small glass bowl of green apples"
+ ],
+ "prise": "on the wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The black faux-leather stools stand out clearly against the pale sky-blue fluted island and the white marble.",
+ "vues": {
+  "02-gauche": ", the tall stitched backrest, the padded seat, the four thin black legs and the H-shaped footrest bars",
+  "02-droite": ": the tall stitched backrest seen from the front, the seat, the thin black legs and the footrest bars",
+  "06": ": the stool seen exactly from the side: the tall backrest slightly reclined, the seat edge-on, only TWO thin black legs (the far legs hidden exactly behind them) and the side footrest bar",
+  "08": ": the tall backrest with its horizontal stitched lines centered above the seat, the legs symmetrical and the footrest bars"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-similicuir",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the black faux-leather seat with its stitched lines, seen close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the seat where it meets the backrest.\n\nCOMPOSITION\n- The padded black seat runs diagonally across the frame, its stitched lines sinking softly into the padding, the base of the backrest rising at the back.\n- Macro lens, shallow depth of field: one stitched line is sharp, the rest melts into blur. Soft directional light from the upper left, so the satin sheen and the fine grain of the faux leather read.\n\nTHE MATERIAL\n- Smooth black faux leather, fine grain, soft satin sheen. NOT glossy patent, NOT fabric, NOT brown.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
