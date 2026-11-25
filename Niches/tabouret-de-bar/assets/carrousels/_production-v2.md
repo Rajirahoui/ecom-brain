@@ -179,9 +179,10 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N69 | `tabouret-exterieur-accoudoirs-resine-noire-62-cm` | 603602789749557 | D22 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413505126725 (même modèle que le B2 gris, en noir ; dos d'après le gris ; aucun avis) |
 | N70 | `tabouret-pliant-plastique-gris-effet-rotin-80-cm` | 604041161595902 | D26 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413541925189 (pliant sans dossier, pieds en X ; logo galerie/11 jamais utilisé ; quantité à vérifier ; aucun avis) |
 | N71 | `tabouret-transparent-coussin-blanc-pied-noir-60-80-cm` | 609239145763237 | D21 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413593796933 (coque transparente, réglable 60-80 ; guide deux panneaux ; aucun avis) |
-| N72 | `tabouret-coeur-velours-cotele-rouge-reglable` | 609773600766995 | D11 | en file (25-11 ; dossier cœur, réglable 61-82,5, chrome ; pas de dos ; aucun avis) |
-| N73 | `tabouret-coeur-velours-cotele-vert-reglable` | 609773600766995 | D2 | en file (25-11 ; dossier cœur, réglable 61-82,5, chrome ; pas de dos ; aucun avis) |
+| N72 | `tabouret-coeur-velours-cotele-rouge-reglable` | 609773600766995 | D11 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413662544197 (dossier cœur, réglable 61-82,5, chrome ; aucun avis ; couleur et lot à vérifier au panier) |
+| N73 | `tabouret-coeur-velours-cotele-vert-reglable` | 609773600766995 | D2 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413671752005 (dossier cœur, réglable 61-82,5, chrome ; aucun avis ; couleur et lot à vérifier au panier) |
 | N74 | `tabouret-coeur-velours-cotele-beige-reglable` | 609773600766995 | D14 | en file (25-11 ; dossier cœur, réglable 61-82,5, chrome ; pas de dos ; aucun avis) |
+| N75 | `tabouret-bois-courbe-simili-marron-reglable` | 606599015976875 | D10 | en file (25-11 ; assise ronde marron, dossier bas en bois courbé, réglable 62-83 ; vrai dos ; carte avis 5★ coloris noir) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
