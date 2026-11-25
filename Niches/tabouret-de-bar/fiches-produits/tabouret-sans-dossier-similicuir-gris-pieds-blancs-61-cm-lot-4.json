@@ -25,7 +25,7 @@
   "Plan conseillé|85 à 90 cm",
   "Encombrement au sol|40,4 × 33 cm",
   "Piètement|blanc, quatre pieds droits",
-  "Repose-pieds|traverses en H",
+  "Repose-pieds|cadre de quatre traverses",
   "Patins|anti-rayures",
   "Charge annoncée|109 kg par tabouret (donnée du fabricant)",
   "Contenu|4 tabourets"
@@ -37,7 +37,7 @@
   "Il est vendu par combien ?|Par lot de 4 tabourets identiques.",
   "Et si la hauteur ne va pas ?|Vous avez 14 jours après réception pour nous le retourner."
  ],
- "description_html": "<p><strong>Un tabouret de bar sans dossier</strong> à l'assise incurvée en similicuir gris, épaisse de 8 cm, sur un piètement blanc. Assise à 61 cm. Vendu par lot de 4.</p><h2>Le tabouret de bar sans dossier à assise incurvée</h2><ul><li>Une assise en similicuir gris, creusée au centre et relevée aux deux bouts.</li><li>Un rembourrage de 8 cm, marqué d'une couture en croix.</li><li>Un piètement blanc à quatre pieds et un repose-pieds en H.</li></ul><h2>Un tabouret de bar de 61 cm pour l'îlot de cuisine</h2><p>L'assise à 61 cm va avec <strong>un îlot ou un comptoir de 85 à 90 cm</strong>. Au sol, il n'occupe que 40,4 × 33 cm. Des patins protègent le parquet.</p><h2>Un tabouret de bar sans dossier qui se range sous le plan</h2><p>Sans dossier, il <strong>se glisse entièrement sous l'îlot</strong> et libère le passage. Le gris et le blanc vont avec une cuisine claire ou scandinave. Le fabricant annonce 109 kg par tabouret.</p><p>Voyez tous nos <a href=\"/collections/tabouret-de-bar-sans-dossier\">tabourets de bar sans dossier</a>. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.</p>",
+ "description_html": "<p><strong>Un tabouret de bar sans dossier</strong> à l'assise incurvée en similicuir gris, épaisse de 8 cm, sur un piètement blanc. Assise à 61 cm. Vendu par lot de 4.</p><h2>Le tabouret de bar sans dossier à assise incurvée</h2><ul><li>Une assise en similicuir gris, creusée au centre et relevée aux deux bouts.</li><li>Un rembourrage de 8 cm, marqué d'une couture en croix.</li><li>Un piètement blanc à quatre pieds, avec un repose-pieds en cadre sur les quatre côtés.</li></ul><h2>Un tabouret de bar de 61 cm pour l'îlot de cuisine</h2><p>L'assise à 61 cm va avec <strong>un îlot ou un comptoir de 85 à 90 cm</strong>. Au sol, il n'occupe que 40,4 × 33 cm. Des patins protègent le parquet.</p><h2>Un tabouret de bar sans dossier qui se range sous le plan</h2><p>Sans dossier, il <strong>se glisse entièrement sous l'îlot</strong> et libère le passage. Le gris et le blanc vont avec une cuisine claire ou scandinave. Le fabricant annonce 109 kg par tabouret.</p><p>Voyez tous nos <a href=\"/collections/tabouret-de-bar-sans-dossier\">tabourets de bar sans dossier</a>. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.</p>",
  "tags": [
   "tabouret-de-bar-sans-dossier",
   "tabouret-de-bar-gris",
@@ -63,7 +63,8 @@
   "Cotes en pouces converties (schéma galerie/02) : assise 24\" = 61 cm, assise 19,7 × 12,8\" = 50 × 32,5 cm, rembourrage 3,2\" = 8 cm, base 15,9 × 13\" = 40,4 × 33 cm, 240 lbs = 109 kg.",
   "Matière du piètement non précisée (bois ou métal) : la fiche dit « piètement blanc ».",
   "Revêtement annoncé « cuir PVC » : la fiche dit similicuir.",
-  "Une marque figure sur l'annonce Temu : aucune mention sur la fiche ni dans les images."
+  "Une marque figure sur l'annonce Temu : aucune mention sur la fiche ni dans les images.",
+  "Repose-pieds : les photos (galerie/01, 02, 05) montrent un cadre de quatre traverses rondes vissées aux pieds, pas un H. Fiche corrigée le 25-11."
  ],
  "carrousel_cfg": {
   "refs_produit": [

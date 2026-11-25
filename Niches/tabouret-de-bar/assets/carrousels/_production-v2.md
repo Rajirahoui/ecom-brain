@@ -185,9 +185,14 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N75 | `tabouret-bois-courbe-simili-marron-reglable` | 606599015976875 | D10 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413951164741 (assise ronde marron, dossier bas en bois courbé, réglable 62-83 ; vrai dos ; carte avis 5★ coloris noir) |
 | N76 | `tabouret-accoudoirs-effet-rotin-lin-beige-reglable` | 609430003359764 | D19 | brouillon créé (2026-11-25, PC), 12 médias, gid 16414037410117 (coque effet rotin miel à accoudoirs, coussin lin, bronze ; réglable 65-85 ; vrai dos ; aucun avis) |
 | N77 | `tabouret-design-simili-croco-blanc-strass-reglable` | 609576032248966 | D9 | brouillon créé (2026-11-25, PC), 12 médias, gid 16414100816197 (croco blanc, 5 strass, chrome ; réglable 64-87 ; vrai dos ; aucun avis) |
-| N78 | `tabouret-chenille-marron-clair-arceau-dore-65-cm` | 609855205131518 | D18 | en file (25-11 ; arceau doré, pieds noirs à embouts dorés, repose-pieds en Y ; vrai dos ; aucun avis ; couleur à vérifier) |
+| N78 | `tabouret-chenille-marron-clair-arceau-dore-65-cm` | 609855205131518 | D18 | brouillon créé (2026-11-25, PC), 12 médias, gid 16414214619461 ; arceau doré, vrai dos ; prise greffée sur 01 ; aucun avis ; couleur à vérifier |
 | N79 | `tabouret-chenille-beige-arceau-dore-65-cm` | 609855205131518 | D6 | en file (25-11 ; arceau doré, pieds noirs à embouts dorés, repose-pieds en Y ; vrai dos ; aucun avis ; couleur à vérifier) |
 | N80 | `tabouret-metal-noir-empilable-61-cm-lot-4` | 609024128958007 | D25 | en file (25-11 ; version 61 cm du modèle 76 cm ; sans dossier ; avis sans texte) |
+| N81 | `tabouret-sans-dossier-similicuir-gris-pieds-blancs-61-cm-lot-4` | 608832197649046 | D3 | en file (25-11 ; sans dossier, assise selle à six panneaux ; repose-pieds en cadre, pas en H : fiche corrigée ; aucun avis) |
+| N82 | `tabouret-sans-dossier-simili-brun-pieds-noirs-78-cm-lot-4` | 607008883314794 | D27 | en file (25-11 ; sans dossier, assise ronde caramel ; 2 photos brunes seulement ; pivot jamais montré ; aucun avis propre) |
+| N83 | `tabouret-capitonne-clous-gris-pieds-bois-66-cm-lot-3` | 609654683879076 | D23 | en file (25-11 ; dossier coquille capitonné, clous argentés, pieds bois noir, anneau ; vrai dos ; pivot jamais montré ; aucun avis) |
+| N84 | `tabouret-capitonne-clous-blanc-casse-pieds-bois-66-cm-lot-3` | 609654683879076 | D5 | en file (25-11 ; dossier coquille capitonné, clous argentés, pieds bois noir, anneau ; vrai dos ; pivot jamais montré ; aucun avis) |
+| N85 | `tabouret-capitonne-clous-marron-pieds-bois-66-cm-lot-3` | 609654683879076 | D16 | en file (25-11 ; dossier coquille capitonné, clous argentés, pieds bois noir, anneau ; vrai dos ; pivot jamais montré ; aucun avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.

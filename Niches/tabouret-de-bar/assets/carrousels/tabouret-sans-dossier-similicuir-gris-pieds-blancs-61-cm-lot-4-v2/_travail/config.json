@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise rectangulaire en forme de selle (creusée au milieu du grand côté, relevée aux deux bouts), 50 x 32,5 cm, rembourrage de 8 cm, similicuir GRIS moyen avec passepoil et surpiqûres en six panneaux ; quatre pieds droits BLANCS à section carrée, légèrement écartés ; ceinture blanche sous l'assise ; repose-pieds = CADRE de quatre traverses rondes blanches vissées aux pieds (pas un H : fiche corrigée le 25-11) ; patins blancs arrondis ; assise fixe à 61 cm, 40,4 x 33 cm au sol, lot de 4 (Temu 608832197649046). PC, 25-11. Décor D3 (îlot en chêne miel cannelé : le gris et le blanc ressortent ; D23 écarté, son îlot blanc chaulé noierait les pieds blancs). Références : 1 = galerie/01 recadrée (un tabouret de trois-quarts sur fond blanc), 2 = galerie/05 (deux tabourets devant un îlot, côté long), 3 = galerie/09 (deux tabourets de plus près), 5 = galerie/02 (cotes en pouces ignorées : 61 cm, 50 x 32,5, 8 cm, 40,4 x 33), 6 = galerie/07 recadrée (similicuir de près, macro, sans le bandeau texte). Sans dossier : 9 = vue plongeante, 10 = gros plan des pieds. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen), only the stools matter. Image 1 = supplier picture of one stool on white in a three-quarter view: the thick saddle-shaped grey faux-leather seat with its piping and stitched panels, the four straight white legs and the footrest frame. Image 2 = supplier picture of two of these stools in front of a kitchen island, seen from the long side of the seat. Image 3 = supplier picture of two of them seen closer.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS counter stool: NO backrest, NO armrests;\n- the SEAT is a thick RECTANGULAR cushion (50 x 32.5 cm, 8 cm thick) with softly rounded corners, SADDLE-SHAPED: seen from the long side, its top dips gently in the middle and rises at both short ends; upholstered in smooth MEDIUM GREY faux leather with a thin piping all around the top edge; light topstitched seams divide the top into SIX panels (one seam along the length, two seams across), like image 1. Not black, not beige, not fabric;\n- FOUR straight matte WHITE legs of square section with softly rounded edges, slightly splayed;\n- a thin white apron frame just under the seat, joining the tops of the legs;\n- the FOOTREST is a closed FRAME of four ROUND white rails, one on each side, all at the same height, screwed onto the legs low down (small screw heads visible), like image 1;\n- small rounded white foot pads.\nSeat height 61 cm, fixed; footprint 40.4 x 33 cm. No swivel, no gas lift, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: smooth grey faux leather with a soft sheen and a fine grain, crisp topstitching and piping; matte white paint on the legs and rails. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the long sides of the saddle-shaped grey seats and the white legs face the camera",
+ "decor": "D3",
+ "h": 88,
+ "ecart": 26,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few sprigs of eucalyptus",
+  "an empty round light oak board"
+ ],
+ "prise": "on the warm beige plastered wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The grey seats and the white legs stand out clearly against the fluted honey-oak island front and the oak floorboards.",
+ "vues": {
+  "02-gauche": ", the saddle-shaped grey faux-leather seat with its six stitched panels, the four straight white legs and the low footrest frame",
+  "02-droite": ": the stool seen from the short end of the seat: the narrow end of the thick grey cushion, two white legs in front and the footrest rail between them",
+  "06": ": the stool seen exactly from the short end of the seat: the thick grey cushion edge-on as a flat rectangle, two straight white legs in front covering the two behind, the apron under the seat and the footrest rail low down",
+  "08": ": the long side of the seat facing the camera, its top dipping gently in the middle and rising at both ends, the four straight white legs symmetrical and the footrest frame"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "white legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four straight white legs, the four round white rails of the footrest frame screwed onto them, and the small rounded white foot pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-similicuir",
+  "refs": [
+   "refs/6-fournisseur-similicuir.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the grey faux-leather seat seen close, with its piping and stitched seams. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one end of the seat.\n\nCOMPOSITION\n- The rounded corner of the thick grey cushion fills the frame: the top of the seat rising towards the end, the thin piping along the edge, one topstitched seam crossing the top, the thick padded side below.\n- Macro lens, shallow depth of field: the piping at the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the fine grain and the soft sheen of the faux leather read.\n\nTHE MATERIAL\n- Smooth MEDIUM GREY faux leather with a fine grain and a soft sheen, crisp topstitching. Not black, not beige, not fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
