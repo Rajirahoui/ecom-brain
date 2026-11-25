@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar réglable : coque en résine tressée effet rotin couleur MIEL, à accoudoirs, faite de lamelles arrondies (barreaux verticaux tenus par des lisses courbes), coussin d'assise en lin BEIGE, vérin, levier, demi-anneau repose-pieds et socle rond en métal BRONZE VIEILLI (41 cm), assise de 65 à 85 cm, hauteur totale 89 à 109 cm, 48,8 x 48 cm, lot de 2 (Temu 609430003359764). PC, 25-11. Décor D19 (mur de briques, meubles bleu nuit, plan en chêne : le miel et le beige ressortent). Références : 1 = detail/18 (trois-quarts sur fond blanc), 2 = detail/09 (de face), 3 = detail/13 (de profil), 4 = detail/19 (de dos), 5 = galerie/02 (cotes, texte allemand ignoré), 6 = detail/20 (tressage de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Pivot éventuel : jamais montré ni décrit (règle de Raji). « Intérieur et extérieur » du texte : non repris. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; only the stools matter. Image 1 = supplier picture of the stool on white in a three-quarter view: the honey rattan-effect shell with its armrests, the beige linen cushion, the bronze lever, column, half-ring footrest and round base. Image 2 = supplier picture of the same stool seen from the front. Image 3 = supplier picture of the same stool seen from the side.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- an adjustable bar stool with a SHELL in woven resin with a RATTAN look in a warm HONEY colour: a rounded backrest that wraps forward into two ARMRESTS, made of many narrow rounded VERTICAL strips held between curved horizontal rails, with open gaps between the strips, like images 1 to 3. Not dark brown, not grey, not real wood;\n- a square-ish padded SEAT CUSHION in BEIGE LINEN (a natural oatmeal weave) lying in the shell;\n- a straight gas-lift COLUMN, a small LEVER under the seat, a HALF-RING footrest (horseshoe) about one third of the way up and a ROUND low BASE (about 41 cm across), all in ANTIQUE BRONZE metal (a dark brown-black finish with a coppery sheen);\nSeat height adjustable from 65 to 85 cm; total height 89 to 109 cm; footprint 48.8 x 48 cm. No chrome, no gold, no black plastic, no legs, no swivel mechanism shown, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the honey rattan-effect shell with its vertical strips and curved rails, the tops of the armrests, the bronze column, the half-ring footrest and the round bronze base.",
+ "fini": "Real photograph look: honey woven-resin strips with a soft rattan texture, natural beige linen weave, antique bronze metal with a coppery sheen. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "base",
+ "face01": "so the honey rattan-effect shells, their armrests and the beige cushions face the camera",
+ "decor": "D19",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 49,
+ "dossier_plan": "the tops of the backrests stay a little below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream ceramic jug with a few dried grasses",
+  "an empty round oak board"
+ ],
+ "prise": "on the brick wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The honey rattan-effect shells and the beige cushions stand out clearly against the midnight-blue cabinets and the red brick wall.",
+ "vues": {
+  "02-gauche": ", the honey rattan-effect shell with its armrests, the beige linen cushion, the bronze lever, column, half-ring footrest and round base",
+  "02-droite": ": the shell seen from the front with both armrests, the beige cushion, the column, the half-ring footrest and the base",
+  "06": ": the shell seen exactly from the side with the backrest rising at the back and the armrest edge-on, the cushion, the lever, the straight bronze column, the half-ring footrest seen edge-on and the round base flat on the floor",
+  "08": ": the shell centered with its two armrests symmetrical, the beige cushion, the bronze column, the half-ring footrest and the round base"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "bronze column",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-effet-rotin-lin",
+  "refs": [
+   "refs/6-fournisseur-tressage.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the honey rattan-effect shell and the beige cushion seen close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the inside of the backrest where the vertical rattan-effect strips meet the beige linen cushion.\n\nCOMPOSITION\n- The narrow rounded honey strips rise across the upper part of the frame with small gaps between them, the curved rail binding them; the beige linen cushion fills the lower part.\n- Macro lens, shallow depth of field: the strips where they meet the cushion are sharp, the rest melts into blur. Soft directional light from the upper left, so the woven texture of the strips and the linen weave read.\n\nTHE MATERIAL\n- Honey woven-resin strips with a rattan look; natural beige linen weave. NOT dark brown, NOT grey, NOT white.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
