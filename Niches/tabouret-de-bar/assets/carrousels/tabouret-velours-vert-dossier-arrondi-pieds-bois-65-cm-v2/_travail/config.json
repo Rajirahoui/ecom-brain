@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en velours VERT BOUTEILLE : dossier arrondi en coque (30 cm), coussin d'assise épais (10 cm) à passepoil, 47 x 43 cm ; quatre pieds en bois massif NOIR, évasés ; anneau repose-pieds en métal noir à 20 cm du sol ; patins ; assise fixe à 65 cm, hauteur totale 94,5 cm, 51 cm au sol, lot de 2 (Temu 606460989816682 ; le marron est épuisé, seul le vert est en vente). PC, 25-11. Pivot du fournisseur : jamais montré ni décrit (règle de Raji). Décor D12 (cuisine blanche, îlot en chêne clair à plan blanc, trois globes plissés : le vert et le noir ressortent). Références : 1 = galerie/03 (deux tabourets verts sur fond blanc), 2 = galerie/12 (deux verts devant un îlot), 3 = detail/16 (deux verts de face), 4 = detail/05 (vue de dos du MÊME modèle en marron : forme seulement, la couleur reste le velours vert), 5 = galerie/04 (cotes : 65, 94,5, dossier 30, assise 47 x 43, coussin 10, 51, anneau 20), 6 = galerie/03 recadrée (velours de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Un seul avis, en allemand, sur le marron : pas de carte, 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen), only the stools matter. Image 1 = supplier picture of two of these stools in bottle-green velvet on white: the rounded shell backrest, the thick seat cushion with its piped edge, the four splayed black wooden legs and the black footrest ring. Image 2 = supplier picture of two of them at a kitchen island. Image 3 = supplier picture of two of them seen from the front.",
+ "ref4": "Image 4 = supplier picture of the SAME model seen from behind, in a brown version: use it ONLY for the shape of the back; the colour and material stay the bottle-green velvet of images 1 to 3.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool upholstered in BOTTLE-GREEN VELVET (a deep emerald-teal green with a soft velvet sheen), like images 1 to 3. Not brown, not black, not light green;\n- a ROUNDED BACKREST shaped like a smooth oval shell, gently curved, wrapping a little around the sides, padded, plain without tufting (about 30 cm high);\n- a THICK seat cushion (about 10 cm) with a thin piped edge, resting on a slightly smaller padded base of the same velvet;\n- FOUR solid wood legs in matte BLACK, tapered and splayed outward;\n- a round matte BLACK metal FOOTREST RING joining the four legs about 20 cm above the floor;\n- small black foot pads.\nSeat height 65 cm, fixed; total height 94.5 cm. No swivel shown, no gas lift, no chrome, no visible wood grain, no tufting, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (shape of image 4, colour of images 1 to 3): the smooth outer back of the rounded shell backrest in the same bottle-green velvet, plain, the thick seat cushion edge, the four splayed black wooden legs and the black footrest ring.",
+ "fini": "Real photograph look: soft bottle-green velvet with a gentle sheen and visible pile, matte black painted wood, matte black metal ring. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the rounded green velvet backrests, the thick seat cushions and the black legs face the camera",
+ "decor": "D12",
+ "h": 92,
+ "ecart": 26,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 51,
+ "dossier_plan": "the tops of the backrests stay a little below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white tulips",
+  "an empty round walnut board"
+ ],
+ "prise": "on the wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The bottle-green velvet and the black legs stand out clearly against the light oak island and the white kitchen.",
+ "vues": {
+  "02-gauche": ", the rounded green velvet shell backrest, the thick seat cushion with its piped edge, the four splayed black wooden legs and the black footrest ring",
+  "02-droite": ": the stool seen from the front, the rounded backrest centered, the thick cushion, the black legs and the footrest ring",
+  "06": ": the stool seen exactly from the side: the rounded shell backrest seen from the side, the thick seat cushion edge-on, only TWO splayed black wooden legs (the far legs hidden exactly behind them) and the footrest ring seen edge-on",
+  "08": ": the rounded backrest centered, the thick seat cushion, the four splayed black legs symmetrical and the round footrest ring"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours",
+  "refs": [
+   "refs/6-fournisseur-velours.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the bottle-green velvet backrest and seat seen closer. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front edge of the thick seat cushion.\n\nCOMPOSITION\n- The rounded front edge of the thick green velvet cushion fills the frame, its thin piped seam running across, the velvet pile catching the light, a hint of the backrest curve blurred in the background.\n- Macro lens, shallow depth of field: the piped edge is sharp, the rest melts into blur. Soft directional light from the upper left, so the sheen and the pile of the velvet read.\n\nTHE MATERIAL\n- BOTTLE-GREEN VELVET, a deep emerald-teal green with a soft sheen. Not brown, not black, not light green.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
