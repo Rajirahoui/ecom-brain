@@ -1,0 +1,6525 @@
+{
+ "mini frigo": {
+  "requete": "mini frigo",
+  "date": "2026-11-25",
+  "n_prix": 188,
+  "q1": 59.99,
+  "mediane": 99.5,
+  "q3": 179.99,
+  "min": 2.76,
+  "marchands": {
+   "Create": 30,
+   "FourniResto.com": 2,
+   "Manutan.fr": 1,
+   "Cofrys.fr": 5,
+   "(non lu)": 89,
+   "Pesage & Métiers de bouche": 1,
+   "Cecotec FR": 3,
+   "Maxima": 1,
+   "Ideoon Europe FR": 2,
+   "Solurexa": 3,
+   "Alpagga": 1,
+   "Electro Depot": 1,
+   "Bacchus Equipements": 1,
+   "Fafras": 2,
+   "Uodteam": 2,
+   "qokeycase.com": 1,
+   "dagoroocase.com": 25,
+   "Restonoble.fr": 1,
+   "Cdiscount": 4,
+   "Amazon.fr": 1,
+   "Amazon.fr - Seller": 5,
+   "joybuy.fr": 1,
+   "Leroy Merlin France": 2,
+   "Reconditionné": 1,
+   "CoolCare": 1,
+   "Electro Dépôt": 1,
+   "Leboncoin": 1
+  },
+  "offres": [
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Or & Sauge",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo de Bar - 34 Litres - Reconditionné - FourniResto",
+    "prix": 314.24,
+    "barre": null,
+    "marchand": "FourniResto.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "JVD - Minibar Porte Pleine 40L Noir - Classe Énergétique G - Thermoabsorption Silencieux",
+    "prix": 558.0,
+    "barre": null,
+    "marchand": "Manutan.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Minibar thermoélectrique RETRO 31 L - RM40",
+    "prix": 2.76,
+    "barre": null,
+    "marchand": "Cofrys.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "CHiQ JR92DSE Réfrigérateur 92 L avec compartiment congélateur, design compact de 0,22 m², ",
+    "prix": 89.0,
+    "barre": null,
+    "marchand": "99 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vitrine réfrigérateur minibar noire 40L - Combisteel",
+    "prix": 250.8,
+    "barre": null,
+    "marchand": "Pesage & Métiers de bouche",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene Retro réfrigérateur/congélateur | 31 litres | Congélateur & réfrigérateur ",
+    "prix": 160.99,
+    "barre": null,
+    "marchand": "225 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Bolero MiniCooling 4L Río Black",
+    "prix": 37.9,
+    "barre": null,
+    "marchand": "Cecotec FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "Maxima Réfrigérateur à boissons - 136 L - 60 x 51,5 x 85 cm - Noir - 1 porte vitrée - Écla",
+    "prix": 572.39,
+    "barre": null,
+    "marchand": "Maxima",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Bois & Sauge",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur mobile 14 L avec fonctions froid et chaud – mini-frigo de voiture 12 V/",
+    "prix": 84.99,
+    "barre": null,
+    "marchand": "Ideoon Europe FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "METRO PROFESSIONAL Réfrigérateur à boissons GPC1088, 43 x 49 x 83 cm, 88 L, noir",
+    "prix": 142.55,
+    "barre": null,
+    "marchand": "156 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Bois & Sauge",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo Bar à Porte Vitrée Noir - 40 L - FourniResto",
+    "prix": 156.5,
+    "barre": null,
+    "marchand": "172 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SONGMICS 4 L Mini réfrigérateur portable chaud et froid silencieux, Noir, aluminium, 4 L, ",
+    "prix": 36.79,
+    "barre": null,
+    "marchand": "46 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur FOHERE, Petit Frigo avec Congélateur de 91L, 80 × 48 × 44, 5 cm, Petit Frigo",
+    "prix": 55.0,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Or Rose & Sable",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire réfrigérée positive Bartscher 700183",
+    "prix": 272.21,
+    "barre": null,
+    "marchand": "Alpagga",
+    "sponsorise": true
+   },
+   {
+    "titre": "YOURLITE Mini-Réfrigérateur 4L,Mini Frigo de Chambre,Froid/Chaud,Beige | Silencieux,Foncti",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "50 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Minibar thermoélectrique porte vitrée 31 L - TP40NG",
+    "prix": 3.58,
+    "barre": null,
+    "marchand": "Cofrys.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "HIGH ONE Réfrigérateur top 93L Classe D Blanc TT 93 D W625C compact pour une personne",
+    "prix": 99.5,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo Bar 40 L Porte Vitrée, 20 Bouteilles, Éclairage Intérieur, Minibar Noir Hôtel C",
+    "prix": 311.6,
+    "barre": null,
+    "marchand": "FourniResto.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Bar 40 L - COOL HEAD",
+    "prix": 284.4,
+    "barre": null,
+    "marchand": "Bacchus Equipements",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Sable & Vert Sauge",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini réfrigérateur avec congélateur BR321 91 L 8,5 L congélateur 41 dB thermostat réglable",
+    "prix": 77.3,
+    "barre": null,
+    "marchand": "Fafras",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Noir & Sable",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE MINIBAR 43L - Mini Réfrigérateur Avec Porte Réversible Noir",
+    "prix": 149.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Or Rose & Sauge",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Noir & Sauge",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Réfrigérateur à boissons 46L 59 canettes, mini frigo silencieux pose libre avec por",
+    "prix": 98.9,
+    "barre": null,
+    "marchand": "210 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Blanc Cassé & Terracotta",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Bolero MiniCooling 4L Capri Red Mini-réfrigérateur MiniCooling Bora Red avec une capacité ",
+    "prix": 37.9,
+    "barre": null,
+    "marchand": "Cecotec FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Blanc Cassé & Or",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Upstreman Petit réfrigérateur BR321 91 L avec congélateur 8,5 L thermostat réglable porte ",
+    "prix": 77.39,
+    "barre": null,
+    "marchand": "Uodteam",
+    "sponsorise": true
+   },
+   {
+    "titre": "Minibar thermoélectrique 31 L - HP30LN-PLUS",
+    "prix": 2.86,
+    "barre": null,
+    "marchand": "Cofrys.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Sauge & Sable",
+    "prix": 239.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Blanc Cassé & Bleu Cobalt",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur de 2,4 pi³ avec compartiment congélateur et double porte – Modèle compa",
+    "prix": 49.97,
+    "barre": null,
+    "marchand": "qokeycase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur de 2,4 pi³ avec compartiment congélateur et double porte – Modèle compa",
+    "prix": 49.97,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Or & Sable",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Sable & Blanc Cassé",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Noir & Terracotta",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Blanc Cassé & Or",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo Bar à Porte Pleine Noir - 30 L - FourniResto",
+    "prix": 135.23,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Minibar thermoélectrique RETRO 31 L - BM40",
+    "prix": 2.76,
+    "barre": null,
+    "marchand": "Cofrys.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Sable & Blanc Cassé",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Blanc Cassé & Terracotta",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Sauge & Vert Sauge",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Sauge & Terracotta",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE MINIBAR 43L - Mini Réfrigérateur Avec Porte Réversible Blanc Cassé",
+    "prix": 149.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Noir & Sable",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire réfrigérée vitrée Mini-bar 1 porte - 47 Litres PREMIUM - GOLDINOX",
+    "prix": 191.99,
+    "barre": null,
+    "marchand": "Restonoble.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Noir & Or",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Blanc Cassé & Bleu Cobalt",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Argent & Sauge",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Or & Sable",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene réfrigérateur/congélateur | Compact | Congélateur et réfrigérateur deux en",
+    "prix": 140.99,
+    "barre": null,
+    "marchand": "197 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Bolero MiniCooling Bahamas Pat 2 10L, réfrigérateur fonctionnant 12V-220V, compatible avec",
+    "prix": 59.9,
+    "barre": null,
+    "marchand": "65 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Blanc Cassé & Argent",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 107L - Réfrigérateur Rétro Blanc Cassé & Blanc Cassé",
+    "prix": 399.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo Portable Silencieux Chaud et Froid 4 L pour Maison et Voiture 28 x 20,5 x 29,5 ",
+    "prix": 34.19,
+    "barre": null,
+    "marchand": "45 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Brooklyn 42 Mini-réfrigérateur porte vitrée compartiments LED",
+    "prix": 125.99,
+    "barre": null,
+    "marchand": "175 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Réfrigérateur Infinity de Canaltoys",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Bolero CoolMarket TT Origin 45 E Mini Réfrigérateur",
+    "prix": 139.0,
+    "barre": null,
+    "marchand": "Prix habituel : 220 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Brooklyn 32 Mini-réfrigérateur porte vitrée compartiments LED",
+    "prix": 100.99,
+    "barre": null,
+    "marchand": "148 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "COMFEE Mini réfrigérateur avec",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Bolero MiniCooling Bahamas Réfrigérateur 25L",
+    "prix": 172.88,
+    "barre": null,
+    "marchand": "222 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Secret Cool Mini-frigo Mini Bar 13l 22dB 2 étages",
+    "prix": 116.99,
+    "barre": null,
+    "marchand": "163 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini frigo Réfrigérateur de table 15 litres 12V idéale pour voiture et camping",
+    "prix": 70.8,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "Evvo F4 Mini réfrigérateur rétro 4L portable 12V/220V",
+    "prix": 39.9,
+    "barre": null,
+    "marchand": "Amazon.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo Portable Silencieux Chaud et Froid 4 L pour Maison et Voiture 28 x 20,5 x 29,5 ",
+    "prix": 34.19,
+    "barre": null,
+    "marchand": "45 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Brooklyn 42 Mini-réfrigérateur porte vitrée compartiments LED",
+    "prix": 125.99,
+    "barre": null,
+    "marchand": "175 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Réfrigérateur Infinity de Canaltoys",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Brooklyn 32 Mini-réfrigérateur porte vitrée compartiments LED",
+    "prix": 100.99,
+    "barre": null,
+    "marchand": "148 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Secret Cool Mini-frigo Mini Bar 13l 22dB 2 étages",
+    "prix": 116.99,
+    "barre": null,
+    "marchand": "163 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "COMFEE Mini réfrigérateur avec",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Bolero CoolMarket TT Origin 45 E Mini Réfrigérateur",
+    "prix": 139.0,
+    "barre": null,
+    "marchand": "Prix habituel : 220 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Happy Hour 45 mini-réfrigérateur minibar 45 L 26 dB",
+    "prix": 144.99,
+    "barre": null,
+    "marchand": "240 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Bolero MiniCooling Bahamas Réfrigérateur 25L",
+    "prix": 172.88,
+    "barre": null,
+    "marchand": "222 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene Mini Réfrigérateur Rétro 46 L",
+    "prix": 146.99,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Happy Hour 45 mini-réfrigérateur minibar 45 L 26 dB",
+    "prix": 144.99,
+    "barre": null,
+    "marchand": "240 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Costway Mini Frigo 15L Mini Réfrigérateur 2 en 1 Fonction de Refroidissement et de Chauffa",
+    "prix": 78.99,
+    "barre": null,
+    "marchand": "Prix habituel : 90 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "AstroAI Mini Frigo de Chambre 6L Mini Frigo 8 Canettes 330ml Fonction Chaud/Froid",
+    "prix": 54.13,
+    "barre": null,
+    "marchand": "60 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo Mini Réfrigérateur 4L Froid et Chaud",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene Mini Réfrigérateur Rétro 46 L",
+    "prix": 146.99,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb Réfrigérateur top ERM65-45mib6",
+    "prix": 139.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo de Chambre 5 Litres/ 6 Canettes",
+    "prix": 43.69,
+    "barre": null,
+    "marchand": "46 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Bolero MiniCooling 10L Bahamas Mini réfrigérateur",
+    "prix": 80.12,
+    "barre": null,
+    "marchand": "125 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Matterhorn 68 Mini-réfrigérateur 68 litres 35 dB compact verrouillable",
+    "prix": 194.99,
+    "barre": null,
+    "marchand": "271 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur 20L Puluomis Fonction chaud/froid",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "YOURLITE Mini Frigo de Chambre 8L,Mini-Réfrigérateur,Froid/Chaud,Beige | Fonction Chaud Fr",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "60 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "VEVOR Réfrigérateur portable 9L 12/24V CC/CA",
+    "prix": 107.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "First Austria Mini-réfrigérateur rétro 40 40L",
+    "prix": 189.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo pour Chambre Frigo Skincare avec Miroir LED yashe",
+    "prix": 47.49,
+    "barre": null,
+    "marchand": "55 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Réfrigérateur Silent Cool Mini-Bar Volume 30 litres Refroidissement Arctic-Fox",
+    "prix": 111.99,
+    "barre": null,
+    "marchand": "173 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Giantex Mini réfrigérateur 15L 2 en 1 mini frigo portable fonction de refroidissement et d",
+    "prix": 78.99,
+    "barre": null,
+    "marchand": "100 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Mini Réfrigérateur Bolero MiniCooling 4L Habana",
+    "prix": 37.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini réfrigérateur yashe 4L",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur Mini 60L avec Congélateur 22L Porte en Verre Éclairage LED Clayettes en Verr",
+    "prix": 151.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Réfrigérateur Mini-Bar Solve 48L Design de cube magique",
+    "prix": 172.99,
+    "barre": null,
+    "marchand": "231 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FOHERE Mini Frigo 5L Refroidisseur Silencieux pour Chambre et Bureau",
+    "prix": 43.69,
+    "barre": null,
+    "marchand": "46 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur Cecotec Bolero MiniCooling 6L Bahamas",
+    "prix": 59.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur bar Proline BRF49 41 L",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Bamba CoolingBeauty 6000 Réfrigérateur cosmétique miroir",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec GrandCooler 20000 SilentCompress Mini Réfrigérateur",
+    "prix": 109.9,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur FOHERE 10 L pour voiture, mode silencieux, idéal pour les cosmétiques e",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "Enventor Mini Frigo 4L, 6 Canettes, Prise 12V/220V, Silencieux, Blanc | Fonction Refroidis",
+    "prix": 48.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "VEVOR Réfrigérateur Portable à Compression 45l Double Zone -20 à 20°c Glacière Électrique ",
+    "prix": 220.31,
+    "barre": null,
+    "marchand": "232 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Frosty Mini frigo Réfrigérateur compact 10L 65W Classe A+",
+    "prix": 117.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "DollarDash Refroidisseur de Boissons 70 Canettes / 50L, Mini Réfrigérateur avec Porte tran",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "166 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIDGE RETRO 48L - Réfrigérateur Rétro Or & Sauge",
+    "prix": 229.95,
+    "barre": null,
+    "marchand": "Create",
+    "sponsorise": true
+   },
+   {
+    "titre": "METRO PROFESSIONAL Réfrigérateur à boissons GPC1088, 43 x 49 x 83 cm, 88 L, noir",
+    "prix": 142.55,
+    "barre": null,
+    "marchand": "156 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "HCK Mini réfrigérateur, 98L, éclairage LED, verre, Réfrigérateur Pour Boissons, 10°C, 4 ét",
+    "prix": 72.57,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Réfrigérateur à boissons 46L 59 canettes, mini frigo silencieux pose libre avec por",
+    "prix": 98.9,
+    "barre": null,
+    "marchand": "210 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "CHiQ JR92DSE Réfrigérateur 92 L avec compartiment congélateur, design compact de 0,22 m², ",
+    "prix": 89.0,
+    "barre": null,
+    "marchand": "99 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons - Mini-réfrigérateur autonome de 120 canettes avec porte vitrée, ",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Bolero MiniCooling Bahamas Pat 2 10L, réfrigérateur fonctionnant 12V-220V, compatible avec",
+    "prix": 59.9,
+    "barre": null,
+    "marchand": "65 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Minibar thermoélectrique porte vitrée 31 L - TP40NG",
+    "prix": 3.58,
+    "barre": null,
+    "marchand": "Cofrys.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini réfrigérateur avec congélateur BR321 91 L 8,5 L congélateur 41 dB thermostat réglable",
+    "prix": 77.3,
+    "barre": null,
+    "marchand": "Fafras",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons - Mini-réfrigérateur autonome de 120 canettes avec porte vitrée, ",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Bolero MiniCooling 4L Capri Red Mini-réfrigérateur MiniCooling Bora Red avec une capacité ",
+    "prix": 37.9,
+    "barre": null,
+    "marchand": "Cecotec FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "TRIUMPHKEY Mini Réfrigérateur à Boissons 18L – Silencieux 25dB, Noir, Thermoélectrique pou",
+    "prix": 113.99,
+    "barre": null,
+    "marchand": "120 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "TCL RF60DWE0FR Mini réfrigérateur 45 L – Réfrigérateur de table compact pour boissons, en-",
+    "prix": 66.6,
+    "barre": null,
+    "marchand": "joybuy.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons - Mini-réfrigérateur autonome de 120 canettes avec porte vitrée, ",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons - Mini-réfrigérateur autonome de 120 canettes avec porte vitrée, ",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur mobile 14 L avec fonctions froid et chaud – mini-frigo de voiture 12 V/",
+    "prix": 84.99,
+    "barre": null,
+    "marchand": "Ideoon Europe FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons EUHOMY, mini-réfrigérateur 130 canettes avec porte vitrée pour so",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "QTREIDG Mini réfrigérateur, 20 l, éclairage LED, verre, 12 V, 50 dB, 240 V, 18 °C, 9 °C, 6",
+    "prix": 48.6,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Upstreman Petit réfrigérateur BR321 91 L avec congélateur 8,5 L thermostat réglable porte ",
+    "prix": 77.39,
+    "barre": null,
+    "marchand": "Uodteam",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons - Mini-réfrigérateur autonome de 120 canettes avec porte vitrée, ",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur Electactic pour boissons – Capacité de 130 canettes – 3,2 pieds cubes (",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur pour boissons 130 canettes avec contrôle de température réglable, 1.7 c",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur pour boissons 130 canettes avec contrôle de température réglable, 4.5 c",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur Electactic pour boissons – Capacité de 130 canettes – 3,2 pieds cubes (",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons - Mini-réfrigérateur autonome de 120 canettes avec porte vitrée, ",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons EUHOMY, mini-réfrigérateur 130 canettes avec porte vitrée pour so",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur Electactic pour boissons – Capacité de 130 canettes – 3,2 pieds cubes (",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur Electactic pour boissons – Capacité de 130 canettes – 3,2 pieds cubes (",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons EUHOMY, mini-réfrigérateur 130 canettes avec porte vitrée pour so",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons EUHOMY, mini-réfrigérateur 130 canettes avec porte vitrée pour so",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur pour boissons 130 canettes avec contrôle de température réglable, 2.6 c",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur pour boissons 130 canettes avec contrôle de température réglable, 4.5 c",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur Electactic pour boissons – Capacité de 130 canettes – 3,2 pieds cubes (",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons - Mini-réfrigérateur autonome de 120 canettes avec porte vitrée, ",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur compact Antarctic Star avec compartiment congélateur séparé – Petit réf",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur à boissons Antarctic Star, 68 canettes, mini-réfrigérateur avec porte vitrée",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur-congélateur Upstreman 3,2 pi³ à une porte, réfrigérateur pour dortoir, ",
+    "prix": 49.97,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur compact Antarctic Star avec compartiment congélateur séparé – Petit réf",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Mini-Réfrigérateur Bolero CoolMarket TT Origin 95 E",
+    "prix": 229.19,
+    "barre": null,
+    "marchand": "Prix habituel : 289 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "DollarDash Refroidisseur de Boissons 70 Canettes / 50L, Mini Réfrigérateur avec Porte tran",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "166 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "HomCom réfrigérateur congélateur 46 L portes réversibles acier argenté",
+    "prix": 106.9,
+    "barre": null,
+    "marchand": "127 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec GrandCooler 20000 SilentCompress Mini Réfrigérateur",
+    "prix": 109.9,
+    "barre": null,
+    "marchand": "Prix habituel : 129 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "VEVOR réfrigérateur de voiture réfrigérateur de voiture 12 V congélateur portable à zone u",
+    "prix": 107.9,
+    "barre": null,
+    "marchand": "114 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Fargo 67 Réfrigérateur Minibar 67 litres / congélateur 4 litres compact",
+    "prix": 179.99,
+    "barre": null,
+    "marchand": "244 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini réfrigérateur Yoghi",
+    "prix": 63.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "LIGIANT DF01A Mini Frigo, avec Miroir LED à Intensité Réglable sur 3 Niveaux, Faible Bruit",
+    "prix": 59.97,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "TECTAKE GmbH Mini-réfrigérateur portable avec fonction 2-en-1 27x31x41cm",
+    "prix": 74.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo de Chambre 15L/21 Canettes Petit Frigo Portable 240V/12V",
+    "prix": 99.29,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "FOHERE Mini Frigo de Chambre 15L/21 Canettes, Petit Frigo Portable 240V/12V, Mode Silencie",
+    "prix": 75.99,
+    "barre": null,
+    "marchand": "80 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "25L Mini Réfrigérateur Mini Frigo avec Poignée Froid et Chaud Frigo Portable pour Voiture ",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Happy Hour 38 Mini réfrigérateur Mini bar réfrigérateur à boissons 38 L 26 dB",
+    "prix": 132.99,
+    "barre": null,
+    "marchand": "157 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo de Chambre 4 L/6 Canettes, Petit Frigo Thermoélectrique CA/CC | Petit Frigo de ",
+    "prix": 45.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Flamingueo Mini 4L",
+    "prix": 30.0,
+    "barre": null,
+    "marchand": "Reconditionné",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo 6L Boissons & Snacks - 5 Coloris | CoolCare Noir",
+    "prix": 54.9,
+    "barre": null,
+    "marchand": "CoolCare",
+    "sponsorise": true
+   },
+   {
+    "titre": "YU YUSING Mini Frigo Cosmétique de Chambre 4L avec Miroir LED, 6 Canettes | Petit Réfrigér",
+    "prix": 44.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur portable à compression VEVOR NL12 12 L",
+    "prix": 115.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "8L Mini Frigo Mini Réfrigérateur Avec Miroir Dimmable Frigo Portable Pour Voiture Chambre",
+    "prix": 44.99,
+    "barre": null,
+    "marchand": "50 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Brooklyn 24 Mini réfrigérateur",
+    "prix": 194.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "FOHERE Mini Frigo de Chambre 5L",
+    "prix": 43.69,
+    "barre": null,
+    "marchand": "46 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIGELUX Mini réfrigérateur MINIBAR28",
+    "prix": 199.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "HIGH ONE Réfrigérateur top 93L Classe D Blanc TT 93 D W625C compact pour une personne",
+    "prix": 99.5,
+    "barre": null,
+    "marchand": "Electro Dépôt",
+    "sponsorise": true
+   },
+   {
+    "titre": "WIE 36L Boisson Réfrigérée 55 Cans 4-16°C Porte Vitrée Panneau Tactile | 12 Bouteilles Min",
+    "prix": 129.99,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Adler AD Mini réfrigérateur",
+    "prix": 57.57,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "MINI Réfrigérateur congélateur bas,Réfrigérateur combiné rétro avec lumière LED,2 portes,9",
+    "prix": 295.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Mini réfrigérateur cachette secrète 2 niveaux 17 L 26 dB thermoélectrique",
+    "prix": 142.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo de Chambre 10 Litres/ 6 Canettes Petit Frigo Thermoélectrique CA/C",
+    "prix": 63.17,
+    "barre": null,
+    "marchand": "80 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo Fallout 7l Bethesda",
+    "prix": 90.0,
+    "barre": null,
+    "marchand": "Leboncoin",
+    "sponsorise": true
+   },
+   {
+    "titre": "VEVOR Réfrigérateur Portable à Compression 40 L Glacière Électrique 12/24 V Cc et 100-240 ",
+    "prix": 180.41,
+    "barre": null,
+    "marchand": "190 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Enventor Mini Frigo Miroir LED Tactile 4L 230V CA et 12V CC",
+    "prix": 47.69,
+    "barre": null,
+    "marchand": "53 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur 25 litres Noir silencieux thermoélectronique sans compresseur Frigobar Mini ",
+    "prix": 179.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur portable AZMSARY 15L Chaud & Froid",
+    "prix": 66.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Minibar Happy Hour",
+    "prix": 113.99,
+    "barre": null,
+    "marchand": "151 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "AstroAI Mini Frigo de Chambre 2.0 6L",
+    "prix": 57.93,
+    "barre": null,
+    "marchand": "61 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Chatel Mini réfrigérateur Cube vintage Linarie 46 litres lk48mb",
+    "prix": 124.95,
+    "barre": null,
+    "marchand": "250 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "HomCom Mini réfrigérateur congélateur 90l 2 portes réversibles Acier Noir",
+    "prix": 234.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "LIGIANT MF01C Mini Frigo, 7 Modes d'Éclairage (Y Compris Clignotant), 4L/6 Canettes, Refro",
+    "prix": 70.97,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur Congélateur COSTWAY-2 Blanc 100L Étagères en Verre Amovibles-Bac Rangement-2",
+    "prix": 179.99,
+    "barre": null,
+    "marchand": "225 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Happy Hour Minibar 40L 5-15°C 23 dB Lumière LED",
+    "prix": 173.99,
+    "barre": null,
+    "marchand": "222 €",
+    "sponsorise": true
+   }
+  ]
+ },
+ "colonne de salle de bain": {
+  "requete": "colonne de salle de bain",
+  "date": "2026-11-25",
+  "n_prix": 187,
+  "q1": 69.95,
+  "mediane": 108.8,
+  "q3": 195.0,
+  "min": 29.99,
+  "marchands": {
+   "(non lu)": 99,
+   "Bagnea": 6,
+   "Eminza": 4,
+   "SoBuy.fr": 4,
+   "Habitat": 1,
+   "Leroy Merlin France": 16,
+   "Tikamoon": 2,
+   "Mirlux.fr": 2,
+   "Maisons du Monde": 2,
+   "Garvee FR": 1,
+   "Maisonetstyles.com": 1,
+   "Castorama": 29,
+   "OK Living": 3,
+   "homcom.fr": 1,
+   "Reuter.com": 1,
+   "IKEA": 6,
+   "Brico Dépôt": 1,
+   "PlaneteBain": 1,
+   "Vente-unique.com": 1,
+   "IDmarket": 1,
+   "Lapeyre.fr": 1,
+   "Livea Sanitaire": 1,
+   "Comptoir des meubles": 1,
+   "Pierimport": 1,
+   "ManoMano.fr": 1
+  },
+  "offres": [
+   {
+    "titre": "Tikamoon - Etagère suspendue en palissandre 150 cm - Salle de bain",
+    "prix": 259.0,
+    "barre": null,
+    "marchand": "329 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "MARBELLA Couleur Noyer - Façade Nervurée - salle de bain meuble vasque - meuble de salle d",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "209 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain, Sedna Beige Acacia",
+    "prix": 231.45,
+    "barre": null,
+    "marchand": "329 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain à effet chêne | Bagnea",
+    "prix": 399.9,
+    "barre": null,
+    "marchand": "Bagnea",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble colonne salle de bain (174 x 38 cm) Rivoli Naturel - meuble de salle de bain",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "Eminza",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de Salle de Bain Étroite avec LED | SoBuy BZR237-E-N",
+    "prix": 209.95,
+    "barre": null,
+    "marchand": "SoBuy.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne suspendue Fribourg salle de bain Chene - 138 x 26 x 26cm - Basika",
+    "prix": 79.0,
+    "barre": null,
+    "marchand": "109 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Armoire de salle de bain rangement, Blanc, Nombreux rangements, Étagères réglables",
+    "prix": 56.82,
+    "barre": null,
+    "marchand": "71 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Tikamoon - Colonne en teck 180 cm - Meubles rangement de salle de bain",
+    "prix": 539.0,
+    "barre": null,
+    "marchand": "599 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Habitat - Colonne de salle de bain suspendue 2 portes finition chêne - Naturel - Calista",
+    "prix": 549.0,
+    "barre": null,
+    "marchand": "Habitat",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Armoire salle de bain haute meuble de rangement colonne avec tiroir coulissant sile",
+    "prix": 95.12,
+    "barre": null,
+    "marchand": "112 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain BEQUIA Noyer 30cm",
+    "prix": 188.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vasagle – Colonne De Salle De Bain Avec Tiroir Et Étagères Réglables – Dimensions 30 X 30 ",
+    "prix": 63.99,
+    "barre": null,
+    "marchand": "72 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Livarno Colonne de salle de bains Verona, 32 x 180 x 29 cm, imitation chêne Wotan",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "60 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain avec pieds en bois massif teck massif 120 cm Naturel 47 x 36,5 x ",
+    "prix": 415.65,
+    "barre": null,
+    "marchand": "489 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain, décor chêne sonoma, 190 cm | Bagnea",
+    "prix": 249.9,
+    "barre": null,
+    "marchand": "Bagnea",
+    "sponsorise": true
+   },
+   {
+    "titre": "Tikamoon - Colonne suspendue en teck 150 cm - Rangements salle de bain",
+    "prix": 379.0,
+    "barre": null,
+    "marchand": "Tikamoon",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble de salle de bain Ruvo - 150 cm - brun noyer avec relief strié - Mirlux",
+    "prix": 195.0,
+    "barre": null,
+    "marchand": "Mirlux.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de SDB Saturne, Acacia, 35 cm Beige Acacia",
+    "prix": 150.64,
+    "barre": null,
+    "marchand": "299 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Tikamoon - Jacob - Colonne en teck massif - Salle de bain > Colonne",
+    "prix": 269.0,
+    "barre": null,
+    "marchand": "299 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy BZR104-DG Colonne de salle de bain avec panier à linge",
+    "prix": 175.95,
+    "barre": null,
+    "marchand": "SoBuy.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vicco Armoire de salle de bain bambou 30x170cm style contemporain Marron Panneau De Partic",
+    "prix": 82.9,
+    "barre": null,
+    "marchand": "Maisons du Monde",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ensemble Meuble De Salle De Bain VERONA 100 Cm - Avec Colonne - Chêne Clair - Lavabo Blanc",
+    "prix": 499.0,
+    "barre": null,
+    "marchand": "559 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire à linge de salle de bain cannelée de 148 cm avec 3 tiroirs et étagères ouvertes",
+    "prix": 527.99,
+    "barre": null,
+    "marchand": "600 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Garvee colonne de salle de bain avec 2 portes, 1 tiroir et étagères, rangement vertical po",
+    "prix": 90.07,
+    "barre": null,
+    "marchand": "Garvee FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain à décor bois naturel, 148 cm | Bagnea",
+    "prix": 269.9,
+    "barre": null,
+    "marchand": "Bagnea",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire 1 porte pin massif et cannage, Gabin Beige",
+    "prix": 393.19,
+    "barre": null,
+    "marchand": "559 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain 60x34x190 cm blanc brillant - VARKA",
+    "prix": 309.0,
+    "barre": null,
+    "marchand": "Maisonetstyles.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble colonne salle de bain (173 x 35 cm) Colonial Naturel - meuble de salle de bain",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "Eminza",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain en bois massif 159 cm | Bagnea",
+    "prix": 269.9,
+    "barre": null,
+    "marchand": "Bagnea",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains effet chêne foncé l. 30 x H. 180 x P. 36 cm GoodHome Imandra",
+    "prix": 169.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Meuble Salle de Bain, Colonne, Rangement avec Étagères Réglables, Placards à Porte",
+    "prix": 55.99,
+    "barre": null,
+    "marchand": "70 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain à décor chêne clair, 180 cm | Bagnea",
+    "prix": 249.9,
+    "barre": null,
+    "marchand": "Bagnea",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble Colonne Salle De Bain, 40 x 30 x 167 cm, Avec 3 Cases Ouverts Et 2 Étagères Réglabl",
+    "prix": 59.19,
+    "barre": null,
+    "marchand": "74 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "PROMO - Armoire de salle de bain Karen Sonoma/Blanc 50x175cm avec 2 portes Vicco",
+    "prix": 173.9,
+    "barre": null,
+    "marchand": "OK Living",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Armoire salle de bain haute meuble de rangement colonne avec tiroir coulissant sile",
+    "prix": 108.9,
+    "barre": null,
+    "marchand": "homcom.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "neoro n50 line Colonne avec miroir intérieur l: 40 H: 180 cm, 1 porte, charnières réversib",
+    "prix": 907.13,
+    "barre": null,
+    "marchand": "Reuter.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy BZR34-II-SY Colonne de Salle de Bain 20 cm – Vert Foncé",
+    "prix": 85.95,
+    "barre": null,
+    "marchand": "SoBuy.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain à effet chêne, 70 cm de large | Bagnea",
+    "prix": 399.9,
+    "barre": null,
+    "marchand": "Bagnea",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ensemble Meuble De Salle De Bain VERONA 80 Cm - Avec Colonne - Chêne Clair - Lavabo Blanc ",
+    "prix": 475.0,
+    "barre": null,
+    "marchand": "529 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains 2 portes l.30 x H.120 x P.30 cm",
+    "prix": 69.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Meuble Salle de Bain Colonne Rangement avec Étagères Réglables",
+    "prix": 59.49,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Armoire de salle de bain haute avec éclairage",
+    "prix": 53.69,
+    "barre": null,
+    "marchand": "70 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne 2p l.35 x H.188.9 x P.31.8 cm effet chêne naturel Easy 3",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de rangement salle de bain Idalie 30 x 36 cm",
+    "prix": 169.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Meuble armoire Colonne salle de bain TOMI 4 portes 2 niches",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Colonne de salle de bain avec Tiroir étagères Réglables",
+    "prix": 63.99,
+    "barre": null,
+    "marchand": "72 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "IKEA ÄNGSJÖN colonne avec porte",
+    "prix": 219.0,
+    "barre": null,
+    "marchand": "IKEA",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain SORRENTO à suspendre 140cm",
+    "prix": 101.15,
+    "barre": null,
+    "marchand": "119 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vasagle Armoire de salle de bain",
+    "prix": 63.99,
+    "barre": null,
+    "marchand": "80 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains 2 portes l.30 x H.120 x P.30 cm",
+    "prix": 69.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne 2p l.35 x H.188.9 x P.31.8 cm effet chêne naturel Easy 3",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de rangement salle de bain Idalie 30 x 36 cm",
+    "prix": 159.0,
+    "barre": null,
+    "marchand": "Brico Dépôt",
+    "sponsorise": true
+   },
+   {
+    "titre": "IKEA ÄNGSJÖN colonne avec porte",
+    "prix": 219.0,
+    "barre": null,
+    "marchand": "IKEA",
+    "sponsorise": true
+   },
+   {
+    "titre": "5five Simply Smart Colonne de rangement 2 portes Cane",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de rangement salle de bain Idalie 120 x 40 x 15 cm",
+    "prix": 99.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne l.30 x H.173 x P.35 cm chêne Studio",
+    "prix": 179.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "IKEA ENHET colonne avec porte",
+    "prix": 99.95,
+    "barre": null,
+    "marchand": "IKEA",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains effet chêne clair l.40 x H P.36 cm GoodHome Imandra",
+    "prix": 199.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "IKEA ENHET colonne",
+    "prix": 89.0,
+    "barre": null,
+    "marchand": "IKEA",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains GoodHome Ladoga",
+    "prix": 125.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne 2p l.35 x H.188.9 x P.31.8 cm Blanc mat Easy 3",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Demi-Colonne salle de Bain Bleu perma L. 40 X H. 120 X P. 36,1 cm GoodHome",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "SENSEA Colonne l.30 x H.154 x P.35 cm",
+    "prix": 320.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains faible profondeur effet chêne clair l. 40 x H. 180 x P. 15 cm Go",
+    "prix": 149.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains 40 x H. 180 x P. 36 cm GoodHome Imandra",
+    "prix": 209.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains effet chêne foncé l.40 x H P.36 cm GoodHome Imandra",
+    "prix": 159.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains Blanc brillant l. 40 x H. 120 x P. 36 cm GoodHome Imandra",
+    "prix": 159.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains faible profondeur effet chêne artisan l.45 x H.170 x P.19 cm, Ca",
+    "prix": 399.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Demi-colonne de Salle de bains Blanc \"perma\" L.40,2 X H.120 X P.36,1 cm",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains gris anthracite Vague 40 cm",
+    "prix": 289.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains 2 portes l.40 x H.160 x P.36 cm Levanna",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "SENSEA Colonne l.30 x H.154 x P.17 cm",
+    "prix": 280.0,
+    "barre": null,
+    "marchand": "350 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains effet bois strié l.40 x H.170 x P.40 cm",
+    "prix": 399.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain graphite mat Vague 40 cm",
+    "prix": 349.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain graphite mat Vague 30 cm",
+    "prix": 289.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne 1p l.30 x H.160 x P.34.5 cm Kubik",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "159 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de rangement salle de bain Idalie 120 x 40 x 15 cm",
+    "prix": 99.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de Rangement Salle de Bain Étagères Réglables",
+    "prix": 59.49,
+    "barre": null,
+    "marchand": "63 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy FRG236-W Meuble Colonne Salle de Bain",
+    "prix": 55.95,
+    "barre": null,
+    "marchand": "65 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains effet chêne clair l.40 x H P.36 cm GoodHome Imandra",
+    "prix": 199.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "IKEA ENHET colonne avec porte",
+    "prix": 99.95,
+    "barre": null,
+    "marchand": "IKEA",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de Salle de Bain avec Tiroir Étagères Réglables",
+    "prix": 67.99,
+    "barre": null,
+    "marchand": "80 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de Rangement Salle de Bain Meuble Haut avec Compartiments",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Colonne salle de bain haute avec étagères réglables tiroir",
+    "prix": 56.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Meuble Colonne salle de bain 40 x 30 x 167 cm",
+    "prix": 59.19,
+    "barre": null,
+    "marchand": "74 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Meuble colonne salle de bain Waldo 2 portes 1 Niche",
+    "prix": 47.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Meuble colonne salle de bain TOMI 2 portes 4 niches",
+    "prix": 32.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "VOUNOT Meuble rangement salle de bain Haut Colonne 180x20x20cm Mdf",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Colonne de salle de Bain avec Tiroir Étagères Réglables",
+    "prix": 67.99,
+    "barre": null,
+    "marchand": "80 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Colonne rangement Blanc",
+    "prix": 53.79,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne 2p l.35 x H.188.9 x P.31.8 cm Blanc mat Easy 3",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains GoodHome Ladoga",
+    "prix": 125.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "HomCom Colonne salle de bain Design 2 portes",
+    "prix": 86.9,
+    "barre": null,
+    "marchand": "100 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne l.30 x H.173 x P.35 cm chêne Studio",
+    "prix": 179.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Colonne Salle de Bain haute Meuble Salle de Bain Etroit",
+    "prix": 48.44,
+    "barre": null,
+    "marchand": "55 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy BZR34-W Meuble de Rangement Salle d Bain Meuble Colonne Armoire",
+    "prix": 56.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Demi-Colonne salle de Bain Bleu perma L. 40 X H. 120 X P. 36,1 cm GoodHome",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Colonne Meuble Salle de Bain Placards à Porte Rangement avec Étagères Réglables",
+    "prix": 59.49,
+    "barre": null,
+    "marchand": "70 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Costway Meuble de Salle de Bain à 4 Portes 2 Tiroirs Colonne Salle de Bain Armoire Haute a",
+    "prix": 108.8,
+    "barre": null,
+    "marchand": "117 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Meuble de salle de bain haut",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "50 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "IKEA ENHET colonne",
+    "prix": 89.0,
+    "barre": null,
+    "marchand": "IKEA",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy Colonne de Salle de Bain à un Tiroir",
+    "prix": 69.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de rangement pour salle de bain. Bohème. L 35 x P 25 x H 167cm Sweeek",
+    "prix": 64.79,
+    "barre": null,
+    "marchand": "72 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne salle de bains Akord FIN 30 cm 2 portes façade Blanche 5 étagères 30x30x140 cm",
+    "prix": 82.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy Meuble Colonne de Salle de Bain Armoire Rangement",
+    "prix": 63.39,
+    "barre": null,
+    "marchand": "Prix habituel : 71 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Costway Meuble de Rangement Salle de Bain Meuble Colonne sur Pied",
+    "prix": 95.72,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Tikamoon - Etagère suspendue en palissandre 150 cm - Salle de bain",
+    "prix": 259.0,
+    "barre": null,
+    "marchand": "329 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain, Sedna Beige Acacia",
+    "prix": 231.45,
+    "barre": null,
+    "marchand": "329 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble colonne salle de bain (174 x 38 cm) Rivoli Naturel - meuble de salle de bain",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "Eminza",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble colonne de salle de bain H 140 cm effet chêne brut à suspendre - KARAIB - PlaneteBa",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "PlaneteBain",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Meuble de rangement polyvalent pour salle de bain avec tiroir et étagères ajustabl",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "150 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne suspendue Fribourg salle de bain Chene - 138 x 26 x 26cm - Basika",
+    "prix": 79.0,
+    "barre": null,
+    "marchand": "109 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Armoire salle de bain haute meuble de rangement colonne avec tiroir coulissant sile",
+    "prix": 95.12,
+    "barre": null,
+    "marchand": "112 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de SDB Saturne, Acacia, 35 cm Beige Acacia",
+    "prix": 150.64,
+    "barre": null,
+    "marchand": "299 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain BEQUIA Noyer 30cm",
+    "prix": 188.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain avec pieds en bois massif teck massif 120 cm Naturel 47 x 36,5 x ",
+    "prix": 415.65,
+    "barre": null,
+    "marchand": "489 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Livarno Colonne de salle de bains Verona, 32 x 180 x 29 cm, imitation chêne Wotan",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "60 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire de salle de bain Marelle Vert/Chêne Artisan 30x180cm avec portes et compartiments ",
+    "prix": 137.9,
+    "barre": null,
+    "marchand": "OK Living",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cabinet de rangement en placage pin et rotin tressé, L45 cm style vintage Bois de Pin Mais",
+    "prix": 199.0,
+    "barre": null,
+    "marchand": "Maisons du Monde",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble colonne salle de bain (173 x 35 cm) Colonial Naturel - meuble de salle de bain",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "Eminza",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vasagle – Colonne De Salle De Bain Avec Tiroir Et Étagères Réglables – Dimensions 30 X 30 ",
+    "prix": 63.99,
+    "barre": null,
+    "marchand": "72 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Tikamoon - Colonne suspendue en teck 150 cm - Rangements salle de bain",
+    "prix": 379.0,
+    "barre": null,
+    "marchand": "Tikamoon",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain suspendue striée rose - H160 cm - SATARA",
+    "prix": 239.99,
+    "barre": null,
+    "marchand": "Vente-unique.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains effet chêne foncé l. 30 x H. 180 x P. 36 cm GoodHome Imandra",
+    "prix": 169.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble colonne salle de bain 2 portes 1 tiroir façon hêtre et blanc- IDMarket",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "IDmarket",
+    "sponsorise": true
+   },
+   {
+    "titre": "xonox home Colonne Mone 60 cm 60 x 192 x 30cm Bois/Imitation chêne Artisan",
+    "prix": 233.99,
+    "barre": null,
+    "marchand": "260 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble de salle de bain Ruvo - 150 cm - brun noyer avec relief strié - Mirlux",
+    "prix": 195.0,
+    "barre": null,
+    "marchand": "Mirlux.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Série limitée colonne alba - lapeyre",
+    "prix": 69.0,
+    "barre": null,
+    "marchand": "Lapeyre.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain MERCURE, en acacia Beige Acacia",
+    "prix": 132.98,
+    "barre": null,
+    "marchand": "189 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ceramia - Meuble haut de salle de bains - Ceramia - Lea - 30x150x23,6 cm - cachemire",
+    "prix": 127.9,
+    "barre": null,
+    "marchand": "Livea Sanitaire",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble Colonne Salle De Bain, 40 x 30 x 167 cm, Avec 3 Cases Ouverts Et 2 Étagères Réglabl",
+    "prix": 59.19,
+    "barre": null,
+    "marchand": "74 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de rangement de salle de bain, Bilbao Beige Bois clair",
+    "prix": 412.3,
+    "barre": null,
+    "marchand": "549 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Armoire de salle de bain rangement, Blanc, Nombreux rangements, Étagères réglables",
+    "prix": 56.82,
+    "barre": null,
+    "marchand": "71 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire à linge de salle de bain autoportante à 3 rangements de 59 po Teck",
+    "prix": 68.32,
+    "barre": null,
+    "marchand": "Comptoir des meubles",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de Salle de Bains - Pier Import - AÏGA - Colonne Salle de Bains Suspendue Décor Ch",
+    "prix": 231.2,
+    "barre": null,
+    "marchand": "Pierimport",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Armoire Salle de Bain Haute Colonne 41,5x30x168cm Chêne | Tiroir Coulissant Silenci",
+    "prix": 89.9,
+    "barre": null,
+    "marchand": "124 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Armoire haute de salle de bain, 6 niveaux, 2 placards, 2 étagères ouvertes, compart",
+    "prix": 98.52,
+    "barre": null,
+    "marchand": "116 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Armoire haute de salle de bain avec rangements, Vert Forêt,Nombreux rangements,Éta",
+    "prix": 55.99,
+    "barre": null,
+    "marchand": "70 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vasagle – Colonne De Salle De Bain Noire Et Marron – Meuble Haut Avec Tiroir Et Étagères R",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "ManoMano.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain suspendue - Coloris naturel clair - H140 cm - FILOR",
+    "prix": 189.99,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy BZR240-E-W Colonne de Salle de Bain avec Miroir et Prises",
+    "prix": 129.95,
+    "barre": null,
+    "marchand": "SoBuy.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain murale, Nilia Beige",
+    "prix": 279.65,
+    "barre": null,
+    "marchand": "349 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne suspendue Venus salle de bain Chene mercure - 138 x 25 x 26cm - Basika",
+    "prix": 99.0,
+    "barre": null,
+    "marchand": "109 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "armoire de salle de bain en MDF, design en rotin, compartiments ouverts, clayettes réglabl",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "PROMO - Armoire de salle de bain Lucie Bambou 40x177cm avec 2 portes Vicco",
+    "prix": 87.9,
+    "barre": null,
+    "marchand": "OK Living",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains faible profondeur effet chêne clair l. 40 x H. 120 x P. 15 cm Go",
+    "prix": 99.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Meuble Salle de bain",
+    "prix": 55.99,
+    "barre": null,
+    "marchand": "70 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Costway Meuble de Salle de Bain à 4 Portes 2 Tiroirs Colonne Salle de Bain Armoire Haute a",
+    "prix": 108.8,
+    "barre": null,
+    "marchand": "117 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains 40 x H. 180 x P. 36 cm GoodHome Imandra",
+    "prix": 209.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "La Redoute Interieurs Colonne de SDB Saturne",
+    "prix": 150.64,
+    "barre": null,
+    "marchand": "299 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains 40x30x163 cm",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne 4 portes et 1 tiroir",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "160 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire de Salle de Bain Haute Meuble de Rangement Mince",
+    "prix": 39.41,
+    "barre": null,
+    "marchand": "48 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy Meuble de Salle de Bain Étroit avec 2 Paniers",
+    "prix": 55.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble colonne salle de bain HOMCOM 2 portes tiroir compartiment ouvert",
+    "prix": 66.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble Armoire Colonne Salle de Bain VITO 4 portes Dont 2 Vitrées",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain BEQUIA Chêne 30cm",
+    "prix": 188.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains effet chêne foncé l.40 x H P.36 cm GoodHome Imandra",
+    "prix": 159.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "5five Simply Smart Colonne de rangement 2 portes Cane",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Sweeek Colonne de rangement salle de bain bohème",
+    "prix": 29.99,
+    "barre": null,
+    "marchand": "70 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Kleankin Meuble Colonne de Salle de Bain Placard Porte Acrylique 2 étagères Placard Porte ",
+    "prix": 72.7,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble Armoire Colonne Salle de Bain Tomi 3 Portes Et 3 Tiroirs Façon Hêtre Et Blanc",
+    "prix": 89.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Kleankin Meuble Colonne de salle de bain multi-rangement",
+    "prix": 77.9,
+    "barre": null,
+    "marchand": "87 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "But Colonne de salle de bain à poser BALI",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "120 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble de rangement colonne HOMCOM étagères réglables portes et pieds en bambou",
+    "prix": 70.9,
+    "barre": null,
+    "marchand": "90 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "VASAGLE Colonne Salle de Bain avec Tiroirs et étagère Réglable",
+    "prix": 48.79,
+    "barre": null,
+    "marchand": "61 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy BZR112-B Meuble Colonne de Salle de Bain Armoire Haute",
+    "prix": 109.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble colonne de salle de bain kleankin miroir 2 portes étagères réglables",
+    "prix": 65.9,
+    "barre": null,
+    "marchand": "74 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains Blanc brillant l. 40 x H. 120 x P. 36 cm GoodHome Imandra",
+    "prix": 159.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Homcom Meuble Colonne Salle de Bain Porte persienne 3 niches",
+    "prix": 62.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne salle de bains Vami Suspendu Chêne Artisan et Gris Graphite 50 cm 2 portes 10 étag",
+    "prix": 153.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vente-Unique Colonne de salle de bain sur pied",
+    "prix": 139.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "HomCom Colonne de salle de bain Style Cosy Chic bambou H. 120 cm",
+    "prix": 46.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bain en bois gain de place avec 2 placards et étagères, 30 x 24 x 170 ",
+    "prix": 83.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "HomCom Meuble colonne rangement salle de bain style cosy dim. 30l x 30l x 144H cm 3 étagèr",
+    "prix": 73.9,
+    "barre": null,
+    "marchand": "83 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne de salle de bains faible profondeur effet chêne artisan l.45 x H.170 x P.19 cm, Ca",
+    "prix": 399.0,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne salle de bain Roomart LEO – rangement • Chêne",
+    "prix": 70.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Kleankin Meuble colonne rangement salle de bain 3 niches tiroir placard Blanc aspect chêne",
+    "prix": 55.9,
+    "barre": null,
+    "marchand": "80 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "kleankin Meuble colonne rangement salle de bain Design 2 portes",
+    "prix": 87.9,
+    "barre": null,
+    "marchand": "98 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne Salle de Bain 160 cm Chêne Aquaroca",
+    "prix": 208.7,
+    "barre": null,
+    "marchand": "348 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Meuble de Salle de Bain Fin Colonne de Rangement",
+    "prix": 34.2,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "AURLANE Colonne de rangement Pieds",
+    "prix": 149.0,
+    "barre": null,
+    "marchand": "Prix habituel : 179 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Colonne salle de bain économise espace tiroir 2 placards étagère réglable meuble blanc bri",
+    "prix": 104.13,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire salle de bain colonne HOMCOM placards tiroir et étagères réglables",
+    "prix": 91.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire de Salle de Bain Haute avec Éclairage,avec Étagères Réglables",
+    "prix": 74.79,
+    "barre": null,
+    "marchand": "88 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "kleankin Meuble Colonne Salle de Bain Porte Acrylique 2 Étagères 1 Étagère Tiroir MDF Blan",
+    "prix": 111.89,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   }
+  ]
+ },
+ "mini four": {
+  "requete": "mini four",
+  "date": "2026-11-25",
+  "n_prix": 177,
+  "q1": 49.99,
+  "mediane": 70.99,
+  "q3": 108.04,
+  "min": 24.99,
+  "marchands": {
+   "E.Leclerc": 5,
+   "Electro Depot": 8,
+   "Galeries Lafayette": 4,
+   "moulinex.fr": 4,
+   "Darty": 4,
+   "Mksptzao": 3,
+   "Solurexa": 7,
+   "(non lu)": 104,
+   "Uodteam": 2,
+   "dagoroocase.com": 4,
+   "Ideoon Europe FR": 1,
+   "Outlet PC FR": 1,
+   "TZS First Austria": 1,
+   "homcom.fr": 1,
+   "Temps L": 2,
+   "Boulanger": 1,
+   "Planète Technologie": 1,
+   "Amazon.fr": 2,
+   "Electro Dépôt": 4,
+   "But": 4,
+   "Carrefour - Carrefour.fr": 2,
+   "Castorama": 1,
+   "Cdiscount": 1,
+   "Carrefour": 1,
+   "Auchan.fr": 1,
+   "delonghi.fr": 1,
+   "Amazon.fr - Seller": 4,
+   "Leboncoin": 2,
+   "ManoMano.fr": 1
+  },
+  "offres": [
+   {
+    "titre": "Mini four - Eco+ - 19L",
+    "prix": 29.98,
+    "barre": null,
+    "marchand": "E.Leclerc",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable High One Mo 21l Ke22aa - Ed",
+    "prix": 29.98,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "OUR PLACE - Four Wonder (UE) - Bleu - Acier Inoxydable - - Galeries Lafayette",
+    "prix": 194.95,
+    "barre": null,
+    "marchand": "Galeries Lafayette",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex - Four Optimo 60L - Chaleur tournante, réglages simples, style intemporel",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "moulinex.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Optimo 33L, 6 modes de cuisson OX464810 Mini four / Four posable",
+    "prix": 89.99,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ninja - Four double intelligent 12 en 1 DCT451 avec FlexDoor, thermomètre, FlavorSeal, fin",
+    "prix": 68.18,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four, 2400 W, température réglable: 60-240°C, acier inoxydable, Oneconcept, 42 litres",
+    "prix": 58.5,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "WHIRLPOOL - Micro-ondes Combiné noir Crisp - MWSC833B",
+    "prix": 299.0,
+    "barre": null,
+    "marchand": "399 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex - OPTIMO 19 L - Chaleur tournante, modes de cuisson, réglages simples",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "moulinex.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Four électrique Optimo 60 L chaleur tournante 2200 W 7 modes thermostat 240 °C ti",
+    "prix": 76.31,
+    "barre": null,
+    "marchand": "Uodteam",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable Valberg Mo 35l 225c - 35l Cn",
+    "prix": 59.95,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "OUR PLACE - Four Wonder (UE) - Noir - Acier Inoxydable - - Galeries Lafayette",
+    "prix": 194.95,
+    "barre": null,
+    "marchand": "Galeries Lafayette",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Mini four électrique 10L 1 grille et 1 plateau, température réglable de 100°C à 230",
+    "prix": 36.47,
+    "barre": null,
+    "marchand": "43 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR Mini four FAR MFE35LBLR25 Noir 32.45 Conforama",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Four posable 33 L, Chaleur tournante, Convection de pointe, 6 modes de cuisson, T",
+    "prix": 57.98,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four KENWOOD MOM16.000SS",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "170 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Four de comptoir Bake&Toast 1090 Blanc, 10 L, 1000 W, Minuteur 60 minutes, Tempéra",
+    "prix": 27.9,
+    "barre": null,
+    "marchand": "36 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex - OPTIMO 39 L - Chaleur tournante, capacité idéale, facile à maîtriser",
+    "prix": 129.99,
+    "barre": null,
+    "marchand": "moulinex.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable Valberg Mo 46l Mf 225c V2",
+    "prix": 69.95,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four à air chaud combiné Kismile 25QT, 12 en 1, grand four à convection de comptoir, Silve",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-four 15L - Cuisson/Grillade Parfaite, 3 Fonctions Chaleur, 100-230°C - Minuteur 60 Mi",
+    "prix": 62.99,
+    "barre": null,
+    "marchand": "Ideoon Europe FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "Melchioni Family DEVIL 11 Four Électrique 11 L 800W Noir avec Minuterie et Accessoires",
+    "prix": 24.99,
+    "barre": null,
+    "marchand": "Outlet PC FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-four 20 L, chaleur tournante, peu encombrant",
+    "prix": 69.95,
+    "barre": null,
+    "marchand": "TZS First Austria",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four, 1500 W, 985 Bon Cuisine 300 Four électrique à Poser, acier inoxydable, Ariete, ",
+    "prix": 47.0,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Woltu – Mini Four Électrique 32l – 1600w – Température 100-230°C – Minuterie 60 Min – Port",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "85 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ninja Mini four 8-en-1 SP101EU Four à pizza",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Mini four électrique 10L 1 grille et 1 plateau, température réglable de 100°C à 230",
+    "prix": 49.9,
+    "barre": null,
+    "marchand": "homcom.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Silvercrest Mini-four »Sgb 1200 B5«",
+    "prix": 37.79,
+    "barre": null,
+    "marchand": "59 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four beige",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "Temps L",
+    "sponsorise": true
+   },
+   {
+    "titre": "Listo - Mini Four Mf21l1",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "Boulanger",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable Valberg Mo Cn 30l 225c",
+    "prix": 49.95,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "SEVERIN TO 9025 Mini-four chaleur tournante 46 L, 1800 W, tournebroche, pierre à pizza et ",
+    "prix": 50.96,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Mini four électrique 10L 1 grille et 1 plateau température réglable de 100°C à 230°",
+    "prix": 35.62,
+    "barre": null,
+    "marchand": "42 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Bake&Toast 1090 Blanc Four grille-pain électrique multifonction de table, capacité 10 litr",
+    "prix": 32.9,
+    "barre": null,
+    "marchand": "38 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Mini four OX444810",
+    "prix": 113.0,
+    "barre": null,
+    "marchand": "Planète Technologie",
+    "sponsorise": true
+   },
+   {
+    "titre": "BEHOME Mini-four électrique 48 L à chaleur tournante, gril, 230 °C, minuterie 60 min, doub",
+    "prix": 47.0,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Mini four électrique 10L 1 grille et 1 plateau, température réglable de 100°C à 230",
+    "prix": 36.47,
+    "barre": null,
+    "marchand": "43 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four TO 2062 Severin 9L - 800W - Noir",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "80 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "MOULINEX Mini four MOULINEX YY5883FB Noir 33.4 Conforama",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "TO2078 Four posable",
+    "prix": 64.0,
+    "barre": null,
+    "marchand": "E.Leclerc",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four à convection BLACK+DECKER Crisp 'N Bake, 12 en 1, pour une cuisson rapide et facile",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "reukmuuc Mini-four électrique 32 L, chaleur tournante, tournebroche, 1 500 W, jusqu'à 230 ",
+    "prix": 58.92,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "VALBERG Mini Four Posable 58L 2000W MO 58L MF 225C - V2 Noir et inox, Cuisson homogène et ",
+    "prix": 95.95,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Optimo 39L inox OX485E10 Mini four / Four posable",
+    "prix": 159.99,
+    "barre": null,
+    "marchand": "170 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Four de comptoir Bake&Toast 1090 Noir, 10 L, 1000 W, Minuteur 60 minutes, Températ",
+    "prix": 30.9,
+    "barre": null,
+    "marchand": "Amazon.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Thomson THMO36 Mini four / Four posable",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "160 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Eco+",
+    "prix": 29.98,
+    "barre": null,
+    "marchand": "E.Leclerc",
+    "sponsorise": true
+   },
+   {
+    "titre": "Silvercrest Mini-four »Sgb 1200 B5«",
+    "prix": 37.79,
+    "barre": null,
+    "marchand": "59 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Moulinex OX485E10",
+    "prix": 159.99,
+    "barre": null,
+    "marchand": "170 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Continental Edison CEMF22B Minifour électrique 22L",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable High One Mo 21l Ke22aa",
+    "prix": 29.98,
+    "barre": null,
+    "marchand": "Electro Dépôt",
+    "sponsorise": true
+   },
+   {
+    "titre": "HomCom Mini four électrique 750w 10L grille",
+    "prix": 38.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Four posable Proline PMO19",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable Valberg Mo 58L Mf 225c",
+    "prix": 95.95,
+    "barre": null,
+    "marchand": "Electro Dépôt",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Cecotec Bake&Toast 1090",
+    "prix": 32.9,
+    "barre": null,
+    "marchand": "38 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Mini Four OX485810 Optimo",
+    "prix": 118.83,
+    "barre": null,
+    "marchand": "(130 $US)",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Eco+",
+    "prix": 29.98,
+    "barre": null,
+    "marchand": "E.Leclerc",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Moulinex OX485E10",
+    "prix": 159.99,
+    "barre": null,
+    "marchand": "170 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable High One Mo 21l Ke22aa",
+    "prix": 29.98,
+    "barre": null,
+    "marchand": "Electro Dépôt",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Mini Four OX485810 Optimo",
+    "prix": 118.83,
+    "barre": null,
+    "marchand": "(130 $US)",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb Mini four EFP284 28L",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "90 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR Mini four FAR MFE46LNR26",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "100 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Four posable Proline PMO19",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable Valberg Mo 58L Mf 225c",
+    "prix": 95.95,
+    "barre": null,
+    "marchand": "Electro Dépôt",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four / Four posable Thomson THMO36",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "160 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Listo Mini Four Mf21l1",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR M-FOUR FAR MFE21LPPNR25",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "But",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Moulinex YY2917FB",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four 20 Litres - Noir POUCE",
+    "prix": 29.19,
+    "barre": null,
+    "marchand": "(32 $US)",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Moulinex Optimo 19l YY5187FB",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Four posable Proline PMO30",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "SIGNATURE Four SIGNATURE GL-36-CT Minuteur 60min",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "But",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb Mini four Efp461p",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "120 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR Mini four FAR MFE35LBLR25",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four THMO46D 1800 W Noir Thomson",
+    "prix": 249.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb Mini four EFP391 39L",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Qilive Mini four Q.6728 Capacité 38 l",
+    "prix": 82.26,
+    "barre": null,
+    "marchand": "(90 $US)",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four STO20-24 Simpl",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "Carrefour - Carrefour.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "ESSENTIELB Mini four EFP251BA Fonction Air Fryer",
+    "prix": 119.0,
+    "barre": null,
+    "marchand": "129 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Qilive Mini four Q.6279",
+    "prix": 91.4,
+    "barre": null,
+    "marchand": "(100 $US)",
+    "sponsorise": true
+   },
+   {
+    "titre": "Beko Mini four BMF50CB",
+    "prix": 249.9,
+    "barre": null,
+    "marchand": "Castorama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four électrique Lagrange",
+    "prix": 229.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Sauter SMF60MX",
+    "prix": 301.22,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Qilive Mini-four Q.5571",
+    "prix": 32.9,
+    "barre": null,
+    "marchand": "(36 $US)",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four / Four posable Thomson THMO36",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "160 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR Mini four FAR MFE46LNR26",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "100 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Severin Four 2078",
+    "prix": 64.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb Mini four EFP284 28L",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "90 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Ariete",
+    "prix": 56.98,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "four to 2062 Severin 9L",
+    "prix": 39.99,
+    "barre": null,
+    "marchand": "80 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-four Sencor SEO 3250BK",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "130 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Moulinex Optimo 19l YY5187FB",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Listo Mini Four Mf21l1",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Moulinex YY2917FB",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four électrique WOLTU 32L 1600W",
+    "prix": 77.16,
+    "barre": null,
+    "marchand": "95 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Hto30-26 Carrefour Home",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Domo DO807GO",
+    "prix": 64.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "TZS First Austria Mini-four 2000 watts",
+    "prix": 109.95,
+    "barre": null,
+    "marchand": "Prix habituel : 125 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb Mini four Efp461p",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "120 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Donened 22 L, four électrique à poser | 1000 W, 120 °C à 250 °C, minuterie 60 mi",
+    "prix": 28.8,
+    "barre": null,
+    "marchand": "Prix habituel : 36 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Moulinex YY2960FB",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Severin Four TO 2075",
+    "prix": 89.99,
+    "barre": null,
+    "marchand": "110 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Bake&Toast 4600 Gyro",
+    "prix": 109.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Woltu Mini Four 10L Petit Four",
+    "prix": 47.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four 20 Litres - Noir POUCE",
+    "prix": 29.19,
+    "barre": null,
+    "marchand": "(32 $US)",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-four 10L. Grunkel HR-10MINI",
+    "prix": 49.42,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ohmex OVN-3801 Four électrique",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR M-FOUR FAR MFE21LPPNR25",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "But",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-four Taurus Horizon 23",
+    "prix": 88.96,
+    "barre": null,
+    "marchand": "139 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "First four-toaster électrique FA-5041-2",
+    "prix": 39.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four 32 L Noir/Inox 1500 W Lumière intégrée Minuteur 60 min 100°C-230°C POWTOOLS",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four électrique Turbotronic EV35 35 L",
+    "prix": 84.95,
+    "barre": null,
+    "marchand": "90 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Continental EDISON Mini Four",
+    "prix": 82.28,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-four 36l Noir Carrefour Home",
+    "prix": 89.99,
+    "barre": null,
+    "marchand": "Carrefour",
+    "sponsorise": true
+   },
+   {
+    "titre": "OUR PLACE - Four Wonder (UE) - Bleu - Acier Inoxydable - - Galeries Lafayette",
+    "prix": 194.95,
+    "barre": null,
+    "marchand": "Galeries Lafayette",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable High One Mo 21l Ke22aa - Ed",
+    "prix": 29.98,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four, 2400 W, température réglable: 60-240°C, acier inoxydable, Oneconcept, 42 litres",
+    "prix": 58.5,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "OUR PLACE - Four Wonder (UE) - Noir - Acier Inoxydable - - Galeries Lafayette",
+    "prix": 194.95,
+    "barre": null,
+    "marchand": "Galeries Lafayette",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ninja Mini four 8-en-1 SP101EU Four à pizza",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four 20 Litres - Noir POUCE",
+    "prix": 31.93,
+    "barre": null,
+    "marchand": "Auchan.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Delonghi Compact Cavities 12 Litres EO12512.WG",
+    "prix": 89.0,
+    "barre": null,
+    "marchand": "delonghi.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four - Eco+ - 19L",
+    "prix": 29.98,
+    "barre": null,
+    "marchand": "E.Leclerc",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ariete 3919 Four Électrique Vintage, Capacité 10L, Pour Cuire ou Réchauffer des Aliments, ",
+    "prix": 57.85,
+    "barre": null,
+    "marchand": "Amazon.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Mini four électrique 10L 1 grille et 1 plateau, température réglable de 100°C à 230",
+    "prix": 36.47,
+    "barre": null,
+    "marchand": "43 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four à convection BLACK+DECKER Crisp 'N Bake, 12 en 1, pour une cuisson rapide et facile",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Four posable 33 L, Chaleur tournante, Convection de pointe, 6 modes de cuisson, T",
+    "prix": 57.98,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Four électrique Optimo 60 L chaleur tournante 2200 W 7 modes thermostat 240 °C ti",
+    "prix": 76.31,
+    "barre": null,
+    "marchand": "Uodteam",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four beige",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "Temps L",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex - OPTIMO 19 L - Chaleur tournante, modes de cuisson, réglages simples",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "moulinex.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Silvercrest Mini-four »Sgb 1200 B5«",
+    "prix": 37.79,
+    "barre": null,
+    "marchand": "59 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ariete – Mini-four Grill 10l 800w – Réglage Température 90-230°c – Minuterie 60 Min – Desi",
+    "prix": 63.99,
+    "barre": null,
+    "marchand": "72 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four, four à convection 16L avec chauffage à 360° et affichage numérique pour tasses,",
+    "prix": 75.45,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR Mini four FAR MFE35LBLR25 Noir 32.45 Conforama",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable Valberg Mo 35l 225c - 35l Cn",
+    "prix": 59.95,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Optimo 33L, 6 modes de cuisson OX464810 Mini four / Four posable",
+    "prix": 89.99,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four à air chaud combiné Kismile 25QT, 12 en 1, grand four à convection de comptoir, Silve",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four Posable Valberg Mo 46l Mf 225c V2",
+    "prix": 69.95,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb Mini four EFP391 39L",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Lagrange Four posable 42l 1800w",
+    "prix": 152.99,
+    "barre": null,
+    "marchand": "170 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four posable RIVIERA & BAR QFR300",
+    "prix": 98.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four électrique WOLTU 32L 1600W",
+    "prix": 81.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four électrique 22 litres avec grille, température réglable et minuterie de 60 minute",
+    "prix": 35.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Moulinex OX484100",
+    "prix": 159.99,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR Mini four FAR MFE35LBLR25",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "140 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "four Continental Edison CEMF80B",
+    "prix": 121.55,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four STO20-24 Simpl",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "Carrefour - Carrefour.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Woltu Mini Four 28 L 1600 W",
+    "prix": 70.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Four posable Proline PMO30",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four 28l 1600w Noir Telefunken MO-15",
+    "prix": 56.48,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four posable Severin Mf To2084 46l",
+    "prix": 78.98,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Woltu Mini Four 28L Four à Pizza 1600 W",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-four TurboTronic TT-EVS30 30 L",
+    "prix": 89.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four H.Koenig",
+    "prix": 79.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four THMO46D 1800 W Noir Thomson",
+    "prix": 249.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Tristar OV-3615",
+    "prix": 65.13,
+    "barre": null,
+    "marchand": "Prix habituel : 79 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four Électrique 13L, Four Posable Multifonction 700W (13L) | Mini Four de Cuisine ave",
+    "prix": 46.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Kitchen Move Four multifonction Arizona noir 48l 1800w",
+    "prix": 107.08,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four 21L, 100°C-230°C, Minuterie 1h, 3 Modes de Cuisson, Grille, 46L x 38,5l x 29H cm",
+    "prix": 123.99,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Four Bake Toast 2300",
+    "prix": 64.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Woltu Mini Four Électrique 10l Avec 4 Modes de Cuisson. minuterie 0-60 Min.650w",
+    "prix": 41.6,
+    "barre": null,
+    "marchand": "59 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SIGNATURE Four SIGNATURE GL-36-CT Minuteur 60min",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "But",
+    "sponsorise": true
+   },
+   {
+    "titre": "Kenwood MOM15.000SS Mini Four / Four posable",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four 30L 1600W Noir Arthur Martin",
+    "prix": 89.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Four 32L avec Broche de Rôtisserie, Four Chaleur Tournante, Four Posable Multifonctio",
+    "prix": 69.98,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Esperanza EKO008 Mini four 20 l 1600 W Noir",
+    "prix": 55.7,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Brandt Mini-four et rôtissoire posable 21l 1380w noir",
+    "prix": 25.0,
+    "barre": null,
+    "marchand": "Leboncoin",
+    "sponsorise": true
+   },
+   {
+    "titre": "Lagrange Mini Four 719001 chaleur tournante 21L",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Zilan, Four Electrique - Double Protection en Verre - 15 litres, Noir",
+    "prix": 54.15,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Four posable RIVIERA & BAR QFR210",
+    "prix": 82.21,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Qilive Mini four Q.6728 Capacité 38 l",
+    "prix": 82.26,
+    "barre": null,
+    "marchand": "(90 $US)",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four 13 litres",
+    "prix": 49.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "four DELONGHI 20 L",
+    "prix": 119.1,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four intelligent four à Air 230°C MAX/30L/6 Résistances",
+    "prix": 164.99,
+    "barre": null,
+    "marchand": "ManoMano.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini four Thomson",
+    "prix": 30.0,
+    "barre": null,
+    "marchand": "Leboncoin",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Mini Four 9L 750W 100-230°C 60 Min Plateau de Cuisson Argent | Incl. grille, mini f",
+    "prix": 52.9,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Moulinex Four OX444810",
+    "prix": 94.04,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "ESSENTIELB Mini four EFP251BA Fonction Air Fryer",
+    "prix": 119.0,
+    "barre": null,
+    "marchand": "129 €",
+    "sponsorise": true
+   }
+  ]
+ },
+ "mini congélateur": {
+  "requete": "mini congélateur",
+  "date": "2026-11-25",
+  "n_prix": 187,
+  "q1": 73.54,
+  "mediane": 129.99,
+  "q3": 187.99,
+  "min": 40.0,
+  "marchands": {
+   "(non lu)": 93,
+   "Mksptzao": 10,
+   "Solurexa": 12,
+   "FourniResto.com": 1,
+   "Darty": 7,
+   "dagoroocase.com": 11,
+   "Rue du Commerce Marketplace": 2,
+   "qokeycase.com": 4,
+   "Boulanger": 2,
+   "Bacchus Equipements": 1,
+   "EquipementPro": 1,
+   "Ronliana": 4,
+   "GGM Gastro FR": 2,
+   "GGM Gastro": 1,
+   "Mordvionax": 2,
+   "metro.fr": 1,
+   "joybuy.fr": 3,
+   "Hazelglenresidence": 1,
+   "materiel-chr-pro.com": 1,
+   "Yulandweavebrook": 1,
+   "FrigeluX Shop FR": 1,
+   "Electro Depot": 1,
+   "Morbellaio": 2,
+   "Fafras": 1,
+   "klarstein.fr": 2,
+   "Darty.com": 1,
+   "But": 3,
+   "Conforama": 2,
+   "Electro Dépôt": 2,
+   "Leboncoin": 1,
+   "Carrefour - Carrefour.fr": 1,
+   "Amazon.fr - Seller": 4,
+   "Cdiscount": 3,
+   "Leroy Merlin France": 2,
+   "Amazon.fr": 1
+  },
+  "offres": [
+   {
+    "titre": "Klarstein Congélateur coffre Iceblokk | 51 l | 85 cm | -18 °C à -22 °C | 4 étoiles | Argen",
+    "prix": 203.99,
+    "barre": null,
+    "marchand": "276 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Bosch GIV11AFE0 72 L",
+    "prix": 67.74,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur MEDION MD37675, réglable, 33 L, 51cm, 51cm de hauteur, classement 4 étoiles, p",
+    "prix": 48.98,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Congélateur Inox Vitré - 90 L - Bartscher",
+    "prix": 981.86,
+    "barre": null,
+    "marchand": "FourniResto.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "CHiQ JR63DSD Congélateur vertical 63 L, congélation rapide 4 étoiles, design compact 47 cm",
+    "prix": 139.0,
+    "barre": null,
+    "marchand": "199 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Congélateur Cube 4-étoiles 35 L 65 W 2 niveaux",
+    "prix": 135.99,
+    "barre": null,
+    "marchand": "189 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Primo PR116DV mini congélateur - petit congélateur - indépendant - 33L - e - argenté Congé",
+    "prix": 104.95,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical compact Whynter CUF-112SS, certifié Energy Star, avec serrure, en aci",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "GASTRO-COOL | Mini-congélateur - 51 Litres - avec 1 Porte en Verre - Noir | GGM Gastro",
+    "prix": 775.39,
+    "barre": null,
+    "marchand": "785 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "PR116DV Mini congélateur - Petit congélateur - Indépendant - 33L - E - Argenté",
+    "prix": 109.95,
+    "barre": null,
+    "marchand": "Rue du Commerce Marketplace",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene Retro réfrigérateur/congélateur | 31 litres | Congélateur & réfrigérateur ",
+    "prix": 160.99,
+    "barre": null,
+    "marchand": "225 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Eco mini-congélateur 4 étoiles 34 litres compact",
+    "prix": 142.99,
+    "barre": null,
+    "marchand": "199 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical compact Whynter CUF-112SS, certifié Energy Star, avec serrure, en aci",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "qokeycase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "KLARSTEIN Garfield Eco - Congélateur petite taille, 34L, 4 étoiles, 117 kWh/an, 2 niveaux,",
+    "prix": 60.16,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb - Mini Congélateur Ecm50-45hob1",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "Boulanger",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene réfrigérateur/congélateur | Compact | Congélateur et réfrigérateur deux en",
+    "prix": 140.99,
+    "barre": null,
+    "marchand": "197 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "CHiQ JR92DSE Réfrigérateur 92 L avec compartiment congélateur, design compact de 0,22 m², ",
+    "prix": 89.0,
+    "barre": null,
+    "marchand": "99 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Liebherr FC1404 Pure",
+    "prix": 62.23,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Armoire Négative 200L Blanche - COOL HEAD En Promo",
+    "prix": 478.8,
+    "barre": null,
+    "marchand": "Bacchus Equipements",
+    "sponsorise": true
+   },
+   {
+    "titre": "PRIMO PR143DV Congélateur Table Top - 60L - Pose Libre - Classe E - Noir Noir",
+    "prix": 58.56,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Tefcold - Mini Congélateur Vitré De Comptoir 50l 1 Porte - Tefcold Uf50g",
+    "prix": 565.67,
+    "barre": null,
+    "marchand": "EquipementPro",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Mini congélateur Température Réglable de -14 à -24°C Compact 35L - Porte réversible",
+    "prix": 126.57,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Proline BFZ38 Congélateur bar",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein IceAge 36 Congélateur 36 litres classe E 2 étagères thermostat façade en verre",
+    "prix": 416.99,
+    "barre": null,
+    "marchand": "557 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Bomann Gefrierschrank | 85 Liter Nutzinhalt | Gefrierschrank klein mit 3 Gefrierschubladen",
+    "prix": 74.72,
+    "barre": null,
+    "marchand": "Ronliana",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur supérieur LIEBHERR FNdi1624",
+    "prix": 73.54,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini congélateur ECO - 32 Litres - avec 1 porte - Noir | GGM Gastro",
+    "prix": 128.51,
+    "barre": null,
+    "marchand": "GGM Gastro FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Eco Mini Cong ̈ lateur, 34 L de Volume Utile, Cong ̈ lateur 4 ̈ toiles,",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "VEVOR Congélateur Portable 40 L Double Zone sur Roulettes Mini Frigo Voiture 12 V -20 °C à",
+    "prix": 237.41,
+    "barre": null,
+    "marchand": "250 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Garfield XL 4 étoiles 69L 80W niveau sonore : 41 dB",
+    "prix": 175.99,
+    "barre": null,
+    "marchand": "245 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini congélateur ECO - 32 Litres - avec 1 porte - Noir - Porte en inox | GGM Gastro",
+    "prix": 141.6,
+    "barre": null,
+    "marchand": "GGM Gastro",
+    "sponsorise": true
+   },
+   {
+    "titre": "COMFEE’ RCU40WH2(E) | Mini Congélateur 31L 4 Étoiles",
+    "prix": 66.03,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "CONGELATEUR WF154XSR",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "Mordvionax",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein IceAge 36 Congélateur | Capacité 36 litres | CEE E | 2 niveaux | Thermostat | Fa",
+    "prix": 361.99,
+    "barre": null,
+    "marchand": "504 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Congélateur TKS38 BARTSCHER - Compact et Performant",
+    "prix": 227.74,
+    "barre": null,
+    "marchand": "metro.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Offres Black Friday !Comfee' Pose libre, RCU40WH2(E) Mini congélateur, 31 L, Congélateur 4",
+    "prix": 106.98,
+    "barre": null,
+    "marchand": "joybuy.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur FOHERE, verre, 7 Thermostat Réglable, 43 dB, pour Hôtel/Dortoir/Appartement/Bu",
+    "prix": 47.0,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Frigidaire 1.1 Cu. Ft. Upright Freezer, Stainless Platinum Design Series",
+    "prix": 69.95,
+    "barre": null,
+    "marchand": "Hazelglenresidence",
+    "sponsorise": true
+   },
+   {
+    "titre": "DDZJTPP Congélateur, 28 DB, Appartement Et Chambre 20L, 400 × 398 × 480 mm, Gain De Place ",
+    "prix": 68.6,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical compact Whynter CUF-112SS, certifié Energy Star, avec serrure, en aci",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical compact Whynter CUF-112SS, certifié Energy Star, avec serrure, en aci",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "qokeycase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Armoire Réfrigérée Négative - 38 Litres - Bartscher",
+    "prix": 213.31,
+    "barre": null,
+    "marchand": "materiel-chr-pro.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Comfee' RCU60WH2(E) 60 L Congélateur vertical avec tiroirs, 3 x tiroirs de congélation, Po",
+    "prix": 122.0,
+    "barre": null,
+    "marchand": "joybuy.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein IceAge 42 Congélateur | Capacité 42 litres | CEE E | 2 clayettes | Thermostat | ",
+    "prix": 415.99,
+    "barre": null,
+    "marchand": "578 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur supérieur LIEBHERR FNdi1624",
+    "prix": 74.72,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Frigidaire 1.1 Cu. Ft. Upright Freezer, Stainless Platinum Design Series",
+    "prix": 69.95,
+    "barre": null,
+    "marchand": "Yulandweavebrook",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Eco Mini Cong ̈ lateur, 34 L de Volume Utile, Cong ̈ lateur 4 ̈ toiles,",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Table-Top CTT63ND 60 L Noir - Frigelux - Frigelux",
+    "prix": 169.0,
+    "barre": null,
+    "marchand": "FrigeluX Shop FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical compact Whynter CUF-112SS, certifié Energy Star, avec serrure, en aci",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "qokeycase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical compact Whynter CUF-112SS, certifié Energy Star, avec serrure, en aci",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "HIGH ONE Congélateur top 86L Classe D Froid statique Porte réversible Blanc TTF 86 D W625C",
+    "prix": 149.96,
+    "barre": null,
+    "marchand": "Electro Depot",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield mini-congélateur compact éco 4 étoiles 34 litres",
+    "prix": 85.79,
+    "barre": null,
+    "marchand": "Morbellaio",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini réfrigérateur avec congélateur BR321 91 L 8,5 L congélateur 41 dB thermostat réglable",
+    "prix": 77.3,
+    "barre": null,
+    "marchand": "Fafras",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur supérieur Liebherr GP1376-21",
+    "prix": 72.8,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Liebherr GP1376-21 congélateur Top",
+    "prix": 73.07,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini congélateur de stockage inox ECO – 200 litres – avec 1 porte – intérieur de la porte ",
+    "prix": 404.59,
+    "barre": null,
+    "marchand": "GGM Gastro FR",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical, 3 pieds cubes, mini-congélateur compact à une porte réversible, 1.1 ",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Eco L Congélateur 64 litres 80 W 40 dB 3 tiroirs",
+    "prix": 256.99,
+    "barre": null,
+    "marchand": "klarstein.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur coffre Iceblokk 50 pose libre 51 L Panier verrouillable",
+    "prix": 211.99,
+    "barre": null,
+    "marchand": "284 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Eco Mini Cong ̈ lateur, 34 L de Volume Utile, Cong ̈ lateur 4 ̈ toiles,",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "qokeycase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Proline bfz38 Congélateur bar",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "Darty.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur compact Frigelux CUBECV40A++",
+    "prix": 119.0,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR Congelateur FAR Blanc 49.2 Conforama",
+    "prix": 129.99,
+    "barre": null,
+    "marchand": "But",
+    "sponsorise": true
+   },
+   {
+    "titre": "PRIMO Elektro pr116dv Mini congélateur",
+    "prix": 109.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Congélateur Cube 4-étoiles 35 L 65 W 2 niveaux",
+    "prix": 135.99,
+    "barre": null,
+    "marchand": "189 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Mini 31 L-Classe D-47 2 x 45 x 49 2 cm-Comfee RCU40WH3EU",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "150 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Cecotec Mini-Réfrigérateur Bolero CoolMarket TT 107",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "199 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Candy CNUQ2L58EX Congélateur top",
+    "prix": 159.0,
+    "barre": null,
+    "marchand": "Prix habituel : 228 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Garfield Eco 4 étoiles 34 litres compact",
+    "prix": 142.99,
+    "barre": null,
+    "marchand": "199 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Mini congélateur Température Réglable de -14 à -24°C Compact 35L",
+    "prix": 123.9,
+    "barre": null,
+    "marchand": "133 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur compact Frigelux CUBECV40A++",
+    "prix": 119.0,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Congélateur Cube 4-étoiles 35 L 65 W 2 niveaux",
+    "prix": 135.99,
+    "barre": null,
+    "marchand": "189 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Mini 31 L-Classe D-47 2 x 45 x 49 2 cm-Comfee RCU40WH3EU",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "150 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Garfield Eco 4 étoiles 34 litres compact",
+    "prix": 142.99,
+    "barre": null,
+    "marchand": "199 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Candy CNUQ2L58EX Congélateur top",
+    "prix": 159.0,
+    "barre": null,
+    "marchand": "Prix habituel : 228 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Comfee Mini Congélateur RCU40WH2 31L Classe E",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur cube Frigelux CUBECV71BD",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur top Thomson THTTFZ5WH",
+    "prix": 229.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Frigelux CUBECV40BD",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congelateur Far CTG9825EW G",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "Conforama",
+    "sponsorise": true
+   },
+   {
+    "titre": "FAR Congelateur FAR",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Comfee Mini Congélateur RCU40WH2 31L Classe E",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Coffre High One Cf 99 D W625c",
+    "prix": 149.97,
+    "barre": null,
+    "marchand": "Electro Dépôt",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur top Thomson THTTFZ5WH",
+    "prix": 229.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "PRIMO Elektro pr148dv Mini congélateur",
+    "prix": 119.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur cube Frigelux CUBECV71BD",
+    "prix": 189.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "MEDION 50076696 congélateur congélateur vertical Pose libre 33 L Blanc",
+    "prix": 124.95,
+    "barre": null,
+    "marchand": "170 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Comfee Congélateur Coffre 99L 54,7*44,6*85cm",
+    "prix": 142.49,
+    "barre": null,
+    "marchand": "190 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "CHiQ congélateur armoire CSD90D4D 85L mini congélateur à porte unique porte réversible the",
+    "prix": 159.99,
+    "barre": null,
+    "marchand": "Prix habituel : 200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Frigelux CUBECV40BD",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congelateur Far CTG9825EW G",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "Conforama",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Snoopy Eco Mini-réfrigérateur avec",
+    "prix": 128.99,
+    "barre": null,
+    "marchand": "177 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Comfee' 87L Frigo Congelateur, Petit Frigo, Refrigerateur Combi, Blanc | Réfrigérateur Com",
+    "prix": 149.15,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Petit congélateur zanussi",
+    "prix": 40.0,
+    "barre": null,
+    "marchand": "Leboncoin",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur GTTCV87EW CURTISS",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "Carrefour - Carrefour.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Top Frigelux CTT92BE",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "32L Mini Congélateur, Porte Réversible, 4 Étoiles, Silencieux, pratique dans le Bureau, l'",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene réfrigérateur/congélateur Compact congélateur et réfrigérateur deux en un",
+    "prix": 144.99,
+    "barre": null,
+    "marchand": "202 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur coffre Frigelux cco100be",
+    "prix": 176.89,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "COMFEE 113L Petit Frigo, Réfrigérateur Congelateur avec Tiroir, Blanc | Combiné Compact, I",
+    "prix": 189.99,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur top Proline TTZ74",
+    "prix": 60.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur coffre Essentielb ECC85-55mib1",
+    "prix": 169.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur 31L inox Bomann GB 341.1",
+    "prix": 185.7,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "HIGH ONE Congélateur top 86L Classe D Froid statique Porte réversible",
+    "prix": 149.96,
+    "barre": null,
+    "marchand": "Electro Dépôt",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Laika 60L 60 litres 3 tiroirs Température",
+    "prix": 260.99,
+    "barre": null,
+    "marchand": "374 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Comfee Congélateur Coffre 143L 60*56*85cm",
+    "prix": 209.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "FOHERE 32L Mini Congélateur, Porte Réversible, Pieds Réglables en Hauteur, Économie d'Éner",
+    "prix": 128.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur coffre Iceblokk 50 pose libre 51 L Panier verrouillable",
+    "prix": 314.99,
+    "barre": null,
+    "marchand": "335 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "PRIMO Elektro pr146dv Mini congélateur",
+    "prix": 114.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Pluto 80L 4 étoiles 80 litres jusqu'à -18 °C",
+    "prix": 260.99,
+    "barre": null,
+    "marchand": "373 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur coffre Iceblokk | 51 l | 85 cm | -18 °C à -22 °C | 4 étoiles | Argen",
+    "prix": 203.99,
+    "barre": null,
+    "marchand": "276 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Bosch GIV11AFE0 72 L",
+    "prix": 67.74,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Primo PR116DV mini congélateur - petit congélateur - indépendant - 33L - e - argenté Congé",
+    "prix": 104.95,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur MEDION MD37675, réglable, 33 L, 51cm, 51cm de hauteur, classement 4 étoiles, p",
+    "prix": 48.98,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene Retro réfrigérateur/congélateur | 31 litres | Congélateur & réfrigérateur ",
+    "prix": 160.99,
+    "barre": null,
+    "marchand": "225 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Mini Congelateur Armoire, Petit Congélateur pour la Chambre et la Maison, Mini c",
+    "prix": 71.83,
+    "barre": null,
+    "marchand": "Ronliana",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene réfrigérateur/congélateur | Compact | Congélateur et réfrigérateur deux en",
+    "prix": 140.99,
+    "barre": null,
+    "marchand": "197 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "PR116DV Mini congélateur - Petit congélateur - Indépendant - 33L - E - Argenté",
+    "prix": 109.95,
+    "barre": null,
+    "marchand": "Rue du Commerce Marketplace",
+    "sponsorise": true
+   },
+   {
+    "titre": "PRIMO PR143DV Congélateur Table Top - 60L - Pose Libre - Classe E - Noir Noir",
+    "prix": 58.56,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "CHiQ JR63DSD Congélateur vertical 63 L, congélation rapide 4 étoiles, design compact 47 cm",
+    "prix": 139.0,
+    "barre": null,
+    "marchand": "199 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur coffre Iceblokk 50 pose libre 51 L Panier verrouillable",
+    "prix": 211.99,
+    "barre": null,
+    "marchand": "284 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical compact Whynter CUF-112SS, certifié Energy Star, avec serrure, en aci",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "KLARSTEIN Garfield Eco - Congélateur petite taille, 34L, 4 étoiles, 117 kWh/an, 2 niveaux,",
+    "prix": 60.16,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Proline BFZ38 Congélateur bar",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Laika 60 L Congélateur 60 litres 3 tiroirs Température : -18 à 0 °C",
+    "prix": 270.99,
+    "barre": null,
+    "marchand": "377 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Liebherr GP1376-21 congélateur Top",
+    "prix": 73.07,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Garfield XL 4 étoiles 69L 80W niveau sonore : 41 dB",
+    "prix": 175.99,
+    "barre": null,
+    "marchand": "245 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield mini-congélateur compact éco 4 étoiles 34 litres",
+    "prix": 85.79,
+    "barre": null,
+    "marchand": "Morbellaio",
+    "sponsorise": true
+   },
+   {
+    "titre": "CONGELATEUR WF154XSR",
+    "prix": 49.99,
+    "barre": null,
+    "marchand": "Mordvionax",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical compact Whynter CUF-112SS, certifié Energy Star, avec serrure, en aci",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "SEVERIN Retro Mini Kühl-/Gefrierbox (31 l), Gefrierschrank klein, Minikühlschrank mit flex",
+    "prix": 72.72,
+    "barre": null,
+    "marchand": "Ronliana",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Laika 60L 60 litres 3 tiroirs Température : -18 à 0 °C",
+    "prix": 260.99,
+    "barre": null,
+    "marchand": "374 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur supérieur LIEBHERR FNdi1624",
+    "prix": 73.54,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur supérieur Liebherr GP1376-21",
+    "prix": 72.8,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Essentielb - Mini Congélateur Ecm50-45hob1",
+    "prix": 129.0,
+    "barre": null,
+    "marchand": "Boulanger",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Eco Mini Cong ̈ lateur, 34 L de Volume Utile, Cong ̈ lateur 4 ̈ toiles,",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Proline TTZ74 Congélateur sous plan",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "COMFEE’ RCU40WH2(E) | Mini Congélateur 31L 4 Étoiles",
+    "prix": 66.03,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Primo PR117DV mini congélateur - petit congélateur - indépendant - 33L - e - noir Congélat",
+    "prix": 107.95,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur FOHERE, verre, 7 Thermostat Réglable, 43 dB, pour Hôtel/Dortoir/Appartement/Bu",
+    "prix": 47.0,
+    "barre": null,
+    "marchand": "Solurexa",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur vertical, 3 pieds cubes, mini-congélateur compact à une porte réversible, 1.1 ",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Congélateur Cube 31L Blanc CUBECV40A++",
+    "prix": 74.66,
+    "barre": null,
+    "marchand": "Ronliana",
+    "sponsorise": true
+   },
+   {
+    "titre": "Bosch GTV15NWEB - Congélateur sous plan pose-libre - Série 2-83 L - 3 tiroirs de congélati",
+    "prix": 67.65,
+    "barre": null,
+    "marchand": "Mksptzao",
+    "sponsorise": true
+   },
+   {
+    "titre": "Primo PR146DV mini congélateur - petit congélateur - indépendant - 33L - d - blanc Congéla",
+    "prix": 114.95,
+    "barre": null,
+    "marchand": "Darty",
+    "sponsorise": true
+   },
+   {
+    "titre": "Upstreman UF35 Petit congélateur 35 L, Mini congélateur 4 étoiles, Portes réversibles, 41 ",
+    "prix": 115.99,
+    "barre": null,
+    "marchand": "126 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Offres Black Friday !Comfee' Pose libre, RCU40WH2(E) Mini congélateur, 31 L, Congélateur 4",
+    "prix": 106.98,
+    "barre": null,
+    "marchand": "joybuy.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Petit congélateur vertical Kismile, mini-congélateur de 3,0 pieds cubes avec thermostat ré",
+    "prix": 69.99,
+    "barre": null,
+    "marchand": "dagoroocase.com",
+    "sponsorise": true
+   },
+   {
+    "titre": "HomCom Mini réfrigérateur congélateur 90l 2 portes réversibles Acier Noir",
+    "prix": 234.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "HomCom réfrigérateur congélateur 46 L portes réversibles acier argenté",
+    "prix": 106.9,
+    "barre": null,
+    "marchand": "127 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Smad Mini Frigo, 48L, Mini Réfrigérateur, Petit Frigo, avec Porte Réversible, 0-10°C, Mini",
+    "prix": 73.99,
+    "barre": null,
+    "marchand": "79 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur Mini 60L avec Congélateur 22L Porte en Verre Éclairage LED Clayettes en Verr",
+    "prix": 141.99,
+    "barre": null,
+    "marchand": "152 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Garfield Eco L Congélateur 64 litres 80 W 40 dB 3 tiroirs",
+    "prix": 256.99,
+    "barre": null,
+    "marchand": "klarstein.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "FRIGELUX Congélateur table-top CTT63ND 60 L Noir",
+    "prix": 169.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "VEVOR Réfrigérateur portable 40L 12V double zone",
+    "prix": 237.41,
+    "barre": null,
+    "marchand": "250 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Upstreman 35L Mini Congélateur, Petit Congélateur de 4 Étoiles | -21°C , Porte Réversible,",
+    "prix": 123.49,
+    "barre": null,
+    "marchand": "130 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Frigo de Chambre, 46L, Petit Frigo Silencieux avec Congélateur, Porte Rversible, Pied",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur coffre Haier HCE200D",
+    "prix": 299.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Pluto 60L 4 étoiles 60 litres jusqu'à -18 °C",
+    "prix": 239.99,
+    "barre": null,
+    "marchand": "325 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Congélateur Garfield XL 4 étoiles 69L 80W niveau sonore",
+    "prix": 266.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Enventor Mini Frigo Miroir LED Tactile 4L 230V CA et 12V CC",
+    "prix": 47.69,
+    "barre": null,
+    "marchand": "53 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Irene réfrigérateur/Congélateur Compact Congélateur et réfrigérateur deux en un",
+    "prix": 187.99,
+    "barre": null,
+    "marchand": "198 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini frigo 35 L Boîte électrique autoportante 45 W Mini Congélateur coffre 47 x 44,2 x 48,",
+    "prix": 144.68,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "VEVOR Réfrigérateur Portable à Compression 45l Mini Glacière Électrique 60w Compact 69,3x3",
+    "prix": 186.11,
+    "barre": null,
+    "marchand": "196 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Upstreman 46L, Mini Frigo de Chambre, avec Chiller Box, Blanc | Contrôle de Température, F",
+    "prix": 104.49,
+    "barre": null,
+    "marchand": "120 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur Heinrich's HGB 5088 W Blanc",
+    "prix": 149.77,
+    "barre": null,
+    "marchand": "292 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur Cecotec Bolero MiniCooling 6L Bahamas",
+    "prix": 59.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Congélateur, 32L, Noir, Pieds Réglables en Hauteur Économie d'Énergie et Silencieux p",
+    "prix": 123.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "HuKaiL 12L Mini Frigo, 4-60°C, Congélateur Portable, Petit Mini Réfrigérateur avec 2 Sépar",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "DAEWOO Congélateur top CUL0143EWMA0",
+    "prix": 249.99,
+    "barre": null,
+    "marchand": "But",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini-réfrigérateur Erivess 90 Litres Avec Congélateur, Petit Réfrigérateur À Une Porte Ave",
+    "prix": 159.99,
+    "barre": null,
+    "marchand": "210 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Réfrigérateur 106L avec Congélateur 4 Étoiles 46L, Frigo Compact Double Porte Argenté",
+    "prix": 231.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "FOHERE Petit Frigo avec Congélateur de 91L, Réfrigérateur à une porte, Bac à Légumes, Ther",
+    "prix": 151.99,
+    "barre": null,
+    "marchand": "160 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Comfee Congélateur Coffre 143L 60*56*85cm",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "210 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur Portable à Compression VEVOR X50K",
+    "prix": 248.81,
+    "barre": null,
+    "marchand": "262 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Costway Mini Réfrigérateur 46L avec Compartiment Congélateur Petit Frigo Silencieux avec T",
+    "prix": 136.29,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOMCOM Réfrigérateur Acier",
+    "prix": 239.9,
+    "barre": null,
+    "marchand": "Prix habituel : 290 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Congélateur top FAR CTG9825ES 98L Inox",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "But",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini congélateur 59 L HOMCOM porte réversible",
+    "prix": 225.9,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Candy Congélateur City Mini Freezer 300",
+    "prix": 227.89,
+    "barre": null,
+    "marchand": "Prix habituel : 250 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein CoolArt 45L mini-réfrigérateur CEE E Compartiment Congélateur 1.5 l Porte Design",
+    "prix": 135.99,
+    "barre": null,
+    "marchand": "184 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Réfrigérateur Table top FRIGELUX",
+    "prix": 139.0,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "FOHERE Mini Congélateur Noir 32L - Appareil Silencieux et Compact | Économe en énergie, Po",
+    "prix": 129.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mini Congélateur Blanc 32L Pratique, Pieds Réglables en Hauteur, Économie d'Énergie et Sil",
+    "prix": 123.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "VEVOR Glacière à Compresseur Électrique Réfrigérateur 45L Glacière Portable -20 à 10C 45W ",
+    "prix": 186.11,
+    "barre": null,
+    "marchand": "196 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "COMFEE' 60L, Mini Congelateur, Congelateur Tiroir, Monoporte, Blanc | Température Réglable",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "Amazon.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "H.koenig Mini congélateur pose libre FGW400",
+    "prix": 179.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Klarstein Iceblokk Congélateur coffre 84cm 142L",
+    "prix": 256.99,
+    "barre": null,
+    "marchand": "368 €",
+    "sponsorise": true
+   }
+  ]
+ },
+ "ilot central cuisine": {
+  "requete": "ilot central cuisine",
+  "date": "2026-11-25",
+  "n_prix": 165,
+  "q1": 169.99,
+  "mediane": 284.95,
+  "q3": 899.99,
+  "min": 59.99,
+  "marchands": {
+   "(non lu)": 124,
+   "Made in Meubles": 2,
+   "Maisons du Monde": 2,
+   "Leroy Merlin France": 18,
+   "Cdiscount": 2,
+   "Articladesk": 1,
+   "Reconditionné": 1,
+   "Amazon.fr - Seller": 7,
+   "ManoMano.fr": 3,
+   "home24.fr": 1,
+   "Comptoir des meubles": 1,
+   "Gam Innovation": 1,
+   "IDmarket": 1,
+   "But": 1
+  },
+  "offres": [
+   {
+    "titre": "Îlots de cuisine de 1830 mm avec dessus en marbre plaqué en noyer moderne avec armoire de ",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central cuisine en bois de 183 cm, avec plan de travail blanc effet marbre, 3 tiroirs",
+    "prix": 929.99,
+    "barre": null,
+    "marchand": "990 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Grand îlot de cuisine de 72 po avec dessus en placage de marbre avec rangement, armoire de",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 040",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine de 1830 mm avec dessus en marbre plaqué en noyer moderne avec armoire de ",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine de 1830 mm, plateau en marbre, blanc et naturel, moderne avec armoire de ",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en cascade de 1800 mm avec éclairage et rangement",
+    "prix": 1099.99,
+    "barre": null,
+    "marchand": "1 260",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible en noyer de 2050mm-2840mm avec portes et tiroirs",
+    "prix": 999.99,
+    "barre": null,
+    "marchand": "1 200",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible en noyer de 205-284 cm avec portes et tiroirs",
+    "prix": 999.99,
+    "barre": null,
+    "marchand": "1 200",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en cascade de 1800 mm avec éclairage et rangement",
+    "prix": 1038.39,
+    "barre": null,
+    "marchand": "1 180",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en pierre frittée mate de 183 cm avec rangement, noyer",
+    "prix": 1099.99,
+    "barre": null,
+    "marchand": "1 200",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne cascade de 182 cm avec éclairage et rangement",
+    "prix": 1379.99,
+    "barre": null,
+    "marchand": "1 480",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine blanc extensible de 2050 mm à 2680 mm avec portes et tiroirs, dessus à mot",
+    "prix": 827.19,
+    "barre": null,
+    "marchand": "940 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible de 205 cm à 268 cm avec portes et tiroirs, plateau en pierre fr",
+    "prix": 959.99,
+    "barre": null,
+    "marchand": "1 050",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en pierre frittée mate de 50\" avec rangement, noyer",
+    "prix": 919.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine extensibles de 2050 mm à 2680 mm avec dessus en marbre blanc moderne avec",
+    "prix": 844.79,
+    "barre": null,
+    "marchand": "960 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot de cuisine en bois recyclé et en marbre Jeffrey - Made In Meubles",
+    "prix": 689.0,
+    "barre": null,
+    "marchand": "Made in Meubles",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine en bois de style japonais de 1800 mm",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine de 1830 mm, dessus en marbre plaqué noir moderne avec armoire de rangemen",
+    "prix": 919.99,
+    "barre": null,
+    "marchand": "980 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne de 72 pouces (183 cm) en pierre frittée mate avec rangement, Noyer",
+    "prix": 1099.99,
+    "barre": null,
+    "marchand": "1 200",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne extensible de 205-284 cm en pierre frittée, couleur noyer avec por",
+    "prix": 1259.99,
+    "barre": null,
+    "marchand": "1 460",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible en noyer de 2050 mm à 2680 mm avec portes et tiroirs, dessus à ",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "960 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en cascade de 1800 mm avec éclairage et rangement",
+    "prix": 1109.99,
+    "barre": null,
+    "marchand": "1 190",
+    "sponsorise": true
+   },
+   {
+    "titre": "Grand îlot de cuisine en noyer de 1270 mm avec armoire de rangement, dessus en placage de ",
+    "prix": 799.99,
+    "barre": null,
+    "marchand": "860 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central cuisine en L avec table extensible de 200 à 260 cm, finition blanc avec dessu",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "960 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en cascade de 1800 mm avec éclairage et rangement",
+    "prix": 1099.99,
+    "barre": null,
+    "marchand": "1 200",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible en pierre frittée de 81\" à 112\", noyer moderne, avec portes et ",
+    "prix": 1259.99,
+    "barre": null,
+    "marchand": "1 460",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible de 2050mm à 2680mm avec portes et tiroirs, plateau en pierre fr",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "960 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire de cuisine de rangement en bois blanc Japandi Kitchen Island 1830mm avec lumière",
+    "prix": 919.99,
+    "barre": null,
+    "marchand": "980 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine naturel et blanc extensible de 205 cm à 284 cm avec portes et tiroirs",
+    "prix": 994.39,
+    "barre": null,
+    "marchand": "1 130",
+    "sponsorise": true
+   },
+   {
+    "titre": "Grand îlot de cuisine en noyer de 1270 mm avec armoire de rangement, dessus en placage de ",
+    "prix": 809.99,
+    "barre": null,
+    "marchand": "890 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine en bois de style japonais de 1800 mm",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "MODFU Îlot de cuisine extensible 122-194,5x70x94 cm, 2 tiroirs, marron Marron Panneau De P",
+    "prix": 359.99,
+    "barre": null,
+    "marchand": "Maisons du Monde",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible en noyer de 2050 mm à 2680 mm avec portes et tiroirs, dessus à ",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "960 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Grand îlot de cuisine blanc et naturel de 1270 mm avec armoire de rangement, dessus en pla",
+    "prix": 799.99,
+    "barre": null,
+    "marchand": "900 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Péninsule de Cuisine Evolution 180x60, Chêne Clair",
+    "prix": 353.52,
+    "barre": null,
+    "marchand": "393 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Grand îlot de cuisine en noyer de 1830 mm avec rangement, armoire de cuisine moderne",
+    "prix": 1099.99,
+    "barre": null,
+    "marchand": "1 200",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central de cuisine 2 portes et 3 etagère, avec roulettes pivotantes, table pliable, 1",
+    "prix": 142.95,
+    "barre": null,
+    "marchand": "183 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine modernes Arune de 180 cm avec plateau en pierre frittée, portes vitrées e",
+    "prix": 1299.99,
+    "barre": null,
+    "marchand": "1 400",
+    "sponsorise": true
+   },
+   {
+    "titre": "Plateau de cuisine extensible de 81 à 106 pouces à motif marbré avec portes et tiroirs, no",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine naturel et blanc extensible de 205 cm à 284 cm avec portes et tiroirs",
+    "prix": 1020.79,
+    "barre": null,
+    "marchand": "1 160",
+    "sponsorise": true
+   },
+   {
+    "titre": "Sweeek Îlot central de cuisine décor bois 3 portes",
+    "prix": 251.99,
+    "barre": null,
+    "marchand": "280 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central UGO 110 cm bois",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central Amana effet chêne et cannage rotin 100cm",
+    "prix": 89.99,
+    "barre": null,
+    "marchand": "Prix habituel : 240 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot Rotatif Polo Meuble de bar pivotant 2 En 1 imitation hêtre Porte",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central mange-debout Orso 120 cm casserolier 6 tiroirs Avec",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vente-unique Ilot central de cuisine avec 6 tiroirs en MDF et métal",
+    "prix": 319.99,
+    "barre": null,
+    "marchand": "370 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "5five Ilot central Abana bois clair",
+    "prix": 144.0,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy KNL01-F îlot Central de Cuisine Placard de Cuisine",
+    "prix": 269.95,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central CESAR 110 cm avec tablette relevable rectangulaire bois",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Sweeek Îlot central de cuisine MOLENE. plateau en bois d'hévéa. 120x75cm",
+    "prix": 188.99,
+    "barre": null,
+    "marchand": "210 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central UGO 110 cm bois",
+    "prix": 99.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central Amana effet chêne et cannage rotin 100cm",
+    "prix": 89.99,
+    "barre": null,
+    "marchand": "Prix habituel : 240 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot Rotatif Polo Meuble de bar pivotant 2 En 1 imitation hêtre Porte",
+    "prix": 59.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "5five Ilot central Abana bois clair",
+    "prix": 144.0,
+    "barre": null,
+    "marchand": "149 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central CESAR 110 cm avec tablette relevable rectangulaire bois",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central cuisine HOMCOM plateau rabattable 2 prises 2 ports USB",
+    "prix": 167.2,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "ilot Central Cuisine avec plaques réglables à 360°, Table a Manger Extensible avec Fermetu",
+    "prix": 203.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central mange debout 4 personnes VITO 130 cm",
+    "prix": 129.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central PHOENIX 110 cm bois Et",
+    "prix": 139.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central Isis 120 cm plateau bois façon hêtre et noir",
+    "prix": 119.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot Central Cuisine avec Rangement et Plan de Travail Pliant Blanc Porte-bouteilles Étagè",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de Cuisine avec Grand Plan de Travail Étagère de Cuisine à 3 Niveaux",
+    "prix": 71.39,
+    "barre": null,
+    "marchand": "84 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Mes Îlot de cuisine",
+    "prix": 191.24,
+    "barre": null,
+    "marchand": "220 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Time Ilot central BOSTON noir chêne",
+    "prix": 209.99,
+    "barre": null,
+    "marchand": "250 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Zago Îlot central cuisine 125cm plateau pivotant Luma",
+    "prix": 279.6,
+    "barre": null,
+    "marchand": "699 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central de cuisine 2 portes 6 niches en bois Abana H.90 X L.120cm",
+    "prix": 169.0,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot Central Mange-debout 4 Personnes Vito 130 cm Casserolier 3",
+    "prix": 159.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Table de bar îlot VITO 113 cm avec range bouteilles bois",
+    "prix": 89.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "îlot Central cuisine Blanc Et Bois avec Grand rangement 150 cm",
+    "prix": 889.99,
+    "barre": null,
+    "marchand": "950 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "ilot Central Cuisine avec tiroirs et bande lumineuse LED,Table salle à manger avec vitrine",
+    "prix": 236.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central Juliette 120 cm effet lattes tasseau de bois",
+    "prix": 102.0,
+    "barre": null,
+    "marchand": "Articladesk",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central IVO 120 cm avec plan de travail façon hêtre",
+    "prix": 84.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Costway Ilot Central Bar à 4 Niveaux avec 3 Étagères Ouvertes",
+    "prix": 169.19,
+    "barre": null,
+    "marchand": "183 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central mange-debout 4 personnes JULIETTE 130 cm lattes tasseau bois coloris",
+    "prix": 129.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central TIBO 120 cm bois avec plan de travail",
+    "prix": 129.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "ilot Central Cuisine avec Rangement et Plan de Travail, Table à Manger avec tiroirs et Por",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot Central Cuisine HOMCOM sur Roulettes Plateau en Hévéa et 2 Tiroirs",
+    "prix": 134.9,
+    "barre": null,
+    "marchand": "143 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central H.90cm NATACHA imitation chêne et",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central 4 personnes JULIETTE 110 cm pied central avec rangement effet lattes",
+    "prix": 109.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "ilot Central Cuisine avec tiroirs et bande lumineuse LED,Table salle à manger avec vitrine",
+    "prix": 236.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine IKEA TORNVIKEN gris + 2 chaises de bar offertes",
+    "prix": 200.0,
+    "barre": null,
+    "marchand": "Reconditionné",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot Central Cuisine,Table de Bar Extensible120-197cm avec LED,Blanc | Table à Manger Exte",
+    "prix": 189.98,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central de cuisine mobile Plateau extensible 1 tiroir et 2 portes avec étagères",
+    "prix": 128.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ensemble ilot central 110 cm bois noir et imitation hêtre et 4 tabourets Design i",
+    "prix": 189.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "ilot central cuisine sur roulettes avec tiroirs multifonctionnelse Chariot cuisine avec ta",
+    "prix": 189.99,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine de 1830 mm avec dessus en marbre plaqué en noyer moderne avec armoire de ",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central cuisine en bois de 183 cm, avec plan de travail blanc effet marbre, 3 tiroirs",
+    "prix": 929.99,
+    "barre": null,
+    "marchand": "990 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine en bois de style japonais de 1800 mm",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne cascade de 182 cm avec éclairage et rangement",
+    "prix": 1379.99,
+    "barre": null,
+    "marchand": "1 480",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot de cuisine en bois recyclé et en marbre Jeffrey - Made In Meubles",
+    "prix": 689.0,
+    "barre": null,
+    "marchand": "Made in Meubles",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en cascade de 1800 mm avec éclairage et rangement",
+    "prix": 1038.39,
+    "barre": null,
+    "marchand": "1 180",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine de 1830 mm, plateau en marbre, blanc et naturel, moderne avec armoire de ",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot De Cuisine Extensible 120×40-80×95cm,bande Lumineuse Led Rvb,table De Bar Avec Rangem",
+    "prix": 185.99,
+    "barre": null,
+    "marchand": "ManoMano.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilôt de cuisine, Tamula Marron Plaqué Chêne",
+    "prix": 632.55,
+    "barre": null,
+    "marchand": "899 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire de cuisine de rangement en bois blanc Japandi Kitchen Island 1830mm avec lumière",
+    "prix": 919.99,
+    "barre": null,
+    "marchand": "980 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot de cuisine moderne 155 cm anthracite mat/béton Solena",
+    "prix": 414.05,
+    "barre": null,
+    "marchand": "455 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine de 1830 mm, dessus en marbre plaqué noir moderne avec armoire de rangemen",
+    "prix": 919.99,
+    "barre": null,
+    "marchand": "980 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne de 72 po en pierre frittée imitation travertin avec rangement et é",
+    "prix": 1299.99,
+    "barre": null,
+    "marchand": "1 400",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire de cuisine de rangement en bois naturel et blanc Japandi Kitchen Island 1830mm ave",
+    "prix": 835.99,
+    "barre": null,
+    "marchand": "950 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central en manguier et granit avec coin repas \"Grand Chef\" Marron",
+    "prix": 1044.0,
+    "barre": null,
+    "marchand": "1 303",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine extensibles de 2050 mm à 2680 mm avec dessus en marbre blanc moderne avec",
+    "prix": 844.79,
+    "barre": null,
+    "marchand": "960 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central de cuisine avec 6 tiroirs en MDF et métal - Noir et Naturel clair - ALEGRITA",
+    "prix": 319.99,
+    "barre": null,
+    "marchand": "370 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Grand îlot de cuisine de 72 po avec dessus en placage de marbre avec rangement, armoire de",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 040",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central en bois recyclé Garance - Made In Meubles",
+    "prix": 1349.0,
+    "barre": null,
+    "marchand": "1 499",
+    "sponsorise": true
+   },
+   {
+    "titre": "kollected Îlot de cuisine Chanelle 180cm Marron/Manguier",
+    "prix": 999.99,
+    "barre": null,
+    "marchand": "home24.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot de cuisine pin massif, Carlos Vert",
+    "prix": 526.1,
+    "barre": null,
+    "marchand": "699 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine en bois de style japonais de 1800 mm",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en cascade de 1800 mm avec éclairage et rangement",
+    "prix": 1099.99,
+    "barre": null,
+    "marchand": "1 260",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en pierre frittée mate de 50\" avec rangement, noyer",
+    "prix": 919.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Armoire de cuisine de rangement en bois noir et blanc Japandi Kitchen Island 1270 mm avec ",
+    "prix": 739.99,
+    "barre": null,
+    "marchand": "800 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Grand îlot de cuisine en noyer de 1830 mm avec rangement, armoire de cuisine moderne",
+    "prix": 1099.99,
+    "barre": null,
+    "marchand": "1 200",
+    "sponsorise": true
+   },
+   {
+    "titre": "54 Grand îlot de cuisine avec plateau rabattable en bois d'hévéa, chariot de cuisine roula",
+    "prix": 68.54,
+    "barre": null,
+    "marchand": "Comptoir des meubles",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne en pierre frittée mate de 183 cm avec rangement, noyer",
+    "prix": 1099.99,
+    "barre": null,
+    "marchand": "1 200",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible de 81'' à 106\" avec portes et tiroirs, plateau en pierre fritté",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "960 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlots de cuisine modernes Arune de 180 cm avec plateau en pierre frittée, portes vitrées e",
+    "prix": 1299.99,
+    "barre": null,
+    "marchand": "1 400",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine extensible en noyer de 2050 mm à 2680 mm avec portes et tiroirs, dessus à ",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "960 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central de cuisine vert d'eau style campagne Maisons du monde",
+    "prix": 499.0,
+    "barre": null,
+    "marchand": "Maisons du Monde",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central cuisine 125cm plateau pivotant - ZAGO",
+    "prix": 279.6,
+    "barre": null,
+    "marchand": "699 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Panneau en mélamine Kitchen Island Naturel et blanc avec rangement, 1830mm",
+    "prix": 1019.99,
+    "barre": null,
+    "marchand": "1 100",
+    "sponsorise": true
+   },
+   {
+    "titre": "54 Grand îlot de cuisine avec abattant en bois d'hévéa, texture gaufrée Noir",
+    "prix": 68.54,
+    "barre": null,
+    "marchand": "Gam Innovation",
+    "sponsorise": true
+   },
+   {
+    "titre": "Plateau de cuisine extensible de 81 à 106 pouces à motif marbré avec portes et tiroirs, no",
+    "prix": 899.99,
+    "barre": null,
+    "marchand": "1 000",
+    "sponsorise": true
+   },
+   {
+    "titre": "Péninsule de Cuisine Evolution 180x60, Bois Rustique",
+    "prix": 310.15,
+    "barre": null,
+    "marchand": "365 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central en bois de manguier et marbre blanc Louisa - Made In Meubles",
+    "prix": 799.0,
+    "barre": null,
+    "marchand": "899 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot Central Blanc Extensible 2050 mm à 2680 mm Îlot de Cuisine avec Portes et Tiroirs Des",
+    "prix": 929.99,
+    "barre": null,
+    "marchand": "990 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central mange-debout 120 cm casserolier 6 tiroirs beige et plateau effet bois- IDMark",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "IDmarket",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot Central Cuisine,Table de Bar Extensible120-197cm avec LED,Blanc | Table à Manger Exte",
+    "prix": 189.98,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de Cuisine Extensible 120-1974072cm cm Avec table À Manger",
+    "prix": 197.38,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Idmarket Ilot central LIO maxi capacité de rangement bois",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "ilot central cuisine sur roulettes avec tiroirs multifonctionnelse Chariot cuisine avec ta",
+    "prix": 189.99,
+    "barre": null,
+    "marchand": "200 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine Blanc avec rangements 150 cm buffet MDF à 5 tiroirs",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy Îlot Central de Cuisine avec 2 Portes",
+    "prix": 284.95,
+    "barre": null,
+    "marchand": "320 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "ilot Central Cuisine avec tiroirs et bande lumineuse LED,Table salle à manger avec vitrine",
+    "prix": 236.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "HOVELO îlot Central Cuisine sur roulettes avec rangements – Desserte Multifonction avec Pl",
+    "prix": 193.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central IVO 120 cm bois noir avec plan de travail effet marbre ALASKA",
+    "prix": 84.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central de cuisine mobile 126x46.8x94.2cm avec roulettes 3 tiroirs et 3 portes",
+    "prix": 183.99,
+    "barre": null,
+    "marchand": "Prix habituel : 196 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central de cuisine extensible Desserte de cuisine sur roulettes avec plan de travail ",
+    "prix": 149.99,
+    "barre": null,
+    "marchand": "Cdiscount",
+    "sponsorise": true
+   },
+   {
+    "titre": "Kema Ilot central rangement 3 portes 1 tiroir décor",
+    "prix": 469.0,
+    "barre": null,
+    "marchand": "609 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central de cuisine avec éclairage LED",
+    "prix": 158.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Songvas Îlot Central avec Plateau Rabattable, Desserte Îlot de Cuisine sur roulettes, Pris",
+    "prix": 179.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central de cuisine extensible 120 à 223 cm avec plateau pivotant à 360°",
+    "prix": 169.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine HOMCOM plateau extensible sur roulettes 2 tiroirs",
+    "prix": 207.9,
+    "barre": null,
+    "marchand": "220 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne extensible pierre frittée",
+    "prix": 1159.99,
+    "barre": null,
+    "marchand": "1 460 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Merax Îlot de cuisine mobile",
+    "prix": 195.99,
+    "barre": null,
+    "marchand": "258 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vente-unique Ilot central de cuisine avec 2 portes et 1 niche en MDF",
+    "prix": 299.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central de cuisine mobile avec 2 portes 3 tiroirs et compartiment poubelle",
+    "prix": 241.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot Central de Cuisine 137,9 cm Desserte Sur Roulettes Avec Plateau Rabattable",
+    "prix": 130.99,
+    "barre": null,
+    "marchand": "ManoMano.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "FirFurd Ilot Central Cuisine 135cm avec Prise, sur Roulettes Noir | 135x60x88cm, Plan de t",
+    "prix": 219.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot de cuisine moderne 133-202 x 70 x 93,5 cm",
+    "prix": 275.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Zago Îlot central cuisine 115cm Lanza",
+    "prix": 199.6,
+    "barre": null,
+    "marchand": "499 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central de cuisine mobile plateau extensible 5 tiroirs et 4 portes",
+    "prix": 256.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Vente-unique Ilot central de cuisine avec 6 tiroirs et 4 niches en MDF",
+    "prix": 349.99,
+    "barre": null,
+    "marchand": "et plus de prix",
+    "sponsorise": true
+   },
+   {
+    "titre": "Wadiga Îlot central de cuisine ovale bois et marbre style ancien 140x50x80cm",
+    "prix": 1575.0,
+    "barre": null,
+    "marchand": "2 250 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central extensible 135-228x39x104 cm MDF Blanc 3 tiroirs 2 portes",
+    "prix": 199.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Yihomfy Îlot Central Cuisine avec Plan de Travail Extensible 117-180x50x94 cm, Table de Ba",
+    "prix": 180.99,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilôt Central de Cuisine avec Roulettes 83x146.5x96 cm - Avec Prises Intégrées et Crochets ",
+    "prix": 226.37,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Redom – Îlot de Cuisine Multifonctionnel 120x70x79,5 cm – Plateau En Mdf Et Métal – Chario",
+    "prix": 139.99,
+    "barre": null,
+    "marchand": "ManoMano.fr",
+    "sponsorise": true
+   },
+   {
+    "titre": "Desserte de cuisine ZEVKOR Îlot Central",
+    "prix": 125.99,
+    "barre": null,
+    "marchand": "136 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central 150 × 70 × 90 cm avec rangement, coin repas et portes coulissantes, MDF teint",
+    "prix": 209.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "Zepneiy ilot Central Cuisine avec Compartiment pour Poubelle et 3 tiroirs,Table à Manger a",
+    "prix": 199.98,
+    "barre": null,
+    "marchand": "Amazon.fr - Seller",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central de cuisine moderne 130x45x92cm 5 tiroirs et 2 portes",
+    "prix": 141.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "5five Ilot de cuisine effet bois naturel Blanc 90x110cm",
+    "prix": 114.0,
+    "barre": null,
+    "marchand": "119 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Ilot central EDEN chêne",
+    "prix": 189.99,
+    "barre": null,
+    "marchand": "But",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central de cuisine mobile avec 2 portes 3 tiroirs et 2 compartiments",
+    "prix": 213.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   },
+   {
+    "titre": "SoBuy KNL05-W îlot Central de Cuisine Placard",
+    "prix": 332.44,
+    "barre": null,
+    "marchand": "350 €",
+    "sponsorise": true
+   },
+   {
+    "titre": "Îlot central de cuisine mobile avec 2 portes 3 tiroirs et espace de poubelle",
+    "prix": 197.99,
+    "barre": null,
+    "marchand": "Leroy Merlin France",
+    "sponsorise": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "date": "2026-11-25",
+ "outil": "ubersuggest match_keywords locId 2250 fr, trié par volume",
+ "graines": [
+  "bébé",
+  "cuisine",
+  "salle de bain",
+  "mini",
+  "bureau",
+  "rangement",
+  "automatique"
+ ],
+ "tetes_retenues_au_filtre": {
+  "mini frigo": {
+   "volume": 40500,
+   "cpc": 0.24,
+   "sd": 24,
+   "intention": "Transactional"
+  },
+  "colonne de salle de bain": {
+   "volume": 33100,
+   "cpc": 0.27,
+   "sd": 19,
+   "intention": "Transactional"
+  },
+  "mini four": {
+   "volume": 22200,
+   "cpc": 0.28,
+   "sd": 25,
+   "intention": "Transactional"
+  },
+  "mini congélateur": {
+   "volume": 18100,
+   "cpc": 0.2,
+   "sd": 23,
+   "intention": "Transactional"
+  },
+  "ilot central cuisine": {
+   "volume": 49500,
+   "cpc": 0.41,
+   "sd": 27,
+   "intention": "Navigational"
+  },
+  "bureau gaming": {
+   "volume": 49500,
+   "cpc": 0.4,
+   "sd": 23,
+   "intention": "Navigational"
+  }
+ }
+}

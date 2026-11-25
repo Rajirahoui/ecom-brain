@@ -1,0 +1,420 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 33,
+    "dossier": "2026-11-25 - Campagne 33 (entonnoir automatique, AliExpress)",
+    "date": "2026-11-25",
+    "titre": "Campagne 33 : entonnoir automatique, sourcing AliExpress × Google",
+    "canal": "google",
+    "canal_source": "declare",
+    "marche": "FR"
+  },
+  "candidats": [
+    {
+      "id": "mini-frigo",
+      "nom": "Mini frigo",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : une dizaine de dropshippers multi-catégories au Shopping (Create 30 offres, dagoroocase 25, Solurexa, Cofrys, Fafras, Uodteam, qokeycase) et Cecotec ; appareil lourd. Le reste passait : 40 500/mois, SD 24, Q3 179,99 €",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.24,
+        "difficulte": 24.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 99.5,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 2.76,
+        "frais_variables_ht": null,
+        "pv_ht": 82.92,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 48.0,
+        "cac_prevu_2": 12.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 59,99 €, médiane 99,50 €, Q3 179,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : une dizaine de dropshippers multi-catégories au Shopping (Create 30 offres, dagoroocase 25, Solurexa, Cofrys, Fafras, Uodteam, qokeycase) ",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "colonne-de-salle-de-bain",
+      "nom": "Colonne de salle de bain",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Enseignes en tête du bloc : Castorama 29 offres, Leroy Merlin 16, IKEA, Maisons du Monde ; meuble (coefficient mort en c18)",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 0.27,
+        "difficulte": 19.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 108.8,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 29.99,
+        "frais_variables_ht": null,
+        "pv_ht": 90.67,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 54.0,
+        "cac_prevu_2": 13.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 69,95 €, médiane 108,80 €, Q3 195,00 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Enseignes en tête du bloc : Castorama 29 offres, Leroy Merlin 16, IKEA, Maisons du Monde ; meuble (coefficient mort en c18)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "mini-four",
+      "nom": "Mini four",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "G8 : Q3 Shopping 108,04 € sur des marques (Moulinex) et enseignes (Darty, Boulanger, Electro Dépôt) ; plancher du même four sans marque sous 50 €",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.28,
+        "difficulte": 25.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 70.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 24.99,
+        "frais_variables_ht": null,
+        "pv_ht": 59.16,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 56.0,
+        "cac_prevu_2": 14.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 49,99 €, médiane 70,99 €, Q3 108,04 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "G8 : Q3 Shopping 108,04 € sur des marques (Moulinex) et enseignes (Darty, Boulanger, Electro Dépôt) ; plancher du même four sans marque sous 50 €",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "mini-congelateur",
+      "nom": "Mini congélateur",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop de concurrents : Solurexa, dagoroocase, Mksptzao, qokeycase, Ronliana, Mordvionax, Morbellaio (dropshippers), Darty, Klarstein ; appareil lourd",
+      "mesures": {
+        "volume_fr": 18100.0,
+        "cpc": 0.2,
+        "difficulte": 23.0,
+        "intention": "Transactional",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 129.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 40.0,
+        "frais_variables_ht": null,
+        "pv_ht": 108.33,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 40.0,
+        "cac_prevu_2": 10.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 73,54 €, médiane 129,99 €, Q3 187,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Concurrence",
+          "libelle": "Trop de concurrents : Solurexa, dagoroocase, Mksptzao, qokeycase, Ronliana, Mordvionax, Morbellaio (dropshippers), Darty, Klarstein ; appareil lourd",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "ilot-central-de-cuisine",
+      "nom": "Îlot central de cuisine",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Panier hors plafond : Q3 899,99 € (plafond 350-400 €) ; intention Navigational ; Leroy Merlin en tête",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.41,
+        "difficulte": 27.0,
+        "intention": "Navigational",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 284.95,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": 59.99,
+        "frais_variables_ht": null,
+        "pv_ht": 237.46,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 82.0,
+        "cac_prevu_2": 20.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "prix_vente_ttc": {
+          "outil": "google shopping udm=28 (médiane du bloc, aucune offre construite)",
+          "date": "2026-11-25"
+        },
+        "plancher_detail_fr": {
+          "outil": "google shopping udm=28 (Q1 169,99 €, médiane 284,95 €, Q3 899,99 €)",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "G8",
+          "libelle": "Panier hors plafond : Q3 899,99 € (plafond 350-400 €) ; intention Navigational ; Leroy Merlin en tête",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "bureau-gaming",
+      "nom": "Bureau gaming",
+      "canal": "google",
+      "reference": false,
+      "pays": "FR",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Intention : Navigational (49 500/mois, SD 23)",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.4,
+        "difficulte": 23.0,
+        "intention": "Navigational",
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 80.0,
+        "cac_prevu_2": 20.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "cpc": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "difficulte": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        },
+        "intention": {
+          "outil": "ubersuggest match_keywords",
+          "date": "2026-11-25"
+        }
+      },
+      "vetos": [
+        {
+          "code": "Intention",
+          "libelle": "Intention : Navigational (49 500/mois, SD 23)",
+          "etat": "tombe"
+        }
+      ],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

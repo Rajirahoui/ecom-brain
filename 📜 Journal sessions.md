@@ -8,6 +8,13 @@ updated: 2026-11-24
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-25] : Campagne 33, entonnoir automatique sur AliExpress
+
+- **Choix de Raji** : rester sur AliExpress, sans changer les règles.
+- **Deux entrées** : 7 mots de catégorie dans Ubersuggest, filtrés par script (6 têtes neuves : mini frigo, colonne de salle de bain, mini four, mini congélateur, îlot central, bureau gaming), puis les meilleures ventes AliExpress à 30 € et plus dans six rayons. **Aucune niche** : dropshippers multi-catégories ou enseignes au Shopping, ou têtes déjà mortes.
+- **Bilan c31-c33** : 123 têtes du quotidien, 0 retenue ; deux murs, le modèle AliExpress déjà vendu moins cher en France et les dropshippers multi-catégories sur le Shopping.
+- **Prochaine étape** : décision de Raji.
+
 ## [2026-11-25] : Campagne 32, objet du quotidien avec peu de concurrents
 
 - **Consigne de Raji** : « cherche encore », sans lâcher aucune condition (courant en France, utilisé souvent, peu de concurrents, panier à 100 € et plus).
