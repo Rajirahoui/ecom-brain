@@ -26,7 +26,7 @@ fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
         p = px[x, y]
-        if y > SOL - 40:   # près du sol : le bois seul (saturé), pas l'ombre grise portée sous les pieds
+        if y > SOL - 80:   # près du sol (N69 : 80 px, l'ombre de sol monte plus haut) : pieds noirs seuls, pas l'ombre grise portée
             if max(p) - min(p) > 40 or max(p) < 90: mp[x, y] = 255   # bois saturé, ou patins noirs
         elif fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
