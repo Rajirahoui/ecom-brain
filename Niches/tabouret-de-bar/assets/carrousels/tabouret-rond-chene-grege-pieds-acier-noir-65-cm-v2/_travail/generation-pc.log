@@ -1,0 +1,21 @@
+02-fond-blanc-deux-angles essai 1 compte 1 code 1 (188s)
+QUOTA compte 1 -> compte 2
+02-fond-blanc-deux-angles essai 2 compte 2 code 0 (163s)
+03-cotes-base essai 1 compte 2 code 0 (70s)
+01-ilot-deux-tabourets essai 1 compte 1 code 124 (450s)
+QUOTA compte 1 -> compte 2
+01-ilot-deux-tabourets essai 2 compte 2 code 0 (92s)
+04-macro-assise essai 1 compte 2 code 0 (161s)
+07-gros-plan-assise essai 1 compte 2 code 1 (52s)
+06-profil essai 1 compte 2 code 1 (96s)
+01-ilot-deux-tabourets OK
+02-fond-blanc-deux-angles OK
+03-cotes-base OK
+04-macro-assise OK
+06-profil QUOTA
+07-gros-plan-assise QUOTA
+08-face QUOTA
+09-vue-plongeante QUOTA
+10-gros-plan-pieds QUOTA
+11-trois-quarts-avant QUOTA
+12-fond-avis QUOTA
