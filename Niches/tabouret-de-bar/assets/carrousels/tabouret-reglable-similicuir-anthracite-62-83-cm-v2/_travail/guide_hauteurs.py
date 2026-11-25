@@ -1,8 +1,8 @@
 # Guide « quelle hauteur d'assise » du tabouret sans dossier en similicuir anthracite, vérin et socle noirs, réglable de 62,5 à 83,5 cm (Temu 601099681894997).
-# PC, 25-11. Copie du guide du tabouret vintage simili marron réglable : deux panneaux, îlot et table haute, colonne raccourcie. CONSTANTES À REPRENDRE sur le profil.
-# Échelle prise sur le socle rond, 44,5 cm (galerie/05) : x 429 à 841 sur _travail/06-profil-brut.png, soit 9,26 px/cm.
-# Le profil montre le vérin en HAUT (assise vers 83 cm). Mesures : dessus de l'assise y = 395, levier jusqu'à y = 530 environ,
-# repose-pieds vers y = 775 à 800, socle à partir de y = 1045, bas du socle y = 1167.
+# PC, 25-11. Copie du guide du tabouret vintage simili marron réglable : deux panneaux, îlot et table haute.
+# Échelle prise sur le socle rond, 38,5 cm (galerie/03) : x 348 à 903 sur _travail/06-profil-brut.png, soit 14,44 px/cm.
+# Mesures sur le profil : dessus de l'assise y = 134, levier jusqu'à y = 430 environ, repose-pieds y = 729 à 776 (fixé sur le fût bas :
+# il ne bouge pas avec l'assise), colonne nue au-dessus de 460 à 720, socle à partir de y = 1005, bas du socle y = 1136. Assise de la photo ~69 cm.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -25,14 +25,14 @@ for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1167         # sol = bas du socle (mesuré sur 06-profil-brut.png)
-SEAT = 395                                         # dessus de l'assise
-K = (841 - 429) / 44.5                             # px par cm : le socle mesure 44,5 cm (galerie/05)
+bb = m.getbbox(); TOP, SOL = bb[1], 1136         # sol = bas du socle (mesuré sur 06-profil-brut.png)
+SEAT = 134                                         # dessus de l'assise
+K = (903 - 348) / 38.5                             # px par cm : le socle mesure 38,5 cm (galerie/03)
 PHOTO_CM = (SOL - SEAT) / K                        # hauteur d'assise de la photo (~64 cm)
 
 # Colonne seule, sans levier ni repose-pieds : 575-840 (sous le levier) puis 885-1075 (sous le repose-pieds).
-ZONES = [(810, 1040), (560, 765)]   # d'abord SOUS le repose-pieds : il suit l'assise (22-43 cm pour 62-83 cm, galerie/05)
-TRANCHE = (820, 1030)                               # tranche de colonne nue, répétée pour rallonger
+ZONES = [(460, 720)]                # colonne nue AU-DESSUS du repose-pieds : le repose-pieds reste à sa hauteur (fût bas)
+TRANCHE = (470, 710)                               # tranche de colonne nue au-dessus du repose-pieds, répétée pour rallonger
 def silhouette(assise_cm):
     delta = int(round((assise_cm - PHOTO_CM) * K))
     if delta >= 0:                                   # rallonger : la tranche est insérée sous le repose-pieds
@@ -97,7 +97,7 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
 
 panneau(50, 602, 90, 63, '62,5 à 65 cm', 'Îlot', "plan d'environ 90 cm")
 panneau(652, 1204, 105, 78, '75 à 80 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 62 à 83 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+centre('Ce tabouret se règle de 62,5 à 83,5 cm : il convient aux deux.', 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2
