@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar PLIANT : assise et dossier en toile tendue gris taupe (type textilène), cadre en fins tubes de métal noir mat, pieds croisés en X vus de profil, cadre repose-pieds rectangulaire à 28 cm du sol, assise fixe à 71 cm, hauteur totale 102 cm, assise 42 x 41 cm, dossier 46 x 39 cm, 46 x 57 cm déplié, 10 cm d'épaisseur plié, lot de 2 (Temu 603795257977423). PC, 25-11. Décor D4 (table haute en pin contre un mur blanc : la toile gris taupe et le métal noir ressortent sur le pin clair). Références : 1 = galerie/01 (deux tabourets sur fond blanc), 2 = detail/01 (les deux mêmes, autre trois-quarts), 3 = galerie/02 recadrée et agrandie (petite vue presque de profil : les pieds croisés), 5 = galerie/03 (cotes : 102, 71, 46, 57, 39, 41 x 42, repose-pieds 28 cm, plié 115 x 10 cm), 6 = galerie/01 recadrée (dossier en toile, macro). galerie/02 (transport, coffre de voiture, homme) : seule la petite vue de profil est reprise. Pas de vue de dos : 9 = trois-quarts depuis l'autre côté, 10 = gros plan du piètement. Avis : 5 à 5 étoiles, un seul avec texte, en allemand, sur une annonce voisine : aucune carte, 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (text, people, measurement lines), only the stools matter. Image 1 = supplier picture of two of these folding stools on white in a three-quarter view: the grey-taupe mesh fabric, the thin black metal frame, the crossed legs and the rectangular footrest frame. Image 2 = supplier picture of the same two stools from another three-quarter angle. Image 3 = small supplier picture of one stool seen almost from the side: how the legs of the folding frame cross in an X.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a FOLDING bar stool with a frame of thin round BLACK matte metal tubes;\n- the SEAT: a GREY-TAUPE (light greige) woven mesh fabric, textilene look with a fine heathered weave, stretched tight between the two side tubes of the seat frame, a thin curved black tube under its front edge, like images 1 and 2. Not black fabric, not blue, not beige linen;\n- the BACKREST: a rectangular panel of the same grey-taupe mesh stretched between the two rear uprights, which rise straight above the seat; the panel fills the top of the uprights;\n- seen from the side the legs CROSS IN AN X under the seat like a folding chair, joined by a small pivot, like image 3;\n- a RECTANGULAR black tube FOOTREST frame low between the legs, about 28 cm above the floor, with two thin inner bars across it, like images 1 and 2.\nSeat height 71 cm, fixed; total height 102 cm; seat 42 x 41 cm; backrest panel 46 x 39 cm; footprint 46 x 57 cm unfolded. No armrests, no cushion, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: grey-taupe woven mesh with a fine visible weave, thin matte black metal tubes with soft highlights. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the grey-taupe mesh backrests and the seats face the camera",
+ "decor": "D4",
+ "h": 98,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 46,
+ "dossier_plan": "the top of each backrest rises just above the table top",
+ "decor_plus": "",
+ "objets_plan": [
+  "a small terracotta pot with a sprig of rosemary",
+  "a cream ceramic mug"
+ ],
+ "prise": "on the white wall just above the table top, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The grey-taupe mesh and the thin black frames stand out clearly against the light pine table and the white wall.",
+ "vues": {
+  "02-gauche": ", the grey-taupe mesh backrest, the mesh seat, the thin black folding frame with its crossed legs and the rectangular footrest frame",
+  "02-droite": ": the mesh backrest and seat seen from the front, the thin black legs and the rectangular footrest frame",
+  "06": ": the folding frame seen exactly from the side: the rear uprights holding the backrest, the thin black legs crossing in an X under the seat, the mesh seat edge-on and the footrest frame",
+  "08": ": the mesh backrest centered above the mesh seat, the thin black legs symmetrical and the rectangular footrest frame"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black frame",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the thin black folding frame: the legs crossing and the rectangular footrest frame with its two inner bars.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-toile",
+  "refs": [
+   "refs/6-fournisseur-toile.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the grey-taupe mesh backrest seen close, with the black upright. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the corner of the mesh backrest where it meets the black metal upright.\n\nCOMPOSITION\n- The tight grey-taupe woven mesh fills most of the frame, its fine heathered weave running in straight rows, the thin matte black tube crossing one side.\n- Macro lens, shallow depth of field: the edge of the mesh along the tube is sharp, the far mesh melts into blur. Soft directional light from the upper right, grazing the weave so its texture reads.\n\nTHE MATERIAL\n- Grey-taupe (light greige) textilene-like woven mesh, heathered, matte; matte black metal. NOT black fabric, NOT beige linen, NOT blue.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

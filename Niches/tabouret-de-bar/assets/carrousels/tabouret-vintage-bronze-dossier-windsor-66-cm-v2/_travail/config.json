@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar vintage, cadre en métal finition bronze vieilli (fond brun-noir brossé d'or), dossier Windsor arrondi à barreaux verticaux (30 cm), assise ronde rembourrée en similicuir blanc (39 cm, 7 cm d'épaisseur) sur un cercle de métal, quatre pieds écartés, repose-pieds en cadre carré, assise fixe à 66 cm, hauteur totale 96 cm, largeur 43,2 cm, vendu à l'unité (Temu 608858772737582). PC, 25-11. Décor D1 (cuisine sauge, plan en chêne : le bronze et le blanc ressortent). Références : 1 = galerie/05 (de face sur fond blanc, assise blanche), 2 = galerie/01 (deux tabourets dans une cuisine, décor ignoré), 3 = galerie/07 (dossier de près), 5 = galerie/04 (cotes : 96, 30, 7, 59, 43,2, 39), 6 = detail/13 (assise blanche de près, macro). Les photos à assise marron (galerie/10-17) ne sont pas jointes : la fiche retient l'assise blanche (à confirmer à la commande, voir la fiche). Pas de vue de dos ni de profil fournisseur : 9 = trois-quarts depuis l'autre côté, 10 = gros plan du piètement. Pivot du fournisseur (detail/07, detail/14) : jamais montré ni décrit (règle de Raji). Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the island, the floor, text), only the stools matter. Image 1 = supplier picture of the stool on white seen from the front: its exact shape, the Windsor backrest with vertical rods, the round white seat, the splayed legs and the square footrest. Image 2 = supplier picture of two of these stools in a kitchen, in a three-quarter view. Image 3 = supplier close-up of the curved top rail and the rods of the backrest: the exact antique bronze finish.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a VINTAGE metal bar stool whose whole frame has an ANTIQUE BRONZE finish: a dark brown-black base with rubbed, brushed golden streaks, like image 3. Not shiny gold, not plain black, not chrome;\n- a WINDSOR BACKREST about 30 cm high: a curved top rail bent in an arc around the back, with about seven thin VERTICAL metal RODS running down from it to the round seat frame;\n- a ROUND padded SEAT (about 39 cm across, 7 cm thick) upholstered in smooth WHITE faux leather, sitting in a round bronze metal ring;\n- FOUR thin round legs, clearly splayed outward toward the floor, joined about one third of the way up by a SQUARE bronze FOOTREST frame, small black floor caps.\nSeat height 66 cm, fixed; total height 96 cm; width 43 cm. No armrests, no cushion on the backrest, no wood, no swivel mechanism shown, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: antique bronze metal with a dark base and rubbed golden streaks, smooth white faux leather with soft highlights. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the Windsor rod backrests and the round white seats face the camera",
+ "decor": "D1",
+ "h": 92,
+ "ecart": 26,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 43,
+ "dossier_plan": "the top of each backrest rises just above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream ceramic jug with a few sprigs of olive",
+  "an empty oak board"
+ ],
+ "prise": "on the white zellige backsplash just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The antique bronze frames and the white seats stand out clearly against the sage-green island.",
+ "vues": {
+  "02-gauche": ", the Windsor backrest with its curved top rail and vertical rods, the round white seat, the four splayed bronze legs and the square footrest",
+  "02-droite": ": the Windsor rod backrest seen from the front, the round white seat, the splayed legs and the square footrest",
+  "06": ": the stool seen exactly from the side: the backrest rods rising from the back of the round seat, the curved top rail edge-on, the white seat edge-on, only TWO splayed legs (the far legs hidden exactly behind them) and the footrest bar",
+  "08": ": the Windsor backrest centered above the round white seat, the rods evenly spaced, the splayed legs symmetrical and the square footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "bronze legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the four splayed antique bronze legs and the square footrest frame joining them, with the small black floor caps.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-bronze-assise",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/3-fournisseur-dossier.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier close-ups of the stool. Image 1 = the round white seat in its bronze ring. Image 2 = the antique bronze rods of the backrest. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the edge of the round white seat where it sits in the bronze ring, with the foot of two backrest rods.\n\nCOMPOSITION\n- The rounded white faux-leather edge of the seat curves across the frame, the antique bronze ring right under it, two thin bronze rods rising from the ring at the back.\n- Macro lens, shallow depth of field: the ring and the base of the nearest rod are sharp, the rest melts into blur. Soft directional light from the upper left, so the rubbed golden streaks of the bronze and the soft sheen of the white seat read.\n\nTHE MATERIAL\n- Antique bronze metal: dark brown-black base with brushed golden streaks; smooth white faux leather. NOT shiny gold, NOT chrome.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

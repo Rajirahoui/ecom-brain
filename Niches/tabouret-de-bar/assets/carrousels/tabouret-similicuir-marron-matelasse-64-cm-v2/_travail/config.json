@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en similicuir marron effet daim (brun vieilli, nuancé), coque enveloppante rembourrée avec petit dossier (23,5 cm), matelassée en carreaux, quatre pieds fuselés en métal noir légèrement écartés, repose-pieds en cadre carré noir, assise fixe à 64 cm, hauteur totale 88 cm, assise 43 cm de large, lot de 2 (Temu 601099625166507). PC, 25-11. Décor D15 (meubles taupe, îlot gris à plan en pierre, chêne clair : le brun ressort). Références : 1 = galerie/03 (deux tabourets bruns sur fond blanc), 2 = galerie/06 (les mêmes, autre prise), 3 = detail/03 (les mêmes, autre prise), 5 = galerie/04 (dessin des cotes : 88, 64, 43, 23,5), 6 = galerie/03 recadrée (matelassage, macro). Les autres coloris (gris, noir) ne sont pas joints. Pas de vue de dos ni de profil fournisseur : 9 = trois-quarts depuis l'autre côté, 10 = gros plan du piètement. Avis : 25 ; carte = avis 5 étoiles coloris Brun : « tabourets de bonne qualité, très bien emballés . ils sont très confortables. » (espace avant le point retirée, mots inchangés) → 12 = fond d'avis + carte. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; only the stools matter. Image 1 = supplier picture of two of these stools in BROWN on white: the true color, the quilted bucket seat with its low backrest, the thin black tapered legs and the square footrest frame. Image 2 and Image 3 = supplier pictures of the same two brown stools from slightly different angles.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool with a padded BUCKET SEAT (one wrap-around shell) upholstered in BROWN faux leather with a SUEDE-LIKE vintage finish (a warm chocolate-tobacco brown, softly mottled and lighter on the raised parts), like images 1 to 3. Not shiny leather, not black, not tan orange;\n- the shell rises at the back into a LOW, gently curved BACKREST (about 23.5 cm) that wraps slightly around the sides;\n- the whole seat and backrest are QUILTED in a grid of SQUARE padded panels separated by stitched seams;\n- FOUR thin BLACK matte metal legs, tapered toward the floor and slightly splayed, joined low down by a SQUARE black metal FOOTREST frame (four bars), like images 1 to 3; small black floor caps.\nSeat height 64 cm, fixed; total height 88 cm; seat 43 cm wide. No armrests, no buttons, no wood, no chrome, no gold, no swivel, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft brown suede-like faux leather with a slightly mottled vintage finish and padded quilted squares, thin matte black metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the quilted bucket seats and their low backrests face the camera",
+ "decor": "D15",
+ "h": 91,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top of each backrest stays a little below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream ceramic pitcher with a few dried grasses",
+  "a small wooden board with a loaf of bread"
+ ],
+ "prise": "on the wall just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The brown quilted seats and the black legs stand out clearly against the grey island and the light oak floor.",
+ "vues": {
+  "02-gauche": ", the quilted brown bucket seat with its low curved backrest, the four thin black tapered legs and the square footrest frame",
+  "02-droite": ": the quilted bucket seat seen from the front, its low backrest, the thin black legs and the square footrest frame",
+  "06": ": the stool seen exactly from the side: the bucket seat with its low backrest rising at the back, the quilted squares on its side, only TWO thin black legs splayed a little (the far legs hidden exactly behind them) and the footrest bar",
+  "08": ": the quilted bucket seat centered, its low backrest, the thin black legs symmetrical and the square footrest frame"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the thin black tapered legs and the square black metal footrest frame joining them, with the floor caps.",
+ "img12": "12-fond-avis",
+ "macro": {
+  "nom": "04-macro-matelassage",
+  "refs": [
+   "refs/6-fournisseur-matelasse.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the quilted brown seat seen close. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the quilted seat.\n\nCOMPOSITION\n- Three or four padded square panels of the seat fill the frame, separated by straight stitched seams that sink into the padding.\n- Macro lens, shallow depth of field: one seam crossing is sharp, the rest melts into blur. Soft directional light from the upper right, grazing the surface so the soft suede-like nap and the padding read.\n\nTHE MATERIAL\n- Warm chocolate-tobacco brown faux leather with a suede-like matte nap, softly mottled, lighter on the raised parts. NOT shiny, NOT black, NOT orange.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

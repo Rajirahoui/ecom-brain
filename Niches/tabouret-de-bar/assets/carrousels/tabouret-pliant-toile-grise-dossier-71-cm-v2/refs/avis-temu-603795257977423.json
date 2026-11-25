@@ -1,0 +1,64 @@
+{
+ "goodsId": "603795257977423",
+ "total": 5,
+ "lus": 5,
+ "avis": [
+  {
+   "id": "74598602286074673",
+   "score": 5,
+   "texte": "Ganz tolle Stühle, bequem und sie haben die perfekte Höhe! Jederzeit wieder",
+   "nom": "s.***93",
+   "date": "le 30 avr. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603666425678641"
+  },
+  {
+   "id": "74753285197687375",
+   "score": 5,
+   "texte": "",
+   "nom": "Catherine Roussel",
+   "date": "le 17 sept. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603795257977423"
+  },
+  {
+   "id": "74694961857063503",
+   "score": 5,
+   "texte": "",
+   "nom": "HERVE “STARMAN”",
+   "date": "le 26 juil. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603795257977423"
+  },
+  {
+   "id": "74641737900911183",
+   "score": 5,
+   "texte": "",
+   "nom": "Didier Berthet",
+   "date": "le 8 juin 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603795257977423"
+  },
+  {
+   "id": "74785839976038244",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Fely Claver",
+   "date": "le 17 oct. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "604373753151332"
+  }
+ ],
+ "similaires_ecartes": 6,
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list"
+ ]
+}

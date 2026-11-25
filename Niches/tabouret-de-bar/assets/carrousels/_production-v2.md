@@ -165,7 +165,13 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N55 | `tabouret-exterieur-blanc-empilable-75-cm` | 609393764580134 | D21 | brouillon créé (2026-11-25, PC), 12 médias vérifiés, gid 16412203155781 (image 10 refaite ; prix à revoir) |
 | N56 | `tabouret-noir-bois-acacia-dossier-tresse-76-cm` | 607461901701810 | D22 | brouillon créé (2026-11-25, PC), 12 médias vérifiés, gid 16412215443781 (piètement gainé de résine ; photos en scène recadrées) |
 | N57 | `tabouret-pliant-teck-dossier-76-cm` | 603574889226832 | D24 | brouillon créé (2026-11-25, PC), 12 médias vérifiés, gid 16412220686661 (pliant ; vrai dos) |
-| N58 | `tabouret-velours-vert-surpique-luge-doree-67-cm-lot-4` | 607628432357213 | D3 | en file (25-11 ; luge dorée ; carte avis 5★ coloris blanc ; prix à revoir) |
+| N58 | `tabouret-velours-vert-surpique-luge-doree-67-cm-lot-4` | 607628432357213 | D3 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412229108037 (luge dorée ; carte avis 5★ coloris blanc sur le mur ; prix à revoir) |
+| N59 | `tabouret-pliant-toile-grise-dossier-71-cm` | 603795257977423 | D4 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412231565637 (pliant, pieds en X ; pas de dos ; seul avis en allemand : pas de carte) |
+| N60 | `tabouret-cuir-marron-bois-barreaux-65-cm` | 609430003360863 | D17 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412238905669 (barreaux tournés, accoudoirs à volutes ; vrai dos ; aucun avis ; « cuir » à confirmer) |
+| N61 | `tabouret-velours-bleu-clair-capitonne-clous-67-cm` | 604292131995904 | D13 | en file (25-11 ; même modèle que le N7 orange, pieds bois clair ; vrai dos ; aucun avis) |
+| N62 | `tabouret-chenille-gris-fonce-dossier-incurve-68-cm` | 605998475537139 | D8 | en file (25-11 ; dossier bandeau, repose-pieds en H ; dos d'après le beige ; carte avis 5★ coloris crème) |
+| N63 | `tabouret-similicuir-marron-matelasse-64-cm` | 601099625166507 | D15 | en file (25-11 ; coque matelassée effet daim ; pas de dos ni de profil fournisseur ; carte avis 5★ brun) |
+| N64 | `tabouret-vintage-bronze-dossier-windsor-66-cm` | 608858772737582 | D1 | en file (25-11 ; bronze vieilli, assise blanche ; pas de dos ni de profil ; pivot jamais montré ; aucun avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
