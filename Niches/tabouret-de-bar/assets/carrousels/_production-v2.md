@@ -216,7 +216,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N106 | `tabouret-coque-noyer-simili-cognac-bandes-66-cm` | 608958899186699 | D12 | brouillon créé (2026-11-25, PC), 12 médias, gid 16417658962245 ; coque noyer, similicuir cognac à bandes, pieds bois courbé, vrai dos ; prises greffées sur 01 et 12 ; aucun avis |
 | N107 | `tabouret-coque-noyer-simili-noir-bandes-66-cm` | 608958899186699 | D10 | brouillon créé (2026-11-25, PC), 12 médias, gid 16417685438789 ; coque noyer, similicuir noir à bandes, pieds bois courbé, vrai dos ; prises greffées sur 01 et 12 ; aucun avis |
 | N108 | `tabouret-scandinave-hevea-fonce-assise-beige-75-cm` | 606653609034165 | D8 | brouillon créé (2026-11-25, PC), 12 médias, gid 16417690747205 ; scandinave hévéa noyer foncé, assise beige, vrai dos ; prises greffées sur 01 et 12 ; cotes 103 et 75 ; aucun avis |
-| N109 | `tabouret-cannage-bois-clair-assise-blanche-pieds-noirs-66-cm` | 605913649933470 | D6 | en file (25-11 ; dossier cannage bois clair, assise blanche, pieds métal noir ; vrai dos ; carte avis du coloris noir, mots inchangés) |
+| N109 | `tabouret-cannage-bois-clair-assise-blanche-pieds-noirs-66-cm` | 605913649933470 | D6 | brouillon créé (2026-11-25, PC), 12 médias, gid 16417694056773 ; dossier cannage bois clair, assise blanche, pieds métal noir, vrai dos ; prises greffées sur 01 et 12 ; carte avis du coloris noir, mots inchangés (« sembles ») |
 | N110 | `tabouret-hevea-clair-dossier-barreaux-60-cm` | 607043914143340 | D21 | en file (25-11 ; hévéa clair, dossier à barreaux, coussin beige, 60 cm ; pas de vue de dos ; aucun avis ; pliage jamais montré) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
