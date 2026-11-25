@@ -177,6 +177,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N67 | `tabouret-reglable-similicuir-anthracite-62-83-cm` | 601099681894997 | D12 | brouillon créé (2026-11-25, PC), 12 médias, gid 16413243441477 (sans dossier, réglable 62,5-83,5 ; guide deux panneaux ; carte avis 5★ coloris brun en haut) |
 | N68 | `tabouret-blanc-assise-ronde-effet-bois-64-cm` | 603390742500900 | D20 | en file (25-11 ; sans dossier, cadre blanc ; pas de photo sur fond blanc ; carte avis 5★ en 4 lignes) |
 | N69 | `tabouret-exterieur-accoudoirs-resine-noire-62-cm` | 603602789749557 | D22 | en file (25-11 ; même modèle que le B2 gris, en noir ; dos d'après le gris ; aucun avis) |
+| N70 | `tabouret-pliant-plastique-gris-effet-rotin-80-cm` | 604041161595902 | D26 | en file (25-11 ; pliant sans dossier, pieds en X ; logo galerie/11 jamais utilisé ; aucun avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
