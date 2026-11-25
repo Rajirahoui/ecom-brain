@@ -201,9 +201,10 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N91 | `tabouret-65-cm-similicuir-gris-dossier-pieds-noirs-lot-4` | 609100633052155 | D22 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415606833477 ; petit dossier sur deux tiges, pieds fins noirs ; vrai dos ; prise greffée sur 01 ; aucun avis |
 | N92 | `tabouret-velours-vert-dossier-arrondi-pieds-bois-65-cm` | 606460989816682 | D12 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415695241541 ; velours vert, dossier arrondi ; dos d'après la photo marron ; prises greffées sur 01 et 12 ; avis allemand : pas de carte |
 | N93 | `tabouret-cuir-noir-bois-barreaux-65-cm` | 609855205129271 | D11 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415863144773 ; N60 en cuir noir, barreaux tournés ; vrai dos ; prise greffée sur 12 ; cuir à confirmer ; aucun avis |
-| N94 | `tabouret-rond-noir-pieds-acier-noir-65-cm` | 603805206811746 | D10 | en file (25-11 ; rond sans dossier, pieds acier carré noir ; effet bois ; avis réel → carte) |
+| N94 | `tabouret-rond-noir-pieds-acier-noir-65-cm` | 603805206811746 | D10 | brouillon créé (2026-11-25, PC), 12 médias, gid 16415985140037 ; rond noir effet bois ; prises greffées sur 01 et fond 12 ; carte avis « Bon produit. Merci » |
 | N95 | `tabouret-rond-bois-vieilli-pieds-acier-noir-65-cm` | 603805206811746 | D24 | en file (25-11 ; rond sans dossier, pieds acier carré noir ; effet bois ; avis réel → carte) |
 | N96 | `tabouret-rond-chene-grege-pieds-acier-noir-65-cm` | 603805206811746 | D26 | en file (25-11 ; rond sans dossier, pieds acier carré noir ; effet bois ; avis réel → carte) |
+| N97 | `tabouret-velours-gris-cadre-dore-65-cm-lot-6` | 605901167688913 | D14 | en file (25-11 ; velours gris, cadre doré, piètement en H ; pas de vue de dos ; aucun avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.

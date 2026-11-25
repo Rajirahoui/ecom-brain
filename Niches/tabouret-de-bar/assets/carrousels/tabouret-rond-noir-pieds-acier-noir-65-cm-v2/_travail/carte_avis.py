@@ -1,6 +1,6 @@
-# Carte d'avis posée sur le fond de l'image 12. Copie de ../../tabouret-blanc-assise-ronde-effet-bois-64-cm-v2/_travail/carte_avis.py (PC, 25-11).
-# Avis réel de CE modèle, Temu 606599015976875, de refs/avis-temu-606599015976875.json : 5 étoiles, en français, coloris Noir + Similicuir (même modèle).
-# Texte entier, mots inchangés : « Bien reçus, facile à monter. Encore plus beaux que sur l'image. Belle qualité, j'adore, je suis ravie ! ».
+# Carte d'avis posée sur le fond de l'image 12. Copie de ../../tabouret-bois-courbe-simili-marron-reglable-v2/_travail/carte_avis.py (PC, 25-11).
+# Avis réel de CE modèle, Temu 603805206811746 (refs/temu-603805206811746/avis.md) : 5 étoiles, en français, coloris Noir (fa**sa, 24-08-2026).
+# Texte entier, mots inchangés : « bon produit. merci » ; seules les majuscules de début de phrase ont été ajoutées (« Bon produit. Merci »).
 #
 # Usage : python3 carte_avis.py <dossier polices> <fond 12-fond-avis.png> <sortie 12-avis-client.png> [y du haut de la carte, 330 par défaut]
 import sys
@@ -15,7 +15,7 @@ def D(s, w):
     try: f.set_variation_by_name(w)
     except Exception: pass
     return f
-lignes = ['« Bien reçus, facile à monter.', "Encore plus beaux que sur l'image.", "Belle qualité, j'adore, je suis ravie ! »"]
+lignes = ['« Bon produit. Merci »']
 mesure = ImageDraw.Draw(img)
 cw = max(390, int(max(mesure.textlength(l, font=G) for l in lignes)) + 64)
 ch = 125 + 46 * len(lignes) + 11

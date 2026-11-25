@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en velours GRIS CLAIR à cadre DORÉ : assise carrée rembourrée (39 cm), petit dossier en bandeau rembourré (38 x 14 cm) tenu par les deux montants arrière ; cadre en tube rond doré, quatre pieds droits ; piètement en H (deux traverses latérales et une traverse centrale) ; barre avant de repose-pieds avec plaque (fiche) ; assise fixe à 65 cm, hauteur totale 95 cm, 42 x 37 cm au sol, lot de 6 (Temu 605901167688913). PC, 25-11. Décor D14 (meubles noir mat, îlot plaqué noyer à plan noir fin : le gris clair et le doré ressortent). Références : 1 = galerie/01 recadrée (un tabouret de trois-quarts, sans titre ni encarts), 2 = galerie/05 recadrée (assise et dossier de près, sans bandeau), 3 = galerie/06 (quatre tabourets devant un îlot ; décor ignoré), 5 = galerie/03 (cotes en pouces : 65, 95, dossier 38 x 14, assise 39, 42 x 37), 6 = galerie/01 recadrée (encart assise, velours de près, macro). Pas de vue de dos chez le fournisseur : 9 = trois-quarts droite, 10 = gros plan du piètement. Aucun avis : 12 = situation. Marques : jamais citées.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, text), only the stools matter. Image 1 = supplier picture of one stool in a three-quarter view: the light grey velvet square seat, the small padded backrest band, the thin gold tube frame and the H-shaped footrest. Image 2 = supplier close-up of the seat and backrest. Image 3 = supplier picture of four of them at a kitchen island.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool upholstered in soft LIGHT GREY velvet (a pale cool grey with a gentle velvet sheen), like images 1 and 2. Not white, not beige, not dark grey;\n- a SQUARE padded SEAT (39 cm) with softly rounded corners, resting on a thin gold square frame;\n- a SMALL horizontal BACKREST BAND (38 x 14 cm), a padded rounded rectangle in the same velvet, held between the two back uprights at the top;\n- a frame of thin ROUND polished GOLD metal tubes: four straight vertical legs, the two back legs rising above the seat to hold the backrest band;\n- an H-SHAPED footrest low down: one gold rail on each side joining the front and back legs, and one gold crossbar between them, like image 1;\n- small white foot caps.\nSeat height 65 cm, fixed; total height 95 cm; footprint 42 x 37 cm. No swivel, no gas lift, no armrests, no chrome, no black metal, no wood, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft light grey velvet with a gentle sheen and visible pile, polished gold metal tubes with soft warm reflections. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the light grey velvet seats, the small backrest bands and the thin gold frames face the camera",
+ "decor": "D14",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 42,
+ "dossier_plan": "the tops of the backrests stay a little below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white tulips",
+  "an empty round light oak board"
+ ],
+ "prise": "on the wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The light grey velvet and the gold frames stand out clearly against the walnut island and the matte black cabinets.",
+ "vues": {
+  "02-gauche": ", the light grey velvet square seat, the small backrest band on its two gold uprights, the thin gold legs and the H-shaped footrest",
+  "02-droite": ": the stool seen from the front, the backrest band centered above the square seat, the gold legs and the footrest",
+  "06": ": the stool seen exactly from the side: the backrest band edge-on on its gold upright, the seat edge-on, only TWO thin gold legs (the far legs hidden exactly behind them) and the side rail of the footrest low down",
+  "08": ": the backrest band centered above the square seat, the four thin gold legs symmetrical and the crossbar of the H-shaped footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "gold legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the four thin gold legs, the H-shaped footrest (two side rails and the crossbar) and the small white foot caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours",
+  "refs": [
+   "refs/6-fournisseur-velours.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the light grey velvet seat seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one front corner of the seat.\n\nCOMPOSITION\n- The softly rounded corner of the padded light grey velvet seat fills the frame, the velvet pile catching the light, the thin gold frame under it and the top of one gold leg.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the sheen and the pile of the velvet and the warm gold reflections read.\n\nTHE MATERIAL\n- Soft LIGHT GREY velvet; polished gold metal. Not white, not beige, not dark grey, not chrome.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
