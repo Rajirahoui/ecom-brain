@@ -5,3 +5,22 @@
 03-cotes-base essai 1 compte 1 code 124 (450s)
 03-cotes-base image reprise dans generated_images/01a2108f-d0d0-7063-93e5-ccafe5ccfdc2 (Codex bloqué après la génération)
 06-profil essai 1 compte 1 code 0 (144s)
+08-face essai 1 compte 1 code 0 (196s)
+07-gros-plan-dossier-assise essai 1 compte 1 code 124 (450s)
+07-gros-plan-dossier-assise image reprise dans generated_images/01a21096-b138-7000-a9b4-0b52f20e2dd1 (Codex bloqué après la génération)
+09-dos essai 1 compte 1 code 0 (215s)
+10-gros-plan-dos essai 1 compte 1 code 0 (196s)
+12-situation essai 1 compte 1 code 0 (266s)
+11-trois-quarts-avant essai 1 compte 1 code 124 (450s)
+11-trois-quarts-avant image reprise dans generated_images/01a2109e-027b-77a3-8215-031357949c2c (Codex bloqué après la génération)
+01-ilot-deux-tabourets OK
+02-fond-blanc-deux-angles OK
+03-cotes-base OK
+04-macro-tissu-matelasse OK
+06-profil OK
+07-gros-plan-dossier-assise OK
+08-face OK
+09-dos OK
+10-gros-plan-dos OK
+11-trois-quarts-avant OK
+12-situation OK
