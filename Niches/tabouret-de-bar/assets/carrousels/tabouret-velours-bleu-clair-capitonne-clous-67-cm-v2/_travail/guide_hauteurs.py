@@ -27,7 +27,7 @@ for y in range(H):
     for x in range(W):
         p = px[x, y]
         if y > SOL - 80:   # près du sol (80 px ici : ombre de sol en dégradé sous le terracotta) : le bois seul (saturé), pas l'ombre grise portée sous les pieds
-            if max(p) - min(p) > 40 or max(p) < 90: mp[x, y] = 255   # bois saturé, ou patins noirs
+            if min(p) < 205: mp[x, y] = 255   # N61 : bois clair grisé, peu saturé (min 135-210) ; l'ombre de sol reste au-dessus de 220
         elif fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
 # Rotin ajouré (24-11) : on referme les jours du tressage au-dessus des pieds (dilatation puis érosion), la coque devient pleine.
