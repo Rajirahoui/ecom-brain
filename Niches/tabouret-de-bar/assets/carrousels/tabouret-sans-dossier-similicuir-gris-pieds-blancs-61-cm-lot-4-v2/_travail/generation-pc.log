@@ -3,3 +3,29 @@
 04-macro-similicuir essai 1 compte 1 code 0 (285s)
 03-cotes-base essai 1 compte 1 code 124 (450s)
 03-cotes-base image reprise dans generated_images/01a211f7-2048-75f2-b286-9b6d70440a47 (Codex bloqué après la génération)
+06-profil essai 1 compte 1 code 124 (450s)
+06-profil image reprise dans generated_images/01a211fd-4925-78a2-827d-0db3ba0d8dab (Codex bloqué après la génération)
+07-gros-plan-assise essai 1 compte 1 code 124 (450s)
+07-gros-plan-assise image reprise dans generated_images/01a211fd-ffd4-7c70-90ba-f000e839043d (Codex bloqué après la génération)
+08-face essai 1 compte 1 code 124 (450s)
+08-face image reprise dans generated_images/01a21204-2856-7f10-b90a-d856d0c49a97 (Codex bloqué après la génération)
+09-vue-plongeante essai 1 compte 1 code 124 (450s)
+09-vue-plongeante image reprise dans generated_images/01a21204-e06e-7c30-999a-f7e8bdacdf8d (Codex bloqué après la génération)
+11-trois-quarts-avant essai 1 compte 1 code 1 (6s)
+QUOTA compte 1 -> compte 2
+11-trois-quarts-avant essai 2 compte 2 code 0 (77s)
+10-gros-plan-pieds essai 1 compte 1 code 1 (148s)
+QUOTA compte 1 -> compte 2
+12-situation essai 1 compte 2 code 0 (97s)
+10-gros-plan-pieds essai 2 compte 2 code 0 (113s)
+01-ilot-deux-tabourets OK
+02-fond-blanc-deux-angles OK
+03-cotes-base OK
+04-macro-similicuir OK
+06-profil OK
+07-gros-plan-assise OK
+08-face OK
+09-vue-plongeante OK
+10-gros-plan-pieds OK
+11-trois-quarts-avant OK
+12-situation OK

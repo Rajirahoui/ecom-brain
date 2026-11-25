@@ -32,8 +32,8 @@ for y in range(H):
 m = m.filter(ImageFilter.MedianFilter(5))
 # Pieds blancs (24-11) : près du sol, on ne garde que les colonnes des pieds, lues 90 px au-dessus du sol (l'ombre grise entre les
 # pieds passait le test « max < 250 »).
-_mp = m.load(); _cols = {x for x in range(W) if any(_mp[x, SOL - k] > 0 for k in (12, 18, 24))}   # piètement luge : colonnes du patin, lues au ras du sol
-for y in range(SOL - 80, H):
+_mp = m.load(); _cols = {x for x in range(W) if any(_mp[x, SOL - k] > 0 for k in (130, 140, 150))}   # N81 (25-11) : l'ombre au sol remplissait SOL-12..-24 ; colonnes lues plus haut   # piètement luge : colonnes du patin, lues au ras du sol
+for y in range(SOL - 100, H):   # N81 : bande d'ombre jusqu'à SOL-86
     for x in range(W):
         if x not in _cols: _mp[x, y] = 0
 # Bande du sol : ouverture (érosion puis dilatation) pour retirer les fines pointes laissées par les patins des pieds

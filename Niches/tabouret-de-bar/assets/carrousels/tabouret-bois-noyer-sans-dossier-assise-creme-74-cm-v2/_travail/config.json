@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise rembourrée aux coins arrondis, légèrement creusée en selle, tissu CRÈME aspect lin (46 x 43 cm) ; quatre pieds en bois massif teinte NOYER, évasés et galbés vers le bas ; ANNEAU repose-pieds en bois cintré, vissé à l'intérieur des pieds à 25,5 cm du sol ; patins noirs ; assise fixe à 74 cm, lot de 2 (Temu 606749474023879). PC, 25-11. Revêtement non précisé : la fiche dit « tissu crème aspect lin ». Pivot éventuel : jamais montré ni décrit (règle de Raji). Décor D1 (îlot vert sauge à plan en chêne : le crème et le noyer ressortent). Références : 1 = galerie/02 (deux tabourets sur fond blanc), 2 = galerie/02 recadrée (un tabouret), 3 = galerie/01 (deux tabourets dans une cuisine, vus d'en haut ; décor ignoré), 5 = galerie/03 (cotes, textes allemands ignorés : 74 cm, 46 x 43, repose-pieds 25,5 cm, plan 101-110), 6 = galerie/02 recadrée (assise de près, macro). Seulement 5 photos chez le fournisseur. Sans dossier : 9 = vue plongeante, 10 = gros plan des pieds et de l'anneau. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen), only the stools matter. Image 1 = supplier picture of two of these stools on white: the soft cream seat with rounded corners, the four walnut-toned wooden legs flaring out at the bottom and the round wooden footrest ring. Image 2 = supplier picture of one of them, closer. Image 3 = supplier picture of two of them in a kitchen, seen from above.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS bar stool: NO backrest, NO armrests;\n- the SEAT is a thick padded cushion, roughly SQUARE with generously ROUNDED corners (46 x 43 cm), its top gently dished like a shallow saddle, upholstered in a CREAM linen-look woven fabric (a warm off-white with a fine visible weave), smooth sides, no piping, no buttons, like images 1 and 2. Not pure white, not grey, not leather;\n- a short wooden support under the seat;\n- FOUR solid wood legs in a warm WALNUT stain (medium-dark brown with visible grain), slightly splayed, gently CURVING OUTWARD near the floor so the feet flare;\n- a round wooden FOOTREST RING (a bent-wood band set on edge, same walnut stain) fixed inside the four legs with small black bolt heads, about 25 cm above the floor, like image 1;\n- small black foot pads.\nSeat height 74 cm, fixed. No swivel, no gas lift, no metal frame, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft cream linen-look fabric with a fine visible weave, warm walnut-stained solid wood with visible grain and a soft satin finish. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the cream seats, the flared walnut legs and the wooden footrest rings face the camera",
+ "decor": "D1",
+ "h": 102,
+ "ecart": 26,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 46,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream ceramic jug with a few sprigs of eucalyptus",
+  "an empty round light oak board"
+ ],
+ "prise": "on the white zellige backsplash just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The cream seats and the walnut legs stand out clearly against the sage-green island front and the light oak floor.",
+ "vues": {
+  "02-gauche": ", the cream seat with its rounded corners, the four flared walnut legs and the round wooden footrest ring",
+  "02-droite": ": the stool seen from one side, the cream seat, two flared walnut legs in front and the footrest ring between them",
+  "06": ": the cream seat edge-on, two flared walnut legs in front covering the two behind, and the wooden footrest ring seen edge-on low down",
+  "08": ": the stool seen from one leg (turned 45 degrees): the cream seat, one flared leg in front, two on the sides, and the footrest ring"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "walnut legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four walnut-stained wooden legs curving outward, the round wooden footrest ring fixed inside them with small black bolt heads, and the small black foot pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-tissu",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/2-fournisseur-un.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the cream fabric seat seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one rounded corner of the seat.\n\nCOMPOSITION\n- The rounded corner of the thick cream cushion fills the frame: the gently dished top above, the soft rounded edge, the smooth side below, and a little of the top of one walnut leg under it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the fine woven texture of the fabric reads.\n\nTHE MATERIAL\n- A CREAM linen-look woven fabric (warm off-white, fine visible weave); walnut-stained wood with visible grain. Not pure white, not grey, not leather.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

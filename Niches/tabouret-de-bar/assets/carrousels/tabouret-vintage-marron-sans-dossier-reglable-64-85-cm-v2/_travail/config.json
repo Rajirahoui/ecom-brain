@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER réglable : assise ronde de 35 cm, épaisse de 7,5 cm, revêtement MARRON vieilli aspect daim (plages plus claires, effet cuir usé), couture en bordure du dessus ; vérin et colonne en métal GRIS ANTHRACITE mat, levier sous l'assise ; repose-pieds en DEMI-ANNEAU fixé à la colonne, qui suit l'assise (19 à 41 cm du sol) ; socle rond évasé anthracite (36 x 35 cm) ; assise de 64 à 85 cm, lot de 2 (Temu 609283169221702). PC, 25-11. Revêtement non précisé par le fournisseur : la fiche dit « aspect daim vieilli », ni cuir ni similicuir. Pivot éventuel : jamais montré ni décrit (règle de Raji). Décor D8 (îlot arrondi en enduit blanc chaud, plan en noyer, zellige vert bouteille : le marron et l'anthracite ressortent). Références : 1 = galerie/01 (deux tabourets sur fond blanc), 2 = galerie/05 (deux tabourets de face), 3 = detail/05 (repose-pieds et socle de près), 5 = galerie/04 (cotes : 64-85, Ø 35, 7,5, repose-pieds 19-41, socle 36 x 35), 6 = detail/06 (revêtement de près, macro). Sans dossier, rond : 9 = vue plongeante, 10 = gros plan du repose-pieds et du socle. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (measurement lines, text), only the stools matter. Image 1 = supplier picture of two of these stools on white: the thick round distressed brown seat, the small lever under it, the gunmetal grey column, the half-ring footrest and the round flared base. Image 2 = supplier picture of the same two stools seen from the front. Image 3 = supplier close-up of the half-ring footrest clamped to the column and the round base.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS adjustable bar stool: NO backrest, NO armrests;\n- the SEAT is ROUND (35 cm across) and THICK (7.5 cm), with straight sides and a flat padded top, upholstered in a DISTRESSED BROWN suede-look material: a warm medium brown with lighter worn, mottled patches like aged vintage leather, matte; a stitched seam runs around the top edge, like images 1 and 2. Not shiny, not black, not orange;\n- one matte GUNMETAL GREY (dark anthracite) metal gas-lift COLUMN under the centre of the seat, with a small black LEVER sticking out under the seat on one side;\n- a gunmetal grey HALF-RING FOOTREST: a U-shaped round tube open towards the back, clamped to the column by a short bracket, low down, like images 1 and 3;\n- a wide ROUND gunmetal grey BASE, gently flared like a low dome, flat on the floor (about 36 cm across).\nSeat height adjustable from 64 to 85 cm. No swivel mechanism shown, no chrome, no wood, no black seat, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: matte distressed brown suede-look covering with lighter worn patches and a fine stitched seam, matte gunmetal grey powder-coated metal with soft highlights. Not a 3D render.",
+ "haut": "seat",
+ "bas": "base",
+ "face01": "so the round distressed brown seats, the levers and the half-ring footrests face the camera",
+ "decor": "D8",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 36,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few sprigs of olive",
+  "an empty round light oak board"
+ ],
+ "prise": "on the bottle-green zellige backsplash just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The distressed brown seats and the gunmetal grey columns and bases stand out clearly against the warm white plaster island and the oak floor.",
+ "vues": {
+  "02-gauche": ", the thick round distressed brown seat, the small lever, the gunmetal grey column, the half-ring footrest and the round flared base",
+  "02-droite": ": the stool seen from the front, the half-ring footrest facing the camera, the round seat, the column and the base",
+  "06": ": the stool seen exactly from the side: the thick round seat edge-on, the lever under it, the straight gunmetal column, the half-ring footrest seen from the side sticking out to one side, and the low flared base",
+  "08": ": the round seat centered, the column straight below it, the half-ring footrest facing the camera symmetrical and the round base"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "gunmetal column",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-repose-pieds",
+ "vue10": "the half-ring footrest clamped to the gunmetal grey column by its short bracket, the lower part of the column and the round flared base on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-revetement",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the distressed brown seat covering seen close, with its stitched edge. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the edge of the round seat.\n\nCOMPOSITION\n- The rounded top edge of the thick seat fills the frame: the flat top above with its lighter worn, mottled patches, the stitched seam running around the edge, the straight side below.\n- Macro lens, shallow depth of field: the stitched edge is sharp, the rest melts into blur. Soft directional light from the upper left, so the suede-like nap and the worn patches read.\n\nTHE MATERIAL\n- A DISTRESSED BROWN suede-look covering: warm medium brown with lighter worn, mottled patches like aged vintage leather, matte. Not shiny, not orange, not black.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
