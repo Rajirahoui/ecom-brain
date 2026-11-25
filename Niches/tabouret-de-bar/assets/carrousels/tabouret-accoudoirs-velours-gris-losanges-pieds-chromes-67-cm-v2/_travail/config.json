@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar avec ACCOUDOIRS : coque enveloppante en velours GRIS CLAIR, matelassée en LOSANGES sur sa face intérieure, lisse à l'extérieur, qui se prolonge en accoudoirs ; coussin d'assise à passepoil ; quatre pieds fins en métal CHROMÉ, évasés ; repose-pieds en cadre carré chromé ; patins noirs ; assise fixe à 67 cm (schéma ; 65 dans le texte), accoudoirs à 83 cm, hauteur totale 100,5 cm, 52 x 55 cm, lot de 2 à monter (Temu 604024250156590). PC, 25-11. Seul le gris est retenu (le beige n'a que 2 photos). Décor D20 (îlot bleu nuit à plan en marbre blanc, parquet foncé : le gris clair et le chrome ressortent). Références : 1 = galerie/03 (un tabouret de trois-quarts sur fond blanc), 2 = galerie/04 (deux tabourets), 3 = detail/02 (deux tabourets, autre angle), 5 = galerie/05 (cotes : 67, 83, 100,5, 52 x 55), 6 = galerie/03 recadrée (losanges de près, macro). Pas de vue de dos chez le fournisseur : 9 = trois-quarts droite, 10 = gros plan du piètement. Étiquette cousue sur le côté des photos : jamais montrée. Aucun avis : 12 = situation.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them, only the stools matter. Image 1 = supplier picture of one stool on white in a three-quarter view: the light grey velvet tub-shaped backrest quilted in diamonds on its inside and continuing into armrests, the seat cushion, the four thin chrome legs and the square chrome footrest. Image 2 = supplier picture of two of these stools. Image 3 = supplier picture of two of them from another angle.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool upholstered in soft LIGHT GREY velvet (a pale silver grey with a gentle velvet sheen), like images 1 to 3. Not white, not beige, not dark grey;\n- a wrap-around TUB-shaped backrest: it curves around the back and comes forward on both sides to form low ARMRESTS in one piece; its INSIDE face is QUILTED in a regular DIAMOND pattern of fine stitched lines; its outside is plain and smooth;\n- a padded seat cushion with a thin piped edge, set inside the shell;\n- FOUR thin ROUND polished CHROME legs, slightly splayed;\n- a SQUARE chrome footrest FRAME of four thin rails joining the legs low down, like image 1;\n- small black foot caps.\nSeat height 67 cm, fixed; armrests at 83 cm; total height 100.5 cm; footprint 52 x 55 cm. No swivel, no gas lift, no wood, no black legs, no label, no tag (never the small sewn label of the pictures), no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft light grey velvet with a gentle sheen and visible pile, fine diamond quilting, polished chrome with crisp reflections. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the diamond-quilted insides of the light grey backrests, the armrests and the chrome legs face the camera",
+ "decor": "D20",
+ "h": 92,
+ "ecart": 25,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 52,
+ "dossier_plan": "the tops of the backrests rise a little above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white tulips",
+  "an empty round light oak board"
+ ],
+ "prise": "on the wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The light grey velvet and the chrome legs stand out clearly against the deep navy blue island and the dark parquet.",
+ "vues": {
+  "02-gauche": ", the light grey velvet tub backrest quilted in diamonds inside, the armrests, the seat cushion, the four thin chrome legs and the square chrome footrest",
+  "02-droite": ": the stool seen from the front, the whole diamond-quilted inside of the backrest, both armrests, the seat, the chrome legs and the footrest",
+  "06": ": the stool seen exactly from the side: the smooth outside of the tub backrest and the armrest seen from the side, the seat cushion edge-on, only TWO thin chrome legs (the far legs hidden exactly behind them) and the footrest rail low down",
+  "08": ": the diamond-quilted backrest centered with both armrests, the seat, the four thin chrome legs symmetrical and the square footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "chrome legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the four thin polished chrome legs, the square chrome footrest frame joining them and the small black foot caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours-losanges",
+  "refs": [
+   "refs/6-fournisseur-losanges.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the diamond quilting of the light grey velvet backrest seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the inside of the backrest.\n\nCOMPOSITION\n- The light grey velvet quilted in regular diamonds fills the frame: the fine stitched lines crossing, each diamond softly padded, the velvet pile catching the light.\n- Macro lens, shallow depth of field: two or three diamonds in the centre are sharp, the rest melts into blur. Soft directional light from the upper left, so the sheen and the depth of the quilting read.\n\nTHE MATERIAL\n- Soft LIGHT GREY velvet, pale silver grey with a gentle sheen. Not white, not beige, not dark grey.\n\nRULES\nNo text, no logo, no watermark, no label, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
