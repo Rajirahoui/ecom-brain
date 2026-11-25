@@ -216,6 +216,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N106 | `tabouret-coque-noyer-simili-cognac-bandes-66-cm` | 608958899186699 | D12 | brouillon créé (2026-11-25, PC), 12 médias, gid 16417658962245 ; coque noyer, similicuir cognac à bandes, pieds bois courbé, vrai dos ; prises greffées sur 01 et 12 ; aucun avis |
 | N107 | `tabouret-coque-noyer-simili-noir-bandes-66-cm` | 608958899186699 | D10 | en file (25-11 ; coque noyer, similicuir noir à bandes, pieds bois courbé, anneau noir ; vrai dos ; aucun avis) |
 | N108 | `tabouret-scandinave-hevea-fonce-assise-beige-75-cm` | 606653609034165 | D8 | en file (25-11 ; scandinave hévéa noyer foncé, assise beige, 75 cm ; photos fournisseur avec personne écartées ; aucun avis) |
+| N109 | `tabouret-cannage-bois-clair-assise-blanche-pieds-noirs-66-cm` | 605913649933470 | D6 | en file (25-11 ; dossier cannage bois clair, assise blanche, pieds métal noir ; vrai dos ; carte avis du coloris noir, mots inchangés) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
