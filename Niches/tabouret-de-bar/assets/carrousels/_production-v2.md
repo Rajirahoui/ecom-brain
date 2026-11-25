@@ -172,7 +172,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N62 | `tabouret-chenille-gris-fonce-dossier-incurve-68-cm` | 605998475537139 | D8 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412338749765 (dossier bandeau, repose-pieds en H ; dos d'après le beige ; carte avis 5★ coloris crème sur le zellige) |
 | N63 | `tabouret-similicuir-marron-matelasse-64-cm` | 601099625166507 | D15 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412532244805 (coque matelassée effet daim ; pas de dos ni de profil fournisseur ; carte avis 5★ brun sur le mur) |
 | N64 | `tabouret-vintage-bronze-dossier-windsor-66-cm` | 608858772737582 | D1 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412659220805 (bronze vieilli, assise blanche à confirmer ; pas de dos ni de profil ; pivot jamais montré ; aucun avis) |
-| N65 | `tabouret-similicuir-noir-dossier-haut-65-cm-lot-4` | 608866557367536 | D16 | en file (25-11 ; dossier haut surpiqué, repose-pieds en H ; vrai dos ; aucun avis ; pas de schéma de cotes) |
+| N65 | `tabouret-similicuir-noir-dossier-haut-65-cm-lot-4` | 608866557367536 | D16 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412820767045 (dossier haut surpiqué, repose-pieds en H ; vrai dos ; aucun avis ; cotes du texte fournisseur) |
 | N66 | `tabouret-tissu-bleu-matelasse-accoudoirs-67-cm` | 603566550946066 | D5 | en file (25-11 ; coque enveloppante à accoudoirs ; vrai dos ; aucun avis) |
 | N67 | `tabouret-reglable-similicuir-anthracite-62-83-cm` | 601099681894997 | D12 | en file (25-11 ; sans dossier, réglable 62,5-83,5 ; pivot jamais montré ; carte avis 5★ coloris brun) |
 
