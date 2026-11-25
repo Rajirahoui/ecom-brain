@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar à coque en bois cintré teinte noyer (similicuir cognac) : coque en L (dos et côtés du dossier, chant fin sous l'assise), garniture rembourrée en similicuir cognac à bandes surpiquées (trois bandes horizontales sur le dossier, deux coutures dans la longueur de l'assise), dos de la coque en noyer lisse avec deux petites têtes de vis ; quatre pieds en bois cintré teinte noyer, recourbés vers le centre en haut, évasés ; anneau repose-pieds en métal noir ; assise fixe à 66 cm, hauteur totale 90 cm, assise 38 x 36,5, dossier 32, 40 x 40 au sol (Temu 608958899186699 ; même annonce pour le vert N105, le cognac N106 et le noir N107 ; quantité à vérifier au panier). PC, 25-11. Pivot éventuel : jamais montré ni décrit (règle de Raji). Décor D12 (cuisine blanche sans poignées, grands meubles en chêne, îlot en chêne clair à plan blanc, trois globes plissés). Références : 1 = galerie/14.jpg, 2 = galerie/13.jpg, 3 = galerie/12.jpg, 4 = galerie/16.jpg, 5 = galerie/18.jpg, 6 = galerie/17.jpg. Vraie vue de dos de CE coloris : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the decor objects), only the stools matter. Image 1 = supplier picture of the cognac stool on white in a three-quarter view. Image 2 = the stool seen from the front. Image 3 = supplier picture of two of them on white, one seen from behind.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: the back of the shell is plain smooth walnut wood with two small round bolt heads.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- an L-shaped SHELL of WALNUT bentwood (warm medium walnut with a visible straight grain) forming the back and the sides of the backrest and showing as a thin walnut edge under the seat;\n- inside it, a padded upholstery in COGNAC-BROWN FAUX LEATHER with a slightly aged, waxed look (a warm chestnut-cognac brown with subtle lighter creases, satin sheen), like images 1 to 3. Not orange, not black, not dark chocolate, not red: the BACKREST pad (34 cm wide, 32 cm high) has THREE horizontal stitched channels, the SEAT pad (38 x 36.5 cm) has two stitched seams running from front to back;\n- the back of the shell is plain smooth walnut with two small round bolt heads;\n- FOUR WALNUT bentwood legs, each curving inward at the top to meet under the seat, splayed outward toward the floor;\n- a round matte BLACK metal FOOTREST RING bolted to the four legs, about a quarter of the way up from the floor.\nSeat height 66 cm, fixed; total height 90 cm; footprint 40 x 40 cm. No swivel shown, no gas lift, no armrests, no buttons, no tufting, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (like image 4): the back of the L-shaped walnut shell, plain smooth walnut with a straight grain and two small round bolt heads, the edge of the cognac faux leather pad just visible around it, the four curved walnut legs and the black footrest ring.",
+ "fini": "Real photograph look: cognac faux leather with its natural creases and stitched seams, warm walnut bentwood with a satin finish, matte black metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the cognac faux leather pads with their stitched channels and the walnut shells face the camera",
+ "decor": "D12",
+ "h": 92,
+ "ecart": 26,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 40,
+ "dossier_plan": "the tops of the backrests stay a little below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few dried grasses",
+  "an empty round walnut board"
+ ],
+ "prise": "on the white wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The cognac faux leather and the walnut shells stand out clearly against the white worktop and the white kitchen.",
+ "vues": {
+  "02-gauche": ", the walnut shell wrapping the cognac faux leather backrest with its three stitched channels, the seat pad, the four curved walnut legs and the black footrest ring",
+  "02-droite": ": the stool seen from the front, the cognac faux leather backrest with its three channels centered above the seat, the curved walnut legs and the black footrest ring",
+  "06": ": the stool seen exactly from the side: the L-shaped walnut shell edge-on with the padded backrest and seat, only TWO curved walnut legs (the far legs hidden exactly behind them) and the black footrest ring seen edge-on",
+  "08": ": the cognac faux leather backrest with its three channels centered above the seat, the four curved walnut legs symmetrical and the round black footrest ring"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "walnut legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-simili",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the seat seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat pad.\n\nCOMPOSITION\n- The rounded front corner of the cognac faux leather seat pad fills the frame, one stitched seam running across it, the thin walnut edge of the shell under it, a hint of the backrest blurred in the background.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the creases, the stitching and the walnut grain read.\n\nTHE MATERIAL\n- COGNAC-BROWN FAUX LEATHER with a slightly aged, waxed look (a warm chestnut-cognac brown with subtle lighter creases, satin sheen); warm walnut bentwood. Not orange, not black, not dark chocolate, not red.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
