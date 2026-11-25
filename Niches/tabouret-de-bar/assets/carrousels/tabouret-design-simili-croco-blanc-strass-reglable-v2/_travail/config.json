@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar design réglable : similicuir BLANC à grain croco, haut dossier droit (38 cm) au bord supérieur enroulé vers l'arrière, capitonné de 5 strass (2-1-2), assise rembourrée (37,5 cm de profondeur), vérin, levier, anneau repose-pieds et socle rond CHROMÉS (45 cm), assise de 64 à 87 cm, hauteur totale 104 à 125 cm, 41,5 x 43 cm, lot de 2 (Temu 609576032248966). PC, 25-11. Décor D9 (îlot en chêne vieilli, plan béton gris, mosaïque et meubles anthracite : le blanc ressort). Références : 1 = galerie/07 (trois-quarts sur fond blanc), 2 = detail/13 (de face), 3 = galerie/06 (de profil), 4 = galerie/05 (de dos), 5 = galerie/03 (cotes, texte allemand ignoré), 6 = detail/08 (dossier croco et strass de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Pivot éventuel : jamais montré ni décrit (règle de Raji). Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; only the stools matter (ignore text and measurement lines). Image 1 = supplier picture of the stool on white in a three-quarter view: the white crocodile-grain faux leather, the tall straight backrest with its rolled top edge and its five crystal studs, the padded seat, the chrome lever, column, footrest ring and round base. Image 2 = supplier picture of the same stool seen from the front. Image 3 = supplier picture of the same stool seen from the side.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- an adjustable bar stool upholstered in glossy WHITE faux leather with an embossed CROCODILE grain (fine scale pattern), like images 1 to 3. Not cream, not grey, not smooth;\n- a TALL, STRAIGHT BACKREST (about 38 cm), a rounded rectangle slightly wider at the top, whose TOP EDGE ROLLS BACK like a scroll; its front is button-tufted with FIVE small sparkling CRYSTAL studs arranged two, one, two (like the five on a dice);\n- a padded SEAT with a straight front edge;\n- a polished CHROME gas-lift COLUMN with a small chrome LEVER under the seat;\n- a polished chrome FOOTREST RING (horseshoe) about one third of the way up;\n- a ROUND, low, polished CHROME BASE flat on the floor (about 45 cm across).\nSeat height adjustable from 64 to 87 cm; total height 104 to 125 cm; footprint 41.5 x 43 cm. No armrests, no black metal, no gold, no wood visible, no swivel mechanism shown, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the plain back of the tall white crocodile-grain backrest with its rolled top edge and a vertical seam, the seat edge, the chrome column, the footrest ring and the round chrome base.",
+ "fini": "Real photograph look: glossy white crocodile-embossed faux leather with soft highlights, sparkling crystal studs, mirror-polished chrome with crisp reflections. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "base",
+ "face01": "so the tall white tufted backrests with their crystal studs face the camera",
+ "decor": "D9",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 42,
+ "dossier_plan": "the tall backrests rise clearly above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white roses",
+  "an empty round light oak board"
+ ],
+ "prise": "on the anthracite mosaic just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The white crocodile-grain stools and the polished chrome stand out clearly against the anthracite mosaic and the aged oak island.",
+ "vues": {
+  "02-gauche": ", the tall white backrest with its rolled top and five crystal studs, the padded seat, the chrome lever, column, footrest ring and round base",
+  "02-droite": ": the whole tufted backrest seen from the front with its five crystal studs, the seat, the column, the footrest ring and the base",
+  "06": ": the tall backrest rising straight from the back of the seat with its top edge rolling back, the seat edge-on, the lever, the straight chrome column, the footrest ring seen edge-on and the round base flat on the floor",
+  "08": ": the tall backrest centered with its five crystal studs, the seat, the chrome column, the footrest ring and the round chrome base"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "chrome column",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-croco-strass",
+  "refs": [
+   "refs/6-fournisseur-dossier-strass.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the white crocodile-grain backrest with its crystal studs, seen close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one crystal stud on the backrest.\n\nCOMPOSITION\n- One small sparkling crystal stud sits in a soft tuft of the white crocodile-grain faux leather, the fine scale pattern radiating around it.\n- Macro lens, shallow depth of field: the crystal and the scales around it are sharp, the rest melts into blur. Soft directional light from the upper left, so the crystal sparkles and the embossed scales read.\n\nTHE MATERIAL\n- Glossy white faux leather with an embossed crocodile scale pattern; a clear faceted crystal stud. NOT cream, NOT grey, NOT smooth.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
