@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER industriel : assise RONDE plate (Ø 32 cm) en panneau décor noir (aggloméré : « effet bois », jamais « bois massif »), posée sur un petit cadre ; quatre pieds en tube d'acier CARRÉ noir mat, légèrement évasés ; repose-pieds en cadre carré à 18 cm du sol ; patins ; assise fixe à 65 cm, 32 x 32 cm au sol, lot de 2 à monter (Temu 603805206811746 ; même annonce pour le noir N94, le bois vieilli N95 et le chêne grège N96). PC, 25-11. Aucune photo sur fond blanc chez le fournisseur. Décor D10 (îlot en zellige vert d'eau à plan en travertin clair). Références : 1 = galerie/05.jpg, 2 = galerie/07.jpg, 3 = galerie/02.jpg, 5 = galerie/03.jpg, 6 = galerie/02.jpg. Sans dossier, rond : 9 = vue plongeante, 10 = gros plan des pieds. Avis : « bon produit. merci » (fa**sa, 24-08-2026, coloris Noir) → 12 = fond de la carte avis. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the table, text and insets), only the stools matter. Image 1 = supplier picture of two of these stools with the round black wood-grain seat, the four black square-tube legs and the square footrest frame. Image 2 = supplier picture of two of them in another room. Image 3 = supplier picture of the stools seen closer.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a simple BACKLESS industrial bar stool: NO backrest, NO cushion;\n- the SEAT is a flat ROUND board (32 cm across, about 2.5 cm thick) with a softly rounded edge, in a BLACK wood-grain finish (deep black with a fine visible wood-grain texture, matte), like images 1 to 3. Not brown, not grey, not glossy;\n- the seat rests on a small square frame of black steel tubes;\n- FOUR legs in SQUARE-SECTION matte BLACK steel tube, slightly splayed, the stool forming a tall slim column;\n- a SQUARE black footrest FRAME of four square-tube rails joining the legs low down, about 18 cm above the floor;\n- small black foot caps.\nSeat height 65 cm, fixed; footprint 32 x 32 cm. No swivel, no gas lift, no backrest, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: deep black with a fine visible wood-grain texture, matte on the seat, matte black powder-coated square steel tubes. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the round seats and the black square-tube legs face the camera",
+ "decor": "D10",
+ "h": 92,
+ "ecart": 26,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 32,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few sprigs of olive",
+  "an empty round light oak board"
+ ],
+ "prise": "on the wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The black seats and the black frames stand out clearly against the pale aqua-green zellige island and the light floor.",
+ "vues": {
+  "02-gauche": ", the flat round seat, the small frame under it, the four black square-tube legs and the square footrest frame",
+  "02-droite": ": the stool seen from one side, the round seat, two black legs in front and the footrest rail between them",
+  "06": ": the round seat edge-on, two square black legs in front covering the two behind, the small frame under the seat and the footrest rail low down",
+  "08": ": the stool seen from one leg (turned 45 degrees): the round seat, one leg in front, two on the sides, and the footrest frame"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "black legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four black square-tube legs, the square footrest frame joining them and the small black foot caps on the floor.",
+ "img12": "12-fond-avis",
+ "macro": {
+  "nom": "04-macro-assise",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-ilot.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the round seat surface seen closer. Image 2 = the stools. That is the exact finish and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the edge of the round seat.\n\nCOMPOSITION\n- The rounded edge of the flat round seat curves across the frame, its top surface with the wood-grain pattern clearly visible, the edge below, a hint of the black frame under it.\n- Macro lens, shallow depth of field: the edge is sharp, the rest melts into blur. Soft directional light from the upper left, so the grain texture reads.\n\nTHE MATERIAL\n- a BLACK wood-grain finish (deep black with a fine visible wood-grain texture, matte); matte black steel below. Not brown, not grey, not glossy.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
