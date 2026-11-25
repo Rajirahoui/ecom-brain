@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar à dossier cannage : dossier horizontal arrondi (42 x 35 cm) en cannage synthétique couleur naturelle encadré de bois cintré teinte noyer foncé, dos du dossier en noyer plein avec une fenêtre en cannage, deux montants plats en métal noir vissés au dos et coudés sous l'assise ; coussin d'assise épais en similicuir NOIR (40 cm) ; quatre pieds en bois cintré teinte noyer foncé, recourbés vers le centre en haut, évasés ; anneau repose-pieds en métal noir ; patins ; assise fixe à 65 cm, hauteur totale 90 cm, 42 cm au sol, lot de 2 (Temu 609752125918518 ; le beige existe aussi, non retenu). PC, 25-11. Pivot éventuel : jamais montré ni décrit (règle de Raji). Décor D25 (damier crème et beige, comptoir en enduit blanc cassé, étagères en bois foncé : le noir, le noyer et le cannage ressortent). Références : 1 = galerie/19 (trois-quarts sur fond blanc), 2 = galerie/12 (de face), 3 = galerie/14 (deux noirs devant un îlot ; décor ignoré), 4 = detail/04 (vue de dos du MÊME modèle en beige : forme seulement), 5 = galerie/15 (cotes : 65, 90, dossier 42 x 35, assise 40-41, 42 au sol), 6 = galerie/16 (dos du dossier et assise noire de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the decor objects), only the stools matter. Image 1 = supplier picture of the stool in a three-quarter view on white: the horizontal rounded cane backrest in its dark walnut bentwood frame, the black metal uprights, the thick black faux leather seat cushion, the four curved dark walnut bentwood legs and the black footrest ring. Image 2 = the stool seen from the front. Image 3 = supplier picture of two of them at a kitchen island.",
+ "ref4": "Image 4 = supplier picture of the SAME model seen from behind, in a beige version: use it ONLY for the shape of the back (solid walnut back panel with a smaller rectangular cane window, two flat black uprights bolted onto it); the seat stays the BLACK faux leather of images 1 to 3.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a HORIZONTAL BACKREST shaped like a wide rounded rectangle (a pill shape, wider than tall, 42 x 35 cm), slightly curved: a band of DARK WALNUT bentwood framing a panel of natural honey-coloured CANE webbing (open hexagonal weave), like images 1 and 2;\n- TWO slim flat BLACK metal uprights bolted onto the back of the backrest, running down behind the seat and bending forward under it;\n- a THICK seat CUSHION (about 40 cm across), round with softly flattened sides, upholstered in smooth matte BLACK FAUX LEATHER with a thin seam around its side. Not brown, not grey, not beige, not glossy;\n- FOUR DARK WALNUT bentwood legs (deep chocolate-brown walnut with a visible grain), each curving inward at the top to meet under the seat, splayed outward toward the floor;\n- a round matte BLACK metal FOOTREST RING bolted to the four legs, about a quarter of the way up from the floor;\n- small black foot caps.\nSeat height 65 cm, fixed; total height 90 cm. No armrests, no swivel shown, no gas lift, no chrome, no gold, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (shape of image 4, black seat of images 1 to 3): the back of the backrest in solid dark walnut wood with a smaller rectangular window of cane webbing in the middle, the two flat black metal uprights bolted onto it and bending forward under the seat, the black faux leather cushion edge, the four curved dark walnut legs and the black footrest ring.",
+ "fini": "Real photograph look: dark walnut bentwood with a satin finish and visible grain, natural cane webbing, smooth matte black faux leather, matte black metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the cane backrests, the black seat cushions and the curved walnut legs face the camera",
+ "decor": "D25",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 42,
+ "dossier_plan": "the tops of the backrests reach about the level of the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream ceramic jug with a few dried eucalyptus branches",
+  "an empty round dark wood bowl"
+ ],
+ "prise": "on the front of the counter, near its left end",
+ "lumiere": "LEFT",
+ "contraste": "The black faux leather, the dark walnut and the natural cane stand out clearly against the warm off-white counter and the cream and beige floor.",
+ "vues": {
+  "02-gauche": ", the horizontal cane backrest in its dark walnut frame on its two black uprights, the thick black faux leather cushion, the four curved walnut legs and the black footrest ring",
+  "02-droite": ": the stool seen from the front, the cane backrest centered above the black cushion, the curved walnut legs and the black footrest ring",
+  "06": ": the stool seen exactly from the side: the backrest edge-on on its black upright bending forward under the seat, the thick black cushion edge-on, only TWO curved walnut legs (the far legs hidden exactly behind them) and the black footrest ring seen edge-on",
+  "08": ": the cane backrest centered above the black cushion, the four curved walnut legs symmetrical and the round black footrest ring"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "walnut legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-cannage",
+  "refs": [
+   "refs/6-fournisseur-dos-assise.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the backrest and the black seat seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one upper corner of the backrest, seen from the front.\n\nCOMPOSITION\n- The rounded corner of the dark walnut bentwood frame fills the frame, the natural cane webbing inside it with its open hexagonal weave catching the light, a hint of the black faux leather cushion blurred below.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the walnut grain and the cane strands read.\n\nTHE MATERIAL\n- Deep chocolate-brown WALNUT bentwood with a satin finish; natural honey-coloured CANE webbing. Not black wood, not plastic-looking.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
