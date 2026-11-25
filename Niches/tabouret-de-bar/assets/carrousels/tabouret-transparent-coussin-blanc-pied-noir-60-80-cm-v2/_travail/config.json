@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar réglable : coque en plastique TRANSPARENT incolore à dossier incurvé, coussin d'assise en similicuir blanc, vérin noir avec levier, repose-pieds en anneau noir, socle rond noir (44,4 cm), assise de 60 à 80 cm, 45,7 cm de large, lot de 2 (Temu 609239145763237). PC, 25-11. Décor D21 (meubles vert forêt, îlot à lattes de chêne : le vert se voit à travers la coque, le blanc et le noir ressortent). Références : 1 = galerie/01 (deux tabourets sur fond blanc), 2 = galerie/02 (un tabouret sur fond blanc), 3 = galerie/05 recadrée sous le titre allemand (deux tabourets dans une cuisine), 5 = galerie/02 (pas de schéma : cotes du texte fournisseur, 60 à 80 cm, socle 44,4 cm), 6 = galerie/02 recadrée (coque et coussin, macro). Photos avec textes allemands et personnes (galerie/03 à 08) : seule galerie/05 recadrée sert. Pas de vue de dos : 9 = trois-quarts depuis l'autre côté, 10 = gros plan du pied. Pivot éventuel : jamais montré ni décrit (règle de Raji). Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the island), only the stools matter. Image 1 = supplier picture of two of these stools on white: the clear transparent shell with its curved backrest, the white seat cushion, the black lever, the black column, the black ring footrest and the round black base. Image 2 = supplier picture of one stool on white. Image 3 = supplier picture of two of these stools at a kitchen island.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- an adjustable bar stool with a one-piece moulded SHELL in CLEAR TRANSPARENT colourless plastic (like glass, the background visible through it, with soft reflections on its curves): a seat that curves up at the back into a rounded, slightly flared BACKREST;\n- a WHITE faux-leather SEAT CUSHION lying inside the shell on the seat;\n- a straight matte BLACK gas-lift COLUMN with a small black LEVER under the seat;\n- a black metal FOOTREST RING, a full round tube ring around the column, about one third of the way up;\n- a ROUND, low, matte BLACK BASE flat on the floor (about 44 cm across).\nSeat height adjustable from 60 to 80 cm; seat about 46 cm wide. No armrests, no tinted or coloured shell, no chrome, no gold, no wood, no swivel mechanism shown, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: crystal-clear transparent plastic with soft reflections and the background visible through it, smooth white faux-leather cushion, matte black metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "base",
+ "face01": "so the clear shells with their white cushions face the camera",
+ "decor": "D21",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 46,
+ "dossier_plan": "the top of each clear backrest stays at about the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white tulips",
+  "an empty round light oak board"
+ ],
+ "prise": "on the light marble backsplash just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The clear shells, the white cushions and the black bases stand out against the deep forest-green cabinets.",
+ "vues": {
+  "02-gauche": ", the clear transparent shell with its curved backrest, the white seat cushion, the black lever, the black column, the black ring footrest and the round black base",
+  "02-droite": ": the clear shell seen from the front with the white cushion, the column, the ring footrest and the base",
+  "06": ": the clear shell edge-on with the backrest curving up at the back, the white cushion, the lever under the seat, the straight black column, the ring footrest seen edge-on and the round base flat on the floor",
+  "08": ": the clear shell and its white cushion centered, the straight black column, the ring footrest and the round black base"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black column",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pied",
+ "vue10": "the lower part of the straight black column, the black round footrest ring and the round matte black base on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-coque-coussin",
+  "refs": [
+   "refs/6-fournisseur-coque-coussin.jpg",
+   "refs/2-fournisseur-un.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the clear shell and the white cushion seen close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the edge of the clear shell where the white cushion sits inside it.\n\nCOMPOSITION\n- The thick rounded edge of the crystal-clear plastic shell curves across the frame, catching soft highlights, the smooth white faux-leather cushion resting inside it.\n- Macro lens, shallow depth of field: the edge of the shell is sharp, the rest melts into blur. Soft directional light from the upper left, so the transparency and the soft sheen of the cushion read.\n\nTHE MATERIAL\n- Crystal-clear colourless plastic; smooth white faux leather. NOT tinted, NOT frosted, NOT grey.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
