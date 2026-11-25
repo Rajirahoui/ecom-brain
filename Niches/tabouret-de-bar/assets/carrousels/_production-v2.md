@@ -174,6 +174,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N64 | `tabouret-vintage-bronze-dossier-windsor-66-cm` | 608858772737582 | D1 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412659220805 (bronze vieilli, assise blanche à confirmer ; pas de dos ni de profil ; pivot jamais montré ; aucun avis) |
 | N65 | `tabouret-similicuir-noir-dossier-haut-65-cm-lot-4` | 608866557367536 | D16 | en file (25-11 ; dossier haut surpiqué, repose-pieds en H ; vrai dos ; aucun avis ; pas de schéma de cotes) |
 | N66 | `tabouret-tissu-bleu-matelasse-accoudoirs-67-cm` | 603566550946066 | D5 | en file (25-11 ; coque enveloppante à accoudoirs ; vrai dos ; aucun avis) |
+| N67 | `tabouret-reglable-similicuir-anthracite-62-83-cm` | 601099681894997 | D12 | en file (25-11 ; sans dossier, réglable 62,5-83,5 ; pivot jamais montré ; carte avis 5★ coloris brun) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.

@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER réglable : assise ronde épaisse (32,5 cm) en similicuir anthracite bordée d'une surpiqûre claire, vérin noir avec levier, repose-pieds en anneau noir ouvert à l'arrière, socle rond noir (38,5 cm), assise de 62,5 à 83,5 cm, vendu à l'unité (Temu 601099681894997). PC, 25-11. Décor D12 (cuisine blanche, colonnes en chêne, îlot chêne clair, trois globes : l'anthracite ressort). Références : 1 = galerie/06 (de trois-quarts sur fond blanc), 2 = galerie/02 (autre angle), 3 = galerie/07 (deux tabourets anthracite près d'une table haute, décor ignoré), 5 = galerie/03 (coloris beige, cotes : 32,5 cm, 38,5 cm, 62,5 à 83,5 cm), 6 = galerie/06 recadrée (assise et surpiqûre, macro). Coloris brun (galerie/01, 04, 05) : pas joint. Sans dossier : 9 = vue plongeante, 10 = gros plan du pied. Pivot éventuel : jamais montré ni décrit (règle de Raji). Avis : 20 ; carte = avis 5 étoiles coloris Brun (même modèle) : « excellent siege de comptoir, un cadeau qui a fait bonne impression ! » (accent de « siège » rétabli, mots inchangés) → 12 = fond d'avis + carte. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the room, the table, the lamp), only the stools matter. Image 1 = supplier picture of the stool on white: the round anthracite faux-leather seat with its white zigzag cross-stitch, the black lever, the black column, the black open footrest ring and the round black base. Image 2 = supplier picture of the same stool from another angle. Image 3 = supplier picture of two of these stools next to a high table.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS adjustable bar stool;\n- a ROUND, THICK padded SEAT (about 32.5 cm across) upholstered in ANTHRACITE faux leather (a dark charcoal grey with a soft matte sheen), its top edge lined all around with a WHITE CROSS-STITCH (a zigzag of small white X stitches, like a baseball seam), like images 1 and 2. Not black, not brown, not fabric;\n- a straight matte BLACK gas-lift COLUMN with a small black LEVER sticking out under the seat on one side;\n- a black metal FOOTREST: a round tube ring around the column, OPEN at the back like a horseshoe, about one third of the way up;\n- a ROUND, low, slightly domed matte BLACK BASE flat on the floor (about 38.5 cm across).\nSeat height adjustable from 62.5 to 83.5 cm. No backrest, no armrests, no chrome, no gold, no wood, no swivel mechanism shown, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft anthracite faux leather with a fine grain and crisp light stitching, smooth matte black metal. Not a 3D render.",
+ "haut": "seat",
+ "bas": "base",
+ "face01": "so the round anthracite seats and the black columns face the camera",
+ "decor": "D12",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 39,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic vase with a few branches of olive",
+  "a small stack of two grey stoneware bowls"
+ ],
+ "prise": "on the wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The anthracite seats and the black bases stand out clearly against the light oak island and the white worktop.",
+ "vues": {
+  "02-gauche": ", the round anthracite seat with its white zigzag stitching, the black lever, the black column, the open footrest ring and the round black base",
+  "02-droite": ": the round seat seen from the other side, the column, the footrest ring open at the back and the round base",
+  "06": ": the round seat edge-on, the lever under it, the straight black column, the footrest ring seen edge-on and the round base flat on the floor",
+  "08": ": the round seat with its stitched edge, the straight black column, the footrest ring and the round black base"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "black column",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pied",
+ "vue10": "the lower part of the straight black column, the black footrest ring open at the back and the round matte black base on the floor.",
+ "img12": "12-fond-avis",
+ "macro": {
+  "nom": "04-macro-surpiqure",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-face.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the anthracite seat and its white zigzag cross-stitch, seen close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the rounded edge of the seat.\n\nCOMPOSITION\n- The rounded top edge of the anthracite seat curves across the frame, the white zigzag cross-stitch running along it.\n- Macro lens, shallow depth of field: a few stitches in the middle are sharp, the rest of the curve melts into blur. Soft directional light from the upper left, so the fine grain and soft sheen of the faux leather read.\n\nTHE MATERIAL\n- Anthracite (dark charcoal grey) faux leather, fine grain, soft matte sheen; white zigzag cross-stitching. NOT black, NOT brown, NOT fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
