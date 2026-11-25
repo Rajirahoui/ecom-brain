@@ -25,7 +25,7 @@
   "Plan conseillé|85 à 90 cm",
   "Encombrement au sol|40,4 × 33 cm",
   "Piètement|noir, quatre pieds droits",
-  "Repose-pieds|traverses en H",
+  "Repose-pieds|cadre de quatre traverses",
   "Patins|anti-rayures",
   "Charge annoncée|109 kg par tabouret (donnée du fabricant)",
   "Contenu|4 tabourets"
@@ -37,7 +37,7 @@
   "Il est vendu par combien ?|Par lot de 4 tabourets identiques.",
   "Et si la hauteur ne va pas ?|Vous avez 14 jours après réception pour nous le retourner."
  ],
- "description_html": "<p><strong>Un tabouret de bar noir rembourré</strong>, sans dossier, à l'assise incurvée en similicuir épaisse de 8 cm, sur un piètement noir. Assise à 61 cm. Vendu par lot de 4.</p><h2>Le tabouret de bar noir à assise incurvée</h2><ul><li>Une assise en similicuir noir, creusée au centre et relevée aux deux bouts.</li><li>Un rembourrage de 8 cm, marqué d'une couture en croix.</li><li>Un piètement noir à quatre pieds et un repose-pieds en H.</li></ul><h2>Un tabouret de bar de 61 cm pour l'îlot de cuisine</h2><p>L'assise à 61 cm va avec <strong>un îlot ou un comptoir de 85 à 90 cm</strong>. Au sol, il n'occupe que 40,4 × 33 cm. Des patins protègent le parquet.</p><h2>Un tabouret de bar noir qui se range sous le plan</h2><p>Sans dossier, il <strong>se glisse entièrement sous l'îlot</strong>. Le tout noir va avec une cuisine blanche, en marbre ou en bois. Le fabricant annonce 109 kg par tabouret.</p><p>Voyez tous nos <a href=\"/collections/tabouret-de-bar-noir\">tabourets de bar noirs</a>. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.</p>",
+ "description_html": "<p><strong>Un tabouret de bar noir rembourré</strong>, sans dossier, à l'assise incurvée en similicuir épaisse de 8 cm, sur un piètement noir. Assise à 61 cm. Vendu par lot de 4.</p><h2>Le tabouret de bar noir à assise incurvée</h2><ul><li>Une assise en similicuir noir, creusée au centre et relevée aux deux bouts.</li><li>Un rembourrage de 8 cm, marqué d'une couture en croix.</li><li>Un piètement noir à quatre pieds, avec un repose-pieds en cadre sur les quatre côtés.</li></ul><h2>Un tabouret de bar de 61 cm pour l'îlot de cuisine</h2><p>L'assise à 61 cm va avec <strong>un îlot ou un comptoir de 85 à 90 cm</strong>. Au sol, il n'occupe que 40,4 × 33 cm. Des patins protègent le parquet.</p><h2>Un tabouret de bar noir qui se range sous le plan</h2><p>Sans dossier, il <strong>se glisse entièrement sous l'îlot</strong>. Le tout noir va avec une cuisine blanche, en marbre ou en bois. Le fabricant annonce 109 kg par tabouret.</p><p>Voyez tous nos <a href=\"/collections/tabouret-de-bar-noir\">tabourets de bar noirs</a>. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.</p>",
  "tags": [
   "tabouret-de-bar-noir",
   "chaise-de-bar-noire",
@@ -63,7 +63,8 @@
   "Même modèle que la fiche tabouret-sans-dossier-similicuir-gris-pieds-blancs-61-cm-lot-4 (608832197649046), ici tout noir.",
   "Cotes en pouces converties (schéma galerie/08) : assise 24\" = 61 cm, assise 19,7 × 12,8\" = 50 × 32,5 cm, rembourrage 3,2\" = 8 cm, base 15,9 × 13\" = 40,4 × 33 cm, 240 lbs = 109 kg.",
   "Matière du piètement non précisée : la fiche dit « piètement noir ». Une seconde marque figure dans le titre du fournisseur : jamais reprise.",
-  "Une marque figure sur l'annonce Temu : aucune mention sur la fiche ni dans les images."
+  "Une marque figure sur l'annonce Temu : aucune mention sur la fiche ni dans les images.",
+  "Repose-pieds : les photos (galerie/02, 08) montrent un cadre de quatre traverses rondes vissées aux pieds, pas un H. Fiche corrigée le 25-11."
  ],
  "carrousel_cfg": {
   "refs_produit": [

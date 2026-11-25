@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER, même modèle que le N81 (gris et blanc) mais tout NOIR : assise rectangulaire en selle 50 x 32,5 cm, rembourrage 8 cm, similicuir NOIR à passepoil et six panneaux surpiqués ; quatre pieds droits NOIRS à section carrée ; ceinture noire ; repose-pieds = CADRE de quatre traverses rondes noires vissées (pas un H : fiche corrigée le 25-11) ; patins noirs ; assise fixe à 61 cm, 40,4 x 33 cm au sol, lot de 4 (Temu 607419589593618). PC, 25-11. Config reprise du N81. Décor D13 (îlot en chêne clair à plan blanc, parquet à chevrons : le noir ressort). Références : 1 = galerie/02 recadrée (un tabouret de trois-quarts sur fond blanc), 2 = galerie/11 (deux tabourets devant un îlot), 3 = galerie/10 (quatre tabourets devant un îlot), 5 = galerie/08 (cotes en pouces : 61 cm, 50 x 32,5, 8 cm, 40,4 x 33), 6 = galerie/04 recadrée sans le bandeau (similicuir de près, macro). Sans dossier : 9 = vue plongeante, 10 = gros plan des pieds. Aucun avis : 12 = situation. Marques de l'annonce : jamais citées.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen), only the stools matter. Image 1 = supplier picture of one stool on white in a three-quarter view: the thick saddle-shaped black faux-leather seat with its piping and stitched panels, the four straight black legs and the footrest frame. Image 2 = supplier picture of two of these stools in front of a kitchen island. Image 3 = supplier picture of four of them in front of a kitchen island.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS counter stool: NO backrest, NO armrests;\n- the SEAT is a thick RECTANGULAR cushion (50 x 32.5 cm, 8 cm thick) with softly rounded corners, SADDLE-SHAPED: seen from the long side, its top dips gently in the middle and rises at both short ends; upholstered in smooth BLACK faux leather with a thin piping all around the top edge; light topstitched seams divide the top into SIX panels (one seam along the length, two seams across), like image 1. Not grey, not brown, not fabric;\n- FOUR straight matte BLACK legs of square section with softly rounded edges, slightly splayed;\n- a thin black apron frame just under the seat, joining the tops of the legs;\n- the FOOTREST is a closed FRAME of four ROUND black rails, one on each side, all at the same height, screwed onto the legs low down (small screw heads visible), like image 1;\n- small rounded black foot pads.\nSeat height 61 cm, fixed; footprint 40.4 x 33 cm. No swivel, no gas lift, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: smooth black faux leather with a soft sheen and a fine grain, crisp topstitching and piping; matte black paint on the legs and rails. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the long sides of the saddle-shaped black seats and the black legs face the camera",
+ "decor": "D13",
+ "h": 88,
+ "ecart": 26,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white tulips",
+  "an empty round walnut board"
+ ],
+ "prise": "on the wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The black seats and the black legs stand out clearly against the light oak island and the herringbone oak floor.",
+ "vues": {
+  "02-gauche": ", the saddle-shaped black faux-leather seat with its six stitched panels, the four straight black legs and the low footrest frame",
+  "02-droite": ": the stool seen from the short end of the seat: the narrow end of the thick black cushion, two black legs in front and the footrest rail between them",
+  "06": ": the stool seen exactly from the short end of the seat: the thick black cushion edge-on as a flat rectangle, two straight black legs in front covering the two behind, the apron under the seat and the footrest rail low down",
+  "08": ": the long side of the seat facing the camera, its top dipping gently in the middle and rising at both ends, the four straight black legs symmetrical and the footrest frame"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "black legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four straight black legs, the four round black rails of the footrest frame screwed onto them, and the small rounded black foot pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-similicuir",
+  "refs": [
+   "refs/6-fournisseur-similicuir.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the black faux-leather seat seen close, with its piping and stitched seams. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one end of the seat.\n\nCOMPOSITION\n- The rounded corner of the thick black cushion fills the frame: the top of the seat rising towards the end, the thin piping along the edge, one topstitched seam crossing the top, the thick padded side below.\n- Macro lens, shallow depth of field: the piping at the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the fine grain and the soft sheen of the faux leather read.\n\nTHE MATERIAL\n- Smooth BLACK faux leather with a fine grain and a soft sheen, crisp topstitching. Not grey, not brown, not fabric, not shiny patent.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
