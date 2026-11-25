@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER empilable de style atelier (aucune marque citée), tout en métal laqué NOIR : assise carrée 30 x 30 cm à bord roulé avec poignée découpée, quatre pieds en tôle pliée écartés, croisillon sous l'assise, traverses repose-pieds à 18 cm du sol, patins antidérapants, assise fixe à 61 cm, 40 x 40 cm au sol, lot de 4 (Temu 609024128958007). Version 61 cm du modèle 76 cm déjà en ligne (../tabouret-metal-noir-empilable-76-cm-lot-4-v2/, Temu 603976200220155), dont la description est reprise. PC, 25-11. Décor D25 (sol en damier crème et beige, comptoir en enduit blanc cassé : le noir ressort). Références : 1 = galerie/02 (quatre tabourets sur fond blanc), 2 = galerie/01 (quatre tabourets dans une cuisine, décor ignoré), 3 = galerie/04 recadrée (un tabouret, cotes ignorées), 5 = galerie/04 (cotes : 61 cm, 30 x 30, 40 x 40, repose-pieds 18 cm), 6 = galerie/02 recadrée (assise de près, macro). galerie/03 (avec une personne) : pas jointe. Sans dossier, piètement identique sur ses quatre faces : 9 = vue plongeante, 10 = gros plan des pieds. Avis : 1, sans texte : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, measurement lines, text), only the stools matter. Image 1 = supplier picture of four of these black metal stools on white: the square seat with its handle slot, the splayed folded-steel legs and the footrest rungs. Image 2 = supplier picture of four of them in a kitchen. Image 3 = supplier picture of one stool in a three-quarter view.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS stackable industrial bar stool made entirely of BLACK lacquered steel with a satin sheen: NO backrest, NO armrests, NO cushion, NO wood, NO chrome, NO swivel, NO gas lift;\n- the SEAT is a flat SQUARE pressed-steel top (30 x 30 cm) with softly rounded corners, a rolled edge all around and a short vertical skirt under the edge; one small rounded-rectangle HANDLE SLOT is cut through the seat near one edge;\n- FOUR straight legs made of folded steel sheet, tapered, with a crisp vertical crease along the outer corner, fixed on the outside of the corners of the skirt and clearly splayed outward, so the feet stand wider apart (40 x 40 cm) than the seat;\n- a thin X brace crossing just under the seat, barely visible;\n- slim round black steel RUNGS joining the legs on the four sides, used as footrests about 18 cm from the floor;\n- small black anti-slip caps under the feet.\nSeat height 61 cm, fixed. No label, no tag, no logo, no other colour, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: black lacquered steel with a satin sheen and soft highlights, crisp folded edges, the fine texture of real paint. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the square black seats with their handle slots and the splayed legs face the camera",
+ "decor": "D25",
+ "h": 88,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 40,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few sprigs of olive",
+  "an empty round light oak board"
+ ],
+ "prise": "on the wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The black steel stools stand out clearly against the cream and beige checkerboard floor and the off-white plastered counter.",
+ "vues": {
+  "02-gauche": ", the square black seat with its handle slot, the four splayed folded-steel legs and the footrest rungs",
+  "02-droite": ": the square seat seen from one side, two splayed legs in front and the footrest rung between them",
+  "06": ": the square seat edge-on with its short skirt, two splayed legs in front covering the two behind, the X brace under the seat and the footrest rung low down",
+  "08": ": the stool seen from one corner (turned 45 degrees): the square seat, one leg in front, two on the sides, and the footrest rungs"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "black legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four splayed folded-steel legs, the footrest rungs and the black anti-slip caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-metal",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-quatre.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the black steel seat with its handle slot seen closer. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one corner of the square seat with the handle slot.\n\nCOMPOSITION\n- The rolled edge of the black steel seat and its rounded corner fill the frame, the handle slot cut through the top nearby, the top of one folded-steel leg fixed under the corner.\n- Macro lens, shallow depth of field: the rolled edge at the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the satin sheen and the fine texture of the paint read.\n\nTHE MATERIAL\n- Black lacquered steel with a satin sheen. NOT chrome, NOT matte rubber, NOT rusty.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

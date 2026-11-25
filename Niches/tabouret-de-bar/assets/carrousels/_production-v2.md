@@ -187,6 +187,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N77 | `tabouret-design-simili-croco-blanc-strass-reglable` | 609576032248966 | D9 | brouillon créé (2026-11-25, PC), 12 médias, gid 16414100816197 (croco blanc, 5 strass, chrome ; réglable 64-87 ; vrai dos ; aucun avis) |
 | N78 | `tabouret-chenille-marron-clair-arceau-dore-65-cm` | 609855205131518 | D18 | en file (25-11 ; arceau doré, pieds noirs à embouts dorés, repose-pieds en Y ; vrai dos ; aucun avis ; couleur à vérifier) |
 | N79 | `tabouret-chenille-beige-arceau-dore-65-cm` | 609855205131518 | D6 | en file (25-11 ; arceau doré, pieds noirs à embouts dorés, repose-pieds en Y ; vrai dos ; aucun avis ; couleur à vérifier) |
+| N80 | `tabouret-metal-noir-empilable-61-cm-lot-4` | 609024128958007 | D25 | en file (25-11 ; version 61 cm du modèle 76 cm ; sans dossier ; avis sans texte) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
