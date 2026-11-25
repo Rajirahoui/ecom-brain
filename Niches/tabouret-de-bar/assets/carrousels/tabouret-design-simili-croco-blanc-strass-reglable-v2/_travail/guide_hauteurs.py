@@ -1,8 +1,8 @@
 # Guide « quelle hauteur d'assise » du tabouret design en similicuir blanc croco à strass, vérin et socle chromés, réglable de 64 à 87 cm (Temu 609576032248966).
-# PC, 25-11. Copie du guide du N72 : deux panneaux. CONSTANTES À REPRENDRE sur le profil (K = socle de 45 cm ; repose-pieds de 22 à 48 cm : il SUIT l'assise).
-# Échelle prise sur le socle rond, 38,5 cm (galerie/05) : x 402 à 845 sur _travail/06-profil-brut.png, soit 11,51 px/cm.
-# Mesures : dessus de l'assise y = 357, levier jusqu'à y = 593, repose-pieds y = 802 à 859 (fixé sur le fût bas), colonne nue 605-790 au-dessus,
-# socle à partir de y = 1040, bas du socle y = 1190. Assise de la photo ~72 cm.
+# PC, 25-11. Copie du guide du N72 : deux panneaux, îlot et table haute.
+# Échelle prise sur le socle rond, 45 cm (galerie/03) : x 456 à 847 sur _travail/06-profil-brut.png, soit 8,69 px/cm.
+# Mesures : dessus de l'assise y = 439, repose-pieds vers y = 815-860 (il SUIT l'assise : 22 à 48 cm du sol, fiche), colonne nue 655-805 au-dessus et 870-1035 au-dessous,
+# socle à partir de y = 1045, bas du socle y = 1160. Assise de la photo ~83 cm. Similicuir blanc sur fond blanc : le contour gris ferme la silhouette.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -25,14 +25,14 @@ for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1190         # sol = bas du socle (mesuré sur 06-profil-brut.png)
-SEAT = 357                                         # dessus de l'assise
-K = (845 - 402) / 38.5                             # px par cm : le socle mesure 38,5 cm (galerie/05)
+bb = m.getbbox(); TOP, SOL = bb[1], 1160         # sol = bas du socle (mesuré sur 06-profil-brut.png)
+SEAT = 439                                         # dessus de l'assise
+K = (847 - 456) / 45.0                             # px par cm : le socle mesure 45 cm (galerie/03)
 PHOTO_CM = (SOL - SEAT) / K                        # hauteur d'assise de la photo (~64 cm)
 
 # Colonne seule, sans levier ni repose-pieds : 575-840 (sous le levier) puis 885-1075 (sous le repose-pieds).
-ZONES = [(605, 790)]                # colonne nue AU-DESSUS du repose-pieds : le repose-pieds reste à sa hauteur (fût bas)
-TRANCHE = (610, 785)                               # tranche de colonne nue au-dessus du repose-pieds, répétée pour rallonger
+ZONES = [(870, 1035), (655, 800)]   # d abord SOUS le repose-pieds : il suit l assise (22 à 48 cm du sol, fiche)
+TRANCHE = (875, 1030)                              # tranche de colonne nue sous le repose-pieds, répétée pour rallonger
 def silhouette(assise_cm):
     delta = int(round((assise_cm - PHOTO_CM) * K))
     if delta >= 0:                                   # rallonger : la tranche est insérée sous le repose-pieds
