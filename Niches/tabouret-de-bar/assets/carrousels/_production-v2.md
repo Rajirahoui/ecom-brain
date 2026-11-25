@@ -175,6 +175,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N65 | `tabouret-similicuir-noir-dossier-haut-65-cm-lot-4` | 608866557367536 | D16 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412820767045 (dossier haut surpiqué, repose-pieds en H ; vrai dos ; aucun avis ; cotes du texte fournisseur) |
 | N66 | `tabouret-tissu-bleu-matelasse-accoudoirs-67-cm` | 603566550946066 | D5 | en file (25-11 ; coque enveloppante à accoudoirs ; vrai dos ; aucun avis) |
 | N67 | `tabouret-reglable-similicuir-anthracite-62-83-cm` | 601099681894997 | D12 | en file (25-11 ; sans dossier, réglable 62,5-83,5 ; pivot jamais montré ; carte avis 5★ coloris brun) |
+| N68 | `tabouret-blanc-assise-ronde-effet-bois-64-cm` | 603390742500900 | D20 | en file (25-11 ; sans dossier, cadre blanc ; pas de photo sur fond blanc ; carte avis 5★ en 4 lignes) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.

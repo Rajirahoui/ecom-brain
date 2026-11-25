@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise ronde (32 cm) en panneau décor chêne clair, cadre en tubes carrés d'acier laqué blanc mat, quatre pieds légèrement écartés, repose-pieds en cadre carré blanc, assise fixe à 64 cm, 32 x 32 cm au sol, lot de 2 (Temu 603390742500900, variante nommée « Jaune » mais cadre blanc et assise chêne clair sur toutes les photos). PC, 25-11. Décor D20 (îlot bleu nuit et marbre blanc : le blanc et le chêne clair ressortent). Références : 1 = galerie/01 (deux tabourets dans une cuisine, cotes ignorées), 2 = detail/02 (un tabouret près d'un îlot arrondi), 3 = detail/01 (deux tabourets dans une cuisine), 5 = galerie/01 (cotes : 64 cm, 32 x 32 cm), 6 = galerie/01 recadrée (assise effet chêne, macro). Aucune photo sur fond blanc chez le fournisseur. Sans dossier : 9 = vue plongeante, 10 = gros plan des pieds. Avis : 34 ; carte = avis 5 étoiles en français, texte entier : « deux tabourets de bar qui se glissent facilement sous la table pour un gain de place. très solides et très facile à monter. je valide à 100% » → 12 = fond d'avis + carte. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the island, the curtains, measurement lines and text), only the stools matter. Image 1 = supplier picture of two of these stools: the round light oak-effect seat, the white square-tube steel frame, the four slightly splayed legs and the low square footrest frame. Image 2 = supplier picture of one stool. Image 3 = supplier picture of two of these stools at a kitchen island.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS bar stool;\n- a ROUND flat SEAT (about 32 cm across, a few centimetres thick) with a LIGHT OAK wood-effect finish (pale honey oak grain, matte), like images 1 to 3. Not dark wood, not white, not upholstered;\n- a frame of SQUARE STEEL TUBES lacquered in MATTE WHITE: four straight legs, slightly splayed toward the floor, joined under the seat by a small square apron;\n- a SQUARE white FOOTREST frame of square tubes joining the four legs about one quarter of the way up;\n- small white floor caps.\nSeat height 64 cm, fixed; footprint 32 x 32 cm. No backrest, no cushion, no black metal, no chrome, no gold, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: pale honey oak wood-effect seat with a fine grain, smooth matte white lacquered steel. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the round oak-effect seats and the white frames face the camera",
+ "decor": "D20",
+ "h": 92,
+ "ecart": 28,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 32,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white tulips",
+  "an empty round light oak board"
+ ],
+ "prise": "on the wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The white frames and the light oak seats stand out clearly against the deep navy-blue island.",
+ "vues": {
+  "02-gauche": ", the round oak-effect seat, the four white square-tube legs slightly splayed and the square footrest frame",
+  "02-droite": ": the round seat seen from the other side, two white legs in front and the footrest frame",
+  "06": ": the round seat edge-on, only TWO white square legs slightly splayed (the far legs hidden exactly behind them), the apron under the seat and the footrest bar low down",
+  "08": ": the round oak-effect seat, the four white legs slightly splayed and the square footrest frame"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "white legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four white square-tube legs, slightly splayed, the square white footrest frame and the small floor caps.",
+ "img12": "12-fond-avis",
+ "macro": {
+  "nom": "04-macro-assise-chene",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the round light oak-effect seat seen close. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the edge of the round seat with the top of one white leg.\n\nCOMPOSITION\n- The rounded edge of the light oak-effect seat curves across the frame, its fine grain running across the top, the top of one white square steel leg and the apron just under it.\n- Macro lens, shallow depth of field: the edge of the seat above the leg is sharp, the rest melts into blur. Soft directional light from the upper left, so the grain and the smooth matte white lacquer read.\n\nTHE MATERIAL\n- Pale honey oak wood-effect finish, fine straight grain, matte; matte white lacquered steel. NOT dark wood, NOT glossy.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
