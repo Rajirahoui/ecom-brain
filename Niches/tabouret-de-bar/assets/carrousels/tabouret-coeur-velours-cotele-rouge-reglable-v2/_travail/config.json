@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar réglable à dossier en forme de CŒUR, velours côtelé rouge, assise arrondie rembourrée (39 x 33,5 cm), dossier 46 x 23,5 cm, vérin, demi-anneau repose-pieds et socle rond CHROMÉS (38,5 cm), assise de 61 à 82,5 cm, hauteur totale 85 à 106,5 cm, lot de 2 (Temu 609773600766995 ; même annonce pour le rouge, le vert et le beige : N72, N73, N74). PC, 25-11. Décor D11 (cuisine blanche lumineuse). Références : 1 = galerie/01.jpg (deux tabourets rouges sur fond blanc), 2 = detail/01.jpg (en situation, décor ignoré), 3 = galerie/05 (coloris beige, forme et cotes : forme seulement), 5 = galerie/05 (cotes : 61-82,5, 85-106,5, 46 x 23,5, 39 x 33,5, socle 38,5), 6 = galerie/01.jpg recadrée (dossier, macro). Photos avec personnes et textes (galerie/06, 07, 09-12) : pas jointes. Pas de vue de dos : 9 = trois-quarts depuis l'autre côté, 10 = gros plan du pied. Pivot éventuel : jamais montré ni décrit (règle de Raji). Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, measurement lines, text), only the stools matter. Image 1 = supplier picture of two of these stools in RED on white: the true color, the HEART-SHAPED corduroy backrest, the rounded padded seat, the chrome lever, the chrome column, the chrome half-ring footrest and the round chrome base. Image 2 = supplier picture of the same red stools in a room. Image 3 = the SAME model in beige seen from the front: use it for the shape only, NOT for the color.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- an adjustable bar stool upholstered in a warm cherry RED corduroy (velvet with fine vertical ribs), like images 1 and 2. Not pink, not burgundy, not orange;\n- a BACKREST shaped like a HEART: two rounded lobes at the top with a soft dip in the middle, tapering down toward the seat, about 46 cm wide and 23.5 cm high, padded, the corduroy ribs running vertically;\n- a rounded padded SEAT (about 39 x 33.5 cm), the backrest rising from its back edge;\n- a polished CHROME gas-lift COLUMN with a small chrome LEVER under the seat;\n- a polished chrome FOOTREST: a HALF RING (horseshoe) around the front of the column, about one third of the way up;\n- a ROUND, low, polished CHROME BASE flat on the floor (about 38.5 cm across).\nSeat height adjustable from 61 to 82.5 cm; total height 85 to 106.5 cm. No armrests, no buttons, no black metal, no gold, no wood, no swivel mechanism shown, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft corduroy with fine vertical ribs and a gentle velvet sheen, mirror-polished chrome with crisp reflections. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "base",
+ "face01": "so the heart-shaped corduroy backrests and the seats face the camera",
+ "decor": "D11",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 46,
+ "dossier_plan": "the tops of the heart-shaped backrests stay at about the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few white tulips",
+  "an empty round light oak board"
+ ],
+ "prise": "on the white wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The red corduroy and the polished chrome stand out clearly against the all-white kitchen and the light oak floor.",
+ "vues": {
+  "02-gauche": ", the heart-shaped corduroy backrest, the rounded seat, the chrome lever, the chrome column, the chrome half-ring footrest and the round chrome base",
+  "02-droite": ": the whole heart-shaped backrest seen from the front, the seat, the column, the half-ring footrest and the base",
+  "06": ": the heart-shaped backrest edge-on rising from the back of the seat, the seat edge-on, the lever, the straight chrome column, the half-ring footrest seen edge-on and the round base flat on the floor",
+  "08": ": the heart-shaped backrest centered above the seat with its two rounded lobes, the chrome column, the half-ring footrest and the round chrome base"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "chrome column",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pied",
+ "vue10": "the lower part of the polished chrome column, the chrome half-ring footrest and the round polished chrome base on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours-cotele",
+  "refs": [
+   "refs/6-fournisseur-dossier.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the red corduroy backrest seen closer. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the top of the heart-shaped backrest where its two rounded lobes meet.\n\nCOMPOSITION\n- The soft dip between the two padded lobes of the backrest fills the frame, the fine vertical corduroy ribs curving over the rounded padding.\n- Macro lens, shallow depth of field: the ribs at the dip are sharp, the rest melts into blur. Soft directional light from the upper left, grazing the ribs so their relief and velvet sheen read.\n\nTHE MATERIAL\n- a warm cherry RED corduroy (velvet with fine vertical ribs). Fine vertical ribs, soft velvet sheen.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
