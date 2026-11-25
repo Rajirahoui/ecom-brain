@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en tissu bleu (bleu pétrole chiné, 100 % polyester), coque enveloppante matelassée à boutons, dossier 27 cm, accoudoirs à 18 cm, assise 36 x 42 cm, quatre pieds fuselés en métal noir mat légèrement écartés, repose-pieds en cadre carré, assise fixe à 67 cm, hauteur totale 93,5 cm, 54 x 57,5 cm, lot de 2 (Temu 603566550946066). PC, 25-11. Décor D5 (cuisine noyer, plan blanc : le bleu ressort sur le noyer). Références : 1 = galerie/01 (deux tabourets sur fond blanc), 2 = galerie/02 recadrée sur la vue de profil (1000,380,1780,1680), 3 = galerie/04 (matelassage de près), 4 = galerie/03 (vraie vue de dos), 5 = galerie/02 (cotes : 54, 57,5, 93,5, 67, 36, 42), 6 = galerie/05 (bord de la coque et haut du pied, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Nom de modèle du fournisseur : jamais cité.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the room, the vase, measurement lines, text), only the stools matter. Image 1 = supplier picture of two of these stools on white in a three-quarter view: the true blue color, the wrap-around tufted shell with its armrests, the black tapered legs and the square footrest. Image 2 = supplier picture of the same stool seen from the side. Image 3 = supplier close-up of the tufted blue fabric.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool upholstered in a BLUE woven fabric (a muted petrol denim blue with a fine heathered linen-like weave), like images 1 and 3. Not navy, not turquoise, not velvet, not grey;\n- a WRAP-AROUND SHELL: a rounded backrest (about 27 cm) that curves forward on both sides into low padded ARMRESTS, the inside of the shell softly TUFTED with small fabric-covered buttons in a diamond pattern, a piped seam along its top edge;\n- a padded seat inside the shell;\n- the outside back of the shell is plain smooth fabric;\n- FOUR thin tapered BLACK matte metal legs, slightly splayed, each with a thin collar just under the seat, joined low down by a SQUARE black metal FOOTREST frame, like images 1 and 2; small black floor caps.\nSeat height 67 cm, fixed; total height 93.5 cm; footprint 54 x 57.5 cm. No wood, no chrome, no gold, no swivel, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the plain smooth outside back of the rounded shell in the same blue fabric, the piped top edge, the four black tapered legs and the square footrest.",
+ "fini": "Real photograph look: muted denim-blue woven fabric with a fine heathered weave and soft tufts, thin matte black metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the tufted blue shells and their armrests face the camera",
+ "decor": "D5",
+ "h": 92,
+ "ecart": 25,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 54,
+ "dossier_plan": "the top of each backrest stays at about the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few sprigs of eucalyptus",
+  "a small stack of two linen napkins"
+ ],
+ "prise": "on the wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The blue fabric and the black legs stand out clearly against the warm walnut peninsula and the white worktop.",
+ "vues": {
+  "02-gauche": ", the wrap-around tufted shell with its armrests, the four black tapered legs and the square footrest",
+  "02-droite": ": the tufted inside of the shell seen from the front, the armrests, the thin black legs and the square footrest",
+  "06": ": the stool seen exactly from the side: the rounded shell with the armrest sweeping forward, the seat edge-on, only TWO black tapered legs splayed a little (the far legs hidden exactly behind them) and the footrest bar",
+  "08": ": the tufted shell centered with its two armrests symmetrical, the thin black legs and the square footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-tissu-matelasse",
+  "refs": [
+   "refs/3-fournisseur-matelassage.jpg",
+   "refs/6-fournisseur-bord-pied.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier close-ups of the stool. Image 1 = the tufted blue fabric of the shell. Image 2 = the piped edge of the shell and the top of a black leg. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the tufted inside of the backrest.\n\nCOMPOSITION\n- Two or three soft tufts with small fabric-covered buttons fill the frame, the fabric gathering gently toward each button, the piped top edge of the shell crossing one corner.\n- Macro lens, shallow depth of field: one button is sharp, the rest melts into blur. Soft directional light from the upper left, grazing the fabric so its fine heathered weave reads.\n\nTHE MATERIAL\n- Muted petrol denim-blue woven fabric, fine heathered linen-like weave, matte. NOT navy, NOT turquoise, NOT velvet.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

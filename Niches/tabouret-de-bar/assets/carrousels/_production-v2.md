@@ -170,9 +170,10 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N60 | `tabouret-cuir-marron-bois-barreaux-65-cm` | 609430003360863 | D17 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412238905669 (barreaux tournés, accoudoirs à volutes ; vrai dos ; aucun avis ; « cuir » à confirmer) |
 | N61 | `tabouret-velours-bleu-clair-capitonne-clous-67-cm` | 604292131995904 | D13 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412263317829 (même modèle que le N7 orange, pieds bois clair ; vrai dos ; anneau mal placé retiré des images 3 et 7 ; aucun avis) |
 | N62 | `tabouret-chenille-gris-fonce-dossier-incurve-68-cm` | 605998475537139 | D8 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412338749765 (dossier bandeau, repose-pieds en H ; dos d'après le beige ; carte avis 5★ coloris crème sur le zellige) |
-| N63 | `tabouret-similicuir-marron-matelasse-64-cm` | 601099625166507 | D15 | en file (25-11 ; coque matelassée effet daim ; pas de dos ni de profil fournisseur ; carte avis 5★ brun) |
+| N63 | `tabouret-similicuir-marron-matelasse-64-cm` | 601099625166507 | D15 | brouillon créé (2026-11-25, PC), 12 médias, gid 16412532244805 (coque matelassée effet daim ; pas de dos ni de profil fournisseur ; carte avis 5★ brun sur le mur) |
 | N64 | `tabouret-vintage-bronze-dossier-windsor-66-cm` | 608858772737582 | D1 | en file (25-11 ; bronze vieilli, assise blanche ; pas de dos ni de profil ; pivot jamais montré ; aucun avis) |
 | N65 | `tabouret-similicuir-noir-dossier-haut-65-cm-lot-4` | 608866557367536 | D16 | en file (25-11 ; dossier haut surpiqué, repose-pieds en H ; vrai dos ; aucun avis ; pas de schéma de cotes) |
+| N66 | `tabouret-tissu-bleu-matelasse-accoudoirs-67-cm` | 603566550946066 | D5 | en file (25-11 ; coque enveloppante à accoudoirs ; vrai dos ; aucun avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
