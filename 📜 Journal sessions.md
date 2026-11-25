@@ -8,6 +8,19 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-25] — Tabouret de bar : article n° 3 du robot blog et produit du jour n° 2 (matin, PC)
+
+- **Article publié** : « Comment bien choisir son tabouret de bar ? » (`/blogs/actualites/comment-bien-choisir-son-tabouret-de-bar`). Lien vers l'accueil, 2 produits (dossier lombaire vert, acacia sans dossier). L'article suit l'ordre usage, hauteur, assise et repose-pieds, piètement, revêtement, style. Il contient un tableau « votre usage, le tabouret qu'il vous faut » et une FAQ tirée des PAA d'origine (dossier, pivotant, réglable, nombre de places, petite cuisine). Les sujets des futurs articles n'y ont qu'une ligne. Lint et voice-lint propres.
+- **Image** : ChatGPT a réussi du 1er coup. Elle montre deux tabourets verts fidèles au produit, devant un îlot en chêne, avec le couvert du déjeuner. Le Chrome du robot répondait normalement.
+- **Vérification en ligne** : curl reçoit maintenant 403 (« Verifying your connection ») sur l'article. Vérifié avec `_Scripts/vitrine_html.mjs` : HTTP 200, H1, 7 H2, image WebP, Lucka Tart, FAQPage, 2 boutons.
+- **Produit du jour n° 2** : tabouret industriel bois et métal à dossier, 74 cm, dans la collection `tabouret-de-bar-bois-et-metal`.
+  - La description est passée de 144 à 411 mots, avec 8 `<strong>` et 9 mots sémantiques sur 12. Panneau « façon vieux chêne », jamais « bois massif ».
+  - Devinettes : 5/7, puis 6/7, puis 7/7. Le juge oubliait le métal, car « métal » est masqué : « métallique » et « ossature métallique » ont porté l'indice.
+  - L'accroche et 2 réponses de FAQ ont été réécrites ; les puces sont intactes.
+  - Maillage fait, vérification « ok ».
+- **Indexation (étape 13)** : la dernière demande date de moins de 24 h, la fournée est reportée à demain.
+- **Prochain article** : n° 38, « Quels sont les tabourets de bar tendance en 2026 ? ».
+
 ## [2026-11-24] — Tabouret de bar : produit du jour après l'article (soir, PC)
 
 - **Ordre de Raji** : chaque jour, après l'article, un brouillon dont le carrousel est fait passe en ligne, avec contrôle SEO, une seule collection et maillage. Ordre choisi : la collection la plus vide d'abord (option A). Aucun brouillon prêt : rien.

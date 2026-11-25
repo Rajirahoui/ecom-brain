@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise en SELLE incurvée (relevée aux deux bouts, creusée au milieu), coussin fin en similicuir NOIR, 45 x 36 cm, posée sur une petite plaque carrée noire ; quatre pieds fins en tube rond de métal NOIR, évasés ; quatre traverses repose-pieds sur deux hauteurs (20 et 23 cm du sol) ; patins ; hauteur 71,5 cm fixe, 43 x 45 cm au sol, lot de 2 (Temu 607161790875566). PC, 25-11. Pivot éventuel : jamais montré ni décrit (règle de Raji). Seulement 3 photos distinctes chez le fournisseur. Décor D17 (îlot en terrazzo clair : le noir ressort). Références : 1 = galerie/02 (deux tabourets sur fond blanc), 2 = galerie/02 recadrée (un tabouret), 3 = galerie/03 (deux tabourets à un îlot ; décor ignoré), 5 = galerie/01 (cotes : 71,5 cm, 45 x 36, 43 x 45, traverses à 20 et 23 cm), 6 = galerie/02 recadrée (assise de près, macro). Sans dossier : 9 = vue plongeante, 10 = gros plan des pieds. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen), only the stools matter. Image 1 = supplier picture of two of these stools on white: the curved black saddle seat raised at both ends, the small square plate under it, the four thin splayed black legs and the footrest rails. Image 2 = supplier picture of one of them, closer. Image 3 = supplier picture of two of them at a kitchen island.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS bar stool: NO backrest, NO armrests;\n- the SEAT is a SADDLE seat (45 x 36 cm): a fairly thin padded shell upholstered in smooth matte BLACK faux leather with a fine grain, gently dipped in the middle and clearly RAISED at its two short ends, with softly rounded edges, like images 1 and 2;\n- the seat rests on a small flat SQUARE black plate;\n- FOUR thin ROUND black metal tube legs, clearly splayed outward from the plate to the floor;\n- FOUR thin round black rails joining the legs low down, one on each side: the front and back pair about 20 cm above the floor, the side pair a little higher, about 23 cm, like image 1;\n- small black foot caps.\nHeight 71.5 cm, fixed; footprint 43 x 45 cm. No swivel, no gas lift, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: smooth matte black faux leather with a fine grain and soft highlights on the curves, thin matte black powder-coated steel tubes. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the curved black saddle seats and the splayed legs face the camera",
+ "decor": "D17",
+ "h": 100,
+ "ecart": 28,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few sprigs of eucalyptus",
+  "an empty round walnut board"
+ ],
+ "prise": "on the plain white wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The black saddle seats and the thin black legs stand out clearly against the light cream terrazzo island and the natural oak floor.",
+ "vues": {
+  "02-gauche": ", the curved black saddle seat raised at both ends, the small square plate under it, the four thin splayed black legs and the footrest rails",
+  "02-droite": ": the stool seen from the long side of the seat, its two raised ends clearly visible, two splayed legs in front and the footrest rail between them",
+  "06": ": the stool seen exactly from the short end of the seat: the seat edge-on, its raised end in front, two thin splayed legs in front covering the two behind, and the footrest rails low down",
+  "08": ": the long side of the saddle seat facing the camera, dipped in the middle and raised at both ends, the four thin splayed legs symmetrical and the footrest rails"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "black legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four thin splayed black legs, the four thin footrest rails at their two heights and the small black foot caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-similicuir",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/2-fournisseur-un.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the black faux-leather saddle seat seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one raised end of the saddle seat.\n\nCOMPOSITION\n- The raised, softly rounded end of the black saddle seat fills the frame, curving up from the dipped middle, its rounded edge and the fine grain of the faux leather clearly visible.\n- Macro lens, shallow depth of field: the rounded edge is sharp, the rest melts into blur. Soft directional light from the upper left, so the soft highlights on the curve and the fine grain read.\n\nTHE MATERIAL\n- Smooth matte BLACK faux leather with a fine grain. Not shiny patent, not fabric, not brown.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

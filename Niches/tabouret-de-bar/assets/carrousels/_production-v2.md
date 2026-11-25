@@ -191,10 +191,11 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N81 | `tabouret-sans-dossier-similicuir-gris-pieds-blancs-61-cm-lot-4` | 608832197649046 | D3 | brouillon créé (2026-11-25, PC), 12 médias, gid 16414624153925 ; sans dossier, assise selle ; repose-pieds en cadre (fiche corrigée) ; prises greffées sur 01 et 12 ; guide : ombre au sol filtrée ; aucun avis |
 | N82 | `tabouret-sans-dossier-simili-brun-pieds-noirs-78-cm-lot-4` | 607008883314794 | D27 | brouillon créé (2026-11-25, PC), 12 médias, gid 16414631002437 ; sans dossier, assise ronde caramel ; pivot jamais montré ; prise greffée sur 01 ; aucun avis propre |
 | N83 | `tabouret-capitonne-clous-gris-pieds-bois-66-cm-lot-3` | 609654683879076 | D23 | brouillon créé (2026-11-25, PC), 12 médias, gid 16414686544197 ; dossier coquille capitonné, dos lisse, vrai dos ; prises greffées sur 01 et 12 ; aucun avis |
-| N84 | `tabouret-capitonne-clous-blanc-casse-pieds-bois-66-cm-lot-3` | 609654683879076 | D5 | en file (25-11 ; dossier coquille capitonné, clous argentés, pieds bois noir, anneau ; vrai dos ; pivot jamais montré ; aucun avis) |
+| N84 | `tabouret-capitonne-clous-blanc-casse-pieds-bois-66-cm-lot-3` | 609654683879076 | D5 | brouillon créé (2026-11-25, PC), 12 médias, gid 16414713938245 ; dossier coquille capitonné, dos lisse, vrai dos ; prises greffées sur 01 et 12 ; guide seuil 10 ; aucun avis |
 | N85 | `tabouret-capitonne-clous-marron-pieds-bois-66-cm-lot-3` | 609654683879076 | D16 | en file (25-11 ; dossier coquille capitonné, clous argentés, pieds bois noir, anneau ; vrai dos ; pivot jamais montré ; aucun avis) |
 | N86 | `tabouret-vintage-marron-sans-dossier-reglable-64-85-cm` | 609283169221702 | D8 | en file (25-11 ; sans dossier réglable 64-85, vérin anthracite, demi-anneau qui suit l'assise ; pivot jamais montré ; aucun avis) |
 | N87 | `tabouret-bois-noyer-sans-dossier-assise-creme-74-cm` | 606749474023879 | D1 | en file (25-11 ; sans dossier, bois noyer, assise crème, anneau en bois ; 5 photos fournisseur ; aucun avis) |
+| N88 | `tabouret-sans-dossier-selle-similicuir-noir-71-cm` | 607161790875566 | D17 | en file (25-11 ; sans dossier, assise selle noire, pieds fins ; 3 photos fournisseur ; aucun avis) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
