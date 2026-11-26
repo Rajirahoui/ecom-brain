@@ -94,6 +94,7 @@ Shopify Basic (offre 1 €/mois × 3 mois) · thème **Horizon** · domaine **.c
 ## Étape 4 — Lecture & décisions [v2]
 > Wiki : [[arbre-decision-testing]], [[kpi-meta-seuils]]. **Le ROAS prime sur tout** ; le but du testing = une traction.
 
+0. **Avant toute lecture (ordre de Raji, 26/11)** : relire les transcriptions mot pour mot, pas ce résumé : `raw/formation-qamar-ecom-v2/062` à `065`, `raw/formation-qamar-ecom/140` (trafic réel), `145`-`146` et les coachings d'analyse `147`-`153`. Chaque règle appliquée cite sa vidéo et son minutage ; nos idées hors formation sont marquées comme telles.
 1. **Quand** : ≥ **100 € dépensés sur la CBO** (1 jour à 100 €/j, 2 jours à 50 €/j). Ne juger que les ad sets à **≥ 30-50 € ou ≥ 1× panier moyen** ; ne jamais toucher un ad set qui ne dépense pas ; lire sur 3 jours si la dépense est lente. Jamais de décision émotionnelle.
 2. **≥ 1 vente** → laisser jusqu'à **2× panier moyen** dépensés → rentable depuis le début : **monter la CBO** · rentable le dernier jour : +1 j · non rentable ou 0 vente : **« dernière chance »** (couper les pubs à forte dépense et mauvais ROAS, garder 1 j les rentables) puis couper l'ad set.
 3. **0 vente** → coût/ATC ≤ panier ÷ 3 : +1 j en cherchant un bug · pas d'ATC + **CPC mauvais : couper** (dès 24 h si catastrophique) · CPC bon (FR < 1 €) : +1 j (US : jusqu'à 5-7 j).
