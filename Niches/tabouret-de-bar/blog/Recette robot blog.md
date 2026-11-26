@@ -32,9 +32,10 @@ Toutes les commandes se lancent depuis la racine du vault, avec `PYTHONIOENCODIN
    - Environ 6 H2, 2 H3 chacun, « tabouret de bar » dans chaque Hn, sans commencer tous les H2 par le mot-clé suivi de deux-points.
    - Encadré « Conseil » (`<blockquote><p><strong>Conseil :</strong> …</p></blockquote>`), un tableau si utile, FAQ de 5 questions en H3 + JSON-LD FAQPage identique.
    - 8 `<strong>` au moins, utiles au SEO. Ni tiret long, ni `**`, ni bloc Sources.
+   - **2 listes à puces au moins** (`<ul>`, 2 points au moins chacune) dans le corps (Raji, 26/11 : « il faut des blogs avec aussi des listes à puces »). Le lint le refuse sinon.
 6 bis. **Écrire pour être lu** (Raji, 23/11 : « l'utilisateur doit pouvoir aimer lire, s'intéresser ») : skill `copywriting` avant d'écrire.
    - **L'intro** : 2 à 4 phrases. La 1re phrase RÉPOND à la question, chiffres compris. La dernière donne envie de lire la suite (une promesse concrète : « trois détails font la différence entre le tabouret qu'on adore et celui qu'on renvoie »).
-   - **Le corps** : une progression (la règle, pourquoi elle marche, les pièges, le choix), paragraphes de 2 à 4 phrases, listes et tableau quand ça se scanne mieux, scènes concrètes tirées des clients (`Persona et verbatims`) plutôt que des adjectifs. Le mot-clé dans les titres, pas dans chaque phrase du texte. Aucun chiffre inventé.
+   - **Le corps** : une progression (la règle, pourquoi elle marche, les pièges, le choix), paragraphes de 2 à 4 phrases, des listes à puces dans chaque article (2 au moins) et un tableau quand ça se scanne mieux, scènes concrètes tirées des clients (`Persona et verbatims`) plutôt que des adjectifs. Le mot-clé dans les titres, pas dans chaque phrase du texte. Aucun chiffre inventé.
    - Modèle : l'article du 2026-11-23 (version finale). Puis `python .claude/skills/copy-qa-voice/scripts/voice-lint.py <texte sans balises>` : 0 signal.
 7. **Contrôle** : `python _Scripts/tb_blog.py lint <dossier>` jusqu'à `ok: true`.
 8. **Pas de jeu des devinettes pour les blogs** (Raji, 23/11) : il alourdissait le texte. Il reste la règle des fiches et des collections.

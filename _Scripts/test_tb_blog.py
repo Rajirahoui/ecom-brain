@@ -1,4 +1,5 @@
 """Tests du robot blog du store tabouret de bar (tb_blog.py)."""
+import re
 from datetime import datetime, timezone
 
 import tb_blog as b
@@ -44,6 +45,8 @@ BON = """<p>Pour un plan de 90 cm, prenez un <strong>tabouret de bar</strong> de
 <div class="tb-produits"><div class="tb-produit"><p class="tb-produit-nom">A</p><a class="tb-produit-btn" href="/products/a">Voir</a></div></div>
 <h2>La hauteur du tabouret de bar selon le plan</h2><p><strong>a</strong> <strong>b</strong> <strong>c</strong></p>
 <h3>Un tabouret de bar pour un îlot de 90 cm</h3><p><strong>d</strong> <strong>e</strong> <strong>f</strong> <strong>g</strong></p>
+<ul><li>Îlot de 90 cm : assise de 65 cm.</li><li>Bar de 110 cm : assise de 75 cm.</li></ul>
+<ul><li>Pieds stables.</li><li>Repose-pieds.</li></ul>
 <h2>Questions fréquentes sur le tabouret de bar</h2>
 <h3>Quelle hauteur de tabouret de bar pour 110 cm ?</h3><p>75 cm.</p>
 <h3>Un tabouret de bar réglable convient-il ?</h3><p>Oui.</p>
@@ -107,6 +110,17 @@ def test_lint_intro_trop_longue():
 def test_lint_trop_peu_de_strong():
     html = BON.replace("<strong>", "<b>").replace("</strong>", "</b>")
     assert any("strong" in e for e in b.lint(html, "Quelle hauteur de tabouret de bar choisir ?"))
+
+
+def test_lint_exige_deux_listes_a_puces():
+    # Raji, 26/11 : « il faut des blogs avec aussi des listes à puces »
+    html = re.sub(r"<ul>.*?</ul>\n", "", BON, count=1, flags=re.S)
+    assert any("listes à puces" in e for e in b.lint(html, "Quelle hauteur de tabouret de bar choisir ?"))
+
+
+def test_lint_ne_compte_pas_une_liste_d_un_seul_point():
+    html = BON.replace("<ul><li>Pieds stables.</li><li>Repose-pieds.</li></ul>", "<ul><li>Pieds stables.</li></ul>")
+    assert any("listes à puces" in e for e in b.lint(html, "Quelle hauteur de tabouret de bar choisir ?"))
 
 
 def test_blocs_devinette_intro_puis_une_section_par_h2_sans_produits_ni_jsonld():

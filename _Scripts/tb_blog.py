@@ -99,6 +99,11 @@ def lint(html: str, titre: str) -> list[str]:
             err.append("description sous un produit : image, nom et bouton seulement (Raji, 23/11)")
     if len(re.findall(r"<strong>", visible, re.I)) < 8:
         err.append("trop peu de <strong> (8 au moins)")
+    # Raji, 26/11 : des listes à puces dans chaque article (2 au moins, 2 points chacune)
+    listes = [u for u in re.findall(r"<ul[^>]*>(.*?)</ul>", visible, re.S | re.I)
+              if len(re.findall(r"<li[\s>]", u, re.I)) >= 2]
+    if len(listes) < 2:
+        err.append(f"{len(listes)} liste(s) à puces de 2 points au moins (2 listes à puces au moins)")
     # produits : 1 ou 2, juste après l'intro (avant le premier h2)
     avant, _, _ = visible.partition("<h2")
     if 'class="tb-produits"' not in avant:
