@@ -8,7 +8,7 @@ source: raw/cours/statistiques/2026-11-21-cours-06-notes.md + raw/cours/statisti
 support_prof: non (la feuille d'exercice n'a pas été transmise ; repère : syllabus p. 32)
 enseignante: la seconde enseignante (« la prof », « Madame »), comme aux chapitres 03 à 05
 bruit_ecarte: 27
-updated: 2026-11-21
+updated: 2026-11-26
 tags: [etudes, statistiques]
 ---
 
@@ -22,7 +22,7 @@ tags: [etudes, statistiques]
 ### 1. L'énoncé
 
 - **n = 518** personnes interrogées.
-- Le **caractère étudié** est un **taux**. ⚠️ [doute : le transcript dit « le pourcentage de personnes qui avait ce taux d'incline » puis « la moitié des individus ont un taux d'acc… ». Les classes 0 à 0,3 puis 0,3 à 0,5 font penser au **taux d'alcoolémie** (en g/L). À vérifier sur la feuille.]
+- Le **caractère étudié** est un **taux**. ⚠️ [doute : le transcript dit « le pourcentage de personnes qui avait ce taux d'incline » puis « la moitié des individus ont un taux d'acc… ». Les classes 0 à 0,3 puis 0,3 à 0,5 font penser au **taux d'alcoolémie** (en g/L). À vérifier sur la feuille.] → **Confirmé au chapitre 07** : taux d'alcoolémie, en grammes.
 - Les valeurs sont données **en intervalles** : c'est une **série distribuée**, **variable continue**.
 
 ### 2. Construire le tableau
@@ -123,7 +123,7 @@ En effectifs : « 518 ÷ 10 × 7 » → on cherche la **362,6ᵉ personne**.
 
 ### 6. Suite de l'exercice
 
-Questions citées par la classe, dans l'ordre : **médiane, D7, moyenne arithmétique**, puis le **mode** (« on fait le mode là »). Le transcript s'arrête au calcul des longueurs de classe et de la longueur de référence (§ 2). ⚠️ [doute : le mode et la moyenne ne sont pas dans le transcript, ni leur méthode en continu, ni leur résultat.]
+Questions citées par la classe, dans l'ordre : **médiane, D7, moyenne arithmétique**, puis le **mode** (« on fait le mode là »). Le transcript s'arrête au calcul des longueurs de classe et de la longueur de référence (§ 2). ⚠️ [doute : le mode et la moyenne ne sont pas dans le transcript, ni leur méthode en continu, ni leur résultat.] → **La moyenne est au chapitre 07** : x̄ = 251,75 / 518 ≈ 0,486 g par personne.
 
 ## Fiche
 

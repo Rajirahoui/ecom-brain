@@ -74,7 +74,7 @@ Une matière n'est **jamais** liée à une autre. Pas de wikilink croisé entre 
 | Matière | Dossier | Chapitres | Examen | Dernier dépôt |
 |---|---|---|---|---|
 | Distribution et e-commerce | `distribution-et-e-commerce/` | 7 | session de janvier | 2026-11-21 |
-| Statistiques pour marketeurs | `statistiques/` | 6 | janvier (Q1) | 2026-11-21 |
+| Statistiques pour marketeurs | `statistiques/` | 7 | janvier (Q1) · forme du graphique à déduire de Mo / Mé / x̄ | 2026-11-26 |
 | Introduction au droit | `droit/` | 5 | ⚠️ non daté | 2026-11-13 |
 | Anglais | `anglais/` | 9 | ⚠️ non daté · examen plus pratique (plusieurs notions en situation) · vidéo jeu de rôle à deux à rendre ⚠️ le 11/11 · test blanc de grammaire possible · 2e final task en classe (1 h) annoncée ⚠️ · séance de questions-réponses avant l'examen ⚠️ | 2026-11-21 |
 | Marketing | `marketing/` | 10 | ⚠️ non daté · défense orale après la Toussaint · « le plus gros chapitre de l'examen » = les indicateurs | 2026-11-21 |

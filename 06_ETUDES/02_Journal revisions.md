@@ -2,7 +2,7 @@
 type: journal
 title: Journal de révisions
 cerveau: ETUDES
-updated: 2026-11-23
+updated: 2026-11-26
 tags: [etudes, revisions]
 ---
 
@@ -74,6 +74,7 @@ tags: [etudes, revisions]
 | Logiciel d'édition | 04 — IV. Fondements du marketing : hiérarchisation, styles, table des matières | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
 | Logiciel d'édition | 05 — V. Corona : publipostage, texte conditionnel Si…Alors…Sinon, enveloppes et étiquettes | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
 | Logiciel d'édition | 06 — VI. Bibliographie : Zotero (récolte, collections, bibliographie, onglet Zotero dans Word) | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
+| Statistiques | 07 — Moyenne en continu (n = 518) · relation Mo / Mé / x̄ · moyennes géométrique, pondérée, quadratique · étendue, étendue réduite | 2026-11-26 | 1 (J+1) | 2026-11-27 | à faire |
 
 ## Examens à venir
 

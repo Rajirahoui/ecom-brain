@@ -7,7 +7,7 @@ etablissement: HELMo — Campus Guillemins, BLOC 1 Marketing 2026-2027
 prof: titulaire du cours 01 (enseignant à temps partiel, a déjà donné le cours l'an dernier) + ⚠️ une seconde enseignante pour la suite (nom brouillé dans le transcript : « Madame Spney » / « Madame Curban » / « Katia Ur » — à confirmer)
 examen: janvier (Q1). Réussi = dispensé pour l'année. Sinon juin, puis août.
 created: 2026-09-17
-updated: 2026-11-21
+updated: 2026-11-26
 tags: [etudes, statistiques]
 ---
 
@@ -27,13 +27,14 @@ tags: [etudes, statistiques]
 | 04 | [[06_ETUDES/statistiques/04-la-moyenne-arithmetique\|La moyenne arithmétique : brute, discrète, continue · quel graphique pour quel paramètre]] | 2026-11-05 | oui (syllabus Ch. I § 3 + tableau de synthèse) | 7 |
 | 05 | [[06_ETUDES/statistiques/05-exercice-type-examen-sms\|Exercice type examen : tous les paramètres sur une variable discrète (SMS)]] | 2026-11-13 | non (feuille d'exercice non transmise) | 8 |
 | 06 | [[06_ETUDES/statistiques/06-exercice-continu-mediane-et-d7\|Exercice sur une variable continue (n = 518) : fréquences, médiane par interpolation, D7]] | 2026-11-21 | non (feuille d'exercice non transmise) | 8 |
+| 07 | [[06_ETUDES/statistiques/07-relation-mo-me-moyenne-autres-moyennes-etendue\|Moyenne en continu (n = 518) · relation Mo / Mé / x̄ · moyennes géométrique, pondérée, quadratique · étendue et étendue réduite]] | 2026-11-26 | oui (syllabus Ch. I § 3.3.2 à 6, Ch. II § 1-2) | 8 |
 
 ## Programme du Q1 (table des matières du syllabus)
 
 **PARTIE 1 — Statistique descriptive**
 1. Introduction à la statistique : I Généralités · II Présentation des résultats ← **cours 01** (I, II.1-II.2) · **cours 02** (II.3 à VI : classes, séries distribuées, exercices III.1-III.2, graphiques, pièges)
-2. Chapitre I — Les paramètres de l'ordre de grandeur (médiane, quartiles/déciles/centiles, mode, moyennes arithmétique / géométrique / pondérée / quadratique) ← **cours 02** : médiane, série brute + série discrète · **cours 03** (l'enseignante) : médiane reprise en entier — brute, discrète, continue par interpolation, détermination graphique, propriété. ⚠️ quartiles / déciles / centiles et mode : vus en classe entre le cours 03 et le cours 04, **pas déposés** (le cours 04 ne fait que rappeler le mode). · **cours 04** (2026-11-05) : moyenne arithmétique (brute, discrète, continue), graphique, propriété Σ(xᵢ − x̄) = 0. Reste à voir : relation Mé / Mo / x̄ (peut-être entamée), moyennes géométrique / pondérée / quadratique. · **cours 05** (2026-11-13) : exercice type examen sur une variable discrète (nombre de SMS, n = 150) : médiane, décile D7, seuil des 60 % du haut, mode, moyenne. ⚠️ feuille d'exercice manquante : tableau incomplet, mode et moyenne non captés. · **cours 06** (déposé le 2026-11-21, date du cours non donnée) : même exercice en **variable continue** (un taux, n = 518) : fᵢ, médiane par interpolation (≈ 0,39), décile D7 (≈ 0,49, calcul refait), longueur de référence. ⚠️ feuille manquante : seules deux classes connues, mode et moyenne non captés.
-3. Chapitre II — Les paramètres de la dispersion (étendue, étendue réduite, interquartile, écart moyen, variance et écart-type, coefficient de variation, boîtes à moustaches)
+2. Chapitre I — Les paramètres de l'ordre de grandeur (médiane, quartiles/déciles/centiles, mode, moyennes arithmétique / géométrique / pondérée / quadratique) ← **cours 02** : médiane, série brute + série discrète · **cours 03** (l'enseignante) : médiane reprise en entier — brute, discrète, continue par interpolation, détermination graphique, propriété. ⚠️ quartiles / déciles / centiles et mode : vus en classe entre le cours 03 et le cours 04, **pas déposés** (le cours 04 ne fait que rappeler le mode). · **cours 04** (2026-11-05) : moyenne arithmétique (brute, discrète, continue), graphique, propriété Σ(xᵢ − x̄) = 0. Reste à voir : relation Mé / Mo / x̄ (peut-être entamée), moyennes géométrique / pondérée / quadratique. · **cours 05** (2026-11-13) : exercice type examen sur une variable discrète (nombre de SMS, n = 150) : médiane, décile D7, seuil des 60 % du haut, mode, moyenne. ⚠️ feuille d'exercice manquante : tableau incomplet, mode et moyenne non captés. · **cours 06** (déposé le 2026-11-21, date du cours non donnée) : même exercice en **variable continue** (un taux, n = 518) : fᵢ, médiane par interpolation (≈ 0,39), décile D7 (≈ 0,49, calcul refait), longueur de référence. ⚠️ feuille manquante : seules deux classes connues, mode et moyenne non captés. · **cours 07** (déposé le 2026-11-26) : moyenne de l'exercice n = 518 (**taux d'alcoolémie**, x̄ = 0,486 g), relation Mo / Mé / x̄ et forme du graphique, moyennes géométrique (notes d'UE), pondérée, quadratique, MG ≤ MA ≤ MQ. **Chapitre I terminé.** Hors examen : logarithmes et géométrique en série distribuée.
+3. Chapitre II — Les paramètres de la dispersion (étendue, étendue réduite, interquartile, écart moyen, variance et écart-type, coefficient de variation, boîtes à moustaches) ← **cours 07** : position vs dispersion (homogène / hétérogène, exemple satisfaction 3,5 / 5), étendue, étendue réduite à 80 % (C90 − C10). Reste : interquartile et la suite.
 
 **PARTIE 2 — Statistique stochastique** (Q2)
 4. Éléments de probabilités : analyse combinatoire · notions élémentaires de probabilité
@@ -57,6 +58,8 @@ tags: [etudes, statistiques]
 **Objectifs annoncés par le syllabus** (ce sur quoi l'étudiant est jugé — complétude, exactitude, précision des réponses) : calculer les paramètres · **choisir les paramètres les plus pertinents dans une situation donnée** · les représenter graphiquement · les **interpréter** · les **analyser sous l'angle marketing** · construire des tableaux à simple et double entrées · présenter par écrit sous forme de tableaux et graphiques · comprendre et appliquer certaines lois statistiques.
 
 **Graphique imposé par le paramètre (cours 04)** : l'enseignante ne dira pas quel graphique faire. Il faut savoir, pour chaque paramètre, quel graphique tracer (tableau de synthèse du syllabus : médiane → fréquences cumulées · mode → bâtonnets / histogramme · moyenne → polygone des effectifs, verticale à x̄).
+
+**Forme du graphique (cours 07)** : à l'examen, calculer mode, moyenne et médiane, puis **faire une hypothèse sur la forme du graphique** à partir de leurs valeurs (symétrique / aplati à droite / aplati à gauche). Pas à l'examen : logarithmes de la moyenne géométrique, géométrique en série distribuée. À faire : ⚠️ « exercice âge, page 53 ».
 
 **Exercice type examen (cours 05)** : on reçoit xᵢ, nᵢ et le total n (colonnes grisées). Ordre : brute ou distribuée → discrète ou continue (« première chose à faire ») → tableau comme p. 32 → médiane, décile, seuil, mode, moyenne, chaque fois avec l'interprétation. Piège annoncé (« faites bien attention ») : un seuil sur les X % qui en ont **le plus**.
 
