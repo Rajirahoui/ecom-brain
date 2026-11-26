@@ -21,6 +21,7 @@ updated: 2026-11-16
   - Description passée de 143 à environ 380 mots, 7 `<strong>`, 7 mots sémantiques sur 12 (vert olive, kaki, végétal, bois, laiton, nature, apaisant).
   - Devinettes 7/7 du premier coup : « vert olive » posé d'avance dans le coussin, l'anneau repose-pieds et « perché devant l'îlot ». Accroche, FAQ et puces intactes.
   - Maillage fait, vérification « ok ».
+- **Indexation (étape 13)** : 7 demandes acceptées avant le quota de Google. Le robot a passé 63 URL en 3 heures : 17 déjà sur Google, 7 erreurs après 2 essais, et 31 « délai dépassé ». Dans ce dernier cas, l'inspection ne s'est pas ouverte et la page est restée sur la vue d'ensemble (texte « Nombre total de clics » capturé). Bilan : 21 produits sur Google sur 134, 11 demandés, 102 restants. Le délai dépassé fait perdre 2 min par URL : à regarder côté robot si ça se répète.
 - **Prochain article** : n° 16, « Quel est le prix d'un tabouret de bar ? ».
 
 ## [2026-11-25] — Tabouret de bar : article n° 3 du robot blog et produit du jour n° 2 (matin, PC)
