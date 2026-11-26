@@ -8,6 +8,21 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-26] — Tabouret de bar : article n° 4 du robot blog et produit du jour n° 3 (matin, PC)
+
+- **Article publié** : « Quels sont les tabourets de bar tendance en 2026 ? » (`/blogs/actualites/quels-sont-les-tabourets-de-bar-tendance-en-2026`). Lien vers `tabouret-de-bar-design`, 2 produits : cannage teinte noyer (collection rotin) et transparent chromé (seul actif de la collection design).
+  - Six tendances : douceur (velours, bouclette), formes rondes, bois et cannage, couleurs de terre (Cloud Dancer de Pantone en toile de fond), chrome et transparence, dépareillé ou assorti. Tableau « tendance, ce qu'on voit, la cuisine où elle brille », encadré Conseil sur la hauteur avant le style.
+  - Matière : article de Rhinov qui tient la PAA (8 chaises tendance 2026). boizar.com introuvable par la recherche.
+  - La couleur n'est traitée qu'en tendance : « Quelle couleur de tabouret de bar choisir ? » (n° 40) aura son article.
+  - Lint et voice-lint propres (un triplet et un H3 de FAQ sans mot-clé corrigés).
+- **Image** : ChatGPT a réussi du 1er coup. Deux tabourets en cannage fidèles au produit, îlot en enduit crème, vase terracotta, olivier. Ils tournent le dos au comptoir, comme sur la photo de la fiche.
+- **Vérification en ligne** (`_Scripts/vitrine_html.mjs`) : titre SEO, H1, 8 H2, 15 H3, image WebP, tableau, Lucka Tart, FAQPage, 2 boutons.
+- **Produit du jour n° 3** : tabouret vert olive à coque et coussin en lin, réglable de 60,5 à 82 cm, dans `tabouret-de-bar-vert` (1 seul actif).
+  - Description passée de 143 à environ 380 mots, 7 `<strong>`, 7 mots sémantiques sur 12 (vert olive, kaki, végétal, bois, laiton, nature, apaisant).
+  - Devinettes 7/7 du premier coup : « vert olive » posé d'avance dans le coussin, l'anneau repose-pieds et « perché devant l'îlot ». Accroche, FAQ et puces intactes.
+  - Maillage fait, vérification « ok ».
+- **Prochain article** : n° 16, « Quel est le prix d'un tabouret de bar ? ».
+
 ## [2026-11-25] — Tabouret de bar : article n° 3 du robot blog et produit du jour n° 2 (matin, PC)
 
 - **Article publié** : « Comment bien choisir son tabouret de bar ? » (`/blogs/actualites/comment-bien-choisir-son-tabouret-de-bar`). Lien vers l'accueil, 2 produits (dossier lombaire vert, acacia sans dossier). L'article suit l'ordre usage, hauteur, assise et repose-pieds, piètement, revêtement, style. Il contient un tableau « votre usage, le tabouret qu'il vous faut » et une FAQ tirée des PAA d'origine (dossier, pivotant, réglable, nombre de places, petite cuisine). Les sujets des futurs articles n'y ont qu'une ligne. Lint et voice-lint propres.
