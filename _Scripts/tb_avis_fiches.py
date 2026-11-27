@@ -9,6 +9,10 @@ Source : `Niches/tabouret-de-bar/refs/temu-<id>/avis.json` du modèle de la fich
 couleur que celle de la fiche, 30 au plus. Français d'origine mot pour mot, les autres traduits une fois pour
 toutes dans `Niches/tabouret-de-bar/avis-fiches/traductions.json` (clé = id de l'avis).
 
+    SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python3 -I _Scripts/tb_avis_fiches.py                 # bilan + a-traduire.json
+    SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python3 -I _Scripts/tb_avis_fiches.py --fusionner lot.json...
+    SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python3 -I _Scripts/tb_avis_fiches.py --push          # metafieldsSet
+
 Valeur du metafield : {"repartition": {"5": 83, ...}, "avis": [{"e": 5, "t": "texte", "n": "Mariam H."}]}
 """
 from __future__ import annotations
@@ -79,8 +83,26 @@ _COULEURS = {
 }
 _MOT_COULEUR = {m: fam for fam, mots in _COULEURS.items() for m in mots.split()}
 
-_INTERDITS = re.compile(r"\b(temu|aliexpress|ali express|amazon|shein|vendeur|vendeuse|vendedor|vendedora|verkaufer|"
-                        r"seller|venditore|plateforme|plataforma|plattform|platform)\b")
+_INTERDITS = re.compile(r"\b(temu|temo|timo|aliexpress|ali express|amazon|shein|vendeur|vendeuse|vendedor|vendedora|"
+                        r"verkaufer\w*|seller|vendor|venditor\w*|sprzedaj\w*|sprzedawc\w*|продав\w*|fornecedor\w*|"
+                        r"fournisseur\w*|proveedor\w*|lieferant\w*|plateforme|plataforma|plattform|platform)\b")
+
+
+# Casse, défaut, retour, regret : un avis 4-5 étoiles qui en parle reste hors de la fiche (Tildane : 100 % positifs).
+_NEGATIFS = re.compile(r"\b(cass[eé]e?s?|fissur\w*|abim\w*|endommag\w*|ray[eé]e?s?|manqu\w*|defaut\w*|defectu\w*|"
+                       r"bancal\w*|branlant\w*|explos\w*|retourn\w*|rembours\w*|dommage|malheureusement|decu\w*|"
+                       r"agrietad\w*|roto|rota|rotos|rotas|danad\w*|defect\w*|devolver|devolucion|cojea\w*|lastima|"
+                       r"lamentablemente|kaputt|beschadigt|defekt|wackel\w*|leider|schade|zuruck\w*|fehlt|fehlen|"
+                       r"rott[oaie]|danneggiat\w*|difett\w*|dondol\w*|traball\w*|peccato|purtroppo|orribil\w*|"
+                       r"broken|damaged|cracked|missing|wobbl\w*|unfortunately|refund\w*|horrible|schrecklich|lamentable|"
+                       r"miserabl\w*|hin und her|dpd|dhl|ups|gls|hermes|colissimo|chronopost|correos|seur|brt|inpost)\b")
+
+
+# Ce que la fiche ne peut pas reprendre à son compte : un prix payé ailleurs, l'origine, un délai chiffré
+# (la boutique annonce le sien), un défaut qui apparaît à l'usage.
+_HORS_FICHE = re.compile(r"\d+\s*(€|eur|zl|lei|\$|chf|kc)|\b(euros?|dollars?|chin\w*|made in|"
+                         r"\d+\s*(jours?|j|dias?|tage?n?|giorni|days?|semaines?|wochen?|semanas?|settimane?|weeks?)|"
+                         r"(une|un|deux|trois|1|2|3|meme|cette) semaines?|non respect\w*|pas respect\w*|perd\w*)\b")
 
 
 def familles_couleur(texte: str) -> set[str]:
@@ -88,7 +110,8 @@ def familles_couleur(texte: str) -> set[str]:
 
 
 def ecarte(texte: str, couleur_fiche: str) -> bool:
-    if _INTERDITS.search(_plat(texte)):
+    plat = _plat(texte)
+    if _INTERDITS.search(plat) or _NEGATIFS.search(plat) or _HORS_FICHE.search(plat):
         return True
     return bool(familles_couleur(texte) - familles_couleur(couleur_fiche or ""))
 
@@ -124,7 +147,7 @@ def valeur_metafield(fiche: dict, donnees: dict | None, traductions: dict[str, s
     cartes = []
     for a in selection(donnees["avis"], fiche.get("couleur", "")):
         t = a["texte"] if est_francais(a["texte"]) else traductions.get(str(a["id"]))
-        if t and t.strip():
+        if t and t.strip() and not ecarte(t, fiche.get("couleur", "")):
             cartes.append({"e": int(a["score"]), "t": _propre(t), "n": nom_affiche(a.get("nom", ""))})
     if not cartes:
         return None
@@ -142,3 +165,101 @@ def a_traduire(fiches: list[dict], charger: Callable[[str], dict | None], traduc
             if not est_francais(a["texte"]) and i not in traductions:
                 out[i] = a["texte"].strip()
     return out
+
+
+def controle_traductions(traductions: dict[str, str], demandes: dict[str, str]) -> list[str]:
+    erreurs = []
+    for i, t in traductions.items():
+        if i not in demandes:
+            erreurs.append(f"{i} : id inconnu")
+        elif not (t or "").strip():
+            erreurs.append(f"{i} : traduction vide")
+        elif _INTERDITS.search(_plat(t)):
+            erreurs.append(f"{i} : mention interdite")
+    return erreurs
+
+
+# --- Ligne de commande -------------------------------------------------------------------------------------
+
+def _chemins():
+    from pathlib import Path
+    racine = Path(__file__).resolve().parent.parent / "Niches/tabouret-de-bar"
+    return racine / "refs", racine / "avis-fiches"
+
+
+def _charger(temu: str) -> dict | None:
+    import json
+    p = _chemins()[0] / f"temu-{temu}" / "avis.json"
+    return json.loads(p.read_text(encoding="utf-8")) if temu and p.exists() else None
+
+
+def _json(p, defaut):
+    import json
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else defaut
+
+
+def _ecrire(p, valeur) -> None:
+    import json
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(valeur, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def _fiches_boutique() -> tuple[list[dict], dict[str, str]]:
+    from tb_copies import toutes_les_fiches
+    from tb_produit_du_jour import produits_shopify
+    ids = {p["handle"]: p["id"] for p in produits_shopify()}
+    return [f for f in toutes_les_fiches() if f.get("handle") in ids], ids
+
+
+def main(argv: list[str]) -> int:
+    import os
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    sys.stdout.reconfigure(encoding="utf-8")
+    import shopify_admin as sa
+    sa.assert_shop()
+    dossier = _chemins()[1]
+    trad_p, demande_p = dossier / "traductions.json", dossier / "a-traduire.json"
+    traductions = _json(trad_p, {})
+    fiches, ids = _fiches_boutique()
+    if "--fusionner" in argv:
+        demandes = _json(demande_p, {})
+        for f in argv[argv.index("--fusionner") + 1:]:
+            lot = _json(__import__("pathlib").Path(f), {})
+            erreurs = controle_traductions(lot, demandes)
+            if erreurs:
+                print(f"{f} refusé :", *erreurs, sep="\n  ")
+                return 1
+            traductions.update({k: v.strip() for k, v in lot.items()})
+        _ecrire(trad_p, dict(sorted(traductions.items())))
+        print(f"{len(traductions)} traductions")
+    restant = a_traduire(fiches, _charger, traductions)
+    _ecrire(demande_p, restant)
+    valeurs = {f["handle"]: valeur_metafield(f, _charger(str(f.get("temu", ""))), traductions) for f in fiches}
+    avec = {h: v for h, v in valeurs.items() if v}
+    print(f"{len(fiches)} fiches dans la boutique, {len(avec)} avec avis, {len(restant)} avis à traduire")
+    if "--push" not in argv:
+        return 0
+    if restant:
+        print("Traductions manquantes : rien n'est envoyé.")
+        return 1
+    import json
+    m = """mutation($m:[MetafieldsSetInput!]!){ metafieldsSet(metafields:$m){ userErrors { field message } } }"""
+    lot = [{"ownerId": ids[h], "namespace": "tbar", "key": "avis", "type": "json", "value": json.dumps(v, ensure_ascii=False)}
+           for h, v in sorted(avec.items())]
+    for i in range(0, len(lot), 24):
+        err = sa.gql(m, {"m": lot[i:i + 24]})["metafieldsSet"]["userErrors"]
+        if err:
+            print(err)
+            return 1
+    sans = [{"ownerId": ids[h], "namespace": "tbar", "key": "avis"} for h, v in valeurs.items() if not v]
+    d = """mutation($m:[MetafieldIdentifierInput!]!){ metafieldsDelete(metafields:$m){ userErrors { field message } } }"""
+    for i in range(0, len(sans), 24):
+        sa.gql(d, {"m": sans[i:i + 24]})
+    print(f"poussé : {len(lot)} fiches avec avis ; {len(sans)} fiches sans avis nettoyées")
+    return 0
+
+
+if __name__ == "__main__":
+    import sys
+    sys.exit(main(sys.argv[1:]))

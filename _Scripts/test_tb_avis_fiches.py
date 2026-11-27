@@ -72,3 +72,51 @@ def test_a_traduire_liste_les_seuls_textes_etrangers_retenus_sans_traduction():
     fiches = [{"handle": "h1", "temu": "1", "couleur": "Vert"}, {"handle": "h2", "temu": "1", "couleur": "Vert"}]
     donnees = {"avis": [avis(1, texte="Très bien"), avis(2, texte="Sehr gut"), avis(3, texte="Muy bueno")]}
     assert a.a_traduire(fiches, lambda t: donnees, {"3": "Très bon"}) == {"2": "Sehr gut"}
+
+
+def test_controle_traductions_signale_vide_inconnu_et_plateforme():
+    demandes = {"1": "Sehr gut", "2": "Muy bueno", "3": "Molto bello"}
+    erreurs = a.controle_traductions({"1": "Très bien", "2": "  ", "3": "Super, merci Temu", "9": "Hors liste"}, demandes)
+    assert erreurs == ["2 : traduction vide", "3 : mention interdite", "9 : id inconnu"]
+    assert a.controle_traductions({"1": "Très bien"}, demandes) == []
+
+
+def test_ecarte_casse_defaut_et_regret():
+    assert a.ecarte("la pata de una de ellas llegó agrietada", "Gris")
+    assert a.ecarte("Trop haut par rapport à mon îlot - dommage", "Gris")
+    assert a.ecarte("Genau so schön wie auf den Bilder aber leider kein Leder", "Gris")
+    assert a.ecarte("emballage extérieur complètement explosé", "Gris")
+    assert a.ecarte("nicht ganz so robust und sehr wackelig", "Gris")
+    assert a.ecarte("la cucitura è davvero orribile", "Gris")
+    assert not a.ecarte("Robustes et faciles à monter", "Gris")
+
+
+def test_ecarte_transporteur_et_plateforme_mal_ecrite():
+    assert a.ecarte("die Lieferung von dpd unter alles", "Gris")
+    assert a.ecarte("danke an temo und auch alle", "Gris")
+    assert a.ecarte("Bin beeindruckt von Timo", "Gris")
+    assert a.ecarte("Polecam sprzedającego", "Gris")
+    assert a.ecarte("надеюсь что продавец предложит скидку", "Gris")
+    assert a.ecarte("Pronto de boa qualidade (fornecedor)", "Gris")
+    assert a.ecarte("Nach langen hin und her hab ich das Paket", "Gris")
+
+
+def test_valeur_metafield_ecarte_une_traduction_negative():
+    donnees = {"avis": [avis(1, texte="Sehr gut und schön"), avis(2, texte="Super Hocker und gut")]}
+    v = a.valeur_metafield({"couleur": "Gris"}, donnees, {"1": "Très beaux, mais la livraison est lamentable", "2": "Super tabourets"})
+    assert [x["t"] for x in v["avis"]] == ["Super tabourets"]
+
+
+def test_ecarte_prix_origine_et_delai_chiffre():
+    assert a.ecarte("60 € le tabouret me semble correct", "Gris")
+    assert a.ecarte("vus dans un magasin connu pour presque soixante euros de plus", "Gris")
+    assert a.ecarte("Le prix est imbattable grâce au Made in China", "Gris")
+    assert a.ecarte("livraison très rapide dans 2 jours merci", "Gris")
+    assert a.ecarte("Livré en une semaine.", "Gris")
+    assert a.ecarte("bonne qualite, delai non respecté", "Gris")
+    assert a.ecarte("une chaise a déjà commencé à perdre son rotin", "Gris")
+    assert not a.ecarte("Livraison rapide, bon rapport qualité-prix", "Gris")
+
+
+def test_ecarte_delai_en_jours_de_semaine():
+    assert a.ecarte("commande passée mercredi livrée vendredi de la même semaine !", "Gris")
