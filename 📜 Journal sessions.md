@@ -8,6 +8,13 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-27] — Tabouret de bar : étoiles façon Tildane, puis publication de la copie (soir, PC)
+
+- **Étoiles** : Raji voulait « les étoiles que j'avais mises sur Tildane ». Snippet `tb-etoiles` : une étoile blanche dans un carré vert `#315e49`, 21 px sur PC et 20 px sur mobile. Le remplissage suit la note exacte (4,7 = quatre carrés pleins et le cinquième aux deux tiers). Le texte devient « 4,7/5 - 247 avis », sans « vérifiés » car ce sont des avis du fournisseur. Les cartes des 4 avis du haut ont les mêmes carrés en 18 px. Les cartes produits des collections gardent leurs étoiles dorées.
+- **Contrôle Temu / Chine** (« modifie tous les avis où il est mentionné temu chine ou quoi ») : relu les 2 172 avis du metafield `tbar.avis` sur les 128 fiches, noms compris. Aucun ne cite Temu, la Chine, AliExpress, un site, un vendeur ou la douane : rien à modifier. Les 4 avis du haut non plus.
+- **Publication** sur le « go » de Raji. Avant : la copie contenait le dernier travail du PC et du Mac (seules les fins de ligne différaient, contenu JSON de `product.json` identique). Le thème en ligne n'avait pas bougé depuis le 24/11 : seuls nos 6 fichiers différaient. `themePublish` : `212551172421` « Fiche : étoiles + 4 avis (2026-11-27) » est MAIN. L'ancien thème `212286079301` reste dans la bibliothèque pour revenir en arrière.
+- **Vérifié en ligne** (PC 1440 px et mobile 390 px) : étoiles « 4,7/5 - 247 avis » qui mènent à `#avis-produit`, 4 avis sous la bande, avis du modèle en bas, pas de débordement, aucune mention Temu ou Chine sur la page.
+
 ## [2026-11-27] — Tabouret de bar : avis du modèle tout en bas de chaque fiche (soir, Mac)
 
 - **Demande de Raji** (après avoir validé les étoiles façon Tildane et les 4 avis du haut : « c'est parfait ») : « mets les avis aussi en bas pour chaque produit, les avis des produits, produit par produit, tout en bas ». Design approuvé (« go ») : `docs/superpowers/specs/2026-11-27-tabouret-avis-par-produit-design.md`, plan `docs/superpowers/plans/2026-11-27-tabouret-avis-par-produit.md`.
