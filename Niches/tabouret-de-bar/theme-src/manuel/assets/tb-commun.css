@@ -183,15 +183,23 @@
 .tb .tb-plan-liste+.tb-plan-st{margin-top:22px}
 @media (max-width:767px){.tb .tb-plan h1{font-size:26px}.tb .tb-plan-t{font-size:21px}.tb .tb-plan-grille{grid-template-columns:repeat(2,1fr);gap:20px 16px}}
 /* Fiche produit : étoiles sous le titre et 4 avis sous le bandeau qui défile (Raji, 2026-11-27) */
-.tb .ach-avis{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;line-height:1;color:var(--gris)}
-.tb .ach-avis .pc-etoiles{font-size:15px}
-.tb .ach-avis .pc-note{font-weight:600;color:var(--noir)}
-.tb .ach-avis .pc-nb{text-decoration:underline;text-underline-offset:2px}
+.tb .tb-etoiles{position:relative;display:inline-flex;flex:0 0 auto;line-height:0}
+.tb .tb-etoiles__fond,.tb .tb-etoiles__plein{display:inline-flex;gap:2px}
+.tb .tb-etoiles__fond{color:#dcdce6}
+.tb .tb-etoiles__plein{position:absolute;top:0;left:0;bottom:0;width:var(--note,100%);overflow:hidden;color:#315e49}
+.tb .tb-etoiles svg{display:block;flex:0 0 auto;width:21px;height:21px}
+.tb .ach-avis{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:12px 0 4px;color:#171717;text-decoration:none;font-size:16px;line-height:1.1}
+.tb .ach-avis__txt{display:inline-flex;align-items:center;gap:6px}
+.tb .ach-avis__txt strong{font-weight:700}
+.tb .ach-avis__txt i{font-style:normal}
+.tb .ach-avis__txt>span{text-decoration:underline;text-underline-offset:3px}
+.tb .ach-avis:hover .ach-avis__txt>span{color:#315e49}
+@media (max-width:749px){.tb .ach-avis{font-size:15px}.tb .ach-avis .tb-etoiles svg{width:20px;height:20px}}
 .tb .p-avis{padding:40px 50px 44px;scroll-margin-top:80px}
 .tb .p-avis .t-titre{text-align:center;margin-bottom:24px}
 .tb .p-avis-cartes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:1240px;margin:0 auto}
 .tb .p-avis-carte{display:flex;flex-direction:column;gap:12px;margin:0;padding:22px 20px;border-radius:10px;background:var(--creme)}
-.tb .p-avis-carte .pc-etoiles{font-size:16px}
+.tb .p-avis-carte .tb-etoiles svg{width:18px;height:18px}
 .tb .p-avis-carte blockquote{flex:1;margin:0;font-size:14.5px;line-height:1.55}
 .tb .p-avis-carte figcaption{font-size:13px;font-weight:600}
 @media (max-width:1023px){.tb .p-avis{padding:30px 0 32px}.tb .p-avis .h32{font-size:24px}.tb .p-avis .t-titre{margin-bottom:16px;padding:0 16px}

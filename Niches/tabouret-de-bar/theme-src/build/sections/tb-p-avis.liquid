@@ -12,7 +12,7 @@
   <div class="p-avis-cartes">
     {%- for block in section.blocks -%}
       <figure class="p-avis-carte" {{ block.shopify_attributes }}>
-        <span class="pc-etoiles" style="--note:100%" role="img" aria-label="Note de 5 sur 5"></span>
+        <span role="img" aria-label="Note de 5 sur 5">{% render 'tb-etoiles' %}</span>
         <blockquote>{{ block.settings.texte | escape | newline_to_br }}</blockquote>
         <figcaption>{{ block.settings.nom | escape }}</figcaption>
       </figure>

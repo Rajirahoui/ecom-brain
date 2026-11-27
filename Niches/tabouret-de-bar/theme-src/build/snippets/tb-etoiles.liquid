@@ -1,0 +1,17 @@
+{%- comment -%}
+  Étoiles carrées, le même dessin que la fiche produit de Tildane (Raji, 2026-11-27 : « met les mêmes »).
+  Chaque étoile blanche est posée dans un carré de couleur. Une rangée grise sert de fond. La rangée verte
+  par-dessus est coupée à la note exacte : 4,7 donne quatre carrés pleins et le cinquième rempli aux deux tiers.
+  Paramètre : note (0 à 5). Sans note, les cinq carrés sont pleins (cartes d'avis 5 sur 5).
+{%- endcomment -%}
+{%- liquid
+  assign n = note | default: 5
+  assign pct = n | times: 20.0
+  if pct > 100
+    assign pct = 100
+  endif
+  capture carre
+    echo '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg>'
+  endcapture
+-%}
+<span class="tb-etoiles" style="--note:{{ pct }}%"><span class="tb-etoiles__fond">{{ carre }}{{ carre }}{{ carre }}{{ carre }}{{ carre }}</span><span class="tb-etoiles__plein">{{ carre }}{{ carre }}{{ carre }}{{ carre }}{{ carre }}</span></span>
