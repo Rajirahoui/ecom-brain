@@ -49,7 +49,9 @@
     },
     "hauteur": {
       "type": "tb-p-hauteur",
-      "settings": {}
+      "settings": {
+        "image": "shopify://shop_images/tabouret-de-bar-hauteur-ilot-metre.jpg"
+      }
     },
     "etapes": {
       "type": "tb-p-etapes",
@@ -76,6 +78,12 @@
     "barre": {
       "type": "tb-reassurance",
       "settings": {}
+    },
+    "solidite": {
+      "type": "tb-p-solidite",
+      "settings": {
+        "image": "shopify://shop_images/tabouret-de-bar-solide-ilot.jpg"
+      }
     }
   },
   "order": [
@@ -83,6 +91,7 @@
     "avis",
     "hauteur",
     "etapes",
+    "solidite",
     "compare",
     "aimerez",
     "faq",

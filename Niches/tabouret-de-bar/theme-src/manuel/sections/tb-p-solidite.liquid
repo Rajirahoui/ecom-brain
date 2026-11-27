@@ -1,0 +1,41 @@
+{%- comment -%}
+  Comment reconnaître un tabouret de bar solide ? — section image + texte de la fiche, la même sur toutes les fiches.
+  Raji, 2026-11-27 : deuxième section image + texte qui retire une friction. Choix validé : la solidité, première
+  douleur du persona (34 % des avis de 1 à 3★) et objection « pas cher, ça ne vaut rien ».
+  Le texte guide au lieu de promettre : il reste vrai sur chaque modèle (charge « quand le fabricant la donne »).
+  La photo (un adulte à l'îlot, aucun tabouret visible) se règle dans templates/product.json.
+{%- endcomment -%}
+<section class="p-img-txt p-img-txt--inverse" id="solidite">
+  <div class="photo">
+    {%- if section.settings.image != blank -%}
+      {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '400, 600, 800, 1000, 1200', sizes: '(min-width: 1024px) 50vw, 100vw', alt: section.settings.alt }}
+    {%- else -%}
+      <div class="tb-vide"></div>
+    {%- endif -%}
+  </div>
+  <div class="txt">
+    <h2 class="t-titre h32">Comment reconnaître un tabouret de bar solide ?</h2>
+    <p>« Est-ce qu'il va tenir ? » C'est la question qu'on se pose avant de commander un siège haut sans l'avoir essayé. Quatre points font la différence entre une assise qui dure et une assise qui prend du jeu.</p>
+    <ul>
+      <li><strong>Le piétement</strong> : du métal ou du bois massif, avec des pieds bien écartés au sol. Plus l'emprise est large, moins le siège bascule quand on monte dessus.</li>
+      <li><strong>Le vérin et son socle</strong>, sur un modèle réglable : un socle large et lourd garde l'assise stable, même en position haute.</li>
+      <li><strong>La charge maximale</strong> : quand le fabricant la donne, elle est écrite dans les caractéristiques de la fiche, avec la matière des pieds.</li>
+      <li><strong>La barre ou l'anneau repose-pieds</strong> : sur un modèle à quatre pieds, il les relie et les empêche de s'écarter.</li>
+    </ul>
+    <p>Au montage, posez le siège sur un sol plan avant de serrer les vis à fond : un pied qui ne touche pas le sol rend n'importe quel tabouret <strong>bancal</strong>. Resserrez les vis une fois après une semaine d'usage. Et si un défaut apparaît, la <strong>garantie légale de 2 ans</strong> vous couvre.</p>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Solidité",
+  "tag": "div",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photo (la même sur toutes les fiches)" },
+    { "type": "text", "id": "alt", "label": "Texte alternatif de la photo", "default": "Homme installé à un îlot de cuisine pour le petit-déjeuner, assis en confiance sur un tabouret de bar solide" }
+  ],
+  "presets": [
+    { "name": "Solidité" }
+  ]
+}
+{% endschema %}

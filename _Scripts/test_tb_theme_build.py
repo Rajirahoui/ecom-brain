@@ -193,7 +193,7 @@ def test_chaque_hn_de_l_accueil_contient_tabouret_de_bar():
 def test_titres_des_sections_produit_contiennent_tabouret_de_bar():
     import re
     f = tb.construire()
-    for nom in ("tb-p-hauteur", "tb-p-etapes", "tb-p-compare", "tb-p-faq", "tb-p-aimerez"):
+    for nom in ("tb-p-hauteur", "tb-p-etapes", "tb-p-solidite", "tb-p-compare", "tb-p-faq", "tb-p-aimerez"):
         for h in re.findall(r"<h[1-6][^>]*>(.*?)</h[1-6]>", f[f"sections/{nom}.liquid"], re.S):
             texte = re.sub(r"\{[%{].*?[%}]\}|<[^>]+>", " ", h, flags=re.S)
             assert re.search(r"tabourets?(?:\s+\S+){0,2}\s+de\s+bar", texte, re.I), (nom, texte)
@@ -232,3 +232,41 @@ def test_faq_collection_reponse_en_gras_et_jsonld_sans_balise():
     faq = s[s.index("if collection.metafields.tbar.faq != blank"):s.index("{% schema %}")]
     assert "<p>{{ q[1] | strip }}</p>" in faq            # le <strong> de la réponse s'affiche
     assert "q[1] | strip | strip_html | json" in faq      # FAQPage : texte sans balise
+
+
+def _produit(f):
+    import re
+    return json.loads(re.sub(r"^\s*/\*.*?\*/", "", f["templates/product.json"], flags=re.S))
+
+
+def test_fiche_sections_image_texte():
+    """Raji, 2026-11-27 : deux sections image + texte communes à toutes les fiches (hauteur, solidité)."""
+    import re
+    f = tb.construire()
+    for nom in ("tb-p-hauteur", "tb-p-solidite"):
+        c, n = _corps(f, nom)
+        assert "section.settings.image" in c, nom
+        assert "<svg" not in c, nom
+        assert c.count("<strong>") >= 4, nom
+        assert n >= 90, (nom, n)
+        assert not re.search(r"chine|china|temu", c, re.I), nom
+
+
+def test_fiche_ordre_et_images():
+    f = tb.construire()
+    p = _produit(f)
+    assert p["order"][:5] == ["main", "avis", "hauteur", "etapes", "solidite"], p["order"]
+    assert p["sections"]["solidite"]["type"] == "tb-p-solidite"
+    for cle in ("hauteur", "solidite"):
+        assert p["sections"][cle]["settings"]["image"].startswith("shopify://shop_images/tabouret-de-bar-"), cle
+
+
+def test_fiche_aucun_gras_en_double():
+    import re
+    f = tb.construire()
+    p = _produit(f)
+    gras = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", g)).strip().lower()
+            for c in p["order"] if not p["sections"][c].get("disabled")
+            for g in re.findall(r"<strong>(.*?)</strong>", f[f"sections/{p['sections'][c]['type']}.liquid"], re.S)
+            if "{{" not in g]  # la note (« 4,7/5 ») se répète exprès : étoiles du haut et section avis du bas
+    assert len(gras) == len(set(gras)), sorted(g for g in set(gras) if gras.count(g) > 1)

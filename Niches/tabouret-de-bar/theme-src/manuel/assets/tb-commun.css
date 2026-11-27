@@ -248,3 +248,14 @@
 .tb .pa-resume{grid-template-columns:1fr;gap:18px;padding:22px}.tb .pa-note{text-align:center}
 .tb .pa-grille{grid-template-columns:1fr;gap:12px}.tb .pa-champs{grid-template-columns:1fr;gap:0}
 .tb .pa-form>summary{padding:0 18px}.tb .pa-formulaire{padding:0 18px 20px}}
+/* Fiche produit : sections image + texte communes à toutes les fiches (hauteur, solidité), Raji 2026-11-27 */
+.tb .p-img-txt{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);padding:24px var(--g)}
+.tb .p-img-txt .photo{min-width:0}
+.tb .p-img-txt .photo img,.tb .p-img-txt .tb-vide{display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.tb .p-img-txt .txt{display:flex;flex-direction:column;justify-content:center;padding:44px 56px;background:var(--creme)}
+.tb .p-img-txt .txt p,.tb .p-img-txt .txt ul{max-width:580px;margin:14px 0 0;line-height:1.65}
+.tb .p-img-txt .txt ul{padding-left:20px}
+.tb .p-img-txt .txt li+li{margin-top:6px}
+.tb .p-img-txt--inverse .photo{order:2}
+@media (max-width:1023px){.tb .p-img-txt{grid-template-columns:1fr;gap:0;padding:16px 0}.tb .p-img-txt--inverse .photo{order:0}
+.tb .p-img-txt .txt{padding:28px 16px 32px}.tb .p-img-txt .h32{font-size:24px}}
