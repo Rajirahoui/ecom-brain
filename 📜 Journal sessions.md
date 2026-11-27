@@ -8,6 +8,22 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-27] — Tabouret de bar : article n° 5 du robot blog et produit du jour n° 4 (matin, PC)
+
+- **Article publié** : « Quel est le prix d'un tabouret de bar ? » (`/blogs/actualites/quel-est-le-prix-d-un-tabouret-de-bar`). Lien vers l'accueil, 2 produits du même lobe `tabouret-de-bar-avec-dossier` : velours bleu à dossier haut, coque noire à dossier ajouré.
+  - Réponse dès la 1re phrase : de moins de 20 € à plus de 300 € pièce, la plupart entre 40 et 150 €. Tableau des 5 gammes, ce qu'on paie (matière, mousse, vérin, piètement), coût sur la durée, frais de retour, budget par 2 ou par 4, circuits de vente, fiche à lire avant d'acheter. 3 listes à puces (règle du 26/11).
+  - Prix relevés le 27/11 : IKEA France (14 modèles, de 16,99 € à 149 €, lu avec un vrai Chrome), un grand spécialiste en ligne (85 € en simili, 270 € en vrai cuir), Tolix H65 (295 € sur tolix.com), HAY About A Stool (autour de 295 €). Amazon et cuisinistes : chiffres de `Persona et verbatims (2026-11-11).md`. Aucun prix de la boutique dans l'article.
+  - Verbatims cités : « il faut mettre le prix… 185 € pièce », « Pas cher, normal ça ne vaut rien », frais de retour égaux au prix du tabouret, « 31 cm et non 40 cm ».
+  - Lint et voice-lint propres (« cuir véritable » signalé 3 fois par le voice-lint, remplacé par « vrai cuir »).
+- **Image** : ChatGPT a réussi du 1er coup, en 1 min. Deux tabourets velours bleu fidèles (matelassage en triangles, colonne, manette, socle noirs), îlot blanc à plan en chêne, mètre ruban fermé et échantillons de tissu. Aucun texte.
+- **Vérification en ligne** (`_Scripts/vitrine_html.mjs`) : HTTP 200, titre SEO, H1, 7 H2, 17 H3, image WebP, tableau, Lucka Tart, FAQPage, 2 boutons.
+- **Produit du jour n° 4** : tabouret velours bleu roi à dossier coquille, réglable de 62,5 à 82 cm, dans `tabouret-de-bar-bleu` (1 seul actif).
+  - Description passée de 158 à environ 300 mots, 9 `<strong>`. Mots sémantiques posés : bleu marine, bleu ciel, bleu nuit, velours, profondeur, bord de mer, bois clair, laiton doré, cuisine blanche, élégance.
+  - Devinettes 7/7 du premier coup : « velours bleu roi » posé d'avance dans les sections dossier et réglage, et « perché devant le comptoir ». Accroche, FAQ et puces intactes.
+  - Maillage fait, vérification « ok ».
+- **Indexation (étape 13)** : reportée, la dernière demande date de moins de 24 h (code 4).
+- **Prochain article** : n° 3, « Quelle hauteur de tabouret pour un bar de 110 cm ? ».
+
 ## [2026-11-26] — Tabouret de bar : article n° 4 du robot blog et produit du jour n° 3 (matin, PC)
 
 - **Article publié** : « Quels sont les tabourets de bar tendance en 2026 ? » (`/blogs/actualites/quels-sont-les-tabourets-de-bar-tendance-en-2026`). Lien vers `tabouret-de-bar-design`, 2 produits : cannage teinte noyer (collection rotin) et transparent chromé (seul actif de la collection design).
