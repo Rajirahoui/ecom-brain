@@ -146,3 +146,27 @@ def test_a_juger_liste_les_avis_retenus_sans_verdict_avec_leur_texte_francais():
     donnees = {"avis": [avis(1, texte="Très bien et beau"), avis(2, texte="Sehr gut und schön"), avis(3, texte="Très joli")]}
     assert a.a_juger(fiches, lambda t: donnees, {"2": "Très bien et beaux"}, {"3": "ok"}) == {
         "1": "Très bien et beau", "2": "Très bien et beaux"}
+
+
+def test_nom_qui_trahit_la_plateforme_devient_client():
+    assert a.nom_affiche("Temu User_7c275") == "Client"
+    assert a.nom_affiche("temu shopper") == "Client"
+
+
+def test_italien_avec_facile_n_est_pas_francais():
+    assert not a.est_francais("Bellissima, robusta, facile da montare")
+    assert not a.est_francais("Bellissimiiii comodissimi facile da montare")
+    assert a.est_francais("Montage facile, très beaux")
+
+
+def test_etoiles_du_titre_menent_a_la_section_du_bas_seulement_si_elle_existe():
+    from pathlib import Path
+    racine = Path(__file__).resolve().parent.parent / "Niches/tabouret-de-bar/theme-src"
+    for d in ("manuel", "build"):
+        src = (racine / d / "sections/tb-produit.liquid").read_text(encoding="utf-8")
+        assert "product.metafields.tbar.avis.value" in src
+        assert 'href="{{ cible_avis }}"' in src
+
+
+def test_belle_reste_francais():
+    assert a.est_francais("très belle article / assise tout bois plein.")

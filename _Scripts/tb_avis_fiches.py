@@ -39,7 +39,7 @@ def _mots(s: str) -> list[str]:
 
 def nom_affiche(nom: str) -> str:
     nom = (nom or "").strip()
-    if not nom:
+    if not nom or _INTERDITS.search(_plat(nom)):
         return "Client"
     if "*" in nom:
         return nom
@@ -58,7 +58,9 @@ _LANGUES = {
     "de": {"sehr", "gut", "und", "die", "der", "das", "ist", "nicht", "schon", "leicht", "qualitat", "hocker", "ich",
            "sie", "mit", "zu", "auch", "aufbau", "bequem", "toll", "preis"},
     "en": {"very", "good", "the", "and", "is", "with", "they", "stools", "chairs", "great", "nice", "easy"},
-    "it": {"molto", "bello", "belli", "sono", "buona", "qualita", "sgabelli", "ottimo", "ottima", "comodi"},
+    "it": {"molto", "bello", "belli", "bella", "sono", "buona", "qualita", "sgabelli", "ottimo", "ottima",
+           "comodi", "comoda", "comode", "comodissimi", "comodissime", "da", "montare", "bellissima", "bellissime",
+           "bellissimi", "bellissimo", "robusta", "robusti", "robuste", "consiglio", "perfetti", "perfette", "sedie"},
 }
 
 

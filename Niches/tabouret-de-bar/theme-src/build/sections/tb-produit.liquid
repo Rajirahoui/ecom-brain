@@ -39,7 +39,9 @@
     {%- assign nb_avis = product.metafields.tbar.nb_avis.value -%}
     {%- if note and nb_avis > 0 -%}
       {%- assign note_txt = note | round: 1 | append: '' | replace: '.', ',' -%}
-      <a class="ach-avis" href="#avis-produit" aria-label="Note de {{ note_txt }} sur 5, {{ nb_avis }} avis : voir les avis">{% render 'tb-etoiles', note: note %}<span class="ach-avis__txt"><strong>{{ note_txt }}/5</strong><i aria-hidden="true">-</i><span>{{ nb_avis }} avis</span></span></a>
+      {%- comment -%} Avis du modèle en bas de fiche s'il y en a (tb-p-avis-produit), sinon les 4 avis du haut. {%- endcomment -%}
+      {%- assign cible_avis = '#avis' -%}{%- if product.metafields.tbar.avis.value -%}{%- assign cible_avis = '#avis-produit' -%}{%- endif -%}
+      <a class="ach-avis" href="{{ cible_avis }}" aria-label="Note de {{ note_txt }} sur 5, {{ nb_avis }} avis : voir les avis">{% render 'tb-etoiles', note: note %}<span class="ach-avis__txt"><strong>{{ note_txt }}/5</strong><i aria-hidden="true">-</i><span>{{ nb_avis }} avis</span></span></a>
     {%- endif -%}
     <div class="prix"><b id="prix-haut">{{ v.price | money_without_currency }} €</b></div>
 
