@@ -4,7 +4,9 @@
   Metafields lus (namespace tbar, remplis depuis Niches/tabouret-de-bar/fiches-produits/*.md) :
     tbar.nom (nom du modèle), tb.puces (4 lignes « gras|suite »), tb.caracteristiques (lignes « libellé|valeur »),
     tb.couleur, tb.couleur_hex (si le produit n'a qu'un coloris).
-  Aucun avis, aucun compteur, aucun prix barré.
+  Étoiles sous le titre (Raji, 2026-11-27) : note réelle du même modèle (tbar.note / tbar.nb_avis, comme les
+  cartes) ; sans note, pas d'étoiles. Elles mènent aux avis (section tb-p-avis, sous le bandeau).
+  Aucun compteur, aucun prix barré.
 {%- endcomment -%}
 {%- assign v = product.selected_or_first_available_variant -%}
 <section class="produit">
@@ -33,6 +35,12 @@
   <div class="achat" id="achat">
     {%- if product.metafields.tbar.nom != blank -%}<p class="ach-nom">{{ product.metafields.tbar.nom }}</p>{%- endif -%}
     <h1>{{ product.title }}</h1>
+    {%- assign note = product.metafields.tbar.note.value -%}
+    {%- assign nb_avis = product.metafields.tbar.nb_avis.value -%}
+    {%- if note and nb_avis > 0 -%}
+      {%- assign note_txt = note | round: 1 | append: '' | replace: '.', ',' -%}
+      <a class="ach-avis" href="#avis"><span class="pc-etoiles" style="--note:{{ note | times: 20 }}%" role="img" aria-label="Note de {{ note_txt }} sur 5"></span><span class="pc-note">{{ note_txt }}</span><span class="pc-nb">({{ nb_avis }} avis)</span></a>
+    {%- endif -%}
     <div class="prix"><b id="prix-haut">{{ v.price | money_without_currency }} €</b></div>
 
     {%- assign puces = product.metafields.tbar.puces.value | newline_to_br | split: '<br />' -%}

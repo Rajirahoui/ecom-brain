@@ -1,0 +1,46 @@
+{%- comment -%}
+  Avis clients de la fiche produit, juste sous le bandeau qui défile (comme dans la formation La Meute,
+  « page produit qui convertit » : barre défilante, puis les avis qui répondent aux objections).
+  Raji, 2026-11-27 : les 4 mêmes avis sur toutes les fiches, choisis par lui. Texte mot pour mot (fautes
+  comprises) d'acheteurs réels des mêmes modèles. Aucun ne cite une couleur, une matière, le vérin ou le dossier,
+  pour rester vrai sur chaque fiche. Pas de date, pas d'origine affichée, pas de JSON-LD.
+  Les avis sont des blocs : ils se changent dans l'éditeur ou dans templates/product.json.
+{%- endcomment -%}
+{%- if section.blocks.size > 0 -%}
+<section class="p-avis" id="avis">
+  {%- if section.settings.titre != blank -%}<h2 class="t-titre h32">{{ section.settings.titre | escape }}</h2>{%- endif -%}
+  <div class="p-avis-cartes">
+    {%- for block in section.blocks -%}
+      <figure class="p-avis-carte" {{ block.shopify_attributes }}>
+        <span class="pc-etoiles" style="--note:100%" role="img" aria-label="Note de 5 sur 5"></span>
+        <blockquote>{{ block.settings.texte | escape | newline_to_br }}</blockquote>
+        <figcaption>{{ block.settings.nom | escape }}</figcaption>
+      </figure>
+    {%- endfor -%}
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Avis clients (fiche)",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre", "default": "Avis sur nos tabourets de bar" }
+  ],
+  "max_blocks": 8,
+  "blocks": [
+    {
+      "type": "avis",
+      "name": "Avis",
+      "settings": [
+        { "type": "text", "id": "nom", "label": "Nom affiché" },
+        { "type": "textarea", "id": "texte", "label": "Avis (mot pour mot)" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Avis clients (fiche)" }
+  ]
+}
+{% endschema %}

@@ -8,6 +8,14 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-27] — Tabouret de bar : étoiles et 4 avis sur toutes les fiches produit (après-midi, PC)
+
+- **Demande de Raji** : afficher les étoiles sur chaque fiche qui a des avis, puis, comme dans la formation (La Meute, « page produit qui convertit »), la bande qui défile sous le bloc d'achat et, juste dessous, les meilleurs avis, ceux qui lèvent les objections. Les mêmes 4 sur toutes les fiches.
+- **Les 4 avis, choisis par Raji** parmi les avis 5★ en français des modèles vendus (texte mot pour mot) : Gr\*\*\*84 (coupé par Raji après « confortables. »), Au\*\*\*ri, Kableu, Ch\*\*\*er. Écartés par Raji : l'avis « emballage extérieur complètement explosé » et « très bonne hauteur / sans frais supplémentaires ». Aucun ne cite une couleur, une matière, le vérin ou le dossier : ils restent vrais sur toutes les fiches. Pas de date, pas d'origine, pas de JSON-LD.
+- **Thème** : nouvelle section `tb-p-avis` (4 blocs dans `templates/product.json`, juste après `main`, donc sous le bandeau), étoiles sous le titre dans `tb-produit.liquid` (metafields `tbar.note` / `tbar.nb_avis`, lien vers `#avis`, rien sans note), CSS en fin de `tb-commun.css`. Sources : `theme-src/manuel/` et `theme-src/build/`.
+- **Copie `212551172421` « Fiche : étoiles + 4 avis (2026-11-27) »**, MD5 vérifiés. Préversion contrôlée dans Chrome (thème non publié confirmé) : PC 1536 px (4 cartes en ligne), mobile 390 px (cartes qui glissent, aucun débordement), produit sans note = pas d'étoiles mais les 4 avis.
+- **Publication bloquée** par le garde-fou de Claude Code : en attente du « go » écrit de Raji. MAIN actuel inchangé : `212286079301`.
+
 ## [2026-11-27] — Tabouret de bar : article n° 5 du robot blog et produit du jour n° 4 (matin, PC)
 
 - **Article publié** : « Quel est le prix d'un tabouret de bar ? » (`/blogs/actualites/quel-est-le-prix-d-un-tabouret-de-bar`). Lien vers l'accueil, 2 produits du même lobe `tabouret-de-bar-avec-dossier` : velours bleu à dossier haut, coque noire à dossier ajouré.

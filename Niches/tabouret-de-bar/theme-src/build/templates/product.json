@@ -5,6 +5,48 @@
       "type": "tb-produit",
       "settings": {}
     },
+    "avis": {
+      "type": "tb-p-avis",
+      "blocks": {
+        "avis-1": {
+          "type": "avis",
+          "settings": {
+            "nom": "Gr***84",
+            "texte": "magnifique! La qualité est top, les tabourets sont faciles à monter, robustes et vraiment confortables."
+          }
+        },
+        "avis-2": {
+          "type": "avis",
+          "settings": {
+            "nom": "Au***ri",
+            "texte": "Simples et rapides à monter, ces deux sièges sont très élégants, stables et confortables. Pas besoin d'outils, tout est fourni. Super pratiques pour mon mange debout dans ma cuisine."
+          }
+        },
+        "avis-3": {
+          "type": "avis",
+          "settings": {
+            "nom": "Kableu",
+            "texte": "Livraison rapide, reçu en seulement 4 jours ! Les tabourets sont conformes à la description, bien finis, confortables et faciles à monter. Bon rapport qualité-prix. Je recommande sans hésiter, aussi bien pour le produit que pour la rapidité d'expédition."
+          }
+        },
+        "avis-4": {
+          "type": "avis",
+          "settings": {
+            "nom": "Ch***er",
+            "texte": "livraison super rapide, parfaitement protégé et encore plus beau en vrai.\nJe recommande le vendeur et cet article"
+          }
+        }
+      },
+      "block_order": [
+        "avis-1",
+        "avis-2",
+        "avis-3",
+        "avis-4"
+      ],
+      "settings": {
+        "titre": "Avis sur nos tabourets de bar"
+      }
+    },
     "hauteur": {
       "type": "tb-p-hauteur",
       "settings": {}
@@ -32,6 +74,7 @@
   },
   "order": [
     "main",
+    "avis",
     "hauteur",
     "etapes",
     "compare",
