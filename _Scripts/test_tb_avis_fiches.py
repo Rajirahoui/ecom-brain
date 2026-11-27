@@ -120,3 +120,29 @@ def test_ecarte_prix_origine_et_delai_chiffre():
 
 def test_ecarte_delai_en_jours_de_semaine():
     assert a.ecarte("commande passée mercredi livrée vendredi de la même semaine !", "Gris")
+
+
+def test_ecarte_avis_a_bemol():
+    assert a.ecarte("bonne qualité, par contre moins brillantes que sur la photo", "Gris")
+    assert a.ecarte("Très beaux. Seul bémol : la notice", "Gris")
+    assert a.ecarte("Aufbau war easy, allerdings nicht ganz so robust", "Gris")
+    assert a.ecarte("Belles, en revanche un peu basses", "Gris")
+
+
+def test_verdict_exclu_retire_l_avis_et_laisse_monter_le_suivant():
+    lot = [avis(i, texte=f"Très bon tabouret numéro {i}") for i in range(35)]
+    sel = a.selection(lot, "Gris", exclus={"0", "1"})
+    assert "0" not in [x["id"] for x in sel] and len(sel) == 30
+
+
+def test_valeur_metafield_respecte_les_verdicts():
+    donnees = {"avis": [avis(1, texte="Très bien et beau"), avis(2, texte="Très joli et solide")]}
+    v = a.valeur_metafield({"couleur": "Gris"}, donnees, {}, {"1": "exclu", "2": "ok"})
+    assert [x["t"] for x in v["avis"]] == ["Très joli et solide"]
+
+
+def test_a_juger_liste_les_avis_retenus_sans_verdict_avec_leur_texte_francais():
+    fiches = [{"handle": "h1", "temu": "1", "couleur": "Gris"}]
+    donnees = {"avis": [avis(1, texte="Très bien et beau"), avis(2, texte="Sehr gut und schön"), avis(3, texte="Très joli")]}
+    assert a.a_juger(fiches, lambda t: donnees, {"2": "Très bien et beaux"}, {"3": "ok"}) == {
+        "1": "Très bien et beau", "2": "Très bien et beaux"}

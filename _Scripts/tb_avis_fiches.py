@@ -11,7 +11,11 @@ toutes dans `Niches/tabouret-de-bar/avis-fiches/traductions.json` (clé = id de 
 
     SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python3 -I _Scripts/tb_avis_fiches.py                 # bilan + a-traduire.json
     SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python3 -I _Scripts/tb_avis_fiches.py --fusionner lot.json...
+    SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python3 -I _Scripts/tb_avis_fiches.py --verdicts lot.json...  # {id: ok|exclu}
     SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python3 -I _Scripts/tb_avis_fiches.py --push          # metafieldsSet
+
+Verdicts (`avis-fiches/verdicts.json`) : chaque avis affiché est relu une fois. « ok » = 100 % positif ; « exclu » = réserve,
+défaut, conseil d'usage inquiétant, comparaison de prix ou de site. --push refuse tant qu'un avis affiché n'a pas de verdict.
 
 Valeur du metafield : {"repartition": {"5": 83, ...}, "avis": [{"e": 5, "t": "texte", "n": "Mariam H."}]}
 """
@@ -95,7 +99,8 @@ _NEGATIFS = re.compile(r"\b(cass[eé]e?s?|fissur\w*|abim\w*|endommag\w*|ray[eé]
                        r"lamentablemente|kaputt|beschadigt|defekt|wackel\w*|leider|schade|zuruck\w*|fehlt|fehlen|"
                        r"rott[oaie]|danneggiat\w*|difett\w*|dondol\w*|traball\w*|peccato|purtroppo|orribil\w*|"
                        r"broken|damaged|cracked|missing|wobbl\w*|unfortunately|refund\w*|horrible|schrecklich|lamentable|"
-                       r"miserabl\w*|hin und her|dpd|dhl|ups|gls|hermes|colissimo|chronopost|correos|seur|brt|inpost)\b")
+                       r"miserabl\w*|hin und her|par contre|en revanche|bemol|seul hic|petit hic|allerdings|sin embargo|"
+                       r"lo unico|tuttavia|unico difetto|however|only downside|dpd|dhl|ups|gls|hermes|colissimo|chronopost|correos|seur|brt|inpost)\b")
 
 
 # Ce que la fiche ne peut pas reprendre à son compte : un prix payé ailleurs, l'origine, un délai chiffré
@@ -125,10 +130,10 @@ def repartition(avis: list[dict]) -> dict[str, int]:
     return out
 
 
-def selection(avis: list[dict], couleur_fiche: str, maxi: int = MAXI) -> list[dict]:
+def selection(avis: list[dict], couleur_fiche: str, maxi: int = MAXI, exclus=frozenset()) -> list[dict]:
     fiche = familles_couleur(couleur_fiche or "")
     gardes = [a for a in avis if int(a.get("score") or 0) >= 4 and (a.get("texte") or "").strip()
-              and not ecarte(a["texte"], couleur_fiche)]
+              and str(a.get("id")) not in exclus and not ecarte(a["texte"], couleur_fiche)]
 
     def cle(a: dict) -> tuple:
         meme = bool(familles_couleur(a.get("variante") or "") & fiche)
@@ -141,29 +146,56 @@ def _propre(texte: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", texte.strip())
 
 
-def valeur_metafield(fiche: dict, donnees: dict | None, traductions: dict[str, str]) -> dict | None:
+def _exclus(verdicts: dict | None) -> set[str]:
+    return {i for i, v in (verdicts or {}).items() if v == "exclu"}
+
+
+def _texte_fr(a: dict, traductions: dict[str, str], couleur_fiche: str) -> str | None:
+    t = a["texte"] if est_francais(a["texte"]) else traductions.get(str(a["id"]))
+    return _propre(t) if t and t.strip() and not ecarte(t, couleur_fiche) else None
+
+
+def valeur_metafield(fiche: dict, donnees: dict | None, traductions: dict[str, str],
+                     verdicts: dict[str, str] | None = None) -> dict | None:
+    """verdicts : id -> "ok" | "exclu" (relecture au cas par cas : 100 % positif, sans réserve ni comparaison de prix)."""
     if not donnees or not donnees.get("avis"):
         return None
     cartes = []
-    for a in selection(donnees["avis"], fiche.get("couleur", "")):
-        t = a["texte"] if est_francais(a["texte"]) else traductions.get(str(a["id"]))
-        if t and t.strip() and not ecarte(t, fiche.get("couleur", "")):
-            cartes.append({"e": int(a["score"]), "t": _propre(t), "n": nom_affiche(a.get("nom", ""))})
+    for a in selection(donnees["avis"], fiche.get("couleur", ""), exclus=_exclus(verdicts)):
+        t = _texte_fr(a, traductions, fiche.get("couleur", ""))
+        if t:
+            cartes.append({"e": int(a["score"]), "t": t, "n": nom_affiche(a.get("nom", ""))})
     if not cartes:
         return None
     return {"repartition": repartition(donnees["avis"]), "avis": cartes}
 
 
-def a_traduire(fiches: list[dict], charger: Callable[[str], dict | None], traductions: dict) -> dict[str, str]:
+def a_traduire(fiches: list[dict], charger: Callable[[str], dict | None], traductions: dict,
+               verdicts: dict | None = None) -> dict[str, str]:
     out = {}
     for f in fiches:
         d = charger(str(f.get("temu", "")))
         if not d:
             continue
-        for a in selection(d.get("avis") or [], f.get("couleur", "")):
+        for a in selection(d.get("avis") or [], f.get("couleur", ""), exclus=_exclus(verdicts)):
             i = str(a["id"])
             if not est_francais(a["texte"]) and i not in traductions:
                 out[i] = a["texte"].strip()
+    return out
+
+
+def a_juger(fiches: list[dict], charger: Callable[[str], dict | None], traductions: dict,
+            verdicts: dict) -> dict[str, str]:
+    out = {}
+    for f in fiches:
+        d = charger(str(f.get("temu", "")))
+        if not d:
+            continue
+        for a in selection(d.get("avis") or [], f.get("couleur", ""), exclus=_exclus(verdicts)):
+            i = str(a["id"])
+            t = _texte_fr(a, traductions, f.get("couleur", ""))
+            if t and i not in verdicts:
+                out[i] = t
     return out
 
 
@@ -220,7 +252,8 @@ def main(argv: list[str]) -> int:
     sa.assert_shop()
     dossier = _chemins()[1]
     trad_p, demande_p = dossier / "traductions.json", dossier / "a-traduire.json"
-    traductions = _json(trad_p, {})
+    verd_p, juger_p = dossier / "verdicts.json", dossier / "a-juger.json"
+    traductions, verdicts = _json(trad_p, {}), _json(verd_p, {})
     fiches, ids = _fiches_boutique()
     if "--fusionner" in argv:
         demandes = _json(demande_p, {})
@@ -233,15 +266,29 @@ def main(argv: list[str]) -> int:
             traductions.update({k: v.strip() for k, v in lot.items()})
         _ecrire(trad_p, dict(sorted(traductions.items())))
         print(f"{len(traductions)} traductions")
-    restant = a_traduire(fiches, _charger, traductions)
+    if "--verdicts" in argv:
+        demandes = _json(juger_p, {})
+        for f in argv[argv.index("--verdicts") + 1:]:
+            lot = _json(__import__("pathlib").Path(f), {})
+            faux = [i for i, v in lot.items() if i not in demandes or v not in ("ok", "exclu")]
+            if faux:
+                print(f"{f} refusé (id inconnu ou verdict hors ok/exclu) :", *faux[:20])
+                return 1
+            verdicts.update(lot)
+        _ecrire(verd_p, dict(sorted(verdicts.items())))
+        print(f"{len(verdicts)} verdicts, dont {len(_exclus(verdicts))} exclus")
+    restant = a_traduire(fiches, _charger, traductions, verdicts)
     _ecrire(demande_p, restant)
-    valeurs = {f["handle"]: valeur_metafield(f, _charger(str(f.get("temu", ""))), traductions) for f in fiches}
+    juger = a_juger(fiches, _charger, traductions, verdicts)
+    _ecrire(juger_p, juger)
+    valeurs = {f["handle"]: valeur_metafield(f, _charger(str(f.get("temu", ""))), traductions, verdicts) for f in fiches}
     avec = {h: v for h, v in valeurs.items() if v}
-    print(f"{len(fiches)} fiches dans la boutique, {len(avec)} avec avis, {len(restant)} avis à traduire")
+    print(f"{len(fiches)} fiches dans la boutique, {len(avec)} avec avis, {len(restant)} avis à traduire, "
+          f"{len(juger)} avis à juger")
     if "--push" not in argv:
         return 0
-    if restant:
-        print("Traductions manquantes : rien n'est envoyé.")
+    if restant or juger:
+        print("Traductions ou verdicts manquants : rien n'est envoyé.")
         return 1
     import json
     m = """mutation($m:[MetafieldsSetInput!]!){ metafieldsSet(metafields:$m){ userErrors { field message } } }"""
