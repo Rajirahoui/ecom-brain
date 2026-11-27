@@ -206,3 +206,45 @@
 .tb .p-avis-cartes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding:0 16px;scroll-padding-left:16px;scrollbar-width:none}
 .tb .p-avis-cartes::-webkit-scrollbar{display:none}
 .tb .p-avis-carte{flex:0 0 min(80%,340px);scroll-snap-align:start}}
+/* Fiche produit : avis du modèle tout en bas, présentation de la section avis de Tildane (Raji, 2026-11-27) */
+.tb .pa{padding:56px 24px 60px;background:var(--creme);scroll-margin-top:80px}
+.tb .pa>*{max-width:1180px;margin-left:auto;margin-right:auto}
+.tb .pa-tete{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:24px}
+.tb .pa-tete .t-titre{margin:0}
+.tb .pa-bouton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 24px;border:1px solid var(--noir);border-radius:999px;background:transparent;color:var(--noir);font:inherit;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;text-decoration:none;transition:background-color .25s,color .25s}
+.tb .pa-bouton:hover,.tb .pa-bouton:focus-visible{background:var(--noir);color:var(--blanc)}
+.tb .pa-resume{display:grid;grid-template-columns:220px minmax(0,1fr);gap:44px;align-items:center;padding:28px 36px;margin-bottom:22px;background:var(--blanc);border:1px solid var(--trait);border-radius:14px}
+.tb .pa-note strong{display:block;font-family:var(--titre);font-weight:400;font-size:52px;line-height:1.1}
+.tb .pa-note small{font-family:var(--texte);font-size:18px;color:var(--gris);margin-left:6px}
+.tb .pa-note .tb-etoiles svg{width:22px;height:22px}
+.tb .pa-note p{margin:8px 0 0;font-size:13px;color:var(--gris)}
+.tb .pa-barres>div{display:grid;grid-template-columns:34px 1fr 44px;align-items:center;gap:12px;margin:8px 0;font-size:13px}
+.tb .pa-barre{height:7px;border-radius:5px;background:#e9e8de;overflow:hidden}
+.tb .pa-barre i{display:block;height:100%;border-radius:5px;background:#315e49}
+.tb .pa-barres small{text-align:right;color:var(--gris)}
+.tb .pa-grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.tb .pa-carte{display:flex;flex-direction:column;gap:12px;margin:0;padding:22px;background:var(--blanc);border:1px solid var(--trait);border-radius:12px}
+.tb .pa-carte[hidden]{display:none}
+.tb .pa-carte .tb-etoiles svg{width:18px;height:18px}
+.tb .pa-carte blockquote{margin:0;font-size:14.5px;line-height:1.6;overflow-wrap:anywhere}
+.tb .pa-carte figcaption{padding-top:12px;border-top:1px solid var(--trait);font-size:13px;font-weight:600}
+.tb .pa-plus{display:flex;margin:26px auto 0}
+.tb .pa-plus[hidden]{display:none}
+.tb .pa-form{margin-top:26px;background:var(--blanc);border:1px solid var(--trait);border-radius:12px;overflow:hidden}
+.tb .pa-form>summary{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 24px;list-style:none;cursor:pointer;font-weight:600;font-size:15px}
+.tb .pa-form>summary::-webkit-details-marker{display:none}
+.tb .pa-form>summary span{font-size:24px;font-weight:400;transition:transform .2s}
+.tb .pa-form[open]>summary span{transform:rotate(45deg)}
+.tb .pa-formulaire{padding:0 24px 24px}
+.tb .pa-champs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tb .pa-formulaire label{display:flex;flex-direction:column;gap:8px;margin-bottom:16px;font-size:13px;font-weight:600}
+.tb .pa-formulaire input,.tb .pa-formulaire select,.tb .pa-formulaire textarea{width:100%;min-height:46px;padding:11px 12px;border:1px solid var(--trait);border-radius:8px;background:var(--blanc);color:var(--noir);font:inherit;font-size:16px;font-weight:400}
+.tb .pa-formulaire textarea{resize:vertical}
+.tb .pa-mention{margin:0 0 16px;font-size:12px;color:var(--gris)}
+.tb .pa-envoyer{min-height:46px;padding:10px 28px;border:0;border-radius:4px;background:var(--noir);color:var(--blanc);font:inherit;font-weight:600;cursor:pointer}
+.tb .pa-merci{padding:14px 16px;margin:0 0 16px;border-radius:8px;background:var(--creme)}
+@media (max-width:1023px){.tb .pa-grille{grid-template-columns:repeat(2,minmax(0,1fr))}.tb .pa .h32{font-size:24px}}
+@media (max-width:640px){.tb .pa{padding:40px 16px 44px}.tb .pa-tete{flex-direction:column;align-items:flex-start;gap:14px}
+.tb .pa-resume{grid-template-columns:1fr;gap:18px;padding:22px}.tb .pa-note{text-align:center}
+.tb .pa-grille{grid-template-columns:1fr;gap:12px}.tb .pa-champs{grid-template-columns:1fr;gap:0}
+.tb .pa-form>summary{padding:0 18px}.tb .pa-formulaire{padding:0 18px 20px}}

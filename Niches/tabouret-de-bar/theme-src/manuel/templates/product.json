@@ -67,6 +67,12 @@
       "type": "tb-p-faq",
       "settings": {}
     },
+    "avis_produit": {
+      "type": "tb-p-avis-produit",
+      "settings": {
+        "titre": "Avis clients sur ce modèle"
+      }
+    },
     "barre": {
       "type": "tb-reassurance",
       "settings": {}
@@ -80,6 +86,7 @@
     "compare",
     "aimerez",
     "faq",
+    "avis_produit",
     "barre"
   ]
 }

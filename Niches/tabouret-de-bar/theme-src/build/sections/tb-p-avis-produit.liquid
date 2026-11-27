@@ -1,0 +1,89 @@
+{%- comment -%}
+  Avis du modèle, tout en bas de la fiche (Raji, 2026-11-27 : « les avis des produits, produit par produit,
+  tout en bas »). Présentation reprise de la section avis de Tildane : note sur 5, barres par étoile, cartes,
+  « Voir plus d'avis » par 6, « Écrire un avis » par le formulaire de contact.
+  Données : metafield JSON tbar.avis posé par _Scripts/tb_avis_fiches.py
+  {"repartition": {"5": 83, ...}, "avis": [{"e": 5, "t": "texte", "n": "Mariam H."}]}.
+  Note et nombre d'avis = ceux des étoiles sous le titre (tbar.note, tbar.nb_avis). Sans avis : rien.
+  Pas de date, pas de pays, pas d'origine affichée, pas de JSON-LD.
+{%- endcomment -%}
+{%- liquid
+  assign av = product.metafields.tbar.avis.value
+  assign note = product.metafields.tbar.note.value
+  assign nb = product.metafields.tbar.nb_avis.value
+-%}
+{%- if av and av.avis.size > 0 -%}
+<section class="pa" id="avis-produit" aria-labelledby="pa-titre">
+  <div class="pa-tete">
+    <h2 id="pa-titre" class="t-titre h32">{{ section.settings.titre | escape }}</h2>
+    <a class="pa-bouton" href="#pa-form" data-pa-ecrire>Écrire un avis</a>
+  </div>
+  {%- if note and nb > 0 -%}
+    {%- assign note_txt = note | round: 1 | append: '' | replace: '.', ',' -%}
+    <div class="pa-resume">
+      <div class="pa-note">
+        <strong>{{ note_txt }}<small>/5</small></strong>
+        <span role="img" aria-label="Note de {{ note_txt }} sur 5">{% render 'tb-etoiles', note: note %}</span>
+        <p>Basé sur {{ nb }} avis</p>
+      </div>
+      <div class="pa-barres" aria-label="Répartition des notes">
+        {%- for e in (1..5) reversed -%}
+          {%- assign k = e | append: '' -%}
+          {%- assign pct = av.repartition[k] | default: 0 -%}
+          <div><span>{{ e }} <span aria-hidden="true">★</span></span><span class="pa-barre"><i style="width:{{ pct }}%"></i></span><small>{{ pct }} %</small></div>
+        {%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+  <div class="pa-grille">
+    {%- for a in av.avis -%}
+      <figure class="pa-carte" data-pa-carte{% if forloop.index > 6 %} hidden{% endif %}>
+        <span role="img" aria-label="Note de {{ a.e }} sur 5">{% render 'tb-etoiles', note: a.e %}</span>
+        <blockquote>{{ a.t | escape | newline_to_br }}</blockquote>
+        <figcaption>{{ a.n | escape }}</figcaption>
+      </figure>
+    {%- endfor -%}
+  </div>
+  {%- if av.avis.size > 6 -%}<button type="button" class="pa-bouton pa-plus" data-pa-plus>Voir plus d'avis</button>{%- endif -%}
+  <details class="pa-form" id="pa-form">
+    <summary>Écrire un avis<span aria-hidden="true">+</span></summary>
+    {%- form 'contact', id: 'AvisClient', class: 'pa-formulaire' -%}
+      {%- if form.posted_successfully? -%}<p class="pa-merci">Merci ! Votre avis a bien été envoyé. Il sera relu avant publication.</p>{%- endif -%}
+      <input type="hidden" name="contact[Produit]" value="{{ product.title | escape }}">
+      <input type="hidden" name="contact[URL du produit]" value="{{ shop.url }}{{ product.url }}">
+      <div class="pa-champs"><label>Nom<input type="text" name="contact[name]" autocomplete="name" required></label><label>E-mail<input type="email" name="contact[email]" autocomplete="email" required></label></div>
+      <label>Votre note<select name="contact[Note]" required><option value="">Choisissez le nombre d'étoiles</option><option value="5">5 / 5</option><option value="4">4 / 5</option><option value="3">3 / 5</option><option value="2">2 / 5</option><option value="1">1 / 5</option></select></label>
+      <label>Votre avis<textarea name="contact[body]" rows="4" required></textarea></label>
+      <p class="pa-mention">Votre adresse e-mail n'est pas affichée. Les avis sont relus avant publication.</p>
+      <button type="submit" class="pa-envoyer">Envoyer mon avis</button>
+    {%- endform -%}
+  </details>
+</section>
+<script>
+  (function () {
+    var r = document.getElementById('avis-produit'); if (!r) return;
+    var plus = r.querySelector('[data-pa-plus]');
+    if (plus) plus.addEventListener('click', function () {
+      var caches = r.querySelectorAll('[data-pa-carte][hidden]');
+      for (var i = 0; i < caches.length && i < 6; i++) caches[i].hidden = false;
+      if (caches.length <= 6) plus.hidden = true;
+    });
+    var ecrire = r.querySelector('[data-pa-ecrire]'), panneau = r.querySelector('.pa-form');
+    if (ecrire && panneau) ecrire.addEventListener('click', function () { panneau.open = true; });
+    if (panneau && (/AvisClient/.test(location.hash) || /contact_posted=true/.test(location.search))) panneau.open = true;
+  })();
+</script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Avis du produit (bas de fiche)",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre", "default": "Avis clients sur ce modèle" }
+  ],
+  "presets": [
+    { "name": "Avis du produit (bas de fiche)" }
+  ]
+}
+{% endschema %}
