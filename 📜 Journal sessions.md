@@ -21,7 +21,11 @@ updated: 2026-11-16
   - Description passée de 158 à environ 300 mots, 9 `<strong>`. Mots sémantiques posés : bleu marine, bleu ciel, bleu nuit, velours, profondeur, bord de mer, bois clair, laiton doré, cuisine blanche, élégance.
   - Devinettes 7/7 du premier coup : « velours bleu roi » posé d'avance dans les sections dossier et réglage, et « perché devant le comptoir ». Accroche, FAQ et puces intactes.
   - Maillage fait, vérification « ok ».
-- **Indexation (étape 13)** : reportée, la dernière demande date de moins de 24 h (code 4).
+- **Indexation (étape 13)** : reportée à 11 h, la dernière demande date de moins de 24 h (code 4).
+  - Cause : les 24 h partaient de la FIN de la fournée d'hier (13 h 57), qui dure ~3 h. Le robot de 10 h 47 sautait donc un jour sur deux.
+  - Corrigé (commit 161470d1, test `test_24_h_comptees_depuis_le_debut_de_la_derniere_fournee`) : les 24 h partent de la 1re demande de la dernière fournée. Recette étape 13 mise à jour.
+  - Fournée lancée à 11 h 20, « Quota dépassé » à 13 h 37 sur 51 URL : 7 demandées (dont bleu roi et vert olive, produits du jour), 11 déjà sur Google, 5 erreurs après 2 essais, 26 « délai dépassé » (inspection jamais ouverte).
+  - Bilan : 32 produits sur Google sur 135, 18 demandés, 85 restants.
 - **Prochain article** : n° 3, « Quelle hauteur de tabouret pour un bar de 110 cm ? ».
 
 ## [2026-11-26] — Tabouret de bar : article n° 4 du robot blog et produit du jour n° 3 (matin, PC)
