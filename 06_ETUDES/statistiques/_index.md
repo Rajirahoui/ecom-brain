@@ -65,6 +65,8 @@ tags: [etudes, statistiques]
 
 **Forme d'exercice annoncée en classe (cours 02)** : on reçoit les deux premières colonnes d'un tableau (xᵢ, nᵢ) et on calcule le reste (Nᵢ, fᵢ, Fᵢ, centres, amplitudes, densités). Fréquences en %, deux décimales.
 
+⚠️ **À demander** : le corrigé de l'énoncé 2 (éprouvettes, syllabus) écrit « Moyenne = 169/50 = 3,38 ⇒ 4 chocs », sans expliquer le passage à 4. La même solution garde « en moyenne de 3,38 » dans la phrase de l'écart-type. En attendant la réponse, écrire 3,38 chocs (règle des deux décimales, cours 04).
+
 → Conséquence pour les révisions : savoir calculer ne suffit pas. Chaque résultat doit être **interprété en une phrase** (le syllabus donne le gabarit de ces phrases dans chaque corrigé).
 
 ## Points faibles
@@ -80,3 +82,10 @@ _Alimenté à chaque session d'apprentissage._
 | Compte mal les classes (8 au lieu de 7) — compter les lignes du tableau **sans** l'en-tête ni le Total | 02 | 2026-09-26 | |
 | Croit que la longueur de référence = « la première classe en général » — c'est le **PGCD**, ni la première ni forcément la plus petite, et **pas forcément une longueur du tableau** (énoncé 3 voitures : 500, aucune classe ne fait 500) | 02 | 2026-09-26 | |
 | Raisonne « continue **car** quantitatif » — quantitatif ne dit pas continu : un quantitatif est discret OU continu. Continu = infinité de valeurs dans un intervalle (son image « il peut y avoir des virgules » est juste, mais écrire la définition en copie) | 01 | 2026-09-26 | |
+| Ne savait pas reconnaître brute / distribuée — **liste de nombres = brute · tableau avec une colonne nᵢ = distribuée** (exemple des frères et sœurs) | 02 | 2026-11-26 | |
+| Mélange petit fᵢ et grand Fᵢ, et l'ordre des colonnes — ordre du syllabus (énoncé 1, q. 5) : **xᵢ → nᵢ → Nᵢ → fᵢ → Fᵢ** ; fᵢ = nᵢ ÷ n × 100 (ligne seule), Fᵢ = Nᵢ ÷ n × 100 (cumul). « Grand = grandit » | 02 | 2026-11-26 | |
+| Ne visualisait pas le **diagramme des fréquences cumulées** (escalier : xᵢ en abscisse, Fᵢ en ordonnée, paliers horizontaux) | 02 | 2026-11-26 | |
+| Parle de « médiane arithmétique » — *arithmétique* = la **moyenne**. Médiane discrète = **je lis** dans Fᵢ ; continue = **je calcule** (interpolation) | 03 | 2026-11-26 | |
+| Lit C3 = 30 % — **C : le nombre est le %** (C30 = 30 %, C3 = 3 %) · D : × 10 · Q : × 25 | 05 | 2026-11-26 | |
+| Donne **nᵢ au lieu de xᵢ** (C30 = « 16 » au lieu de 2 chocs) — la réponse se lit toujours dans la **1ʳᵉ colonne xᵢ** ; les autres servent à trouver la ligne | 05 | 2026-11-26 | |
+| Lit nᵢxᵢ comme « nᵢ **plus** xᵢ divisé par 50 » — lettres collées = **fois** ; additionner la colonne (Σ), puis ÷ n **une seule fois** | 04 | 2026-11-26 | |

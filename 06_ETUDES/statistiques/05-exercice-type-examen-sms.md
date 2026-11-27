@@ -139,6 +139,18 @@ Demandée en dernier. La classe dit l'avoir calculée. ⚠️ [doute : le résul
 - **Seuil « les X % qui en ont le plus »** : les Fᵢ comptent depuis le bas. Les 60 % du haut commencent après les 40 % du bas ⚠️ (calcul reconstruit).
 - **Mode** : la valeur au plus grand nᵢ. **Moyenne** : x̄ = Σ nᵢxᵢ / n.
 
+**Trucs de la révision du 2026-11-26** (énoncé 2 du syllabus, les éprouvettes, refait pas à pas) :
+- **Brute ou distribuée** : une liste de nombres = brute ; un tableau avec une colonne nᵢ = distribuée.
+- **Ordre des colonnes** (syllabus, énoncé 1, q. 5) : xᵢ → nᵢ → Nᵢ → fᵢ → Fᵢ. Petit fᵢ = nᵢ ÷ n × 100 (la ligne seule) ; grand Fᵢ = Nᵢ ÷ n × 100 (le cumul). **Grand = grandit** : les colonnes en majuscule ne font que monter. Ligne Total : n sous nᵢ, 100 % sous fᵢ, vide sous Nᵢ et Fᵢ.
+- **La réponse se lit toujours dans la 1ʳᵉ colonne xᵢ.** Les autres colonnes servent à trouver la ligne. (Piège : répondre 16, le nᵢ, au lieu de 2 chocs.)
+- **Discrète = je lis** dans Fᵢ ; **continue = je calcule** (interpolation, chapitre 03).
+- **Lettres** : C = le nombre est le % (C30 = 30 %, C3 = 3 %) · D = × 10 (D7 = 70 %) · Q = × 25 (Q3 = 75 %). Médiane = C50 = D5 = Q2.
+- **nᵢxᵢ** : lettres collées = fois. Additionner la colonne, puis diviser par n **une seule fois**.
+- **Quel graphique** : « où tu lis, tu traces ». Médiane, C, D, Q → escalier des fréquences cumulées (Fᵢ). Mode → bâtonnets non collés (nᵢ). Moyenne → polygone des effectifs (nᵢ). Colonne cumulée (grand) = escalier ; pas cumulée (petit) = bâtonnets.
+- **Axes** : x en bas, le combien en haut. xᵢ toujours sur l'axe horizontal.
+- **Escalier** : chaque point pousse un palier plat vers la droite jusqu'à la valeur suivante. Lecture : horizontale depuis 50 % (ou 30 %…) jusqu'à la marche qui passe au-dessus, puis descendre et lire xᵢ. Modèle tracé : `06_ETUDES/statistiques/figures/eprouvettes-escalier-frequences-cumulees.pdf`.
+- **Forme** : ranger Mo, Mé, x̄. La moyenne part du côté aplati (Mo < Mé < x̄ → aplati à droite).
+
 ## À retenir par cœur
 
 - **L'effectif total se note n**, sans indice : l'indice i dit à quelle ligne on est.
