@@ -84,7 +84,7 @@ Après le produit du jour, même si les étapes d'avant ont échoué. But : tous
 
 - Outils : `_Scripts/tb_indexation.py` (liste du jour, bilan) et `_Scripts/gsc_indexer.mjs` (le robot qui clique dans la Search Console).
 - Registre : `Niches/tabouret-de-bar/indexation-google.tsv` (quand en UTC, URL, état, résultat). Une page déjà sur Google ou déjà demandée sort de la liste.
-- Ordre : la page plan du site d'abord (elle relie tous les produits), puis les produits du plus récent au plus ancien. Le produit du jour passe donc en tête le lendemain.
+- Ordre : **en priorité ce que le robot a publié** (Raji, 27/11 : « il doit indexer en priorité le blog qu'il a publié et le prod qu'il a publié »), jour par jour du plus récent au plus ancien, l'article (`articles/*/article.json`, champ `url`) puis le produit du jour (`produits-du-jour.json`). Ensuite la page plan du site (elle relie tous les produits), puis les autres produits du plus récent au plus ancien. L'article et le produit du jour passent donc en tête de la fournée du jour même.
 
 1. **Liste** : `python -I _Scripts/tb_indexation.py liste <urls.txt>`.
    - Code 4 : la 1re demande de la dernière fournée date de moins de 24 h. L'étape s'arrête. (Compter depuis la fin de la fournée, ~3 h plus tard, faisait sauter un jour sur deux : corrigé le 27/11.)

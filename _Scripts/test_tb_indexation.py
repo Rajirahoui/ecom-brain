@@ -67,3 +67,42 @@ def test_bilan():
                 _ligne(f"{B}/products/b", "absente", "")]
     produits = [{"handle": h, "publishedAt": "2026-11-20T10:00:00Z"} for h in "abc"]
     assert ix.bilan(produits, registre) == {"produits": 3, "sur_google": 1, "demandes": 0, "pas_encore_vus": 1, "restants": 2}
+
+
+def _robot(tmp_path, articles, produits_du_jour):
+    """Fabrique le dossier du robot blog : articles/<date>-<handle>/article.json et produits-du-jour.json."""
+    import json
+    for date, handle in articles:
+        d = tmp_path / "articles" / f"{date}-{handle}"
+        d.mkdir(parents=True)
+        (d / "article.json").write_text(json.dumps({"handle": handle, "url": f"{B}/blogs/actualites/{handle}"}),
+                                        encoding="utf-8")
+    (tmp_path / "produits-du-jour.json").write_text(
+        json.dumps([{"date": date, "handle": h} for date, h in produits_du_jour]), encoding="utf-8")
+    return tmp_path
+
+
+def test_pages_du_robot_article_puis_produit_du_jour_le_plus_recent_d_abord(tmp_path):
+    """Raji, 27/11 : indexer en priorité l'article et le produit que le robot a publiés."""
+    robot = _robot(tmp_path, [("2026-11-26", "art-26"), ("2026-11-27", "art-27")],
+                   [("2026-11-26", "prod-26"), ("2026-11-27", "prod-27")])
+    assert ix.pages_du_robot(robot) == [f"{B}/blogs/actualites/art-27", f"{B}/products/prod-27",
+                                        f"{B}/blogs/actualites/art-26", f"{B}/products/prod-26"]
+
+
+def test_pages_du_robot_sans_dossier(tmp_path):
+    assert ix.pages_du_robot(tmp_path / "absent") == []
+
+
+def test_liste_met_les_pages_du_robot_avant_le_plan_du_site():
+    produits = [{"handle": "autre", "publishedAt": "2026-11-26T10:00:00Z"},
+                {"handle": "prod-27", "publishedAt": "2026-11-20T10:00:00Z"}]
+    robot = [f"{B}/blogs/actualites/art-27", f"{B}/products/prod-27"]
+    assert ix.construire_liste(produits, [], robot) == [f"{B}/blogs/actualites/art-27", f"{B}/products/prod-27",
+                                                        ix.PLAN, f"{B}/products/autre"]
+
+
+def test_liste_retire_les_pages_du_robot_deja_sur_google_ou_demandees():
+    robot = [f"{B}/blogs/actualites/art-27", f"{B}/blogs/actualites/art-26"]
+    registre = [_ligne(f"{B}/blogs/actualites/art-26", "absente", "demandée")]
+    assert ix.construire_liste([], registre, robot) == [f"{B}/blogs/actualites/art-27", ix.PLAN]

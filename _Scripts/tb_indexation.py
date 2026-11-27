@@ -7,7 +7,8 @@ Console ouverte dans le Chrome debug 9260 et écrit chaque résultat dans le reg
     python -I _Scripts/tb_indexation.py liste <urls.txt>   liste du jour ; code 4 = moins de 24 h depuis le début de la dernière fournée
     python -I _Scripts/tb_indexation.py bilan              produits sur Google, demandés, restants
 
-Ordre : la page plan du site d'abord (elle relie tous les produits), puis les produits les plus récents.
+Ordre : d'abord ce que le robot blog a publié (Raji, 27/11), jour par jour du plus récent au plus ancien, l'article
+puis le produit du jour ; ensuite la page plan du site (elle relie tous les produits), puis les produits les plus récents.
 Sortent de la liste : ce que le registre dit déjà sur Google ou déjà demandé. Les essais ratés y restent.
 """
 from __future__ import annotations
@@ -23,6 +24,7 @@ sys.path.insert(0, str(ICI))  # python -I n'ajoute pas le dossier du script
 BOUTIQUE = "https://le-tabouret-de-bar.com"
 PLAN = f"{BOUTIQUE}/pages/plan-du-site"
 REGISTRE = ICI.parent / "Niches/tabouret-de-bar/indexation-google.tsv"
+ROBOT_BLOG = ICI.parent / "Niches/tabouret-de-bar/blog"  # articles/<date>-<handle>/article.json + produits-du-jour.json
 CHAMPS = ("quand", "url", "etat", "resultat")
 # Résultats d'une demande envoyée (réussie ou non) : chacun entame le quota des 24 h.
 TENTATIVES = ("demandée", "QUOTA", "erreur")
@@ -53,10 +55,27 @@ def _url(handle: str) -> str:
     return f"{BOUTIQUE}/products/{handle}"
 
 
-def construire_liste(produits: list[dict], registre: list[dict]) -> list[str]:
+def pages_du_robot(dossier: Path = ROBOT_BLOG) -> list[str]:
+    """Pages publiées par le robot blog, la plus récente d'abord : chaque jour l'article, puis le produit du jour.
+    Raji, 27/11 : « il doit indexer en priorité le blog qu'il a publié et le prod qu'il a publié »."""
+    jours: dict[str, list[str]] = {}
+    for f in sorted((dossier / "articles").glob("*/article.json")):
+        url = json.loads(f.read_text(encoding="utf-8")).get("url")
+        if url:
+            jours.setdefault(f.parent.name[:10], []).append(url)
+    registre = dossier / "produits-du-jour.json"
+    if registre.exists():
+        for e in json.loads(registre.read_text(encoding="utf-8")):
+            if e.get("handle"):
+                jours.setdefault(e["date"], []).append(_url(e["handle"]))
+    return [u for jour in sorted(jours, reverse=True) for u in jours[jour]]
+
+
+def construire_liste(produits: list[dict], registre: list[dict], prioritaires: list[str] = ()) -> list[str]:
     recents = sorted(produits, key=lambda p: p["publishedAt"], reverse=True)
     exclues = _sur_google(registre) | _demandees(registre)
-    return [u for u in [PLAN] + [_url(p["handle"]) for p in recents] if u not in exclues]
+    ordre = list(prioritaires) + [PLAN] + [_url(p["handle"]) for p in recents]
+    return [u for u in dict.fromkeys(ordre) if u not in exclues]
 
 
 def peut_demander(registre: list[dict], maintenant: datetime) -> bool:
@@ -105,7 +124,7 @@ def main(argv: list[str]) -> int:
         if not peut_demander(registre, datetime.now(timezone.utc)):
             print("Dernière demande il y a moins de 24 h : on attend (quota de la Search Console).")
             return 4
-        urls = construire_liste(produits_en_ligne(), registre)
+        urls = construire_liste(produits_en_ligne(), registre, pages_du_robot())
         Path(argv[1]).write_text("\n".join(urls) + "\n", encoding="utf-8")
         print(f"{len(urls)} page(s) à traiter -> {argv[1]}")
         return 0
