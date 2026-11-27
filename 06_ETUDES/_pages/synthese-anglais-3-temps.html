@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anglais : les 3 temps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study sheet: calm, exact, one colour per tense from top to bottom
+   IDEA a timeline ruler: the past on the left, NOW as a hard line, the future faded on the right
+   PICTURE three lanes on one timeline: a closed dot (simple past), an open period touching now (present perfect), a long bar running into now (present perfect continuous)
+   COLOUR white ground, ink, deep raspberry header field; blue = simple past, raspberry = present perfect, orange = present perfect continuous
+   TYPE Inter Tight display + Inter text
+   LAYOUT laptop: title band, full-width timeline, then the 5 steps; phone: title, timeline, steps */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121316);
+--ink:light-dark(#16171d,#eceaf0);
+--muted:light-dark(#5a5d6b,#a7a9b6);
+--line:light-dark(#dcdde3,#30323a);
+--soft:light-dark(#f6f5f8,#191a1f);
+--head:light-dark(#7d0f3f,#3a0b20);
+--sp:light-dark(#2b59c3,#6f93f5);
+--pp:light-dark(#c2185b,#f0609a);
+--ppc:light-dark(#d97706,#d08a12);
+--spbg:light-dark(#e6edfb,#1a2340);
+--ppbg:light-dark(#fbe4ee,#3a1526);
+--ppcbg:light-dark(#fdf0dc,#33240c);
+--ok:light-dark(#1b6b3a,#6fd39a);
+--warn:light-dark(#844800,#ffb866);
+--warnbg:light-dark(#fff4e1,#2a2013)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,Arial,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,48px)}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:8px}
+h3{font-size:18px;margin:0 0 8px}
+p{margin:0 0 10px}
+ul,ol{margin:0;padding-left:1.25em}
+li{margin:3px 0}
+.band{padding:clamp(26px,4vw,52px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--head);color:#fff;padding-bottom:26px}
+header p{color:#ffd9e8;max-width:74ch;margin:12px 0 0}
+nav{background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+@media(min-width:900px){nav{position:sticky;top:0}}
+.scroll{overflow-x:auto}
+nav .scroll{display:flex;gap:2px;padding:6px max(5vw,16px)}
+nav a{flex:none;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--soft);outline:2px solid var(--pp);outline-offset:-2px}
+.fig{position:relative;min-height:450px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tl{border:1px solid var(--line);border-radius:14px;padding:8px 10px;background:var(--bg)}
+.lead{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}}
+.lead p{margin:0;font-size:15px}
+.lead b{display:block;font-size:16px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:baseline}
+.sp{color:var(--sp)}.pp{color:var(--pp)}.ppc{color:var(--ppc)}
+.bsp{background:var(--sp)}.bpp{background:var(--pp)}.bppc{background:var(--ppc)}
+.alt{background:var(--soft)}
+section h2+p{color:var(--muted);max-width:75ch}
+.steps{list-style:none;padding:0;margin:14px 0 0;counter-reset:s;display:grid;grid-template-columns:minmax(0,1fr);gap:0 24px}
+@media(min-width:1000px){.steps{grid-template-columns:repeat(5,minmax(0,1fr))}.steps>li{grid-template-columns:minmax(0,1fr);gap:8px}}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:700;font-family:"Inter Tight",Inter,sans-serif}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:15px}
+.q{display:grid;gap:10px;margin-top:16px}
+.q div{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:center;border-radius:12px;padding:12px 16px;border:1px solid var(--line);background:var(--bg)}
+@media(max-width:640px){.q div{grid-template-columns:minmax(0,1fr);gap:4px}}
+.q b{font-size:17px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:16px;margin-top:14px}
+.pan{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
+.pan h3{display:flex;align-items:center}
+.f{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px 10px;margin:8px 0 12px;font-size:15px}
+.f span:nth-child(odd){font-weight:700;font-size:18px;line-height:1.3}
+.f code{font:600 15px/1.4 Inter,Arial,sans-serif}
+.ex{font-style:italic}
+.kw{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.kw span{border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600;white-space:nowrap}
+.kw.sp span{background:var(--spbg);color:var(--ink)}
+.kw.pp span{background:var(--ppbg);color:var(--ink)}
+.kw.ppc span{background:var(--ppcbg);color:var(--ink)}
+table{border-collapse:collapse;font-size:15px;margin:6px 0}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:700}
+td.n{white-space:nowrap}
+.tag{display:inline-block;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:700;color:#fff;white-space:nowrap}
+.say{margin-top:12px;border-left:4px solid var(--pp);padding:4px 0 4px 12px}
+.say p{margin:0 0 6px}
+.say i{color:var(--muted);font-style:normal;font-weight:600}
+.warn{background:var(--warnbg);border-radius:8px;padding:8px 12px;font-size:15px;margin-top:12px}
+.warn b{color:var(--warn)}
+.bad{color:var(--pp);text-decoration:line-through;text-decoration-thickness:1.5px}
+.good{color:var(--ok);font-weight:700}
+.chk{columns:2 20em;column-gap:32px}
+.chk li{break-inside:avoid;margin-bottom:8px}
+svg text{font:14px Inter,Arial,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+svg .t{font-weight:700;font-size:15px}
+svg .m{fill:var(--muted);font-size:13px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted);font-weight:600}}
+@media print{:root{color-scheme:light}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}nav{display:none}.pan,figure,.paper,.tl,.q div,.warn,.say,tr,.steps li,.lead p{break-inside:avoid}h2,h3{break-after:avoid}.band{padding:22px 16px}}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<h1>Anglais : simple past, present perfect, present perfect continuous</h1>
+<p>Les 3 temps que l'exercice 7 du syllabus de grammaire mélange (p. 29). Sources : syllabus ch. 4.1, 4.3 et 4.4 (p. 15 à 30), cours du 25/11 (les réussites d'une entreprise) et du 26/11 (Duolingo, Have you ever).</p>
+</div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+<a href="#etapes">Les étapes</a><a href="#formes">Les formes</a><a href="#for">For, since, been</a><a href="#cours">Le cours du 25/11</a><a href="#exo">Exercice 7</a><a href="#verbes">Verbes irréguliers</a><a href="#pieges">Pièges</a>
+</div></nav>
+
+<section class="band">
+<div class="wrap">
+<div class="tl"><div class="fig"><svg id="tl" role="img" aria-label="Ligne du temps : simple past dans une période finie, present perfect dans une période ouverte jusqu'à maintenant, present perfect continuous comme une action longue qui dure jusqu'à maintenant"></svg></div></div>
+<div class="lead">
+<p><b class="sp"><span class="sw bsp"></span>Simple past</b>Un moment <b style="display:inline">précis</b>, dans une période <b style="display:inline">finie</b>. On insiste sur le moment. <span class="ex">I broke my arm yesterday.</span></p>
+<p><b class="pp"><span class="sw bpp"></span>Present perfect</b>Un moment <b style="display:inline">pas précisé</b>, dans une période <b style="display:inline">pas finie</b>, ou qui vient de se terminer. On insiste sur la conséquence maintenant. <span class="ex">I have broken my arm, so I cannot play tennis.</span></p>
+<p><b class="ppc"><span class="sw bppc"></span>Present perfect continuous</b>Une action qui a commencé dans le passé et dure <b style="display:inline">jusqu'à maintenant</b>, peut-être après. On insiste sur la <b style="display:inline">durée</b>. <span class="ex">He has been sleeping for hours.</span></p>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="etapes">
+<div class="wrap">
+<h2>Les 5 étapes pour choisir le temps</h2>
+<p>Conseil de la prof (25/11) : lire la phrase jusqu'au bout sans aller vite, parce que les indices sont mis exprès dans la phrase.</p>
+<ol class="steps">
+<li><div><b>Lire la phrase jusqu'au bout</b><span>L'indice est souvent à la fin : <i>yesterday</i>, <i>since 1970</i>, <i>yet</i>.</span></div></li>
+<li><div><b>Entourer l'indice de temps</b><span>Un mot-clé (tableau des formes plus bas) ou le contexte : <i>Then</i>, <i>this year</i>, une date.</span></div></li>
+<li><div><b>Poser les 3 questions, dans l'ordre</b><span>Moment précis et fini ? Sinon, durée qui continue ? Sinon, present perfect. Détail juste en dessous.</span></div></li>
+<li><div><b>Construire la forme</b><span>Sujet, auxiliaire, verbe. He, She, It : <b style="display:inline">has</b>. Irrégulier : 2ᵉ colonne au simple past, 3ᵉ colonne au present perfect.</span></div></li>
+<li><div><b>Relire par la fin</b><span>Un seul par verbe : un auxiliaire, une négation. Après <i>did</i>, verbe nu.</span></div></li>
+</ol>
+<div class="q">
+<div><b><span class="sw bsp"></span>1. Le moment est précis et terminé ?</b><span><i>yesterday, last week, … ago, in 2019, when…</i>, ou une suite d'actions finies → <b class="sp">simple past</b></span></div>
+<div><b><span class="sw bppc"></span>2. On parle d'une durée qui continue jusqu'à maintenant ?</b><span><i>for, since, how long</i> + une action qui dure (work, wait, sleep, read) → <b class="ppc">present perfect continuous</b></span></div>
+<div><b><span class="sw bpp"></span>3. Sinon : pas de moment précis, période pas finie, résultat visible</b><span><i>ever, never, already, yet, just, recently, today, this year, so far</i>, un nombre (three books) → <b class="pp">present perfect</b></span></div>
+</div>
+<div class="warn"><b>⚠️ Verbes d'état :</b> <i>know, be, like, want, understand…</i> ne se mettent pas en -ing (syllabus, présent continu, NB 1). Avec <i>for</i> ou <i>since</i>, ils restent au present perfect : <i>I have known him for 20 years</i> (exemple du syllabus). L'extension au present perfect continuous est ma déduction, à confirmer avec la prof.</div>
+</div>
+</section>
+
+<section class="band" id="formes">
+<div class="wrap">
+<h2>Les formes : la recette en pièces</h2>
+<p>Comme pour les questions : chaque pièce à sa place, une seule fois.</p>
+<div class="cols">
+<div class="pan">
+<h3 class="sp"><span class="sw bsp"></span>Simple past</h3>
+<div class="f">
+<span>+</span><code>sujet + verbe-ed (irrégulier : 2ᵉ colonne)</code>
+<span>?</span><code>(Wh-) + did + sujet + verbe nu</code>
+<span>−</span><code>sujet + didn't + verbe nu</code>
+</div>
+<p class="ex">We played tennis yesterday. · When did you see him? · I didn't see him last week.</p>
+<div class="kw sp"><span>yesterday</span><span>… ago</span><span>last week</span><span>last year</span><span>when</span><span>in 1998</span><span>for = pendant</span></div>
+<p style="font-size:15px">Orthographe : love → lov<b>ed</b> · carry → carr<b>ied</b> · admit → admi<b>tted</b>.</p>
+</div>
+<div class="pan">
+<h3 class="pp"><span class="sw bpp"></span>Present perfect</h3>
+<div class="f">
+<span>+</span><code>sujet + have / has + participe passé (3ᵉ colonne)</code>
+<span>?</span><code>(Wh-) + have / has + sujet + participe passé</code>
+<span>−</span><code>sujet + haven't / hasn't + participe passé</code>
+</div>
+<p class="ex">She has lost her wallet. · Have you finished your work yet? · He hasn't read this book.</p>
+<div class="kw pp"><span>ever</span><span>never</span><span>already</span><span>yet (question, négation)</span><span>just</span><span>recently</span><span>lately</span><span>today</span><span>this week, this year</span><span>so far</span><span>until now</span><span>since</span><span>for = depuis</span></div>
+</div>
+<div class="pan">
+<h3 class="ppc"><span class="sw bppc"></span>Present perfect continuous</h3>
+<div class="f">
+<span>+</span><code>sujet + have / has + been + verbe-ing</code>
+<span>?</span><code>(Wh-) + have / has + sujet + been + verbe-ing</code>
+<span>−</span><code>sujet + haven't / hasn't + been + verbe-ing (rare)</code>
+</div>
+<p class="ex">I have been working for hours. · Have you been sleeping for a long time? · I haven't been waiting for a long time.</p>
+<div class="kw ppc"><span>for</span><span>since</span><span>how long?</span></div>
+<p style="font-size:15px">Durée contre résultat : <i>I have been reading since eight o'clock</i> (la durée) ≠ <i>I have already read three books</i> (le résultat, au present perfect).</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="for">
+<div class="wrap">
+<h2>For, since, been ou gone : les trois pièges du syllabus</h2>
+<div class="cols">
+<div class="pan"><h3>« for » change de sens</h3>
+<p><span class="tag bsp">simple past</span> + for = <b>pendant</b>, c'est fini : <i>He lived in London for two years, then moved to Edinburgh.</i></p>
+<p><span class="tag bpp">present perfect</span> + for = <b>depuis</b>, ça dure encore : <i>I have known him for 20 years.</i></p></div>
+<div class="pan"><h3>« depuis » ne se traduit pas au présent</h3>
+<p>Il travaille depuis 2 heures · Cela fait 2 heures qu'il travaille · Il y a 2 heures qu'il travaille</p>
+<p>→ <i>He has been working for two hours.</i></p>
+<p style="font-size:15px">Dans les exemples du syllabus : <i>since</i> + le point de départ (since eight o'clock, since last week, since 1970) ; <i>for</i> + la durée (for hours, for 20 years).</p></div>
+<div class="pan"><h3>been ou gone</h3>
+<p><i>He has <b>been</b> to the cinema.</i> → il y est allé et il est revenu.</p>
+<p><i>He has <b>gone</b> to the cinema.</i> → il y est allé et il y est encore.</p>
+<p style="font-size:15px">Pour une expérience, c'est <i>been</i> : <i>Have you ever been to Mexico? No, never.</i></p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="cours">
+<div class="wrap">
+<h2>Le cours du 25/11 : les réussites d'une entreprise</h2>
+<p>La prof : le simple past, c'est une action passée terminée et ponctuelle. Le present perfect, c'est un changement qui a commencé dans le passé et qui se voit encore maintenant. « This year » : l'année n'est pas finie, les chiffres peuvent encore bouger, donc present perfect.</p>
+<div class="cols">
+<div class="pan"><h3>Les phrases modèles (tes notes, corrigées)</h3>
+<ul>
+<li><i>The company <b>has just launched</b> a new product.</i></li>
+<li><i>The company <b>has recently opened</b> a new outlet.</i></li>
+<li><i>The company <b>has increased</b> its profit this year.</i></li>
+<li><i>Duolingo <b>has become</b> one of the…</i> ⚠️ texte lu en classe, la suite de la phrase est mal captée</li>
+</ul>
+<p style="font-size:15px;margin-top:10px">Correction faite en classe : un record battu à un moment précis est un événement ponctuel → <span class="bad">has broken a record</span> <span class="good">broke a record</span>.</p>
+<p style="font-size:15px">Sujet = une entreprise (pas une personne) → <i>its</i>, jamais <span class="bad">her sales</span> ou <span class="bad">his sales</span> : <span class="good">its sales</span>.</p>
+<h3 style="margin-top:16px">Le 26/11 et l'examen</h3>
+<ul>
+<li><b>Questions sur Duolingo</b> (dites en français, traduction proposée) : How has Duolingo evolved since the launch of the app? · How has Duolingo used Duo and social media? · How has Duolingo expanded its activities beyond language learning?</li>
+<li><b>Have you ever</b> : Have you ever + participe passé (la 3ᵉ colonne). <i>Have you ever been on a boat?</i></li>
+<li><b>L'examen</b> (25/11) : des petites tâches de communication, une rédaction d'argumentation avec les temps et le vocabulaire nécessaires, comme la final task faite en classe.</li>
+</ul></div>
+<div class="pan"><h3>Le vocabulaire (« du vocabulaire précis » à l'examen)</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Anglais</th><th>Français</th></tr></thead>
+<tbody>
+<tr><td data-l="Anglais">to launch</td><td data-l="Français">lancer (un produit)</td></tr>
+<tr><td data-l="Anglais">to expand</td><td data-l="Français">se développer, s'étendre</td></tr>
+<tr><td data-l="Anglais">to increase / to decrease</td><td data-l="Français">augmenter / diminuer</td></tr>
+<tr><td data-l="Anglais">to receive an award</td><td data-l="Français">recevoir un prix</td></tr>
+<tr><td data-l="Anglais">to break a record (broke, broken)</td><td data-l="Français">battre un record</td></tr>
+<tr><td data-l="Anglais">the sales · to make a profit (made)</td><td data-l="Français">les ventes · faire des bénéfices</td></tr>
+<tr><td data-l="Anglais">to open an outlet</td><td data-l="Français">ouvrir un point de vente, un magasin d'usine</td></tr>
+<tr><td data-l="Anglais">to become sustainable (became, become)</td><td data-l="Français">devenir durable (écologique)</td></tr>
+<tr><td data-l="Anglais">to merge with · to invest in</td><td data-l="Français">fusionner avec · investir dans</td></tr>
+<tr><td data-l="Anglais">to strengthen · to struggle</td><td data-l="Français">renforcer · avoir des difficultés</td></tr>
+<tr><td data-l="Anglais">to undergo major changes</td><td data-l="Français">subir de grands changements</td></tr>
+</tbody></table></div></div>
+</div>
+
+</div>
+</section>
+
+<section class="band alt" id="exo">
+<div class="wrap">
+<h2>Les étapes appliquées : exercice 7, p. 29-30</h2>
+<p>Indice entouré, temps choisi, forme construite. Réponses à comparer au correctif que la prof publie à la fin du chapitre.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Phrase</th><th>Indice</th><th>Temps</th><th>Réponse</th></tr></thead>
+<tbody>
+<tr><td data-l="Phrase">1. My father (to smoke) 30 cigarettes a day for 25 years. Then his doctor (to tell) him that he should quit. That's what he (to do). He (not to smoke) ever since.</td><td data-l="Indice"><i>Then</i> : les 25 ans sont finis · <i>ever since</i></td><td data-l="Temps"><span class="tag bsp">simple past</span> ×3 puis <span class="tag bpp">present perfect</span></td><td data-l="Réponse" class="n"><b>smoked · told · did · hasn't smoked</b></td></tr>
+<tr><td data-l="Phrase">13. He (to write) a lot of letters yesterday.</td><td data-l="Indice">yesterday</td><td data-l="Temps"><span class="tag bsp">simple past</span></td><td data-l="Réponse" class="n"><b>wrote</b></td></tr>
+<tr><td data-l="Phrase">31. Last year Jim (to break) his leg.</td><td data-l="Indice">last year</td><td data-l="Temps"><span class="tag bsp">simple past</span></td><td data-l="Réponse" class="n"><b>broke</b></td></tr>
+<tr><td data-l="Phrase">17. Where's Tom? I (not to see) him today.</td><td data-l="Indice">today, pas fini</td><td data-l="Temps"><span class="tag bpp">present perfect</span></td><td data-l="Réponse" class="n"><b>haven't seen</b></td></tr>
+<tr><td data-l="Phrase">28. She (not to finish) her homework yet.</td><td data-l="Indice">yet</td><td data-l="Temps"><span class="tag bpp">present perfect</span></td><td data-l="Réponse" class="n"><b>hasn't finished</b></td></tr>
+<tr><td data-l="Phrase">23. My neighbours (just + to buy) a new car.</td><td data-l="Indice">just</td><td data-l="Temps"><span class="tag bpp">present perfect</span></td><td data-l="Réponse" class="n"><b>have just bought</b></td></tr>
+<tr><td data-l="Phrase">24. We (never + to be) in Switzerland.</td><td data-l="Indice">never, une expérience</td><td data-l="Temps"><span class="tag bpp">present perfect</span></td><td data-l="Réponse" class="n"><b>have never been</b></td></tr>
+<tr><td data-l="Phrase">10. I (to know) Edith since I was a child.</td><td data-l="Indice">since + know (verbe d'état)</td><td data-l="Temps"><span class="tag bpp">present perfect</span></td><td data-l="Réponse" class="n"><b>have known</b></td></tr>
+<tr><td data-l="Phrase">22. I (to wait) here for a long time.</td><td data-l="Indice">for + une action qui dure</td><td data-l="Temps"><span class="tag bppc">present perfect continuous</span></td><td data-l="Réponse" class="n"><b>have been waiting</b> ⚠️</td></tr>
+</tbody></table></div>
+<div class="warn"><b>⚠️ Phrase 22 :</b> <i>have waited</i> est aussi correct en grammaire. Le continuous insiste sur la durée, c'est le choix le plus probable : vérifier dans le correctif.</div>
+</div>
+</section>
+
+<section class="band" id="verbes">
+<div class="wrap">
+<h2>Les verbes irréguliers de ces phrases</h2>
+<p>Liste complète : syllabus p. 62. La 2ᵉ colonne sert au simple past, la 3ᵉ au present perfect et au « Have you ever ». Les verbes du vocabulaire du 25/11 sont presque tous réguliers (launched, opened, increased, invested, merged).</p>
+<div class="cols" id="irr"></div>
+</div>
+</section>
+
+<section class="band alt" id="pieges">
+<div class="wrap">
+<h2>Les pièges</h2>
+<ol class="chk">
+<li>Jamais un moment précis avec le present perfect : <span class="bad">I have seen him yesterday</span> → <span class="good">I saw him yesterday</span>.</li>
+<li>Après <i>did</i>, le verbe est nu : <span class="bad">Did you saw</span> → <span class="good">Did you see</span>. Pas <span class="bad">didn't went</span>.</li>
+<li>He, She, It, une entreprise : <span class="good">has</span>. <span class="bad">The company have</span> → <span class="good">The company has</span>.</li>
+<li>Un seul par verbe : un auxiliaire, une négation, un -s.</li>
+<li>Present perfect = have / has + 3ᵉ colonne, pas la 2ᵉ : <span class="bad">has broke</span> → <span class="good">has broken</span>.</li>
+<li>« depuis » → have / has (been), jamais le présent : <span class="bad">I work here since 2020</span> → <span class="good">I have worked here since 2020</span>.</li>
+<li><i>yet</i> en question et en négation, <i>already</i> en affirmation.</li>
+<li>Possessif d'une entreprise : <i>its</i>.</li>
+</ol>
+</div>
+</section>
+
+<script>
+{
+const irr = [
+  ['to be', 'was / were', 'been', 'être'], ['to become', 'became', 'become', 'devenir'], ['to break', 'broke', 'broken', 'casser'],
+  ['to buy', 'bought', 'bought', 'acheter'], ['to do', 'did', 'done', 'faire'], ['to eat', 'ate', 'eaten', 'manger'],
+  ['to forget', 'forgot', 'forgotten', 'oublier'], ['to go', 'went', 'gone', 'aller'], ['to have', 'had', 'had', 'avoir'],
+  ['to know', 'knew', 'known', 'savoir, connaître'], ['to lose', 'lost', 'lost', 'perdre'], ['to make', 'made', 'made', 'faire, fabriquer'],
+  ['to meet', 'met', 'met', 'rencontrer'], ['to see', 'saw', 'seen', 'voir'], ['to spend', 'spent', 'spent', 'passer du temps, dépenser'],
+  ['to take', 'took', 'taken', 'prendre'], ['to win', 'won', 'won', 'gagner'], ['to write', 'wrote', 'written', 'écrire']
+];
+const head = '<thead><tr><th>Infinitif</th><th class="sp">2ᵉ : simple past</th><th class="pp">3ᵉ : participe passé</th><th>Français</th></tr></thead>';
+const rows = a => a.map(r => `<tr><td class="n"><b>${r[0]}</b></td><td class="n sp">${r[1]}</td><td class="n pp"><b>${r[2]}</b></td><td>${r[3]}</td></tr>`).join('');
+document.getElementById('irr').innerHTML = [irr.slice(0, 9), irr.slice(9)].map(a => `<div class="scroll"><table>${head}<tbody>${rows(a)}</tbody></table></div>`).join('');
+
+const s = document.getElementById('tl');
+const draw = () => {
+  const W = s.clientWidth, H = s.clientHeight;
+  if (W < 10 || H < 10) return;
+  s.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const n = W < 560;
+  const L = 12, R = W - 12, now = L + (R - L) * (n ? 0.72 : 0.7);
+  const px = f => L + (now - L) * f;
+  const axY = H - 34, lane = (axY - 14) / 3;
+  let o = '';
+  o += `<rect x="${now}" y="4" width="${R - now}" height="${axY - 4}" style="fill:var(--soft)"/>`;
+  o += `<line x1="${L}" x2="${R}" y1="${axY}" y2="${axY}" style="stroke:var(--ink);stroke-width:2"/>`;
+  o += `<path d="M${R - 9} ${axY - 6}L${R} ${axY}L${R - 9} ${axY + 6}" style="fill:none;stroke:var(--ink);stroke-width:2"/>`;
+  o += `<line x1="${now}" x2="${now}" y1="4" y2="${axY + 8}" style="stroke:var(--ink);stroke-width:3"/>`;
+  o += `<text class="m" x="${L}" y="${axY + 24}">passé</text><text class="t" x="${now}" y="${axY + 25}" text-anchor="middle">maintenant</text>`;
+  if (!n) o += `<text class="m" x="${R}" y="${axY + 24}" text-anchor="end">futur</text>`;
+  const y0 = i => 14 + lane * i, mid = i => y0(i) + lane * 0.56;
+  const title = (i, c, t, k) => `<text class="t" x="${L}" y="${y0(i) + 16}" style="fill:var(--${c})">${t}</text><text class="m" x="${L}" y="${y0(i) + lane - 10}">${k}</text>`;
+  o += title(0, 'sp', 'Simple past', n ? 'yesterday · last… · … ago' : 'yesterday · last week · two years ago · in 2019 : une période finie');
+  const a0 = px(0.16), b0 = px(0.5);
+  o += `<rect x="${a0}" y="${mid(0) - 16}" width="${b0 - a0}" height="32" rx="6" style="fill:var(--spbg);stroke:var(--sp);stroke-width:1.5"/>`;
+  o += `<circle cx="${(a0 + b0) / 2}" cy="${mid(0)}" r="8" style="fill:var(--sp)"/>`;
+  o += `<text class="m" x="${b0 + 8}" y="${mid(0) + 5}">${n ? 'fini' : 'fini, loin de maintenant'}</text>`;
+  o += title(1, 'pp', 'Present perfect', n ? 'ever · never · yet · just · this year' : 'ever · never · already · yet · just · recently · this year · so far');
+  const a1 = px(0.42);
+  o += `<rect x="${a1}" y="${mid(1) - 16}" width="${now - a1}" height="32" rx="6" style="fill:var(--ppbg);stroke:var(--pp);stroke-width:1.5;stroke-dasharray:5 4"/>`;
+  const d1 = px(0.62);
+  o += `<circle cx="${d1}" cy="${mid(1)}" r="8" style="fill:var(--pp)"/><text x="${d1}" y="${mid(1) - 22}" text-anchor="middle" style="fill:var(--pp);font-weight:700">quand ?</text>`;
+  o += `<path d="M${d1 + 10} ${mid(1)}Q${(d1 + now) / 2} ${mid(1) + 26} ${now - 6} ${mid(1) + 4}" style="fill:none;stroke:var(--pp);stroke-width:2.5"/>`;
+  o += `<path d="M${now - 15} ${mid(1) + 1}L${now - 4} ${mid(1) + 4}L${now - 12} ${mid(1) + 12}" style="fill:none;stroke:var(--pp);stroke-width:2.5"/>`;
+  o += `<text x="${now + 10}" y="${mid(1) + 5}" style="fill:var(--pp);font-weight:700">${n ? 'résultat' : 'le résultat se voit'}</text>`;
+  o += title(2, 'ppc', 'Present perfect continuous', n ? 'for · since · how long?' : 'for · since · how long? : on insiste sur la durée');
+  const a2 = px(0.3);
+  o += `<line x1="${a2}" x2="${now}" y1="${mid(2)}" y2="${mid(2)}" style="stroke:var(--ppc);stroke-width:14;stroke-linecap:round"/>`;
+  o += `<line x1="${now + 10}" x2="${R - (n ? 14 : 40)}" y1="${mid(2)}" y2="${mid(2)}" style="stroke:var(--ppc);stroke-width:6;stroke-dasharray:3 9;stroke-linecap:round"/>`;
+  o += `<line x1="${a2}" x2="${a2}" y1="${mid(2) - 20}" y2="${mid(2) + 20}" style="stroke:var(--ppc);stroke-width:3"/>`;
+  o += `<text x="${a2}" y="${mid(2) - 26}" text-anchor="middle" style="fill:var(--ppc);font-weight:700">since 8</text>`;
+  if (!n) o += `<text class="m" x="${R - 40}" y="${mid(2) - 14}" text-anchor="end">peut-être encore</text>`;
+  s.innerHTML = o;
+};
+const ro = new ResizeObserver(draw);
+ro.observe(s);
+draw();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthèse stat Q1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study sheet: calm, exact, nothing decorative
+   IDEA a corrected exam copy on graph paper: grey columns = what you receive, blue pen = what you compute, red pen = how you read the graph
+   PICTURE the staircase of the 50 steel test pieces, median and C30 read in red
+   COLOUR white paper, ink, deep blue header field, blue pen marks, red reading lines, grey given cells
+   TYPE Inter Tight display + Inter text
+   LAYOUT laptop: blue title band, then staircase 60% beside the 5 steps; phone: title, staircase, steps */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#111418);
+--ink:light-dark(#141922,#e7ebf1);
+--muted:light-dark(#556070,#a2acba);
+--line:light-dark(#d9dee5,#2d343e);
+--grid:light-dark(#e9eef5,#1d232b);
+--pen:light-dark(#1d4ed8,#86a3ff);
+--penbg:light-dark(#dfe7fd,#1d2a4d);
+--red:light-dark(#c81e2c,#ff6f6f);
+--given:light-dark(#eceef1,#262c35);
+--soft:light-dark(#f5f7fb,#171c23);
+--head:light-dark(#10296b,#0d1834);
+--warn:light-dark(#844800,#ffb866);
+--warnbg:light-dark(#fff4e1,#2a2013)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,Arial,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,48px)}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:8px}
+h3{font-size:18px;margin:0 0 8px}
+p{margin:0 0 10px}
+ul,ol{margin:0;padding-left:1.25em}
+li{margin:3px 0}
+.band{padding:clamp(26px,4vw,52px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--head);color:#fff;padding-bottom:26px}
+header p{color:#d6e0ff;max-width:72ch;margin:12px 0 0}
+nav{background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+@media(min-width:900px){nav{position:sticky;top:0}}
+.scroll{overflow-x:auto}
+nav .scroll{display:flex;gap:2px;padding:6px max(5vw,16px)}
+nav a{flex:none;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--soft);outline:2px solid var(--pen);outline-offset:-2px}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.paper{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:18px 18px;border:1px solid var(--line);border-radius:12px;padding:10px}
+.fig{position:relative;min-height:340px}
+.fig.big{min-height:max(330px,min(470px,70vw))}
+.fig.mini{min-height:190px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pen);color:var(--bg);font-weight:700;font-family:"Inter Tight",Inter,sans-serif}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:15px}
+section h2+p{color:var(--muted);max-width:75ch}
+.alt{background:var(--soft)}
+table{border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;margin:6px 0}
+th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-weight:700}
+td:first-child,th:first-child{text-align:left}
+.tx th,.tx td{text-align:left}
+.g{background:var(--given)}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:16px;margin-top:14px}
+.pan{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
+.pan h3 small{font-weight:600;color:var(--muted);font-size:14px}
+.pan ol{padding-left:1.3em}
+.res{margin-top:10px;padding:8px 10px;border-radius:8px;background:var(--penbg);font-weight:600}
+.say{margin-top:12px;border-left:4px solid var(--pen);padding:4px 0 4px 12px}
+.say p{margin:0 0 4px}
+.say i{color:var(--muted);font-style:normal;font-weight:600}
+.eq{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:18px;margin:10px 0;font-variant-numeric:tabular-nums}
+.frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle}
+.frac>span:first-child{border-bottom:1.5px solid var(--ink);padding:0 4px 2px}
+.frac>span:last-child{padding:2px 4px 0}
+.warn{background:var(--warnbg);color:var(--ink);border-radius:8px;padding:8px 12px;font-size:15px;margin-top:10px}
+.warn b{color:var(--warn)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,30em),1fr));gap:18px;margin-top:16px}
+.figs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+@media(max-width:700px){.figs3{grid-template-columns:minmax(0,1fr)}}
+.figs ol{font-size:15px;margin-top:8px}
+.c3>figure:nth-child(3){grid-column:1/-1}
+@media(min-width:1100px){.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c3>figure:nth-child(3){grid-column:auto}}
+.chk{columns:2 20em;column-gap:32px}
+.chk li{break-inside:avoid;margin-bottom:8px}
+.k{font-weight:700;color:var(--pen)}
+.r{font-weight:700;color:var(--red)}
+svg text{font:13px Inter,Arial,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+svg .tk{fill:var(--muted)}
+svg .al{font-weight:600}
+svg .rl{fill:var(--red);font-weight:700}
+svg .vl{font-weight:600}
+svg .gl{stroke:var(--line);stroke-width:1}
+svg .ax{stroke:var(--ink);stroke-width:1.2}
+svg .step,svg .poly{stroke:var(--pen);stroke-width:2.5;fill:none;stroke-linecap:round}
+svg .dot{fill:var(--pen)}
+svg .bar{fill:var(--pen)}
+svg .bar.on{fill:var(--red)}
+svg .barf{fill:var(--penbg)}
+svg .hist{fill:var(--penbg);stroke:var(--pen);stroke-width:1.5}
+svg .hist.on{fill:color-mix(in srgb,var(--red) 22%,var(--bg));stroke:var(--red)}
+svg .read{stroke:var(--red);stroke-width:2;fill:none;stroke-dasharray:6 4}
+svg .cross{stroke:var(--red);stroke-width:1.8}
+svg .area{fill:var(--penbg);stroke:var(--pen);stroke-width:2.2}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}.eq{font-size:16px}}
+@media print{:root{color-scheme:light}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}nav{display:none}.pan,figure,.paper,.tl,.q div,.warn,.say,tr,.steps li,.lead p{break-inside:avoid}h2,h3{break-after:avoid}.band{padding:22px 16px}}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<h1>Stat : toutes les étapes, de l'énoncé au graphique</h1>
+<p>Partie 1 du Q1 (cours 01 à 07 et syllabus). Exemple discret : les 50 éprouvettes (énoncé 2), refait le 26/11. Exemple continu : le shopping (n = 180), l'exemple fixe de l'enseignante. Pas de formulaire à l'examen : tout ce qui est ici se sait par cœur.</p>
+</div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+<a href="#tableau">Le tableau</a><a href="#mediane">Médiane</a><a href="#quantiles">Q, D, C</a><a href="#mode">Mode</a><a href="#moyenne">Moyenne</a><a href="#forme">Forme</a><a href="#dispersion">Dispersion</a><a href="#graphiques">Graphiques</a><a href="#pieges">Pièges</a><a href="#demander">À demander</a>
+</div></nav>
+
+<section class="band">
+<div class="wrap hero">
+<figure style="margin:0">
+<div class="paper"><div class="fig big"><svg id="g-esc" role="img" aria-label="Diagramme en escalier des fréquences cumulées des 50 éprouvettes, lecture de la médiane à 3 chocs et du centile 30 à 2 chocs"></svg></div></div>
+<figcaption>Ce qu'on a fait le 26/11 : l'escalier des fréquences cumulées des 50 éprouvettes. En rouge, la lecture : on part du % sur l'axe vertical, on va à l'horizontale jusqu'à la première marche qui est au-dessus, on descend, on lit xᵢ.</figcaption>
+</figure>
+<div>
+<h2>Les 5 étapes, toujours dans cet ordre</h2>
+<ol class="steps">
+<li><div><b>Nommer le caractère, puis brute ou distribuée ?</b><span>« Le caractère étudié est… ». Une liste de nombres = brute. Un tableau avec une colonne nᵢ = distribuée. « C'est la première chose que vous devez faire. »</span></div></li>
+<li><div><b>Discrète ou continue ?</b><span>Des valeurs fixes (0, 1, 2… chocs) = discrète : <span class="k">je lis</span>. Des intervalles [a ; b[ = continue : <span class="k">je calcule</span> (interpolation, centres, densités).</span></div></li>
+<li><div><b>Compléter le tableau</b><span>On reçoit les colonnes grises xᵢ, nᵢ et n. On calcule Nᵢ, fᵢ, Fᵢ (et en continu : longueurs, yᵢ, dᵢ, centres).</span></div></li>
+<li><div><b>Chaque paramètre : réponse + unité + phrase</b><span>La réponse est une valeur de xᵢ, jamais un nᵢ ni un %. Toujours l'unité, toujours la phrase d'interprétation.</span></div></li>
+<li><div><b>Le graphique du paramètre</b><span>« Où tu lis, tu traces. » Médiane, Q, D, C : fréquences cumulées. Mode : bâtonnets ou histogramme. Moyenne : polygone des effectifs.</span></div></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="tableau">
+<div class="wrap">
+<h2>Étape 3 : le tableau</h2>
+<p>Ordre des colonnes du syllabus : xᵢ → nᵢ → Nᵢ → fᵢ → Fᵢ. Les colonnes grises sont données à l'examen, le reste est à calculer. Fréquences en %, deux décimales.</p>
+<div class="cols">
+<div class="pan">
+<h3>Discrète : 50 éprouvettes, chocs avant rupture</h3>
+<div class="scroll"><table>
+<thead><tr><th class="g">xᵢ</th><th class="g">nᵢ</th><th>Nᵢ</th><th>fᵢ</th><th>Fᵢ</th><th>nᵢxᵢ</th></tr></thead>
+<tbody>
+<tr><td class="g">1</td><td class="g">4</td><td>4</td><td>8 %</td><td>8 %</td><td>4</td></tr>
+<tr><td class="g">2</td><td class="g">16</td><td>20</td><td>32 %</td><td>40 %</td><td>32</td></tr>
+<tr><td class="g">3</td><td class="g">14</td><td>34</td><td>28 %</td><td>68 %</td><td>42</td></tr>
+<tr><td class="g">4</td><td class="g">5</td><td>39</td><td>10 %</td><td>78 %</td><td>20</td></tr>
+<tr><td class="g">5</td><td class="g">2</td><td>41</td><td>4 %</td><td>82 %</td><td>10</td></tr>
+<tr><td class="g">6</td><td class="g">4</td><td>45</td><td>8 %</td><td>90 %</td><td>24</td></tr>
+<tr><td class="g">7</td><td class="g">3</td><td>48</td><td>6 %</td><td>96 %</td><td>21</td></tr>
+<tr><td class="g">8</td><td class="g">2</td><td>50</td><td>4 %</td><td>100 %</td><td>16</td></tr>
+<tr class="tot"><td>Total</td><td class="g">n = 50</td><td></td><td>100 %</td><td></td><td>169</td></tr>
+</tbody></table></div>
+</div>
+<div class="pan">
+<h3>Les formules des colonnes</h3>
+<ul>
+<li><b>nᵢ</b> = l'effectif de la ligne. <b>n</b> = Σ nᵢ, sans indice (le total n'est pas une ligne).</li>
+<li><b>Nᵢ</b> = on additionne les nᵢ ligne après ligne. Finit à n.</li>
+<li><b>fᵢ = nᵢ ÷ n × 100</b> : la ligne seule (petit f).</li>
+<li><b>Fᵢ = Nᵢ ÷ n × 100</b> : le cumul. « Grand = grandit », finit à 100 %.</li>
+<li>Ligne Total : n sous nᵢ, 100 % sous fᵢ, rien sous Nᵢ et Fᵢ.</li>
+<li>Compter le 0 comme une valeur s'il est dans le tableau.</li>
+</ul>
+<h3 style="margin-top:14px">En plus, si c'est continu</h3>
+<ul>
+<li><b>Longueur</b> = borne sup − borne inf.</li>
+<li><b>Longueur de référence</b> = le PGCD des longueurs (le plus grand nombre qui les divise toutes), pas la 1ʳᵉ classe.</li>
+<li><b>yᵢ</b> = longueur ÷ référence. <b>dᵢ = nᵢ ÷ yᵢ</b> (la densité).</li>
+<li><b>Centre xᵢ</b> = (borne inf + borne sup) ÷ 2.</li>
+</ul>
+</div>
+</div>
+<div class="pan" style="margin-top:16px">
+<h3>Continue : shopping, dépense par mois en vêtements (n = 180)</h3>
+<div class="scroll"><table>
+<thead><tr><th class="g">Prix (€)</th><th class="g">nᵢ</th><th>Nᵢ</th><th>fᵢ</th><th>Fᵢ</th><th>Longueur</th><th>yᵢ</th><th>dᵢ</th><th>Centre xᵢ</th><th>nᵢxᵢ</th></tr></thead>
+<tbody>
+<tr><td class="g">[50 ; 100[</td><td class="g">12</td><td>12</td><td>6,67 %</td><td>6,67 %</td><td>50</td><td>1</td><td>12</td><td>75</td><td>900</td></tr>
+<tr><td class="g">[100 ; 150[</td><td class="g">28</td><td>40</td><td>15,56 %</td><td>22,22 %</td><td>50</td><td>1</td><td>28</td><td>125</td><td>3 500</td></tr>
+<tr><td class="g">[150 ; 250[</td><td class="g">62</td><td>102</td><td>34,44 %</td><td>56,67 %</td><td>100</td><td>2</td><td>31</td><td>200</td><td>12 400</td></tr>
+<tr><td class="g">[250 ; 350[</td><td class="g">38</td><td>140</td><td>21,11 %</td><td>77,78 %</td><td>100</td><td>2</td><td>19</td><td>300</td><td>11 400</td></tr>
+<tr><td class="g">[350 ; 500[</td><td class="g">40</td><td>180</td><td>22,22 %</td><td>100 %</td><td>150</td><td>3</td><td>13,33</td><td>425</td><td>17 000</td></tr>
+<tr class="tot"><td>Total</td><td class="g">n = 180</td><td></td><td>100 %</td><td></td><td colspan="2">réf = 50</td><td></td><td></td><td>45 200</td></tr>
+</tbody></table></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="mediane">
+<div class="wrap">
+<h2>Médiane : la valeur du milieu, 50 %</h2>
+<p>Les termes rangés par ordre croissant, la médiane est le terme central. La moitié est en dessous, la moitié au-dessus. Propriété : elle n'est pas influencée par les valeurs extrêmes.</p>
+<div class="cols">
+<div class="pan"><h3>Série brute</h3><ol>
+<li>Ranger les valeurs par ordre croissant.</li>
+<li>n impair : la valeur de rang (n + 1) ÷ 2.</li>
+<li>n pair : la moyenne des valeurs de rang n ÷ 2 et n ÷ 2 + 1.</li></ol>
+<div class="res">6, 10, 12, 14, 18 → Mé = 12 · six notes → (12 + 13) ÷ 2 = 12,5</div></div>
+<div class="pan"><h3>Discrète <small>je lis</small></h3><ol>
+<li>Chercher 50 % dans la colonne Fᵢ (ou n ÷ 2 dans Nᵢ).</li>
+<li>Prendre la <b>première ligne qui atteint ou dépasse</b> 50 %, pas la plus proche.</li>
+<li>La réponse est le xᵢ de cette ligne.</li></ol>
+<div class="res">2 chocs : 40 %, pas encore. 3 chocs : 68 %, atteint. → Mé = 3 chocs</div></div>
+<div class="pan"><h3>Continue <small>je calcule</small></h3><ol>
+<li>Classe médiane = première classe où Fᵢ ≥ 50 %.</li>
+<li>Relever xₐ et x<sub>b</sub> (ses bornes), yₐ (le Fᵢ de la ligne au-dessus) et y<sub>b</sub> (son Fᵢ).</li>
+<li>Poser l'interpolation, calculer les différences, multiplier, puis ajouter xₐ.</li></ol>
+<div class="eq"><span class="frac"><span>Mé − xₐ</span><span>x<sub>b</sub> − xₐ</span></span> = <span class="frac"><span>50 − yₐ</span><span>y<sub>b</sub> − yₐ</span></span></div>
+<div class="res">(Mé − 150) ÷ 100 = 27,78 ÷ 34,45 → Mé − 150 ≈ 80,645 → Mé ≈ 230,65 €</div></div>
+</div>
+<div class="say"><p><i>Phrase, discrète :</i> la moitié des 50 éprouvettes se brisent en 3 chocs ou moins, l'autre moitié en 3 chocs ou plus.</p><p><i>Phrase, continue :</i> la moitié des personnes interrogées dépensent moins de 230,65 € par mois, l'autre moitié plus.</p><p><i>Graphique :</i> fréquences cumulées, horizontale depuis 50 %, puis on descend. Zéro calcul. La classe médiane n'est pas la réponse : la réponse est une valeur.</p></div>
+</div>
+</section>
+
+<section class="band alt" id="quantiles">
+<div class="wrap">
+<h2>Quartiles, déciles, centiles : même méthode, autre %</h2>
+<p>On remplace 50 % par le % du paramètre, et on suit exactement les étapes de la médiane.</p>
+<div class="cols">
+<div class="pan"><h3>Lire la lettre</h3><ul>
+<li><b>Q</b> : × 25 %. Q1 = 25 %, Q3 = 75 %.</li>
+<li><b>D</b> : × 10 %. D7 = 70 %, D9 = 90 %.</li>
+<li><b>C</b> : le nombre est le %. C30 = 30 %, C3 = 3 %.</li>
+<li>Médiane = Q2 = D5 = C50.</li></ul></div>
+<div class="pan"><h3>Discrète <small>je lis</small></h3><ol>
+<li>Chercher le % dans Fᵢ : première ligne qui l'atteint.</li>
+<li>Réponse = son xᵢ.</li></ol>
+<div class="res">C30 : 2 chocs → 40 %, atteint. → C30 = 2 chocs</div>
+<p style="margin-top:8px;font-size:15px">SMS (n = 150) : D7 → 70 %, atteint à 6 SMS (≈ 81 %) → D7 = 6 SMS ⚠️</p></div>
+<div class="pan"><h3>Continue <small>je calcule</small></h3><ol>
+<li>Classe = première où Fᵢ ≥ le %.</li>
+<li>Même interpolation, avec le % à la place de 50.</li></ol>
+<div class="res">Shopping : Q1 = 158,07 € · Q3 = 336,83 € · C10 = 110,71 € · C90 = 432,49 €</div>
+<p style="margin-top:8px;font-size:15px">Alcoolémie (n = 518) : D7 ≈ 0,49 g, dans la même classe que la médiane ⚠️ (calcul refait).</p></div>
+</div>
+<div class="say"><p><i>Phrase :</i> 30 % des éprouvettes se brisent en 2 chocs ou moins · 70 % des individus ont un taux inférieur à 0,49 g, 30 % un taux supérieur.</p>
+<p><i>Piège « les X % qui en ont le plus » :</i> les Fᵢ comptent depuis le bas. Les 60 % du haut commencent après les 40 % du bas : on cherche 40 %. SMS : 40 % atteint à 4 SMS (48 %) → les 60 % qui envoient le plus en envoient au moins 4. Chercher 60 % directement donnerait 5, le piège annoncé ⚠️.</p></div>
+</div>
+</section>
+
+<section class="band" id="mode">
+<div class="wrap">
+<h2>Mode : la valeur la plus fréquente</h2>
+<p>La réponse la plus souvent donnée. Une série peut être amodale, unimodale, bimodale ou multimodale. Le mode réagit fort à un petit changement des données.</p>
+<div class="cols">
+<div class="pan"><h3>Série brute</h3><ol><li>Compter combien de fois revient chaque valeur.</li><li>Garder celle qui revient le plus.</li></ol>
+<div class="res">14°, 17°, 17°, 15°, 18°, 16°, 17° → Mo = 17 °C</div></div>
+<div class="pan"><h3>Discrète <small>je lis</small></h3><ol><li>Chercher le plus grand nᵢ.</li><li>Réponse = son xᵢ (pas le nᵢ).</li></ol>
+<div class="res">Plus grand nᵢ = 16 → Mo = 2 chocs</div></div>
+<div class="pan"><h3>Continue <small>je calcule</small></h3><ol>
+<li>Longueurs inégales ? Calculer les densités dᵢ (réf, yᵢ, dᵢ).</li>
+<li>Classe modale = la plus grande dᵢ.</li>
+<li>Δ1 = dᵢ modale − dᵢ juste avant. Δ2 = dᵢ modale − dᵢ juste après. C = longueur de la classe modale. Li = sa borne inf.</li></ol>
+<div class="eq">Mo = Li + <span class="frac"><span>Δ1</span><span>Δ1 + Δ2</span></span> × C</div>
+<div class="res">[150 ; 250[ : Δ1 = 31 − 28 = 3, Δ2 = 31 − 19 = 12 → Mo = 150 + 3 ÷ 15 × 100 = 170 €</div></div>
+</div>
+<div class="say"><p><i>Phrase :</i> le plus souvent, les éprouvettes se brisent après 2 chocs · le plus souvent, les personnes interrogées dépensent 170 € par mois.</p><p><i>Graphique :</i> bâtonnets en discret (le plus haut bâton) · histogramme en densité en continu (les deux diagonales qui se croisent).</p></div>
+<div class="warn"><b>⚠️ Mode en continu :</b> la formule vient du syllabus (§ 2.2.2 B). Il n'est pas dans tes notes de classe : en cours, le transcript s'arrête juste avant (chapitre 06).</div>
+</div>
+</section>
+
+<section class="band alt" id="moyenne">
+<div class="wrap">
+<h2>Moyenne arithmétique : la somme divisée par n</h2>
+<p>x̄ = la somme des valeurs observées divisée par le nombre d'observations. Même unité que les xᵢ. Calculs intermédiaires sans arrondir, résultat à deux décimales.</p>
+<div class="cols">
+<div class="pan"><h3>Série brute</h3><ol><li>Additionner toutes les valeurs.</li><li>Diviser par n.</li></ol>
+<div class="eq">x̄ = Σ xᵢ ÷ n</div>
+<div class="res">114 ÷ 7 ≈ 16,29 °C</div></div>
+<div class="pan"><h3>Discrète</h3><ol><li>Ajouter la colonne nᵢxᵢ : lettres collées = <b>fois</b>.</li><li>Additionner la colonne (Σ).</li><li>Diviser par n une seule fois.</li></ol>
+<div class="eq">x̄ = Σ nᵢxᵢ ÷ n</div>
+<div class="res">169 ÷ 50 = 3,38 chocs ⚠️</div></div>
+<div class="pan"><h3>Continue</h3><ol><li>Centre de chaque classe : on fait comme si tout le monde avait répondu le centre.</li><li>nᵢ × centre, puis Σ.</li><li>Diviser par n.</li></ol>
+<div class="eq">x̄ = Σ nᵢxᵢ ÷ n <small style="font-size:14px;color:var(--muted)">xᵢ = centre</small></div>
+<div class="res">45 200 ÷ 180 = 251,11 € · alcoolémie : 251,75 ÷ 518 ≈ 0,486 g</div></div>
+</div>
+<div class="say"><p><i>Phrase :</i> en moyenne, une éprouvette se brise après 3,38 chocs · en moyenne, par personne, la dépense est de 251,11 € par mois.</p><p><i>Graphique :</i> polygone des effectifs (en continu : centres et densités), puis une verticale à x̄ sur l'axe des abscisses.</p><p><i>Propriété :</i> Σ(xᵢ − x̄) = 0. Les écarts au-dessus de la moyenne compensent exactement ceux d'en dessous.</p></div>
+</div>
+</section>
+
+<section class="band" id="forme">
+<div class="wrap">
+<h2>La forme du graphique, déduite de Mo, Mé et x̄</h2>
+<p>À l'examen : calculer le mode, la médiane et la moyenne, puis faire une hypothèse sur la forme. Méthode : le mode est le sommet. On regarde où sont Mé et x̄ par rapport à lui. La moyenne part du côté qui s'étale.</p>
+<div class="figs3">
+<figure style="margin:0"><div class="paper"><div class="fig mini"><svg id="f-sym" role="img" aria-label="Courbe symétrique, mode, médiane et moyenne confondus"></svg></div></div><figcaption><b style="color:var(--ink)">Symétrique</b> · Mo = Mé = x̄, quelle que soit la valeur.</figcaption></figure>
+<figure style="margin:0"><div class="paper"><div class="fig mini"><svg id="f-droite" role="img" aria-label="Courbe aplatie à droite, sommet à gauche"></svg></div></div><figcaption><b style="color:var(--ink)">Aplatie à droite</b> · Mo &lt; Mé &lt; x̄. Sommet à gauche.</figcaption></figure>
+<figure style="margin:0"><div class="paper"><div class="fig mini"><svg id="f-gauche" role="img" aria-label="Courbe aplatie à gauche, sommet à droite"></svg></div></div><figcaption><b style="color:var(--ink)">Aplatie à gauche</b> · x̄ &lt; Mé &lt; Mo. Sommet à droite.</figcaption></figure>
+</div>
+<div class="say"><p><i>Éprouvettes :</i> Mo = 2 &lt; Mé = 3 &lt; x̄ = 3,38 → aplatie à droite. <i>Shopping :</i> 170 &lt; 230,65 &lt; 251,11 → aplatie à droite.</p><p><i>Exemple du cours (3 classes de 45, cotes sur 10) :</i> classe 1 (Mo 2, Mé 3, x̄ 3,56) aplatie à droite · classe 2 (Mo 8, Mé 7, x̄ 6,44) aplatie à gauche · classe 3 (les trois à 5) symétrique.</p></div>
+</div>
+</section>
+
+<section class="band alt" id="dispersion">
+<div class="wrap">
+<h2>Dispersion et autres moyennes (cours 07)</h2>
+<p>Mode, médiane et moyennes disent si les valeurs sont petites ou grandes (position). La dispersion dit si elles sont homogènes (ramassées) ou hétérogènes (très différentes). Une satisfaction moyenne de 3,5 / 5 peut cacher des clients tous d'accord, ou des très contents et des furieux.</p>
+<div class="cols">
+<div class="pan"><h3>Étendue</h3><ol><li>Plus grande valeur − plus petite valeur.</li><li>En continu : les bornes extrêmes des classes.</li></ol>
+<div class="res">Éprouvettes : 8 − 1 = 7 chocs · enfants : 9 · shopping : 500 − 50 = 450 €</div></div>
+<div class="pan"><h3>Étendue réduite à 80 % au centre</h3><ol><li>On retire les 10 % du bas et les 10 % du haut (valeurs atypiques).</li><li>Calculer C10 et C90 comme des centiles.</li><li>Faire C90 − C10.</li></ol>
+<div class="res">Enfants : 7 − 2 = 5 enfants · shopping : 321,79 € (valeurs non arrondies)</div>
+<p style="margin-top:8px;font-size:15px">Phrase : l'étendue réduite à 80 % au centre s'étend de 2 à 7 enfants, soit un écart de 5 enfants.</p></div>
+<div class="pan"><h3>Les autres moyennes</h3><ul>
+<li><b>Géométrique</b> : G = ⁿ√(x₁ × x₂ × … × xₙ). Les notes d'UE à HELMo. Pas de compensation.</li>
+<li><b>Pondérée</b> : Σ wᵢxᵢ ÷ Σ wᵢ, quand les valeurs n'ont pas le même poids.</li>
+<li><b>Quadratique</b> : √(Σ nᵢxᵢ² ÷ n). nᵢ jamais au carré, racine sur le tout, à la fin.</li>
+<li><b>MG ≤ MA ≤ MQ.</b> Hors examen : les logarithmes, la géométrique en série distribuée.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="graphiques">
+<div class="wrap">
+<h2>Étape 5 : quel graphique pour quel paramètre</h2>
+<p>L'enseignante ne dira pas quel graphique faire. Règle : on trace la colonne dans laquelle on a lu. Colonne cumulée (grand Fᵢ) = fréquences cumulées. Colonne simple (nᵢ, dᵢ) = bâtonnets, histogramme ou polygone.</p>
+<div class="scroll"><table class="tx">
+<thead><tr><th>Paramètre</th><th>Discrète : graphique</th><th>Axes (x ; y)</th><th>Continue : graphique</th><th>Axes (x ; y)</th></tr></thead>
+<tbody>
+<tr><td>Médiane, Q, D, C</td><td>fréquences cumulées, en escalier</td><td>xᵢ ; Fᵢ</td><td>fréquences cumulées, segments</td><td>bornes sup ; Fᵢ</td></tr>
+<tr><td>Mode</td><td>diagramme en bâtonnets</td><td>xᵢ ; nᵢ</td><td>histogramme</td><td>bornes ; dᵢ</td></tr>
+<tr><td>Moyenne</td><td>polygone des effectifs</td><td>xᵢ ; nᵢ</td><td>polygone des effectifs</td><td>centres ; dᵢ</td></tr>
+</tbody></table></div>
+
+<h3 style="margin-top:26px">Variable discrète : les éprouvettes</h3>
+<div class="figs">
+<figure style="margin:0"><div class="paper"><div class="fig"><svg id="g-bat" role="img" aria-label="Diagramme en bâtonnets des 50 éprouvettes, le mode est 2 chocs"></svg></div></div>
+<ol><li>x = xᵢ en bas, y = nᵢ de 0 au maximum.</li><li>Un bâton par valeur, de hauteur nᵢ.</li><li>Les bâtons ne se touchent <b>jamais</b> : rien entre 2 et 3 chocs.</li><li>Mo = l'abscisse du plus haut bâton.</li></ol></figure>
+<figure style="margin:0"><div class="paper"><div class="fig"><svg id="g-polyd" role="img" aria-label="Polygone des effectifs des éprouvettes avec la verticale de la moyenne à 3,38"></svg></div></div>
+<ol><li>Mêmes axes que les bâtonnets.</li><li>Relier les sommets des bâtons par des segments.</li><li>Calculer x̄, puis tracer une verticale à 3,38 sur l'axe des x.</li></ol></figure>
+</div>
+<div class="pan" style="margin-top:16px"><h3>L'escalier (le graphique du haut de la page)</h3><ol>
+<li>x = xᵢ, y = Fᵢ de 0 à 100 %.</li>
+<li>Un point en (xᵢ ; Fᵢ), puis un palier horizontal jusqu'à juste avant la valeur suivante : la fréquence ne change pas entre deux valeurs.</li>
+<li>Le dernier point (100 %) n'a pas de palier : tout le monde a répondu.</li>
+<li>Lecture : le % sur l'axe vertical → horizontale → première marche au-dessus → on descend → xᵢ.</li></ol></div>
+
+<h3 style="margin-top:26px">Variable continue : le shopping</h3>
+<div class="figs c3">
+<figure style="margin:0"><div class="paper"><div class="fig"><svg id="g-hist" role="img" aria-label="Histogramme en densité du shopping avec la construction du mode à 170 euros"></svg></div></div>
+<ol><li>Calculer les densités dᵢ d'abord (classes inégales).</li><li>x = les bornes, avec la vraie longueur de chaque classe. y = dᵢ, pas nᵢ.</li><li>Rectangles collés : les valeurs se suivent.</li><li>Mode : relier le coin haut gauche de la classe modale au coin haut gauche de la classe d'après, et le coin haut droit de la classe modale au coin haut droit de la classe d'avant. On descend du croisement.</li></ol></figure>
+<figure style="margin:0"><div class="paper"><div class="fig"><svg id="g-polyc" role="img" aria-label="Polygone des effectifs du shopping en densité avec la verticale de la moyenne à 251,11 euros"></svg></div></div>
+<ol><li>x = les centres des classes, y = dᵢ.</li><li>Un point au milieu du haut de chaque rectangle, reliés.</li><li>Fermer à 0 : une classe fictive à gauche (longueur de la 1ʳᵉ, centre 25) et à droite (longueur de la dernière, centre 575) ⚠️.</li><li>Verticale à x̄ = 251,11 €.</li></ol></figure>
+<figure style="margin:0"><div class="paper"><div class="fig"><svg id="g-cumc" role="img" aria-label="Fréquences cumulées du shopping, lecture de la médiane à 230,65 euros"></svg></div></div>
+<ol><li>x = la borne <b>supérieure</b> de chaque classe (le chiffre de droite), y = Fᵢ.</li><li>Premier point : la borne inf de la 1ʳᵉ classe à 0 % (50 ; 0).</li><li>Relier les points par des segments, pas d'escalier.</li><li>Lecture depuis 50 % : ≈ 230,65 €. Elle doit tomber sur le calcul, sinon il y a une erreur.</li></ol></figure>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="pieges">
+<div class="wrap">
+<h2>Les pièges que tu as déjà faits</h2>
+<ol class="chk">
+<li>Commencer par « Le caractère étudié est… ».</li>
+<li>Quantitatif ne veut pas dire continu : un quantitatif est discret ou continu.</li>
+<li>Petit fᵢ = la ligne ; grand Fᵢ = le cumul, il grandit.</li>
+<li>La réponse se lit dans xᵢ : C30 = 2 chocs, pas 16.</li>
+<li>C3 = 3 %, pas 30 %.</li>
+<li>nᵢxᵢ = nᵢ fois xᵢ, puis Σ, puis ÷ n une seule fois.</li>
+<li>« Médiane arithmétique » n'existe pas : arithmétique = la moyenne.</li>
+<li>Première ligne qui atteint le %, pas la plus proche (SMS : 5, pas 4).</li>
+<li>La classe médiane n'est pas la médiane : il reste l'interpolation.</li>
+<li>La moyenne des deux termes du milieu : série brute seulement.</li>
+<li>Longueur de référence = PGCD, pas forcément une classe du tableau.</li>
+<li>Bâtons séparés en discret, rectangles collés en continu.</li>
+<li>Relire toutes les questions avant de rendre.</li>
+<li>Toujours l'unité et la phrase, pour chaque résultat.</li>
+</ol>
+</div>
+</section>
+
+<section class="band" id="demander">
+<div class="wrap">
+<h2>⚠️ À demander à l'enseignante</h2>
+<p>Ce qui n'est pas tranché dans tes notes. En attendant, la règle à suivre est en gras.</p>
+<ul class="chk">
+<li>Corrigé de l'énoncé 2 : « 169 / 50 = 3,38 ⇒ 4 chocs ». Pourquoi 4 ? <b>Écrire 3,38 chocs.</b></li>
+<li>Le même corrigé écrit « 50 % se brisent après 3 chocs ou plus » et « 30 % après 2 chocs ou plus ». Le gabarit du cours dit « … ou moins ». <b>Garder le gabarit du cours.</b></li>
+<li>Arrondi : 230,64 ou 230,65 € ; 0,39 ou 0,40 g. <b>Calculer sans arrondir en route, 2 décimales à la fin.</b></li>
+<li>SMS : D7 = 6 ou 7 SMS (correction mal captée).</li>
+<li>Seuil des 60 % du haut : calcul reconstruit, seule la réponse 4 SMS a été entendue.</li>
+<li>Escalier : relier les marches par des traits verticaux, ou non ?</li>
+<li>Polygone continu : point de fermeture à droite à 575 (la règle) ou vers 675 (le graphique Excel du syllabus) ?</li>
+<li>Syllabus shopping : D9 écrit 432,93 €, le calcul donne 432,49 € (la valeur reprise au cours 07).</li>
+</ul>
+</div>
+</section>
+
+<script>
+{
+const fr = (v, d) => v.toLocaleString('fr-FR', {minimumFractionDigits: d, maximumFractionDigits: d});
+const ep = {x: [1, 2, 3, 4, 5, 6, 7, 8], n: [4, 16, 14, 5, 2, 4, 3, 2]};
+let c = 0;
+ep.F = ep.n.map(v => (c += v) / 50 * 100);
+const sh = {a: [50, 100, 150, 250, 350], b: [100, 150, 250, 350, 500], n: [12, 28, 62, 38, 40], d: [12, 28, 31, 19, 40 / 3], F: [6.67, 22.22, 56.67, 77.78, 100]};
+const pct = v => v + ' %';
+
+function frame(W, H, o) {
+  const m = {l: 50, r: 16, t: 34, b: 50};
+  const narrow = W < 520;
+  const X = v => m.l + (v - o.x0) / (o.x1 - o.x0) * (W - m.l - m.r);
+  const Y = v => H - m.b - (v - o.y0) / (o.y1 - o.y0) * (H - m.t - m.b);
+  let s = '';
+  const yt = narrow && o.ytn ? o.ytn : o.yt;
+  yt.forEach(v => {
+    s += `<line class="gl" x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/>`;
+    s += `<text class="tk" x="${m.l - 7}" y="${Y(v) + 4}" text-anchor="end">${o.yf ? o.yf(v) : v}</text>`;
+  });
+  const xt = narrow && o.xtn ? o.xtn : o.xt;
+  xt.forEach(v => {
+    s += `<line class="ax" x1="${X(v)}" x2="${X(v)}" y1="${Y(o.y0)}" y2="${Y(o.y0) + 5}"/>`;
+    s += `<text class="tk" x="${X(v)}" y="${Y(o.y0) + 19}" text-anchor="middle">${v}</text>`;
+  });
+  s += `<line class="ax" x1="${m.l}" x2="${W - m.r}" y1="${Y(o.y0)}" y2="${Y(o.y0)}"/>`;
+  s += `<line class="ax" x1="${m.l}" x2="${m.l}" y1="${m.t - 8}" y2="${Y(o.y0)}"/>`;
+  s += `<text class="al" x="${W - m.r}" y="${H - 6}" text-anchor="end">${narrow && o.xls ? o.xls : o.xl}</text>`;
+  s += `<text class="al" x="${m.l - 40}" y="14">${o.yl}</text>`;
+  return {X, Y, s, narrow};
+}
+
+function chart(id, fn) {
+  const s = document.getElementById(id);
+  if (!s) return;
+  const draw = () => {
+    const W = s.clientWidth, H = s.clientHeight;
+    if (W < 10 || H < 10) return;
+    s.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    s.innerHTML = fn(W, H);
+  };
+  const ro = new ResizeObserver(draw);
+  ro.observe(s);
+  draw();
+}
+
+chart('g-esc', (W, H) => {
+  const f = frame(W, H, {x0: 0, x1: 8.8, y0: 0, y1: 100, xt: [0, 1, 2, 3, 4, 5, 6, 7, 8], yt: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100], ytn: [0, 20, 40, 60, 80, 100], yf: pct, xl: 'xᵢ : nombre de chocs', xls: 'xᵢ (chocs)', yl: 'Fᵢ : fréquences cumulées'});
+  const {X, Y} = f;
+  let s = f.s;
+  const read = (p, x, lab, ly) => `<path class="read" d="M${X(0)} ${Y(p)}H${X(x)}V${Y(0)}"/><text class="rl" x="${X(x) + 6}" y="${Y(ly)}">${lab}</text>`;
+  s += read(50, 3, 'Mé = 3', 24) + read(30, 2, 'C30 = 2', 12);
+  ep.x.forEach((x, i) => {
+    const y = Y(ep.F[i]);
+    if (i < ep.x.length - 1) s += `<line class="step" x1="${X(x)}" x2="${X(ep.x[i + 1]) - 6}" y1="${y}" y2="${y}"/>`;
+    s += `<circle class="dot" cx="${X(x)}" cy="${y}" r="5.5"><title>${x} chocs : Fᵢ = ${ep.F[i]} %</title></circle>`;
+    if (!(f.narrow && (i === 4 || i === 6))) s += `<text class="vl" x="${X(x) - 8}" y="${y - 9}" text-anchor="end">${ep.F[i]} %</text>`;
+  });
+  return s;
+});
+
+chart('g-bat', (W, H) => {
+  const f = frame(W, H, {x0: 0, x1: 8.8, y0: 0, y1: 20, xt: [1, 2, 3, 4, 5, 6, 7, 8], yt: [0, 4, 8, 12, 16, 20], xl: 'xᵢ : nombre de chocs', xls: 'xᵢ (chocs)', yl: 'nᵢ : éprouvettes'});
+  const {X, Y} = f;
+  let s = f.s;
+  const w = Math.max(6, Math.min(20, (X(1) - X(0)) * 0.36));
+  ep.x.forEach((x, i) => {
+    const on = x === 2 ? ' on' : '';
+    s += `<rect class="bar${on}" x="${X(x) - w / 2}" y="${Y(ep.n[i])}" width="${w}" height="${Y(0) - Y(ep.n[i])}" rx="2"><title>${x} chocs : ${ep.n[i]} éprouvettes</title></rect>`;
+    s += `<text class="vl" x="${X(x)}" y="${Y(ep.n[i]) - 6}" text-anchor="middle">${ep.n[i]}</text>`;
+  });
+  s += `<text class="rl" x="${X(2)}" y="${Y(16) - 24}" text-anchor="middle">Mo = 2</text>`;
+  return s;
+});
+
+chart('g-polyd', (W, H) => {
+  const f = frame(W, H, {x0: 0, x1: 8.8, y0: 0, y1: 20, xt: [1, 2, 3, 4, 5, 6, 7, 8], yt: [0, 4, 8, 12, 16, 20], xl: 'xᵢ : nombre de chocs', xls: 'xᵢ (chocs)', yl: 'nᵢ : éprouvettes'});
+  const {X, Y} = f;
+  let s = f.s;
+  const w = Math.max(6, Math.min(20, (X(1) - X(0)) * 0.36));
+  ep.x.forEach((x, i) => { s += `<rect class="barf" x="${X(x) - w / 2}" y="${Y(ep.n[i])}" width="${w}" height="${Y(0) - Y(ep.n[i])}" rx="2"/>`; });
+  s += `<path class="read" d="M${X(3.38)} ${Y(0)}V${Y(18.6)}"/><text class="rl" x="${X(3.38) + 6}" y="${Y(18.4)}">x̄ = 3,38</text>`;
+  s += `<polyline class="poly" points="${ep.x.map((x, i) => X(x) + ',' + Y(ep.n[i])).join(' ')}"/>`;
+  ep.x.forEach((x, i) => { s += `<circle class="dot" cx="${X(x)}" cy="${Y(ep.n[i])}" r="4.5"><title>${x} chocs : ${ep.n[i]} éprouvettes</title></circle>`; });
+  return s;
+});
+
+const shAx = {x0: 0, y0: 0, xl: 'Prix (€) : bornes des classes', xls: 'Prix (€)'};
+
+chart('g-hist', (W, H) => {
+  const f = frame(W, H, Object.assign({}, shAx, {x1: 560, y1: 38, xt: [50, 100, 150, 250, 350, 500], xtn: [50, 150, 250, 350, 500], yt: [0, 10, 20, 30], yl: 'dᵢ : densité'}));
+  const {X, Y} = f;
+  let s = f.s;
+  sh.a.forEach((a, i) => {
+    const on = i === 2 ? ' on' : '';
+    s += `<rect class="hist${on}" x="${X(a)}" y="${Y(sh.d[i])}" width="${X(sh.b[i]) - X(a)}" height="${Y(0) - Y(sh.d[i])}"><title>[${a} ; ${sh.b[i]}[ : densité ${fr(sh.d[i], i === 4 ? 2 : 0)}</title></rect>`;
+    s += `<text class="vl" x="${(X(a) + X(sh.b[i])) / 2 + (i === 2 ? 14 : 0)}" y="${Y(sh.d[i]) - 7}" text-anchor="middle">${fr(sh.d[i], i === 4 ? 2 : 0)}</text>`;
+  });
+  s += `<line class="cross" x1="${X(150)}" y1="${Y(31)}" x2="${X(250)}" y2="${Y(19)}"/><line class="cross" x1="${X(150)}" y1="${Y(28)}" x2="${X(250)}" y2="${Y(31)}"/>`;
+  s += `<path class="read" d="M${X(170)} ${Y(33.6)}V${Y(0)}"/><circle cx="${X(170)}" cy="${Y(28.6)}" r="4" style="fill:var(--red)"/>`;
+  s += `<text class="rl" x="${X(170)}" y="${Y(34.4)}" text-anchor="middle">Mo = 170 €</text>`;
+  return s;
+});
+
+chart('g-polyc', (W, H) => {
+  const f = frame(W, H, Object.assign({}, shAx, {x1: 620, y1: 38, xt: [25, 75, 125, 200, 300, 425, 575], xtn: [25, 125, 300, 575], yt: [0, 10, 20, 30], xl: 'Prix (€) : centres des classes', yl: 'dᵢ : densité'}));
+  const {X, Y} = f;
+  let s = f.s;
+  sh.a.forEach((a, i) => { s += `<rect class="barf" x="${X(a)}" y="${Y(sh.d[i])}" width="${X(sh.b[i]) - X(a)}" height="${Y(0) - Y(sh.d[i])}"/>`; });
+  const pts = [[25, 0], [75, 12], [125, 28], [200, 31], [300, 19], [425, 40 / 3], [575, 0]];
+  s += `<path class="read" d="M${X(251.11)} ${Y(0)}V${Y(34.4)}"/><text class="rl" x="${X(251.11) + 6}" y="${Y(34.6)}">x̄ = 251,11 €</text>`;
+  s += `<polyline class="poly" points="${pts.map(p => X(p[0]) + ',' + Y(p[1])).join(' ')}"/>`;
+  pts.forEach((p, i) => { s += `<circle class="dot" cx="${X(p[0])}" cy="${Y(p[1])}" r="${i === 0 || i === 6 ? 3.5 : 4.5}"><title>centre ${p[0]} : densité ${fr(p[1], i === 5 ? 2 : 0)}</title></circle>`; });
+  return s;
+});
+
+chart('g-cumc', (W, H) => {
+  const f = frame(W, H, Object.assign({}, shAx, {x1: 540, y1: 100, xt: [50, 100, 150, 250, 350, 500], xtn: [50, 150, 250, 350, 500], yt: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100], ytn: [0, 20, 40, 60, 80, 100], yf: pct, xl: 'Prix (€) : bornes supérieures', yl: 'Fᵢ : fréquences cumulées'}));
+  const {X, Y} = f;
+  let s = f.s;
+  const pts = [[50, 0]].concat(sh.b.map((b, i) => [b, sh.F[i]]));
+  s += `<path class="read" d="M${X(0)} ${Y(50)}H${X(230.65)}V${Y(0)}"/><text class="rl" x="${X(230.65) + 6}" y="${Y(16)}">Mé ≈ 230,65 €</text>`;
+  s += `<polyline class="poly" points="${pts.map(p => X(p[0]) + ',' + Y(p[1])).join(' ')}"/>`;
+  pts.forEach((p, i) => {
+    s += `<circle class="dot" cx="${X(p[0])}" cy="${Y(p[1])}" r="4.5"><title>${p[0]} € : Fᵢ = ${fr(p[1], 2)} %</title></circle>`;
+    if (i > 0 && !(f.narrow && i === 1)) s += `<text class="vl" x="${X(p[0]) - 8}" y="${Y(p[1]) - 9}" text-anchor="end">${p[1] === 100 ? '100' : fr(p[1], 2)} %</text>`;
+  });
+  return s;
+});
+
+function shape(id, fx) {
+  chart(id, (W, H) => {
+    const xs = [], ys = [];
+    for (let i = 0; i <= 400; i++) { const x = i / 40; xs.push(x); ys.push(fx(x)); }
+    const tot = ys.reduce((a, b) => a + b, 0);
+    let mo = 0, acc = 0, me = 0, mean = 0;
+    ys.forEach((y, i) => { if (y > ys[mo]) mo = i; mean += xs[i] * y / tot; });
+    for (let i = 0; i < ys.length; i++) { acc += ys[i]; if (acc >= tot / 2) { me = xs[i]; break; } }
+    const top = Math.max(...ys);
+    const X = v => 10 + v / 10 * (W - 20);
+    const Y = v => H - 16 - v / top * (H - 80);
+    let s = `<line class="ax" x1="6" x2="${W - 6}" y1="${H - 16}" y2="${H - 16}"/>`;
+    s += `<path class="area" d="M${X(0)} ${Y(0)}${xs.map((x, i) => 'L' + X(x) + ' ' + Y(ys[i])).join('')}L${X(10)} ${Y(0)}Z"/>`;
+    const same = Math.abs(xs[mo] - mean) < 0.05;
+    const marks = same ? [[xs[mo], 'Mo = Mé = x̄', 18]] : [[xs[mo], 'Mo', 18], [me, 'Mé', 34], [mean, 'x̄', 50]];
+    marks.forEach(([x, lab, ly]) => {
+      s += `<line class="read" x1="${X(x)}" x2="${X(x)}" y1="${ly + 5}" y2="${H - 16}"/>`;
+      s += `<text class="rl" x="${X(x)}" y="${ly}" text-anchor="middle">${lab}</text>`;
+    });
+    return s;
+  });
+}
+const gam = x => x * Math.exp(-x / 1.5);
+shape('f-sym', x => Math.exp(-((x - 5) ** 2) / 4));
+shape('f-droite', gam);
+shape('f-gauche', x => gam(10 - x));
+}
+</script>
+</body>
+</html>
