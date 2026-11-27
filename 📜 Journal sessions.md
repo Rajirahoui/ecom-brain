@@ -8,6 +8,15 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-27] — Tabouret de bar : avis du modèle tout en bas de chaque fiche (soir, Mac)
+
+- **Demande de Raji** (après avoir validé les étoiles façon Tildane et les 4 avis du haut : « c'est parfait ») : « mets les avis aussi en bas pour chaque produit, les avis des produits, produit par produit, tout en bas ». Design approuvé (« go ») : `docs/superpowers/specs/2026-11-27-tabouret-avis-par-produit-design.md`, plan `docs/superpowers/plans/2026-11-27-tabouret-avis-par-produit.md`.
+- **Section `tb-p-avis-produit`** (présentation de la section avis de Tildane, couleurs du tabouret) : note et nombre d'avis = ceux des étoiles du haut, barres en % de la vraie répartition, cartes avec les étoiles carrées, 6 visibles puis « Voir plus d'avis » par 6, « Écrire un avis » par le formulaire de contact. Placée après la FAQ, avant la bande de réassurance. Les étoiles sous le titre mènent maintenant à `#avis-produit`. Pas de date, de pays, de photo, de ligne d'origine ni de JSON-LD.
+- **Données** : metafield JSON `tbar.avis` posé par `_Scripts/tb_avis_fiches.py` (20 tests) sur **128 fiches sur 250** (en ligne et brouillons), depuis `refs/temu-<id>/avis.json` du modèle. 4-5 étoiles avec texte, 30 au plus par fiche (médiane 11). Français d'origine mot pour mot, les autres traduits en français (`Niches/tabouret-de-bar/avis-fiches/traductions.json`).
+- **Écartés** : Temu, vendeur, fournisseur, transporteur, autre couleur que celle de la fiche, casse, défaut, regret, bémol, prix chiffré, « Made in China », délai de livraison chiffré (la boutique annonce le sien). Puis **relecture avis par avis** (`avis-fiches/verdicts.json`, 1er tri par deux agents, fin à la main) : 106 avis sur 753 exclus pour réserve (« se dévissent », « moins cher que sur Leboncoin », « semble rouillée »…). `--push` refuse tant qu'un avis affiché n'a pas de traduction ou de verdict.
+- **Copie `212551172421`** « Fiche : étoiles + 4 avis (2026-11-27) » : 4 fichiers envoyés (section, `tb-commun.css`, `tb-produit.liquid`, `product.json`), MD5 vérifiés. Préversion contrôlée en Chrome sans fenêtre : PC 1536 px et mobile 390 px, 6 avis puis 12 après « Voir plus », clic sur les étoiles = section en haut d'écran, aucun débordement, fiche sans avis = ni section ni étoiles. **Un seul « go » de Raji publie tout** (étoiles, 4 avis du haut, avis du bas). MAIN inchangé : `212286079301`.
+- **Nouveau produit plus tard** : relancer `tb_avis_fiches.py` (bilan), traduire puis juger ce qu'il liste, puis `--push`.
+
 ## [2026-11-27] — Tabouret de bar : étoiles et 4 avis sur toutes les fiches produit (après-midi, PC)
 
 - **Demande de Raji** : afficher les étoiles sur chaque fiche qui a des avis, puis, comme dans la formation (La Meute, « page produit qui convertit »), la bande qui défile sous le bloc d'achat et, juste dessous, les meilleurs avis, ceux qui lèvent les objections. Les mêmes 4 sur toutes les fiches.
