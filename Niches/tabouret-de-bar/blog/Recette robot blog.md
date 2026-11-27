@@ -87,7 +87,8 @@ Après le produit du jour, même si les étapes d'avant ont échoué. But : tous
 - Ordre : la page plan du site d'abord (elle relie tous les produits), puis les produits du plus récent au plus ancien. Le produit du jour passe donc en tête le lendemain.
 
 1. **Liste** : `python -I _Scripts/tb_indexation.py liste <urls.txt>`.
-   - Code 4 : la dernière demande date de moins de 24 h. L'étape s'arrête.
+   - Code 4 : la 1re demande de la dernière fournée date de moins de 24 h. L'étape s'arrête. (Compter depuis la fin de la fournée, ~3 h plus tard, faisait sauter un jour sur deux : corrigé le 27/11.)
+   - Un `node _Scripts/gsc_indexer.mjs` tourne déjà (une autre session Claude lance aussi le robot vers 11 h) : ne rien lancer.
    - « 0 page(s) à traiter » : tout est sur Google ou demandé. L'étape s'arrête.
 2. **Onglet** : `curl http://127.0.0.1:9260/json/list` doit montrer un onglet `search.google.com/search-console` hors page Sitemaps (Chrome debug Shopify, compte tabouretofficial, propriété `sc-domain:le-tabouret-de-bar.com`). Sinon, ouvrir la vue d'ensemble de la propriété dans ce Chrome.
 3. **Robot** : `node _Scripts/gsc_indexer.mjs <urls.txt> Niches/tabouret-de-bar/indexation-google.tsv --demander`, lancé en arrière-plan avec notification, jamais détaché. Il inspecte chaque page, passe celles déjà sur Google, demande les autres et s'arrête sur « Quota dépassé ».

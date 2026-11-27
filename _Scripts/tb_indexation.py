@@ -4,7 +4,7 @@ La Search Console n'accepte qu'environ 10 demandes d'indexation par 24 h glissan
 (constaté le 16/11). Ce script prépare le travail du robot `_Scripts/gsc_indexer.mjs`, qui clique dans la Search
 Console ouverte dans le Chrome debug 9260 et écrit chaque résultat dans le registre.
 
-    python -I _Scripts/tb_indexation.py liste <urls.txt>   liste du jour ; code 4 = moins de 24 h depuis la dernière demande
+    python -I _Scripts/tb_indexation.py liste <urls.txt>   liste du jour ; code 4 = moins de 24 h depuis le début de la dernière fournée
     python -I _Scripts/tb_indexation.py bilan              produits sur Google, demandés, restants
 
 Ordre : la page plan du site d'abord (elle relie tous les produits), puis les produits les plus récents.
@@ -26,6 +26,8 @@ REGISTRE = ICI.parent / "Niches/tabouret-de-bar/indexation-google.tsv"
 CHAMPS = ("quand", "url", "etat", "resultat")
 # Résultats d'une demande envoyée (réussie ou non) : chacun entame le quota des 24 h.
 TENTATIVES = ("demandée", "QUOTA", "erreur")
+# Deux demandes séparées de plus de 6 h appartiennent à deux fournées différentes.
+ECART_FOURNEES = timedelta(hours=6)
 
 
 def lire_registre(chemin: Path) -> list[dict]:
@@ -58,12 +60,18 @@ def construire_liste(produits: list[dict], registre: list[dict]) -> list[str]:
 
 
 def peut_demander(registre: list[dict], maintenant: datetime) -> bool:
-    limite = maintenant - timedelta(hours=24)
-    for l in registre:
-        if l["resultat"].startswith(TENTATIVES):
-            if datetime.fromisoformat(l["quand"].replace("Z", "+00:00")) > limite:
-                return False
-    return True
+    """Vrai 24 h après la 1re demande de la dernière fournée (pas après sa dernière) : une fournée dure ~3 h,
+    et compter depuis sa fin faisait sauter un jour sur deux au robot de 10 h 47 (constaté le 27/11)."""
+    essais = sorted(datetime.fromisoformat(l["quand"].replace("Z", "+00:00"))
+                    for l in registre if l["resultat"].startswith(TENTATIVES))
+    if not essais:
+        return True
+    debut = essais[-1]
+    for t in reversed(essais[:-1]):  # remonter la fournée : ses demandes se suivent à quelques minutes
+        if debut - t > ECART_FOURNEES:
+            break
+        debut = t
+    return maintenant - debut >= timedelta(hours=24)
 
 
 def bilan(produits: list[dict], registre: list[dict]) -> dict:

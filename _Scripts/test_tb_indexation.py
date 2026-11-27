@@ -52,6 +52,16 @@ def test_pas_de_demande_moins_de_24_h_apres_la_derniere():
     assert ix.peut_demander([_ligne("u", "absente", "demandée", heures=25)], MAINTENANT)
 
 
+def test_24_h_comptees_depuis_le_debut_de_la_derniere_fournee():
+    """Une fournée dure ~3 h (26/11 : 11 h 03 -> 13 h 57). Compter depuis sa fin faisait sauter un jour sur deux."""
+    hier = [_ligne("u1", "absente", "demandée", heures=24.3),
+            _ligne("u2", "absente", "erreur (2 essais)", heures=23),
+            _ligne("u3", "absente", "QUOTA", heures=21.3)]
+    assert ix.peut_demander(hier, MAINTENANT)
+    en_cours = [_ligne("u0", "absente", "QUOTA", heures=48), _ligne("u1", "absente", "demandée", heures=0.5)]
+    assert not ix.peut_demander(en_cours, MAINTENANT)
+
+
 def test_bilan():
     registre = [_ligne(ix.PLAN, "absente", "demandée"), _ligne(f"{B}/products/a", "indexée"),
                 _ligne(f"{B}/products/b", "absente", "")]
