@@ -1,0 +1,99 @@
+{%- comment -%}
+  Décompte Black Friday en haut du site (Raji 23/11), même disposition que la barre de lumizou.fr (concurrent FR) :
+  à gauche « VIP BLACK FRIDAY » et « • JUSQU'À -50 % + CADEAUX OFFERTS », à droite 4 cases (jours, heures, min, sec).
+  Aux couleurs Tildane : fond jaune, texte noir. Simple affichage : relié à aucune remise. Raji choisit la date et
+  l'heure de fin dans l'éditeur (section « Tildane · Décompte », groupe d'en-tête) et gère l'offre lui-même.
+  À zéro, la barre disparaît seule (pas de décompte qui recommence). Heure de fin = heure de Paris.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign visible = false
+  if s.actif and s.fin_date != blank
+    assign heure = s.fin_heure | default: '23:59'
+    assign mois = s.fin_date | slice: 5, 2 | plus: 0
+    assign decalage = '+01:00'
+    if mois >= 4 and mois <= 10
+      assign decalage = '+02:00'
+    endif
+    assign fin_iso = s.fin_date | append: 'T' | append: heure | append: ':00' | append: decalage
+    assign fin_s = s.fin_date | append: ' ' | append: heure | append: ':00 ' | append: decalage | date: '%s' | plus: 0
+    assign maintenant_s = 'now' | date: '%s' | plus: 0
+    if fin_s > maintenant_s
+      assign visible = true
+    endif
+  endif
+-%}
+{%- if visible -%}
+  <div class="tdn tdn-decompte" data-tdn-decompte data-fin="{{ fin_iso }}" role="timer" aria-label="{{ s.accent | escape }} {{ s.titre | escape }} : {{ s.sous_titre | escape }}">
+    <div class="tdn-decompte__txt">
+      <p class="tdn-decompte__titre">{%- if s.accent != blank -%}<span>{{ s.accent }}</span> {% endif -%}{{ s.titre }}</p>
+      {%- if s.sous_titre != blank -%}
+        <p class="tdn-decompte__sous"><i aria-hidden="true"></i><span class="tdn-decompte__long">{{ s.sous_titre }}</span><span class="tdn-decompte__court">{{ s.sous_titre_court | default: s.sous_titre }}</span></p>
+      {%- endif -%}
+    </div>
+    <div class="tdn-decompte__temps" aria-hidden="true">
+      <span class="tdn-decompte__case"><b data-u="j">00</b><small>Jours</small></span><em>:</em>
+      <span class="tdn-decompte__case"><b data-u="h">00</b><small>Heures</small></span><em>:</em>
+      <span class="tdn-decompte__case"><b data-u="m">00</b><small>Min</small></span><em>:</em>
+      <span class="tdn-decompte__case"><b data-u="s">00</b><small>Sec</small></span>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var b = document.currentScript.previousElementSibling; if (!b) return;
+      var fin = new Date(b.dataset.fin).getTime(); if (isNaN(fin)) { b.remove(); return; }
+      var u = {}; b.querySelectorAll('[data-u]').forEach(function (e) { u[e.dataset.u] = e; });
+      var deux = function (n) { return (n < 10 ? '0' : '') + n; };
+      function tic() {
+        var r = Math.floor((fin - Date.now()) / 1000);
+        if (r <= 0) { b.remove(); clearInterval(t); return; }
+        u.j.textContent = deux(Math.floor(r / 86400)); u.h.textContent = deux(Math.floor(r % 86400 / 3600));
+        u.m.textContent = deux(Math.floor(r % 3600 / 60)); u.s.textContent = deux(r % 60);
+      }
+      var t = setInterval(tic, 1000); tic();
+    })();
+  </script>
+  <style>
+    .tdn-decompte{display:flex;align-items:center;justify-content:center;gap:28px;padding:8px 16px 9px;background:var(--tdn-jaune,#FFE343);color:var(--tdn-ink,#171717);font-family:Poppins,sans-serif;border-bottom:1px solid rgba(23,23,23,.12)}
+    .tdn-decompte p{margin:0}
+    .tdn-decompte__txt{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}
+    .tdn-decompte__titre{font-size:17px;line-height:1.1;font-weight:900;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+    .tdn-decompte__titre span{display:inline-block;padding:1px 7px 2px;border-radius:6px;background:var(--tdn-ink,#171717);color:var(--tdn-jaune,#FFE343);font-size:.86em;letter-spacing:.06em;vertical-align:2px}
+    .tdn-decompte__sous{display:flex;align-items:center;gap:7px;font-size:12px;line-height:1.2;font-weight:800;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+    .tdn-decompte__sous i{position:relative;flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:#E3342F}
+    .tdn-decompte__sous i:after{content:"";position:absolute;inset:0;border-radius:50%;background:#E3342F;animation:tdn-decompte-pouls 1.6s ease-out infinite}
+    @keyframes tdn-decompte-pouls{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+    .tdn-decompte__court{display:none}
+    .tdn-decompte__temps{display:flex;align-items:flex-start;gap:6px}
+    .tdn-decompte__case{display:flex;flex-direction:column;align-items:center;gap:3px}
+    .tdn-decompte__case b{display:block;min-width:36px;padding:4px 5px;border-radius:7px;background:var(--tdn-ink,#171717);color:#fff;font-size:16px;line-height:1.15;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:.03em}
+    .tdn-decompte__case small{font-size:9px;line-height:1;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+    .tdn-decompte__temps em{padding-top:5px;font-style:normal;font-weight:900;font-size:15px}
+    @media (max-width:600px){
+      .tdn-decompte{gap:12px;padding:7px 10px 8px;justify-content:space-between}
+      .tdn-decompte__txt{align-items:flex-start;text-align:left}
+      .tdn-decompte__titre{font-size:14.5px}
+      .tdn-decompte__sous{gap:6px;font-size:10px}
+      .tdn-decompte__long{display:none}.tdn-decompte__court{display:inline}
+      .tdn-decompte__temps{gap:3px}
+      .tdn-decompte__case b{min-width:29px;padding:3px 3px;font-size:14px}
+      .tdn-decompte__case small{font-size:7.5px;letter-spacing:.06em}
+      .tdn-decompte__temps em{padding-top:3px;font-size:13px}
+    }
+    @media (prefers-reduced-motion:reduce){.tdn-decompte__sous i:after{animation:none}}
+  </style>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Tildane · Décompte",
+  "settings": [
+    { "type": "checkbox", "id": "actif", "label": "Afficher le décompte", "default": true },
+    { "type": "text", "id": "accent", "label": "Mot dans la pastille noire (vide = aucun)", "default": "VIP" },
+    { "type": "text", "id": "titre", "label": "Titre", "default": "Black Friday" },
+    { "type": "text", "id": "sous_titre", "label": "Sous-titre (ordinateur)", "default": "Jusqu'à -50 % + cadeaux offerts" },
+    { "type": "text", "id": "sous_titre_court", "label": "Sous-titre (téléphone, plus court)", "default": "Jusqu'à -50 % + cadeaux" },
+    { "type": "text", "id": "fin_date", "label": "Date de fin (AAAA-MM-JJ)", "info": "Exemple : 2026-11-30. Vide = décompte masqué. À zéro, la barre disparaît seule." },
+    { "type": "text", "id": "fin_heure", "label": "Heure de fin (HH:MM, heure de Paris)", "default": "23:59" }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,36 @@
+{
+ "discountNodes": {
+  "nodes": [
+   {
+    "id": "gid://shopify/DiscountAutomaticNode/2229846376792",
+    "discount": {
+     "__typename": "DiscountAutomaticBasic",
+     "title": "Offre Black Friday · 2 ardoises",
+     "status": "ACTIVE",
+     "startsAt": "2026-11-16T00:00:00Z",
+     "endsAt": null
+    }
+   },
+   {
+    "id": "gid://shopify/DiscountAutomaticNode/2229846409560",
+    "discount": {
+     "__typename": "DiscountAutomaticBasic",
+     "title": "Offre Black Friday · 3 ardoises",
+     "status": "ACTIVE",
+     "startsAt": "2026-11-16T00:00:00Z",
+     "endsAt": null
+    }
+   },
+   {
+    "id": "gid://shopify/DiscountAutomaticNode/2230184247640",
+    "discount": {
+     "__typename": "DiscountAutomaticBasic",
+     "title": "Offre Black Friday",
+     "status": "ACTIVE",
+     "startsAt": "2026-11-17T00:00:00Z",
+     "endsAt": null
+    }
+   }
+  ]
+ }
+}
