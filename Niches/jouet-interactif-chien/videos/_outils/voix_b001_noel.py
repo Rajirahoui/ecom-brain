@@ -154,6 +154,26 @@ def controle():
     return 0 if ok else 1
 
 
+def recoller_ass(ancien, neuf, debut8):
+    """Sous-titres des phrases 1 à 7 = ceux du 20-11, tels quels (whisper relancé sur tout le son les décale de ±0,02 s et
+    regroupe parfois autrement) ; à partir de la phrase 8 = les nouveaux. Étiquettes : celles du nouveau fichier (mêmes temps)."""
+    def t(l):
+        h, m, x = l.split(",", 3)[1].split(":"); return int(h) * 3600 + int(m) * 60 + float(x)
+    va = ancien.read_text(encoding="utf-8-sig").splitlines(); vn = neuf.read_text(encoding="utf-8-sig").splitlines()
+    i_a = next(i for i, l in enumerate(va) if l.startswith("Dialogue:")); i_n = next(i for i, l in enumerate(vn) if l.startswith("Dialogue:"))
+    assert va[:i_a][1:] == vn[:i_n][1:], "en-têtes .ass différents"
+    mot = lambda l: l.split(",", 4)[3] == "Mot"
+    avant = [l for l in va[i_a:] if l.startswith("Dialogue:") and mot(l) and t(l) < debut8 - 0.05]
+    apres = [l for l in vn[i_n:] if l.startswith("Dialogue:") and mot(l) and t(l) >= debut8 - 0.05]
+    etq_a = [l for l in va[i_a:] if l.startswith("Dialogue:") and not mot(l)]
+    etq_n = [l for l in vn[i_n:] if l.startswith("Dialogue:") and not mot(l)]
+    assert etq_a == etq_n, "étiquettes différentes du 20-11"
+    fin_a = avant[-1].split(",", 3)[2]
+    h, m, x = fin_a.split(":"); assert int(h) * 3600 + int(m) * 60 + float(x) <= t(apres[0]) + 1e-6, "chevauchement au raccord"
+    neuf.write_text("\n".join(vn[:i_n] + avant + apres + etq_n) + "\n", encoding="utf-8-sig")
+    return len(avant), len(apres)
+
+
 def main():
     rapport = []
     for nom, k in VERSIONS.items():
@@ -173,6 +193,9 @@ def main():
         ass = NOEL / f"B001-{nom}-noel.ass"
         ma.run(sys.executable, "-I", "-X", "utf8", "textes_concurrent.py", "--voix", str(voix), "--script", str(script),
                "--mots", str(mots), "--sortie", str(ass), "--placement", str(pl), cwd=B1)
+        ancien_ass = LUCIE / "B001-textes.ass" if k is None else ACC / f"B001-accroche-{k}.ass"
+        na, nn = recoller_ass(ancien_ass, ass, pieces[7][3])
+        rapport.append(f"  sous-titres : {na} mots du 20-11 (phrases 1-7) + {nn} nouveaux (phrases 8-9)")
         rel = os.path.relpath(B1 / "polices", NOEL).replace("\\", "/")
         sans = NOEL / f"B001-{nom}-noel-sans-musique.mp4"
         ma.run("ffmpeg", "-y", "-v", "error", "-i", str(VIDEO), "-i", str(voix), "-map", "0:v", "-map", "1:a",
