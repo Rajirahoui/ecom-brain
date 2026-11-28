@@ -8,6 +8,23 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-28] — Tabouret de bar : article n° 6 du robot blog et produit du jour n° 5 (matin, PC)
+
+- **Article publié** : « Quelle hauteur de tabouret de bar pour un bar de 110 cm ? » (`/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-pour-un-bar-de-110-cm`), PAA n° 3. H1 reformulé pour porter « tabouret de bar ». Lien vers `chaise-de-bar`, 2 produits réglables de 63 à 85 cm : chaise verte confortable, chaise beige à dossier coquille.
+  - Réponse dès la 1re phrase : assise de 80 cm, jusqu'à 85 cm (règle des 25 à 30 cm). Tableau des bars de 105, 108, 110 et 112 cm avec un tabouret de 76 cm et un de 80 cm.
+  - Pourquoi 80 cm est rare : relevé IKEA du 27/11, 14 modèles, deux seulement au-dessus de 74 cm (JANINGE 76 cm, NORDVIKEN 75 cm). Chaisier classe ses tabourets en 45, 65 et 80 cm. Mots à taper, et le piège de « tabouret de bar 110 cm » (hauteur totale).
+  - Repose-pieds en position haute (verbatim Trustpilot du 26/03/2018), dossier, monter à 80 cm (verbatims Forum Construire), réglage au bon cran. 2 listes à puces, encadré Conseil, FAQ de 5 questions.
+  - Cohérence : l'article pilier du 23/11 donne 75 à 80 cm pour un bar de 105 à 110 cm ; celui-ci précise 80 à 85 cm pour 110 cm exactement, 75 à 80 cm pour 105 cm.
+  - Lint et voice-lint propres (2 triplets corrigés).
+- **Image** : ChatGPT du 1er coup, en 1 min. Deux chaises vertes fidèles (double coussin, dossier à coussin lombaire, vérin, anneau, socle noirs) devant un bar surélevé en chêne, mètre ruban fermé. Aucun texte.
+- **Vérification en ligne** (`_Scripts/vitrine_html.mjs`) : HTTP 200, H1, 6 H2, image, 2 boutons, FAQPage.
+- **Produit du jour n° 5** : tabouret de bar en bouclette blanc cassé, pieds noirs, assise fixe à 75 cm, dans `tabouret-de-bar-blanc` (1 seul actif avant lui).
+  - Description passée de 138 à environ 450 mots, 7 `<strong>`. Mots sémantiques : blanc cassé, lumineux, moderne, contraste, cuisine noire, cuisine épurée, nettoyage, taches.
+  - Devinettes 8/8. Le juge du texte « entretien » a d'abord hésité (« canapé ou fauteuil… probablement un tabouret de bar ») ; « ce tabouret haut » ajouté, nouveau juge sans hésitation. Puces et caractéristiques intactes.
+  - Maillage fait, vérification « ok ».
+- **Indexation (étape 13)** : code 4 à 10:06 UTC (fournée du 27/11 commencée à 10:19:50 UTC). À 10:20 UTC, une autre session Claude avait déjà lancé `gsc_indexer.mjs` (92 pages, article et produit du jour en tête) : rien lancé ici.
+- Prochain article : n° 28, « Pourquoi mon tabouret de bar descend-il tout seul ? ».
+
 ## [2026-11-27] — Tabouret de bar : étoiles façon Tildane, puis publication de la copie (soir, PC)
 
 - **Étoiles** : Raji voulait « les étoiles que j'avais mises sur Tildane ». Snippet `tb-etoiles` : une étoile blanche dans un carré vert `#315e49`, 21 px sur PC et 20 px sur mobile. Le remplissage suit la note exacte (4,7 = quatre carrés pleins et le cinquième aux deux tiers). Le texte devient « 4,7/5 - 247 avis », sans « vérifiés » car ce sont des avis du fournisseur. Les cartes des 4 avis du haut ont les mêmes carrés en 18 px. Les cartes produits des collections gardent leurs étoiles dorées.
