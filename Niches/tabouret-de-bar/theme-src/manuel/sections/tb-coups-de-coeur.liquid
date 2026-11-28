@@ -1,0 +1,51 @@
+{%- comment -%} Nos coups de cœur — vrais produits de la boutique, posé à la main le 2026-11-28 (source : theme-src/manuel/sections).
+  Trois onglets, chacun avec sa liste de produits choisie dans l'éditeur (réglages produits_1, produits_2, produits_3).
+  Un produit n'est affiché qu'une fois sur la page, même s'il est choisi dans deux onglets : un lien ne revient jamais
+  deux fois sur l'accueil (règle des 2 liens, La Meute). Carte : snippet tb-carte-produit, la même que dans les collections. {%- endcomment -%}
+<section id="coups-de-coeur">
+  <div class="cc-tete">
+    <h2 class="t-titre h32">Nos tabourets de bar coups de cœur pour l'îlot et le comptoir</h2>
+    <div class="onglets" role="tablist">
+      {%- for i in (1..3) -%}
+        {%- assign cle_onglet = 'onglet_' | append: i -%}
+        <button class="onglet" role="tab" aria-selected="{% if i == 1 %}true{% else %}false{% endif %}" data-p="p{{ i }}">{{ section.settings[cle_onglet] }}</button>
+      {%- endfor -%}
+    </div>
+  </div>
+  {%- assign deja_vus = '|' -%}
+  {%- for i in (1..3) -%}
+    {%- assign cle_liste = 'produits_' | append: i -%}
+    <div class="panneau" id="p{{ i }}"{% if i > 1 %} hidden{% endif %}><div class="grille">
+      {%- for produit in section.settings[cle_liste] -%}
+        {%- assign marque = produit.handle | append: '|' | prepend: '|' -%}
+        {%- unless deja_vus contains marque -%}
+          {%- assign deja_vus = deja_vus | append: produit.handle | append: '|' -%}
+          {%- render 'tb-carte-produit', produit: produit -%}
+        {%- endunless -%}
+      {%- endfor -%}
+    </div></div>
+  {%- endfor -%}
+</section>
+
+<script>
+document.querySelectorAll('.onglet').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.onglet').forEach(function(o){o.setAttribute('aria-selected','false');document.getElementById(o.dataset.p).hidden=true;});
+    b.setAttribute('aria-selected','true');var p=document.getElementById(b.dataset.p);p.hidden=false;var g=p.querySelector('.grille');if(g)g.scrollLeft=0;
+  });
+});
+</script>
+
+{% schema %}
+{
+  "name": "Nos coups de cœur",
+  "settings": [
+    { "type": "text", "id": "onglet_1", "label": "Onglet 1", "default": "Coups de cœur" },
+    { "type": "product_list", "id": "produits_1", "label": "Produits de l'onglet 1", "limit": 12 },
+    { "type": "text", "id": "onglet_2", "label": "Onglet 2", "default": "Nouveautés" },
+    { "type": "product_list", "id": "produits_2", "label": "Produits de l'onglet 2", "limit": 12 },
+    { "type": "text", "id": "onglet_3", "label": "Onglet 3", "default": "Réglables en hauteur" },
+    { "type": "product_list", "id": "produits_3", "label": "Produits de l'onglet 3", "limit": 12 }
+  ]
+}
+{% endschema %}

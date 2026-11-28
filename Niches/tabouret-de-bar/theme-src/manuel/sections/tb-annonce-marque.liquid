@@ -1,0 +1,34 @@
+{%- comment -%} Annonce de marque — généré par _Scripts/tb_theme_build.py, puis modifié à la main le 2026-11-28 (accueil : un lien par page, vrais produits, H1 au milieu) ; source : theme-src/manuel/sections. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+<section class="guide">
+  <div class="photo">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Deux tabourets de bar réglables en velours bleu canard devant un îlot de cuisine en chêne", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}</div>
+  <div class="txt">
+    <h2 class="t-titre h30">Le guide des hauteurs de tabouret de bar</h2>
+    <p>Choisir un tabouret de bar sans pouvoir l'essayer, c'est d'abord une affaire de mesures. Quatre étapes suffisent :</p>
+    <ol>
+      <li><strong>Mesurez votre plan</strong>, du sol jusqu'au dessus, là où vous vous assiérez : un îlot central, un plan snack et un comptoir n'ont pas la même hauteur.</li>
+      <li><strong>Retirez 25 à 30 cm</strong> : vous obtenez la hauteur d'assise à viser. Plan de 90 cm, assise de 60 à 65 cm. Bar de 105 à 110 cm, assise de 75 à 80 cm.</li>
+      <li><strong>Vérifiez le repose-pieds</strong> : en position haute, il doit rester à portée de pied, sinon on reste les jambes dans le vide.</li>
+      <li><strong>Regardez la hauteur totale</strong>, dossier compris, si vous voulez ranger les tabourets sous le plan.</li>
+    </ol>
+    <p>Plusieurs gabarits autour de l'îlot, des enfants ? Un <strong>tabouret réglable à vérin à gaz</strong> monte et descend d'une vingtaine de centimètres : chacun sa hauteur. Sur chacune de nos fiches, la hauteur d'assise, la hauteur totale et le plan conseillé sont écrits en centimètres.</p>
+    <a class="btn btn-noir" href="/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-choisir">Lire le guide complet</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Annonce de marque",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "img_1",
+      "label": "Photo 1 — Tabouret de bar en tissu gris, flèche de la hauteur d'assise"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Annonce de marque"
+    }
+  ]
+}
+{% endschema %}

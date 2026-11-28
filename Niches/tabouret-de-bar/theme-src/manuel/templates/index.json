@@ -1,0 +1,161 @@
+{
+  "layout": "tb",
+  "sections": {
+    "tb_heros": {
+      "type": "tb-heros",
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-01-heros-gauche.jpg",
+        "img_2": "shopify://shop_images/accueil-02-heros-droite.jpg"
+      }
+    },
+    "tb_phrase": {
+      "type": "tb-phrase",
+      "settings": {}
+    },
+    "tb_mosaique": {
+      "type": "tb-mosaique",
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-03-mosaique-grand.jpg",
+        "img_2": "shopify://shop_images/accueil-04-chaises-de-bar.jpg",
+        "img_3": "shopify://shop_images/accueil-05-reglables.jpg",
+        "img_4": "shopify://shop_images/accueil-06-pivotants.jpg",
+        "img_5": "shopify://shop_images/accueil-07-avec-dossier.jpg"
+      }
+    },
+    "tb_ilot": {
+      "type": "tb-ilot",
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-06-pivotants.jpg"
+      }
+    },
+    "tb_coups_de_coeur": {
+      "type": "tb-coups-de-coeur",
+      "settings": {
+        "onglet_1": "Coups de cœur",
+        "produits_1": [
+          "tabouret-de-bar-velours-noir-matelasse-pivotant-lot-de-2",
+          "tabouret-de-bar-velours-creme-tresse-dore-lot-de-2",
+          "tabouret-de-bar-industriel-noir-et-bois-lot-de-2",
+          "tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2",
+          "tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4",
+          "tabouret-de-bar-rotin-naturel-66-cm-lot-de-2",
+          "tabouret-de-bar-plastique-noir-ajoure-65-cm-lot-de-2",
+          "tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2"
+        ],
+        "onglet_2": "Nouveautés",
+        "produits_2": [
+          "tabouret-de-bar-bouclette-blanc-casse-75-cm-lot-de-2",
+          "tabouret-de-bar-velours-bleu-roi-dossier-coquille-reglable-lot-de-2",
+          "tabouret-de-bar-vert-olive-coque-lin-reglable-lot-de-2",
+          "tabouret-de-bar-industriel-bois-metal-dossier-74-cm-lot-de-2",
+          "tabouret-de-bar-tissu-bleu-canard-accoudoirs-reglable",
+          "tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2",
+          "tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4",
+          "tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2"
+        ],
+        "onglet_3": "Réglables en hauteur",
+        "produits_3": [
+          "tabouret-de-bar-vert-confortable-reglable-lot-de-2",
+          "tabouret-de-bar-velours-vert-pivotant-lot-de-2",
+          "tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2",
+          "tabouret-de-bar-velours-gris-accoudoirs-reglable-lot-de-2",
+          "tabouret-de-bar-velours-bleu-reglable-lot-de-2",
+          "tabouret-de-bar-beige-tissu-reglable-lot-de-2",
+          "tabouret-de-bar-simili-rouge-reglable-lot-de-2",
+          "tabouret-de-bar-velours-marron-reglable-lot-de-2"
+        ]
+      }
+    },
+    "tb_hauteurs": {
+      "type": "tb-hauteurs",
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-50-hauteurs.jpg"
+      }
+    },
+    "tb_manifeste": {
+      "type": "tb-manifeste",
+      "settings": {}
+    },
+    "tb_styles": {
+      "type": "tb-styles",
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-35-style-industriel.jpg",
+        "img_2": "shopify://shop_images/accueil-36-style-scandinave.jpg",
+        "img_3": "shopify://shop_images/accueil-37-style-bois.jpg",
+        "img_4": "shopify://shop_images/accueil-38-style-velours.jpg"
+      }
+    },
+    "tb_avis": {
+      "type": "tb-avis",
+      "settings": {},
+      "disabled": true
+    },
+    "tb_annonce_marque": {
+      "type": "tb-annonce-marque",
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-51-guide.jpg"
+      }
+    },
+    "tb_promesse": {
+      "type": "tb-promesse",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-39-rencontre-pierre-leblond-artisan-usine-maison-pava.jpg"
+      }
+    },
+    "tb_zen": {
+      "type": "tb-zen",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-40-expedition-24h.jpg",
+        "img_2": "shopify://shop_images/provisoire-41-avantages-pro-perso-rendez-vous-deco.png",
+        "img_3": "shopify://shop_images/provisoire-42-portrait-fondateurs-bois-interieur-chaleureux-mais.jpg"
+      }
+    },
+    "tb_chez_vous": {
+      "type": "tb-chez-vous",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-43-001-2456-ma-tabouretsdebar-henrik-lamaison-des2ama.jpg",
+        "img_2": "shopify://shop_images/provisoire-44-001-4685-bc-tabourets-de-bar-groom-oksana-flamingo.jpg",
+        "img_3": "shopify://shop_images/provisoire-45-001-4836-be-tabourets-de-bar-pipo-gute-studiodinte.jpg",
+        "img_4": "shopify://shop_images/provisoire-46-bs4552-40.jpg"
+      },
+      "disabled": true
+    },
+    "tb_faq": {
+      "type": "tb-faq",
+      "settings": {}
+    },
+    "tb_texte_seo": {
+      "type": "tb-texte-seo",
+      "settings": {}
+    },
+    "tb_reassurance": {
+      "type": "tb-reassurance",
+      "settings": {}
+    },
+    "tb_lettre": {
+      "type": "tb-lettre",
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-47-lettre.jpg"
+      }
+    }
+  },
+  "order": [
+    "tb_heros",
+    "tb_phrase",
+    "tb_mosaique",
+    "tb_ilot",
+    "tb_coups_de_coeur",
+    "tb_hauteurs",
+    "tb_manifeste",
+    "tb_styles",
+    "tb_avis",
+    "tb_annonce_marque",
+    "tb_promesse",
+    "tb_zen",
+    "tb_chez_vous",
+    "tb_faq",
+    "tb_texte_seo",
+    "tb_reassurance",
+    "tb_lettre"
+  ]
+}

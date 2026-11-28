@@ -1,14 +1,14 @@
-{%- comment -%} Héros (deux panneaux) — généré par _Scripts/tb_theme_build.py depuis accueil-v2.html. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+{%- comment -%} Héros (deux panneaux) — généré par _Scripts/tb_theme_build.py, puis modifié à la main le 2026-11-28 (accueil : un lien par page, vrais produits, H1 au milieu) ; source : theme-src/manuel/sections. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
 <section class="heros">
   <div class="pan">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar gris devant un îlot central en pierre", loading: "lazy", fetchpriority: "high", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}</div>
-  <div class="pan pan-txt">
+  <div class="pan">
     {%- if section.settings.img_2 != blank -%}{{ section.settings.img_2 | image_url: width: 1800 | image_tag: alt: "Chaise de bar avec dossier au comptoir d'une cuisine ouverte", loading: "lazy", fetchpriority: "high", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}
-    <div class="bloc">
-      <h1>Tabourets de bar<span>à la bonne hauteur</span></h1>
-      <p class="sous">Une assise de <strong>60 à 80 cm</strong> pour votre îlot de cuisine ou votre comptoir, avec ou sans dossier, fixe ou réglable.</p>
-      <a class="btn" href="#hauteurs">Trouver ma hauteur d'assise</a>
-      <ul class="reass"><li>Livraison offerte FR et BE</li><li>14 jours pour changer d'avis</li><li>Garantie légale 2 ans</li></ul>
-    </div>
+  </div>
+  <div class="bloc">
+    <h1>Tabourets de bar<span>à la bonne hauteur</span></h1>
+    <p class="sous">Une assise de <strong>60 à 80 cm</strong> pour votre îlot de cuisine ou votre comptoir, avec ou sans dossier, fixe ou réglable.</p>
+    <a class="btn" href="#hauteurs">Trouver ma hauteur d'assise</a>
+    <ul class="reass"><li>Livraison offerte FR et BE</li><li>14 jours pour changer d'avis</li><li>Garantie légale 2 ans</li></ul>
   </div>
 </section>
 

@@ -1,11 +1,10 @@
-{%- comment -%} Notre promesse — généré par _Scripts/tb_theme_build.py depuis accueil-v2.html. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+{%- comment -%} Notre promesse — généré par _Scripts/tb_theme_build.py, puis modifié à la main le 2026-11-28 (accueil : un lien par page, vrais produits, H1 au milieu) ; source : theme-src/manuel/sections. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
 <section class="promesse">
   <div class="photo">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Photo provisoire", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}</div>
   <div class="txt">
     <p class="sur">Notre promesse</p>
     <h2 class="t-titre h30">Des tabourets de bar chiffrés au centimètre</h2>
     <p>Avant de choisir nos modèles, nous avons lu près de 3 000 avis d'acheteurs de tabourets de bar, ces sièges hauts qu'on glisse sous l'îlot de cuisine ou le comptoir. Les mêmes regrets reviennent : une hauteur d'assise fausse sur la fiche, un vérin qui descend tout seul, une assise où l'on glisse. Alors chaque fiche donne <strong>la hauteur d'assise, la hauteur totale, la profondeur d'assise et la hauteur d'îlot ou de comptoir conseillée</strong>, en centimètres.</p>
-    <a class="btn btn-clair" href="/pages/contact">Qui sommes-nous ?</a>
   </div>
 </section>
 

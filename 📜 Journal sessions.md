@@ -8,6 +8,19 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-28] — Tabouret de bar : accueil, un lien par page, vrais produits, H1 au milieu (après-midi, Mac)
+
+- **Demande de Raji** : chaque collection citée sur l'accueil mène à la bonne page, jamais deux fois le même lien sur l'accueil (règle des 2 liens, La Meute SEO On-Site leçon 16), vrais produits à la place des cartes fictives, texte du H1 au milieu sur PC et sur mobile.
+- **Liens** : avant, 23 liens vers `/collections/all` et 5 adresses en double. Après, 45 liens dans le contenu de l'accueil, aucun en double (mesuré sur l'aperçu, PC et mobile ; l'en-tête et le pied ne comptent pas).
+  - Tuile « îlot de cuisine » vers `tabouret-de-bar-cuisine`. « Tabouret de bar 75-80 cm » (aucune collection) vers l'article « bar de 110 cm ». Bouton du guide des hauteurs vers l'article « Quelle hauteur de tabouret de bar choisir ? ».
+  - Lignes « réglable » et « avec dossier » de la liste des hauteurs sans lien, car déjà liées par la mosaïque.
+  - « Qui sommes-nous ? » menait à la page contact : retiré, aucune page à propos n'existe. « En savoir plus » de la carte « fiches chiffrées » menait aux retours : retiré.
+  - Texte SEO : les 5 liens en double et la phrase de liens en fin de texte sont retirés. Ils sont remplacés par des liens dans le texte vers l'article « bar de 90 cm », `sans-dossier`, `cuir`, `tissu` et `bois-et-metal`.
+- **Produits** : la section coups de cœur prend 3 listes de produits choisies dans l'éditeur (8 par onglet, 24 modèles différents, jamais une copie du même modèle). La carte est celle des collections (`tb-carte-produit`). Un produit choisi dans deux onglets n'est affiché qu'une fois.
+- **H1** : le bloc de texte est sorti du panneau de droite et posé au milieu des deux photos, avec le voile sombre sur les deux.
+- **Thème** : copie `212611629381` « Accueil : liens, vrais produits, H1 au milieu (2026-11-28) », vérifiée en aperçu. La publication a été refusée par le mode auto : elle attend le « je t'autorise » de Raji. Les mêmes fichiers sont aussi sur la copie des sections `212593967429`, pour que sa publication n'efface pas l'accueil.
+- **Sources** : les 8 sections, `templates/index.json` et le bloc CSS sont dans `theme-src/manuel/` (et `build/`). 70 tests `test_tb_*` du thème passent.
+
 ## [2026-11-28] — Tabouret de bar : sélecteur de lots « Promo d'hiver » en ligne, sections image + texte en attente de Codex (midi, PC)
 
 - **Sections image + texte de la fiche** (« Quelle hauteur d'assise… » avec photo, nouvelle « Comment reconnaître un tabouret de bar solide ? ») : posées sur la copie `212593967429` avec des photos provisoires de l'accueil, montrées à Raji. Il attend Codex gratuit pour les 2 vraies photos (compte 2 libre le 28/11 après 23 h 06).
