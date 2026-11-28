@@ -18,3 +18,7 @@ updated: 2026-11-28
 **Q2. Le but du groupe.** Présentation finale au jury pour l'entreprise partenaire, le Domaine des Terres du Val. Livrables : analyse du marché, SWOT, création d'un agent IA pour le client, stratégie réseaux sociaux, et une solution au problème de réservations (peu de réservations en semaine par rapport au week-end).
 
 **Q2b. Le coach.** Une coach (nom oublié). Très utile ; elle passait souvent voir l'équipe, dès qu'il y avait un besoin.
+
+**Q3. Lieu et canaux.** Travail sur place à l'école (HELMo). Communication par WhatsApp et Teams.
+
+**Q4. Ma position en arrivant.** But personnel : montrer ce que je sais faire, car j'ai déjà beaucoup d'expérience en création de boutique en ligne et en analyse de marché. La semaine demandait de combiner l'IA et nos connaissances, et je savais gérer les deux. Objectif : gagner le prix (concours entre équipes).
