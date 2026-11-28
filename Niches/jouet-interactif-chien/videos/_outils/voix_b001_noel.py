@@ -40,6 +40,7 @@ BLANC_MAX, BLANC_MIN = 0.35, 0.15
 MUSIQUE = VIDEOS / "_musiques/gemini-crea2-v1.mp4"
 VIDEO = VIDEOS / "B001-ardoise/tdn-B001-ardoise-v3.mp4"
 VERSIONS = {"1-complete": None, "2-hook2": 2, "3-hook3": 3}
+GARDER_VOIX = "--garder-voix" in sys.argv   # refaire sous-titres et vidéo sans re-rendre la voix (bruit de fond tiré au hasard)
 
 
 def pcm(f):
@@ -182,7 +183,8 @@ def main():
         lignes = list(textes[:7]) + [pieces[7][4], pieces[8][4]]
         assert len(lignes) == 9
         voix = NOEL / f"voix-{nom}.wav"
-        rendu(k, pieces, voix)
+        if not (GARDER_VOIX and voix.exists()):
+            rendu(k, pieces, voix)
         script = NOEL / f"script-final-{nom}.txt"
         script.write_text("\n".join(lignes) + "\n", encoding="utf-8")
         pl = NOEL / f"placement-{nom}.json"
@@ -213,4 +215,4 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(controle() if sys.argv[1:] == ["controle"] else main())
+    raise SystemExit(controle() if sys.argv[1:] == ["controle"] else main())  # main accepte --garder-voix
