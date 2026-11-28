@@ -288,11 +288,10 @@
 /* Hauteurs : une ligne sans lien (sa collection est déjà liée plus haut) garde l'allure des lignes liées. */
 .tb .hauteurs-liste .hl{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--trait)}
 @media (max-width:767px){.tb .hauteurs-liste .hl{flex-direction:column;gap:2px}}
-/* H2 de l'accueil liés (Raji, 28/11 après-midi) : le titre mène à ce que la section montre ; un chevron le signale. */
+/* H2 de l'accueil liés (Raji, 28/11 après-midi) : le titre mène à ce que la section montre ; un chevron le signale, collé au dernier mot par une espace insécable. */
 .tb a.h2-lien{color:inherit;text-decoration:none}
-.tb a.h2-lien::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.4em;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:translateY(-.14em) rotate(45deg);transition:transform .25s}
+.tb a.h2-lien::after{content:"\00a0\203A"}
 .tb a.h2-lien:hover{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
-.tb a.h2-lien:hover::after{transform:translate(.15em,-.14em) rotate(45deg)}
 /* Mosaïque : son H2 au-dessus des tuiles, aligné comme celui des coups de cœur. */
 .tb .mosaique-tete{padding:28px 10px 18px}
 @media (max-width:767px){.tb .mosaique-tete{padding:24px 10px 10px}}

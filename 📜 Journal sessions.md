@@ -20,6 +20,12 @@ updated: 2026-11-16
 - **H1** : le bloc de texte est sorti du panneau de droite et posé au milieu des deux photos, avec le voile sombre sur les deux.
 - **Thème** : copie `212611629381` « Accueil : liens, vrais produits, H1 au milieu (2026-11-28) », vérifiée en aperçu. La publication a été refusée par le mode auto : elle attend le « je t'autorise » de Raji. Les mêmes fichiers sont aussi sur la copie des sections `212593967429`, pour que sa publication n'efface pas l'accueil.
 - **Sources** : les 8 sections, `templates/index.json` et le bloc CSS sont dans `theme-src/manuel/` (et `build/`). 70 tests `test_tb_*` du thème passent.
+- **2e passe, même après-midi (Raji)** : « les H2 doivent servir l'UX, avoir un lien vers ce que ça montre, pas trop longs ».
+  - Le bouton de la bannière va vers `/collections/all` (« Voir nos tabourets de bar »). La phrase « Le bon tabouret de bar se choisit au centimètre près… » est cachée.
+  - Nouveau H2 « Nos collections de tabourets de bar » au-dessus de la mosaïque, vers le plan du site (la page qui liste toutes les collections). La grande tuile devient « Tabourets de bar en rotin » (sa photo montre du cannage), parce que le H2 de l'îlot prend la collection cuisine. Le bouton de l'îlot est retiré.
+  - H2 liés : îlot → `tabouret-de-bar-cuisine` ; coups de cœur, raccourci, → nouvelle collection `tabouret-de-bar-coups-de-coeur` (8 produits, `seo.hidden = 1`, publiée sur la boutique en ligne, l'onglet 1 la lit) ; hauteurs → article « Quelle hauteur de tabouret de bar choisir ? » ; texte SEO → article « Comment bien choisir son tabouret de bar ? ». Un chevron « › » suit chaque H2 lié.
+  - Sans lien faute de page à viser : styles (raccourci en « Nos styles de tabourets de bar »), guide des hauteurs (son bouton est retiré, l'article est pris par le H2 des hauteurs), promesse et FAQ.
+  - 48 liens sur l'accueil, aucun en double (aperçu PC et mobile). 5 tests ajoutés : phrase cachée, aucun lien en double, bouton de la bannière vers une collection, H2 liés, onglet 1 lu depuis la collection. 75 tests passent. Les deux copies `212611629381` et `212593967429` sont à jour ; la publication attend toujours le « je t'autorise » de Raji.
 
 ## [2026-11-28] — Tabouret de bar : sélecteur de lots « Promo d'hiver » en ligne, sections image + texte en attente de Codex (midi, PC)
 
