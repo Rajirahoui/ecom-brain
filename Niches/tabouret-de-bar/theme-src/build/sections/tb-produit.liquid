@@ -91,6 +91,7 @@
             <div class="coul"><button type="button" aria-pressed="true" aria-label="{{ product.metafields.tbar.couleur | escape }}"><i style="background:{{ product.metafields.tbar.couleur_hex | default: '#8d8d8d' }}"></i></button></div></div>
         {%- endif -%}
       {%- endunless -%}
+      {% render 'tb-lots', product: product, v: v %}
       <p class="conseil">Pas sûr de votre hauteur ? <a href="#hauteur">Mesurer mon plan</a></p>
       <button class="btn btn-noir ajouter" id="btn-ajouter" type="submit" {% unless v.available %}disabled{% endunless %}>
         {%- if v.available -%}Ajouter au panier · <span id="prix-btn">{{ v.price | money_without_currency }} €</span>{%- else -%}Bientôt disponible{%- endif -%}

@@ -259,3 +259,23 @@
 .tb .p-img-txt--inverse .photo{order:2}
 @media (max-width:1023px){.tb .p-img-txt{grid-template-columns:1fr;gap:0;padding:16px 0}.tb .p-img-txt--inverse .photo{order:0}
 .tb .p-img-txt .txt{padding:28px 16px 32px}.tb .p-img-txt .h32{font-size:24px}}
+/* Fiche produit : sélecteur « Combien de tabourets ? » (snippets/tb-lots.liquid), maquette validée par Raji le 2026-11-28 */
+.tb .tbb{margin:18px 0 0;padding:0;border:0;min-width:0}
+.tb .tbb-titre{padding:0;margin:0 0 4px;font-size:13px}
+.tb .tbb-titre b{font-weight:700}
+.tb .tbb-opt{position:relative;display:flex;align-items:center;gap:12px;margin-top:10px;padding:14px 16px;border:1px solid rgba(40,28,18,.2);border-radius:4px;background:#fff;cursor:pointer}
+.tb .tbb-opt:has(input:checked){border:2px solid var(--noir);padding:13px 15px;background:var(--creme)}
+.tb .tbb-opt:has(input:focus-visible){outline:2px solid var(--noir);outline-offset:2px}
+.tb .tbb-opt input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.tb .tbb-rond{flex:none;display:grid;place-items:center;width:18px;height:18px;border:1.5px solid var(--noir);border-radius:50%}
+.tb .tbb-opt:has(input:checked) .tbb-rond::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--noir)}
+.tb .tbb-q{flex:1;min-width:0}
+.tb .tbb-q b{font-size:15px;font-weight:700}
+.tb .tbb-q small{display:block;margin-top:2px;font-size:12.5px;color:var(--gris)}
+.tb .tbb-badge{display:inline-block;margin-left:8px;padding:2px 7px;border-radius:3px;background:#315e49;color:#fff;font-size:11.5px;font-weight:700;line-height:1.4;vertical-align:2px}
+.tb .tbb-p{flex:none;text-align:right}
+.tb .tbb-p b{display:block;font-size:15px;font-weight:700}
+.tb .tbb-p s{display:block;margin-top:2px;font-size:12.5px;color:var(--gris)}
+.tb .tbb-chip{position:absolute;top:-9px;left:14px;padding:2px 8px;border-radius:2px;background:var(--noir);color:#fff;font-size:10.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;line-height:1.4}
+.tb .tbb-note{display:flex;gap:6px;align-items:flex-start;margin:10px 0 0;font-size:12.5px;color:var(--gris)}
+.tb .tbb-note svg{flex:none;margin-top:2px}

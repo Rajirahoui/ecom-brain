@@ -1,0 +1,67 @@
+{%- comment -%}
+  Sélecteur « Combien de tabourets ? » de la fiche (Raji, 2026-11-28 : DA validée sur maquette, mise en ligne demandée).
+  Les paliers suivent le format de vente lu dans l'option « Quantité » de la variante :
+    à l'unité → 1 / 2 / 4 tabourets · lot de 2 → 1 / 2 / 3 lots · lot de 3, 4 ou 6 → 1 / 2 lots.
+  Les boutons radio s'appellent « quantity » : la quantité choisie part avec le formulaire, sans JavaScript.
+  Les remises sont PROVISOIRES (Raji les choisira). Elles DOIVENT rester égales aux remises automatiques Shopify
+  « Promo d'hiver · dès 2 articles » (−10 %) et « Promo d'hiver · dès 3 articles » (−15 %), sinon le panier ne suit plus la fiche.
+  Calcul : remise arrondie au centime par article, comme Shopify, puis multipliée par la quantité.
+  Paramètre : v = la variante affichée.
+{%- endcomment -%}
+{%- assign remise_2 = 10 -%}
+{%- assign remise_3 = 15 -%}
+
+{%- assign taille = 1 -%}
+{%- for opt in product.options_with_values -%}
+  {%- assign nom_opt = opt.name | downcase -%}
+  {%- if nom_opt contains 'quantit' -%}
+    {%- assign val = opt.selected_value | downcase -%}
+    {%- if val contains 'lot de' -%}{%- assign taille = val | remove: 'lot de' | strip | plus: 0 -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if taille < 1 -%}{%- assign taille = 1 -%}{%- endif -%}
+{%- case taille -%}
+  {%- when 1 -%}{%- assign paliers = '1,2,4' | split: ',' -%}
+  {%- when 2 -%}{%- assign paliers = '1,2,3' | split: ',' -%}
+  {%- else -%}{%- assign paliers = '1,2' | split: ',' -%}
+{%- endcase -%}
+
+<fieldset class="tbb">
+  <legend class="tbb-titre"><b>Combien de tabourets ?</b></legend>
+  {%- for p in paliers -%}
+    {%- assign q = p | plus: 0 -%}
+    {%- assign nb = q | times: taille -%}
+    {%- assign pct = 0 -%}
+    {%- if q >= 3 -%}{%- assign pct = remise_3 -%}{%- elsif q >= 2 -%}{%- assign pct = remise_2 -%}{%- endif -%}
+    {%- assign remise_article = v.price | times: pct | divided_by: 100.0 | round -%}
+    {%- assign prix_article = v.price | minus: remise_article -%}
+    {%- assign total = prix_article | times: q -%}
+    {%- assign plein = v.price | times: q -%}
+    {%- assign par_tabouret = total | times: 1.0 | divided_by: nb | round -%}
+    <label class="tbb-opt">
+      <input type="radio" name="quantity" value="{{ q }}" data-total="{{ total | money_without_currency }} €"{% if forloop.first %} checked{% endif %}>
+      {%- if nb == 4 -%}<span class="tbb-chip">Pour un îlot de 4 places</span>{%- endif -%}
+      <span class="tbb-rond" aria-hidden="true"></span>
+      <span class="tbb-q">
+        <b>{{ nb }} tabouret{% if nb > 1 %}s{% endif %}</b>
+        {%- if pct > 0 -%}<span class="tbb-badge">−{{ pct }} %</span>{%- endif -%}
+        <small>
+          {%- if taille > 1 -%}{{ q }} lot{% if q > 1 %}s{% endif %} de {{ taille }} · {% endif -%}
+          {{ par_tabouret | money_without_currency }} € le tabouret
+        </small>
+      </span>
+      <span class="tbb-p"><b>{{ total | money_without_currency }} €</b>{%- if pct > 0 -%}<s>{{ plein | money_without_currency }} €</s>{%- endif -%}</span>
+    </label>
+  {%- endfor -%}
+  <p class="tbb-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>La remise s'applique seule dans le panier, même si vous mélangez deux modèles.</p>
+</fieldset>
+<script>
+  (function () {
+    var bloc = document.currentScript.previousElementSibling;
+    bloc.addEventListener('change', function (e) {
+      if (!e.target.matches('input[name="quantity"]')) return;
+      var t = e.target.getAttribute('data-total');
+      ['prix-haut', 'prix-btn', 'prix-collant'].forEach(function (id) { var el = document.getElementById(id); if (el) el.textContent = t; });
+    });
+  })();
+</script>

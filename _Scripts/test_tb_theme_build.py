@@ -270,3 +270,23 @@ def test_fiche_aucun_gras_en_double():
             for g in re.findall(r"<strong>(.*?)</strong>", f[f"sections/{p['sections'][c]['type']}.liquid"], re.S)
             if "{{" not in g]  # la note (« 4,7/5 ») se répète exprès : étoiles du haut et section avis du bas
     assert len(gras) == len(set(gras)), sorted(g for g in set(gras) if gras.count(g) > 1)
+
+
+def test_fiche_selecteur_de_lots():
+    # Raji, 2026-11-28 : « Combien de tabourets ? » sous la couleur, paliers selon le format de vente.
+    f = tb.construire()
+    produit = f["sections/tb-produit.liquid"]
+    assert "{% render 'tb-lots'" in produit
+    assert produit.index("render 'tb-lots'") < produit.index('id="btn-ajouter"')
+    s = f["snippets/tb-lots.liquid"]
+    assert 'name="quantity"' in s  # la quantité choisie part avec le formulaire, le panier suit
+    assert "Combien de tabourets" in s
+    assert "'1,2,4'" in s and "'1,2,3'" in s  # à l'unité : 1/2/4 ; lot de 2 : 1/2/3 lots
+    assert "prix-collant" in s and "prix-btn" in s
+    for interdit in ("chine", "china", "temu"):
+        assert interdit not in s.lower()
+
+
+def test_bandeau_promo_d_hiver():
+    h = tb.construire()["sections/tb-header.liquid"]
+    assert "Promo d'hiver" in h
