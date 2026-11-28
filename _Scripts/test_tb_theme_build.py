@@ -340,12 +340,13 @@ def test_accueil_aucun_h2_cliquable():
             assert "<a" not in h2, (t, h2)
 
 
-def test_accueil_un_lien_vers_ce_que_la_section_montre():
-    """Raji (28/11) : à côté du H2, un lien vers ce que la section montre (collection, article, sélection)."""
-    f, _, _ = _accueil_actif()
+def test_accueil_liens_sous_le_h2_seulement():
+    """Raji (28/11, soir) : ni H2 cliquable, ni lien à côté du H2 ; les liens sont les collections, produits
+    ou CTA sous le H2."""
+    f, _, actives = _accueil_actif()
+    for t in set(actives):
+        assert "lien-voir" not in f[f"sections/{t}.liquid"], t
     attendus = {
-        "tb-mosaique": '<a class="lien-voir" href="/pages/plan-du-site">',
-        "tb-coups-de-coeur": '<a class="lien-voir" href="{{ lien_titre }}">',
         "tb-ilot": '<a class="btn btn-noir" href="/collections/tabouret-de-bar-cuisine">',
         "tb-annonce-marque": '<a class="btn btn-noir" href="/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-choisir">',
     }
