@@ -89,6 +89,7 @@ Après le produit du jour, même si les étapes d'avant ont échoué. But : tous
 
 1. **Liste** : `python -I _Scripts/tb_indexation.py liste <urls.txt>`.
    - Code 4 : la 1re demande de la dernière fournée date de moins de 24 h. L'étape s'arrête. (Compter depuis la fin de la fournée, ~3 h plus tard, faisait sauter un jour sur deux : corrigé le 27/11.)
+   - Code 4 alors que l'échéance tombe dans l'heure (1re demande d'hier dans le registre, + 24 h) : attendre et relancer `liste` toutes les 30 s, en arrière-plan, puis lancer le robot. Sinon le départ glisse de quelques minutes par jour et la fournée saute (vu le 28/11 : bloqué à 3 min près).
    - Un `node _Scripts/gsc_indexer.mjs` tourne déjà (une autre session Claude lance aussi le robot vers 11 h) : ne rien lancer.
    - « 0 page(s) à traiter » : tout est sur Google ou demandé. L'étape s'arrête.
 2. **Onglet** : `curl http://127.0.0.1:9260/json/list` doit montrer un onglet `search.google.com/search-console` hors page Sitemaps (Chrome debug Shopify, compte tabouretofficial, propriété `sc-domain:le-tabouret-de-bar.com`). Sinon, ouvrir la vue d'ensemble de la propriété dans ce Chrome.
