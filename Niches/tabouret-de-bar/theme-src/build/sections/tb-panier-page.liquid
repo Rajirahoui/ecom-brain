@@ -26,8 +26,11 @@
                 <div class="tb-tp-infos">
                   <a class="tb-tp-nom tb-lien" href="{{ item.url }}">{{ item.product.title }}</a>
                   {%- unless item.product.has_only_default_variant -%}<p class="tb-tp-opt">{{ item.variant.title }}</p>{%- endunless -%}
-                  {%- for remise in item.line_level_discount_allocations -%}<p class="tb-tp-remise">{{ remise.discount_application.title }} (−{{ remise.amount | money_without_currency }} €)</p>{%- endfor -%}
-                  <p class="tb-tp-prix tb-pp-mob-prix">{{ item.final_line_price | money_without_currency }} €</p>
+                  {%- comment -%} Prix de la ligne après toutes ses remises, remise de lot comprise (Raji, 2026-11-28). {%- endcomment -%}
+                  {%- assign remise_ligne = 0 -%}{%- for r in item.discount_allocations -%}{%- assign remise_ligne = remise_ligne | plus: r.amount -%}{%- endfor -%}
+                  {%- assign prix_ligne = item.original_line_price | minus: remise_ligne -%}
+                  {%- for remise in item.discount_allocations -%}<p class="tb-tp-remise">{{ remise.discount_application.title }} (−{{ remise.amount | money_without_currency }} €)</p>{%- endfor -%}
+                  <p class="tb-tp-prix tb-pp-mob-prix">{{ prix_ligne | money_without_currency }} €</p>
                   <button type="button" class="tb-pp-retirer tb-pp-bureau" data-tb-cle="{{ item.key }}" data-tb-qte="0">Retirer</button>
                   <div class="tb-pp-mob">
                     <div class="tb-qte">
@@ -48,7 +51,7 @@
                 <button type="button" data-tb-cle="{{ item.key }}" data-tb-qte="{{ item.quantity | plus: 1 }}" aria-label="Augmenter la quantité de {{ item.product.title | escape }}">{% render 'tb-panier-icone', nom: 'plus' %}</button>
               </div>
             </td>
-            <td class="tb-pp-c-total tb-pp-prix">{{ item.final_line_price | money_without_currency }} €</td>
+            <td class="tb-pp-c-total tb-pp-prix">{{ prix_ligne | money_without_currency }} €</td>
           </tr>
         {%- endfor -%}
       </tbody>
@@ -59,6 +62,7 @@
         {% render 'tb-panier-reassurance' %}
         <div>
           {%- for remise in cart.cart_level_discount_applications -%}
+            {%- if remise.target_type == 'line_item' -%}{%- continue -%}{%- endif -%}
             <p class="tb-tp-ligne-remise"><span>{{ remise.title }}</span><span>−{{ remise.total_allocated_amount | money_without_currency }} €</span></p>
           {%- endfor -%}
           <p class="tb-tp-totaux"><span>Total estimé</span><b>{{ cart.total_price | money_without_currency }} €</b></p>

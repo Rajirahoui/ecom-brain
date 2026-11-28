@@ -12,8 +12,11 @@
     <a class="tb-tp-nom tb-lien" href="{{ item.url }}">{{ item.product.title }}</a>
     {%- unless item.product.has_only_default_variant -%}<p class="tb-tp-opt">{{ item.variant.title }}</p>{%- endunless -%}
     {%- for prop in item.properties -%}{%- unless prop.last == blank or prop.first contains '_' -%}<p class="tb-tp-opt">{{ prop.first }} : {{ prop.last }}</p>{%- endunless -%}{%- endfor -%}
-    <p class="tb-tp-prix">{{ item.final_line_price | money_without_currency }} €</p>
-    {%- for remise in item.line_level_discount_allocations -%}
+    {%- comment -%} Prix de la ligne après TOUTES ses remises, remise de lot « Promo d'hiver » comprise (Shopify la range au niveau
+      du panier) : la ligne affiche le même prix que la carte choisie sur la fiche (Raji, 2026-11-28). {%- endcomment -%}
+    {%- assign remise_ligne = 0 -%}{%- for r in item.discount_allocations -%}{%- assign remise_ligne = remise_ligne | plus: r.amount -%}{%- endfor -%}
+    <p class="tb-tp-prix">{{ item.original_line_price | minus: remise_ligne | money_without_currency }} €</p>
+    {%- for remise in item.discount_allocations -%}
       <p class="tb-tp-remise">{{ remise.discount_application.title }} (−{{ remise.amount | money_without_currency }} €)</p>
     {%- endfor -%}
   </div>

@@ -46,6 +46,8 @@
           </div>
           <div>
             {%- for remise in cart.cart_level_discount_applications -%}
+              {%- comment -%} Une remise répartie sur les articles est déjà sous chaque ligne : on ne la répète pas ici. {%- endcomment -%}
+              {%- if remise.target_type == 'line_item' -%}{%- continue -%}{%- endif -%}
               <p class="tb-tp-ligne-remise"><span>{{ remise.title }}</span><span>−{{ remise.total_allocated_amount | money_without_currency }} €</span></p>
             {%- endfor -%}
             <p class="tb-tp-totaux"><span>Total estimé</span><b>{{ cart.total_price | money_without_currency }} €</b></p>

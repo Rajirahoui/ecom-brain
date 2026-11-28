@@ -5,7 +5,8 @@
   Les boutons radio s'appellent « quantity » : la quantité choisie part avec le formulaire, sans JavaScript.
   Les remises sont PROVISOIRES (Raji les choisira). Elles DOIVENT rester égales aux remises automatiques Shopify
   « Promo d'hiver · dès 2 articles » (−10 %) et « Promo d'hiver · dès 3 articles » (−15 %), sinon le panier ne suit plus la fiche.
-  Calcul : remise arrondie au centime par article, comme Shopify, puis multipliée par la quantité.
+  Calcul : comme Shopify, remise sur le total de la ligne, arrondie au centime INFÉRIEUR (mesuré au panier le 2026-11-28 :
+  3 × 229,90 € à −15 % = 586,25 €, et non 586,23 € avec un arrondi par article).
   Paramètre : v = la variante affichée.
 {%- endcomment -%}
 {%- assign remise_2 = 10 -%}
@@ -33,10 +34,9 @@
     {%- assign nb = q | times: taille -%}
     {%- assign pct = 0 -%}
     {%- if q >= 3 -%}{%- assign pct = remise_3 -%}{%- elsif q >= 2 -%}{%- assign pct = remise_2 -%}{%- endif -%}
-    {%- assign remise_article = v.price | times: pct | divided_by: 100.0 | round -%}
-    {%- assign prix_article = v.price | minus: remise_article -%}
-    {%- assign total = prix_article | times: q -%}
     {%- assign plein = v.price | times: q -%}
+    {%- assign remise_ligne = plein | times: pct | divided_by: 100 -%}
+    {%- assign total = plein | minus: remise_ligne -%}
     {%- assign par_tabouret = total | times: 1.0 | divided_by: nb | round -%}
     <label class="tbb-opt">
       <input type="radio" name="quantity" value="{{ q }}" data-total="{{ total | money_without_currency }} €"{% if forloop.first %} checked{% endif %}>

@@ -290,3 +290,14 @@ def test_fiche_selecteur_de_lots():
 def test_bandeau_promo_d_hiver():
     h = tb.construire()["sections/tb-header.liquid"]
     assert "Promo d'hiver" in h
+
+
+def test_panier_ligne_au_prix_du_lot():
+    # La remise de lot (rangée par Shopify au niveau du panier) s'affiche sous la ligne, au prix de la fiche.
+    f = tb.construire()
+    for nom in ("snippets/tb-panier-article.liquid", "sections/tb-panier-page.liquid"):
+        s = f[nom]
+        assert "item.discount_allocations" in s, nom
+        assert "original_line_price | minus: remise_ligne" in s, nom
+    for nom in ("sections/tb-panier.liquid", "sections/tb-panier-page.liquid"):
+        assert "remise.target_type == 'line_item'" in f[nom], nom

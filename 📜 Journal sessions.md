@@ -8,6 +8,17 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-28] — Tabouret de bar : sélecteur de lots « Promo d'hiver » en ligne, sections image + texte en attente de Codex (midi, PC)
+
+- **Sections image + texte de la fiche** (« Quelle hauteur d'assise… » avec photo, nouvelle « Comment reconnaître un tabouret de bar solide ? ») : posées sur la copie `212593967429` avec des photos provisoires de l'accueil, montrées à Raji. Il attend Codex gratuit pour les 2 vraies photos (compte 2 libre le 28/11 après 23 h 06).
+- **Prix** : Raji a vérifié la règle actuelle, prix fournisseur × 2,5 arrondi à ,90 au-dessus (multiplicateur réel 2,41 à 2,76). Il fixera les vrais prix et les remises plus tard, avec moi.
+- **Sélecteur « Combien de tabourets ? »** : maquette validée pour la DA, puis mise en ligne demandée (« met en ligne ce bundle »). Snippet `tb-lots` sous la couleur. Les paliers suivent le format de vente : à l'unité 1 / 2 / 4 tabourets, lot de 2 → 2 / 4 / 6, lot de 3, 4 ou 6 → 1 ou 2 lots. Les radios s'appellent `quantity`, la quantité part avec le formulaire.
+- **Remises PROVISOIRES** (Raji : « je n'ai pas encore choisi les promos du bundle, donc c'est provisoire ») : remises automatiques Shopify « Promo d'hiver · dès 2 articles » −10 % et « · dès 3 articles » −15 %, sans date de fin, valables sur tous les produits et cumulables entre modèles. Elles doivent rester égales aux valeurs `remise_2` et `remise_3` du snippet.
+- **Bug « les prix du bundle ne sont pas les mêmes que dans le panier »** : la maquette n'avait ni quantité ni remise. Ensuite, deux écarts de 2 centimes à −15 % : Shopify calcule la remise sur le total de la ligne, arrondi au centime inférieur, et pas article par article. Le calcul de la fiche est aligné. Shopify range ces remises au niveau du panier, donc le tiroir et la page panier affichaient 459,80 € sur la ligne : ils affichent maintenant le prix après remise, avec la remise sous la ligne et sans la répéter en bas. Contrôlé sur 8 cas (lot de 2, lot de 4, à l'unité) : fiche = panier = page panier.
+- **Bandeau** : « Promo d'hiver · −10 % dès 2 articles, −15 % dès 3 » avant le message de livraison.
+- **Publié** sur ordre de Raji : `212600521029` « Fiche : lots + promo d hiver (2026-11-28) » est MAIN, vérifié en ligne. L'ancien thème `212551172421` reste dans la bibliothèque. Les 7 fichiers sont aussi reportés sur la copie des sections `212593967429`, pour qu'elle n'efface pas les lots.
+- **Prochaine étape** : les 2 photos Codex, puis publication de la copie `212593967429` après le « go » de Raji. Les vrais prix et les remises définitives seront à décider avec lui.
+
 ## [2026-11-28] — Tabouret de bar : article n° 6 du robot blog et produit du jour n° 5 (matin, PC)
 
 - **Article publié** : « Quelle hauteur de tabouret de bar pour un bar de 110 cm ? » (`/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-pour-un-bar-de-110-cm`), PAA n° 3. H1 reformulé pour porter « tabouret de bar ». Lien vers `chaise-de-bar`, 2 produits réglables de 63 à 85 cm : chaise verte confortable, chaise beige à dossier coquille.
