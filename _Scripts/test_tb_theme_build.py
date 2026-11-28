@@ -123,7 +123,7 @@ def test_accueil_assez_de_strong_et_chapeaux():
     assert total >= 30, total
     ilot, n = _corps(f, "tb-ilot")
     assert "etoiles" not in ilot and "pc-avis" not in ilot and 'class="pc"' not in ilot
-    assert ilot.count("<strong>") >= 4 and n >= 70, n
+    assert ilot.count("<strong>") >= 4 and n >= 70 and "btn btn-noir" in ilot, n
     # règle de Raji (13/11) : pas de texte d'explication sous un H2 suivi de produits ou de tuiles
     for nom in ("tb-coups-de-coeur", "tb-styles"):
         assert 'class="chapeau' not in f[f"sections/{nom}.liquid"], nom
@@ -331,20 +331,26 @@ def test_accueil_bouton_de_la_banniere_vers_une_collection():
     assert re.findall(r'<a class="btn" href="([^"]+)"', f["sections/tb-heros.liquid"]) == ["/collections/all"]
 
 
-def test_accueil_chaque_h2_mene_a_ce_qu_il_montre():
-    """Raji (28/11) : un H2 sert aussi l'UX, il porte un lien vers ce que la section montre (quand cette page existe)."""
+def test_accueil_aucun_h2_cliquable():
+    """Raji (28/11, soir) : un H2 n'est jamais un lien cliquable."""
     import re
+    f, _, actives = _accueil_actif()
+    for t in set(actives):
+        for h2 in re.findall(r"<h2\b[^>]*>(.*?)</h2>", f[f"sections/{t}.liquid"], re.S):
+            assert "<a" not in h2, (t, h2)
+
+
+def test_accueil_un_lien_vers_ce_que_la_section_montre():
+    """Raji (28/11) : à côté du H2, un lien vers ce que la section montre (collection, article, sélection)."""
     f, _, _ = _accueil_actif()
     attendus = {
-        "tb-mosaique": "/pages/plan-du-site",
-        "tb-ilot": "/collections/tabouret-de-bar-cuisine",
-        "tb-coups-de-coeur": "{{ lien_titre }}",
-        "tb-hauteurs": "/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-choisir",
-        "tb-texte-seo": "/blogs/actualites/comment-bien-choisir-son-tabouret-de-bar",
+        "tb-mosaique": '<a class="lien-voir" href="/pages/plan-du-site">',
+        "tb-coups-de-coeur": '<a class="lien-voir" href="{{ lien_titre }}">',
+        "tb-ilot": '<a class="btn btn-noir" href="/collections/tabouret-de-bar-cuisine">',
+        "tb-annonce-marque": '<a class="btn btn-noir" href="/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-choisir">',
     }
-    for nom, href in attendus.items():
-        h2 = re.findall(r"<h2\b[^>]*>(.*?)</h2>", f[f"sections/{nom}.liquid"], re.S)
-        assert len(h2) == 1 and f'<a class="h2-lien" href="{href}">' in h2[0], (nom, h2)
+    for nom, lien in attendus.items():
+        assert lien in f[f"sections/{nom}.liquid"], nom
 
 
 def test_accueil_coups_de_coeur_onglet_1_depuis_une_collection():
