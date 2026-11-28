@@ -57,11 +57,13 @@ def _hn_accueil():
 def test_accueil_hierarchie_seo():
     f, hn = _hn_accueil()
     assert [t for n, t, _ in hn if n == "h1"] == ["Tabourets de bar à la bonne hauteur"]
+    # Raji (28/11) : des H2 courts, qui disent ce que la section montre.
     assert [t for n, t, _ in hn if n == "h2"] == [
+        "Nos collections de tabourets de bar",
         "Des tabourets de bar pour votre îlot central",
-        "Nos tabourets de bar coups de cœur pour l'îlot et le comptoir",
+        "Nos tabourets de bar coups de cœur",
         "Quelle hauteur de tabouret de bar choisir ?",
-        "Un tabouret de bar pour chaque style d'îlot de cuisine",
+        "Nos styles de tabourets de bar",
         "Le guide des hauteurs de tabouret de bar",
         "Des tabourets de bar chiffrés au centimètre",
         "Vos questions sur les tabourets de bar",
@@ -72,7 +74,7 @@ def test_accueil_hierarchie_seo():
         "Tabouret de bar pour un plan de travail de 90 cm", "Tabouret de bar pour un bar de 105 à 110 cm",
         "Un tabouret de bar réglable pour toute la famille"]
     assert not [1 for n, _, _ in hn if n in ("h5", "h6")]
-    sans_hn = {"tb-zen", "tb-reassurance", "tb-lettre", "tb-phrase", "tb-manifeste", "tb-mosaique"}
+    sans_hn = {"tb-zen", "tb-reassurance", "tb-lettre", "tb-phrase", "tb-manifeste"}
     assert not [s for _, _, s in hn if s in sans_hn]
     for fichier in ("sections/tb-header.liquid", "sections/tb-footer.liquid"):
         assert "<h1" not in f[fichier] and "<h2" not in f[fichier] and "<h3" not in f[fichier]
@@ -109,7 +111,6 @@ def test_hauteurs_et_guide_image_et_vrai_texte():
         assert c.count("<strong>") >= 4, nom
         assert n >= mots_min, (nom, n)
         assert 'class="puces"' not in c
-    assert 'btn btn-noir' in f["sections/tb-annonce-marque.liquid"]
     assert "<ol" in f["sections/tb-annonce-marque.liquid"]
     assert f["sections/tb-hauteurs.liquid"].count("<h3>") == 4
 
@@ -122,7 +123,7 @@ def test_accueil_assez_de_strong_et_chapeaux():
     assert total >= 30, total
     ilot, n = _corps(f, "tb-ilot")
     assert "etoiles" not in ilot and "pc-avis" not in ilot and 'class="pc"' not in ilot
-    assert ilot.count("<strong>") >= 4 and n >= 70 and "btn btn-noir" in ilot, n
+    assert ilot.count("<strong>") >= 4 and n >= 70, n
     # règle de Raji (13/11) : pas de texte d'explication sous un H2 suivi de produits ou de tuiles
     for nom in ("tb-coups-de-coeur", "tb-styles"):
         assert 'class="chapeau' not in f[f"sections/{nom}.liquid"], nom
@@ -301,3 +302,53 @@ def test_panier_ligne_au_prix_du_lot():
         assert "original_line_price | minus: remise_ligne" in s, nom
     for nom in ("sections/tb-panier.liquid", "sections/tb-panier-page.liquid"):
         assert "remise.target_type == 'line_item'" in f[nom], nom
+
+
+def _accueil_actif():
+    f = tb.construire()
+    index = json.loads(f["templates/index.json"])
+    return f, index, [index["sections"][c]["type"] for c in index["order"] if not index["sections"][c].get("disabled")]
+
+
+def test_accueil_phrase_cachee():
+    """Raji (28/11) : la phrase « Le bon tabouret de bar se choisit au centimètre près… » est cachée."""
+    _, index, actives = _accueil_actif()
+    assert index["sections"]["tb_phrase"]["disabled"] is True
+    assert "tb-phrase" not in actives
+
+
+def test_accueil_jamais_deux_fois_le_meme_lien():
+    """Règle des 2 liens (La Meute, SEO On-Site leçon 16) : un lien n'apparaît qu'une fois dans l'accueil."""
+    import re
+    f, _, actives = _accueil_actif()
+    liens = [h for t in actives for h in re.findall(r'href="([^"{]+)"', f[f"sections/{t}.liquid"].split("{% schema %}")[0])]
+    assert len(liens) == len(set(liens)), sorted({h for h in liens if liens.count(h) > 1})
+
+
+def test_accueil_bouton_de_la_banniere_vers_une_collection():
+    import re
+    f, _, _ = _accueil_actif()
+    assert re.findall(r'<a class="btn" href="([^"]+)"', f["sections/tb-heros.liquid"]) == ["/collections/all"]
+
+
+def test_accueil_chaque_h2_mene_a_ce_qu_il_montre():
+    """Raji (28/11) : un H2 sert aussi l'UX, il porte un lien vers ce que la section montre (quand cette page existe)."""
+    import re
+    f, _, _ = _accueil_actif()
+    attendus = {
+        "tb-mosaique": "/pages/plan-du-site",
+        "tb-ilot": "/collections/tabouret-de-bar-cuisine",
+        "tb-coups-de-coeur": "{{ lien_titre }}",
+        "tb-hauteurs": "/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-choisir",
+        "tb-texte-seo": "/blogs/actualites/comment-bien-choisir-son-tabouret-de-bar",
+    }
+    for nom, href in attendus.items():
+        h2 = re.findall(r"<h2\b[^>]*>(.*?)</h2>", f[f"sections/{nom}.liquid"], re.S)
+        assert len(h2) == 1 and f'<a class="h2-lien" href="{href}">' in h2[0], (nom, h2)
+
+
+def test_accueil_coups_de_coeur_onglet_1_depuis_une_collection():
+    f, index, _ = _accueil_actif()
+    s = f["sections/tb-coups-de-coeur.liquid"]
+    assert '"id": "collection_1"' in s and "section.settings.collection_1" in s
+    assert index["sections"]["tb_coups_de_coeur"]["settings"]["collection_1"] == "tabouret-de-bar-coups-de-coeur"

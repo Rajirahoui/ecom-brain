@@ -1,0 +1,43 @@
+{%- comment -%} Trouvez votre style — généré par _Scripts/tb_theme_build.py, puis modifié à la main le 2026-11-28 (accueil : un lien par page, vrais produits, H1 au milieu ; 28/11 après-midi : H2 courts et liés, bouton de la bannière vers une collection) ; source : theme-src/manuel/sections. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+<section>
+  <h2 class="t-titre h30 styles-tete">Nos styles de tabourets de bar</h2>
+  <div class="styles">
+    <a class="tuile" href="/collections/tabouret-de-bar-industriel">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar industriels en cuir marron dans une cuisine vert sauge", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<h3>Tabouret de bar industriel</h3></a>
+    <a class="tuile" href="/collections/tabouret-de-bar-scandinave">{%- if section.settings.img_2 != blank -%}{{ section.settings.img_2 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar scandinaves en bois clair, assise noire", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<h3>Tabouret de bar scandinave</h3></a>
+    <a class="tuile" href="/collections/tabouret-de-bar-bois">{%- if section.settings.img_3 != blank -%}{{ section.settings.img_3 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar en bois de chêne autour d'une table haute", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<h3>Tabouret de bar en bois</h3></a>
+    <a class="tuile" href="/collections/tabouret-de-bar-velours">{%- if section.settings.img_4 != blank -%}{{ section.settings.img_4 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar en velours noir au comptoir", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<h3>Tabouret de bar en velours</h3></a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Trouvez votre style",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "img_1",
+      "label": "Photo 1 — Tabourets de bar industriels en cuir marron dans une cuisine"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_2",
+      "label": "Photo 2 — Tabourets de bar scandinaves en bois clair, assise noire"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_3",
+      "label": "Photo 3 — Tabourets de bar en bois de chêne autour d'une table haute"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_4",
+      "label": "Photo 4 — Tabourets de bar en velours noir au comptoir"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trouvez votre style"
+    }
+  ]
+}
+{% endschema %}

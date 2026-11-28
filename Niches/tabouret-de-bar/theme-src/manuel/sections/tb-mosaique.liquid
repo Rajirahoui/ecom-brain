@@ -1,10 +1,13 @@
-{%- comment -%} Mosaïque de catégories — généré par _Scripts/tb_theme_build.py, puis modifié à la main le 2026-11-28 (accueil : un lien par page, vrais produits, H1 au milieu) ; source : theme-src/manuel/sections. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
-<section class="mosaique" aria-label="Catégories">
-  <a class="tuile grande" href="/collections/tabouret-de-bar-cuisine">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Deux tabourets de bar en bois devant un bar en marbre", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Tabourets de bar pour îlot de cuisine</span></a>
+{%- comment -%} Mosaïque de catégories — généré par _Scripts/tb_theme_build.py, puis modifié à la main le 2026-11-28 (accueil : un lien par page, vrais produits, H1 au milieu ; 28/11 après-midi : H2 courts et liés, bouton de la bannière vers une collection) ; source : theme-src/manuel/sections. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+<section class="mosaique-bloc">
+  <div class="mosaique-tete"><h2 class="t-titre h32"><a class="h2-lien" href="/pages/plan-du-site">Nos collections de tabourets de bar</a></h2></div>
+  <div class="mosaique">
+  <a class="tuile grande" href="/collections/tabouret-de-bar-rotin">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Deux tabourets de bar en bois et cannage devant un îlot en marbre", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Tabourets de bar en rotin</span></a>
   <a class="tuile" href="/collections/chaise-de-bar">{%- if section.settings.img_2 != blank -%}{{ section.settings.img_2 | image_url: width: 1800 | image_tag: alt: "Chaises de bar en tissu autour d'un îlot blanc", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Chaises de bar à dossier</span></a>
   <a class="tuile" href="/collections/tabouret-de-bar-reglable">{%- if section.settings.img_3 != blank -%}{{ section.settings.img_3 | image_url: width: 1800 | image_tag: alt: "Tabourets réglables en cuir cognac sur pied central", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Tabourets de bar réglables en hauteur</span></a>
   <a class="tuile" href="/collections/tabouret-de-bar-pivotant">{%- if section.settings.img_4 != blank -%}{{ section.settings.img_4 | image_url: width: 1800 | image_tag: alt: "Tabourets pivotants en velours crème devant un îlot", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Tabourets de bar pivotants</span></a>
   <a class="tuile" href="/collections/tabouret-de-bar-avec-dossier">{%- if section.settings.img_5 != blank -%}{{ section.settings.img_5 | image_url: width: 1800 | image_tag: alt: "Chaises de bar à dossier crème autour d'un îlot bleu nuit", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Tabourets de bar avec dossier</span></a>
+  </div>
 </section>
 
 {% schema %}

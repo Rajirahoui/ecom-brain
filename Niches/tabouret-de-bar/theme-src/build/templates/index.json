@@ -10,7 +10,8 @@
     },
     "tb_phrase": {
       "type": "tb-phrase",
-      "settings": {}
+      "settings": {},
+      "disabled": true
     },
     "tb_mosaique": {
       "type": "tb-mosaique",
@@ -32,6 +33,7 @@
       "type": "tb-coups-de-coeur",
       "settings": {
         "onglet_1": "Coups de cœur",
+        "collection_1": "tabouret-de-bar-coups-de-coeur",
         "produits_1": [
           "tabouret-de-bar-velours-noir-matelasse-pivotant-lot-de-2",
           "tabouret-de-bar-velours-creme-tresse-dore-lot-de-2",

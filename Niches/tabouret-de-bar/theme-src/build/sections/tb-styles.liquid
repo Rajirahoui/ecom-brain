@@ -1,6 +1,6 @@
-{%- comment -%} Trouvez votre style — généré par _Scripts/tb_theme_build.py depuis accueil-v2.html. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+{%- comment -%} Trouvez votre style — généré par _Scripts/tb_theme_build.py, puis modifié à la main le 2026-11-28 (accueil : un lien par page, vrais produits, H1 au milieu ; 28/11 après-midi : H2 courts et liés, bouton de la bannière vers une collection) ; source : theme-src/manuel/sections. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
 <section>
-  <h2 class="t-titre h30 styles-tete">Un tabouret de bar pour chaque style d'îlot de cuisine</h2>
+  <h2 class="t-titre h30 styles-tete">Nos styles de tabourets de bar</h2>
   <div class="styles">
     <a class="tuile" href="/collections/tabouret-de-bar-industriel">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar industriels en cuir marron dans une cuisine vert sauge", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<h3>Tabouret de bar industriel</h3></a>
     <a class="tuile" href="/collections/tabouret-de-bar-scandinave">{%- if section.settings.img_2 != blank -%}{{ section.settings.img_2 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar scandinaves en bois clair, assise noire", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<h3>Tabouret de bar scandinave</h3></a>

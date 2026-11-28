@@ -1,0 +1,29 @@
+{%- comment -%} Composez votre îlot — généré par _Scripts/tb_theme_build.py, puis modifié à la main le 2026-11-28 (accueil : un lien par page, vrais produits, H1 au milieu ; 28/11 après-midi : H2 courts et liés, bouton de la bannière vers une collection) ; source : theme-src/manuel/sections. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+<section class="room">
+  <div class="gauche">
+    <div class="entete-room"><p class="sur">Votre îlot sur mesure</p><h2 class="t-titre h32"><a class="h2-lien" href="/collections/tabouret-de-bar-cuisine">Des tabourets de bar pour votre îlot central</a></h2></div>
+    <div class="room-txt">
+      <p>L'<strong>îlot central</strong> est devenu la pièce où l'on vit : le petit-déjeuner avant l'école, le déjeuner sur le pouce, l'apéritif pendant que le dîner mijote. Les tabourets qui l'entourent apportent <strong>la touche finale</strong> à la cuisine ouverte, et c'est souvent là que tout le monde finit par s'asseoir.</p>
+      <p>Sur un îlot de 240 cm, quatre tabourets tiennent à l'aise : comptez <strong>60 cm par place</strong>. Choisissez-les assortis, à la même hauteur d'assise, avec un <strong>dossier et un repose-pieds</strong> si le coin repas remplace la table. Nos modèles sont vendus <strong>par lot de 2</strong> : deux lots habillent un îlot de quatre places.</p>
+    </div>
+  </div>
+  <div class="droite-img">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Îlot en marbre avec deux tabourets en velours crème", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}</div>
+</section>
+
+{% schema %}
+{
+  "name": "Composez votre îlot",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "img_1",
+      "label": "Photo 1 — Îlot en marbre avec deux tabourets en velours crème"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Composez votre îlot"
+    }
+  ]
+}
+{% endschema %}
