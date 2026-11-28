@@ -23,6 +23,9 @@ updated: 2026-11-16
   - Devinettes 8/8. Le juge du texte « entretien » a d'abord hésité (« canapé ou fauteuil… probablement un tabouret de bar ») ; « ce tabouret haut » ajouté, nouveau juge sans hésitation. Puces et caractéristiques intactes.
   - Maillage fait, vérification « ok ».
 - **Indexation (étape 13)** : code 4 à 10:06 UTC (fournée du 27/11 commencée à 10:19:50 UTC). À 10:20 UTC, une autre session Claude avait déjà lancé `gsc_indexer.mjs` (92 pages, article et produit du jour en tête) : rien lancé ici.
+  - Cette fournée (session du cron 10 h 47, lancée à 10:20:12 UTC après 3 min d'attente de l'échéance) : « Quota dépassé » à 12:07 UTC sur 39 URL. 8 demandées : articles 110 cm, prix et tendances 2026, produit du jour bouclette blanc cassé, rotin naturel 66 cm, pliant marron, vintage métal et bois vieilli, métal noir assise carrée. 5 déjà sur Google (dont l'article « Comment bien choisir »), 3 erreurs après 2 essais, 22 « délai dépassé ».
+  - Bilan : 36 produits sur Google sur 136, 23 demandés, 77 restants.
+  - Recette étape 13 : si l'échéance des 24 h tombe dans l'heure, attendre et relancer `liste` toutes les 30 s (commit 20110264).
 - Prochain article : n° 28, « Pourquoi mon tabouret de bar descend-il tout seul ? ».
 
 ## [2026-11-27] — Tabouret de bar : étoiles façon Tildane, puis publication de la copie (soir, PC)
