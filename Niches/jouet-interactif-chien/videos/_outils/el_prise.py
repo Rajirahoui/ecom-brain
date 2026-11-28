@@ -19,6 +19,9 @@ def boutons_voix(pg):
     out = []
     for x in pg.locator('button:visible').filter(has_text=' - ').all():
         bb, t = x.bounding_box(), x.inner_text().strip()
+        # 28-11 : fenêtre plus étroite, le bouton de voix du panneau de droite tombait sous x=900 et comptait pour un paragraphe
+        if (x.get_attribute('aria-label') or '').startswith('Sélectionner une voix'):
+            continue
         if bb and bb['x'] < 900 and bb['height'] <= 45 and '\n' not in t and len(t) < 80:
             out.append((x, t))
     return out

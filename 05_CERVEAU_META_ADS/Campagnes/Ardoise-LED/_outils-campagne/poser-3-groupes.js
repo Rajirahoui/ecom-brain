@@ -29,7 +29,7 @@ async (page) => {
       const champ = d().getByPlaceholder('Rechercher du contenu multimédia').first();
       await champ.focus(); await champ.fill(fichier.replace('.mp4', ''));
       await page.waitForTimeout(3500);
-      const cartes = [...new Set(((await dtxt()).split('Rechercher du contenu multimédia')[1] || '').match(/B00\d-\d-[a-z0-9]+(-50)?(-4x5)?\.mp4/g) || [])];
+      const cartes = [...new Set(((await dtxt()).split('Rechercher du contenu multimédia')[1] || '').match(/B00\d-\d-[a-z0-9]+(-50|-noel)?(-4x5)?\.mp4/g) || [])];
       if (!cartes.includes(fichier)) return log.concat(`STOP groupe ${g} cartes=` + JSON.stringify(cartes));
       await d().getByText(fichier, { exact: true }).last().click(F);
       await page.waitForTimeout(3000);

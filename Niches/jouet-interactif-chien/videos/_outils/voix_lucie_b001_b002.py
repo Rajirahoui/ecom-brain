@@ -34,8 +34,8 @@ TEXTES = {
         "On efface, on redessine.",
         "Encore et encore.",
         "[cheerfully] Sept feutres sont inclus, alors l'enfant peut s'y mettre tout de suite.",
-        "[casually] La dernière fois que j'ai regardé, c'était à moins vingt-cinq pour cent.",
-        "[cheerfully] Cliquez sur Acheter et voyez si l'offre tient toujours.",
+        "[casually] Et en ce moment, c'est l'offre de Noël : jusqu'à moins cinquante pour cent.",  # 28-11 (Raji) : avant « La dernière fois que j'ai regardé, c'était à moins vingt-cinq pour cent. »
+        "[cheerfully] Cliquez sur Acheter et profitez-en avant qu'elle se termine.",  # 28-11 (Raji) : avant « …et voyez si l'offre tient toujours. »
     ],
     "B002": [
         "[excited] Voici l'un de mes cinq cadeaux préférés, un cadeau auquel on ne peut pas résister.",
