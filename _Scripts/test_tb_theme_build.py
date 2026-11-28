@@ -258,8 +258,19 @@ def test_fiche_ordre_et_images():
     p = _produit(f)
     assert p["order"][:5] == ["main", "avis", "hauteur", "etapes", "solidite"], p["order"]
     assert p["sections"]["solidite"]["type"] == "tb-p-solidite"
+    # Raji, 2026-11-28 : les sections partent en ligne sans photo ; la vraie photo (Codex) s'ajoutera plus tard.
     for cle in ("hauteur", "solidite"):
-        assert p["sections"][cle]["settings"]["image"].startswith("shopify://shop_images/tabouret-de-bar-"), cle
+        img = p["sections"][cle]["settings"].get("image")
+        assert img is None or img.startswith("shopify://shop_images/tabouret-de-bar-"), cle
+
+
+def test_fiche_sections_sans_photo_en_texte_seul():
+    """Sans photo, la section passe en texte seul : pas de case vide à la place de l'image."""
+    f = tb.construire()
+    for nom in ("tb-p-hauteur", "tb-p-solidite"):
+        c = f[f"sections/{nom}.liquid"]
+        assert "p-img-txt--sans-photo" in c and "tb-vide" not in c, nom
+    assert ".tb .p-img-txt--sans-photo{" in f["assets/tb-commun.css"]
 
 
 def test_fiche_aucun_gras_en_double():
@@ -359,3 +370,31 @@ def test_accueil_coups_de_coeur_onglet_1_depuis_une_collection():
     s = f["sections/tb-coups-de-coeur.liquid"]
     assert '"id": "collection_1"' in s and "section.settings.collection_1" in s
     assert index["sections"]["tb_coups_de_coeur"]["settings"]["collection_1"] == "tabouret-de-bar-coups-de-coeur"
+
+
+def test_aucun_mot_fournisseur_visible_dans_le_theme():
+    """Raji (28/11) : le mot « fournisseur » n'apparaît nulle part sur le site (les commentaires Liquid ne s'affichent pas)."""
+    import re
+    f = tb.construire()
+    for nom, c in f.items():
+        if nom.startswith("locales/") and nom.endswith(".schema.json"):
+            continue  # libellés de l'éditeur de thème, jamais montrés au client
+        visible = re.sub(r"\{%-?\s*comment\s*-?%\}.*?\{%-?\s*endcomment\s*-?%\}", "", c, flags=re.S)
+        assert not re.search(r"fournisseu?r", visible, re.I), nom
+
+
+def test_faq_accueil_sans_brouillon_et_complete():
+    import re
+    f = tb.construire()
+    faq = f["sections/tb-faq.liquid"]
+    reponses = re.findall(r"<summary>.*?</summary>\s*<p>(.*?)</p>", faq, re.S)
+    assert len(reponses) == 9 and not [r for r in reponses if "[" in r], reponses
+    assert faq.count('"@type": "Question"') == 9
+
+
+def test_titres_fiche_point_d_interrogation_insecable():
+    import re
+    f = tb.construire()
+    for nom in ("tb-p-hauteur", "tb-p-solidite"):
+        for h in re.findall(r"<h2\b[^>]*>(.*?)</h2>", f[f"sections/{nom}.liquid"], re.S):
+            assert " ?" not in h, (nom, h)

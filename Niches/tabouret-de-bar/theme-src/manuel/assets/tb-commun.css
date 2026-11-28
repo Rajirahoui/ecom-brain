@@ -291,3 +291,8 @@
 /* Mosaïque : son H2 au-dessus des tuiles, aligné comme celui des coups de cœur. */
 .tb .mosaique-tete{padding:28px 10px 18px}
 @media (max-width:767px){.tb .mosaique-tete{padding:24px 10px 10px}}
+/* Fiche : section image + texte sans photo (Raji, 2026-11-28, photos Codex à venir) : texte seul, centré, sur fond crème. */
+.tb .p-img-txt--sans-photo{grid-template-columns:1fr}
+.tb .p-img-txt--sans-photo .txt{padding:44px max(24px,calc(50% - 400px))}
+.tb .p-img-txt--sans-photo .txt p,.tb .p-img-txt--sans-photo .txt ul{max-width:none}
+@media (max-width:767px){.tb .p-img-txt--sans-photo .txt{padding:28px 16px 32px}}

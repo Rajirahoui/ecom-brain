@@ -76,7 +76,7 @@ Voyez tous nos tabourets de bar en velours. Et pour varier les styles, voyez le 
 | Est-ce qu'il est solide ? | Le fabricant annonce 150 kg, sur un vérin à gaz de classe 2 et un socle en métal de 39 cm avec un anneau antidérapant. |
 | Le dossier passe-t-il sous le plan ? | Au plus bas, le tabouret mesure 83 cm de haut, dossier compris : il ne passe pas sous un plan de 90 cm. |
 | Comment nettoyer un tabouret de bar en velours ? | Une brosse douce dans le sens du poil pour la poussière, un chiffon à peine humide pour une tache fraîche. |
-| C'est compliqué à monter ? | Les acheteurs du fournisseur parlent d'un montage facile. Retirez le capuchon du vérin avant de l'emboîter. |
+| C'est compliqué à monter ? | Les acheteurs de ce modèle parlent d'un montage facile. Retirez le capuchon du vérin avant de l'emboîter. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)

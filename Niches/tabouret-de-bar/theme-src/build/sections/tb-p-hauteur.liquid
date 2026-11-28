@@ -4,17 +4,17 @@
   La photo (un îlot et un mètre ruban, sans tabouret) se règle dans templates/product.json.
   Lève la première question avant l'achat : la hauteur (126 questions Google sur 260, persona du 2026-11-11).
   Écrase la version générée depuis la maquette par tb_theme_build.py.
+  Raji, 2026-11-28 : en ligne sans photo tant que la vraie n'existe pas (Codex). Sans photo, la section passe en
+  texte seul (classe p-img-txt--sans-photo) ; la photo prévue s'appellera tabouret-de-bar-hauteur-ilot-metre.jpg.
 {%- endcomment -%}
-<section class="p-img-txt" id="hauteur">
+<section class="p-img-txt{% if section.settings.image == blank %} p-img-txt--sans-photo{% endif %}" id="hauteur">
+  {%- if section.settings.image != blank -%}
   <div class="photo">
-    {%- if section.settings.image != blank -%}
-      {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '400, 600, 800, 1000, 1200', sizes: '(min-width: 1024px) 50vw, 100vw', alt: section.settings.alt }}
-    {%- else -%}
-      <div class="tb-vide"></div>
-    {%- endif -%}
+    {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '400, 600, 800, 1000, 1200', sizes: '(min-width: 1024px) 50vw, 100vw', alt: section.settings.alt }}
   </div>
+  {%- endif -%}
   <div class="txt">
-    <h2 class="t-titre h32">Quelle hauteur d'assise pour votre tabouret de bar ?</h2>
+    <h2 class="t-titre h32">Quelle hauteur d'assise pour votre tabouret de bar&nbsp;?</h2>
     <p>On ne peut pas l'essayer avant de l'acheter, alors tout part d'une seule mesure : la hauteur de votre plan. Prenez un mètre ruban et mesurez du sol jusqu'au-dessus du plateau, que ce soit un <strong>îlot central</strong>, un plan snack ou un comptoir.</p>
     <ul>
       <li>Plan de travail ou îlot de <strong>87 à 95 cm</strong> : prenez une assise de 65 cm.</li>

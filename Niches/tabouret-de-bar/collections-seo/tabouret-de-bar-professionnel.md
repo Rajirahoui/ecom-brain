@@ -49,7 +49,7 @@ Pour la maison, voyez nos [tabourets de bar de cuisine](/collections/tabouret-de
 
 ### Vos tabourets de bar professionnels sont-ils certifiés EN 16139 ?
 
-Non : nos fiches ne revendiquent pas cette norme. Le siège haut des comptoirs de café et de restaurant, fait pour la CHR. C'est la question que tout restaurateur pose pour les sièges hauts de son comptoir. Si votre établissement l'exige, demandez le **rapport d'essai** à votre fournisseur avant d'équiper la salle.
+Non : nos fiches ne revendiquent pas cette norme. Le siège haut des comptoirs de café et de restaurant, fait pour la CHR. C'est la question que tout restaurateur pose pour les sièges hauts de son comptoir. Si votre établissement l'exige, demandez le **rapport d'essai** au vendeur avant d'équiper la salle.
 
 ### Quelle charge maximale pour un tabouret de bar professionnel ?
 

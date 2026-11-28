@@ -4,17 +4,17 @@
   douleur du persona (34 % des avis de 1 à 3★) et objection « pas cher, ça ne vaut rien ».
   Le texte guide au lieu de promettre : il reste vrai sur chaque modèle (charge « quand le fabricant la donne »).
   La photo (un adulte à l'îlot, aucun tabouret visible) se règle dans templates/product.json.
+  Raji, 2026-11-28 : en ligne sans photo tant que la vraie n'existe pas (Codex). Sans photo, la section passe en
+  texte seul (classe p-img-txt--sans-photo) ; la photo prévue s'appellera tabouret-de-bar-solide-ilot.jpg.
 {%- endcomment -%}
-<section class="p-img-txt p-img-txt--inverse" id="solidite">
+<section class="p-img-txt{% if section.settings.image == blank %} p-img-txt--sans-photo{% endif %} p-img-txt--inverse" id="solidite">
+  {%- if section.settings.image != blank -%}
   <div class="photo">
-    {%- if section.settings.image != blank -%}
-      {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '400, 600, 800, 1000, 1200', sizes: '(min-width: 1024px) 50vw, 100vw', alt: section.settings.alt }}
-    {%- else -%}
-      <div class="tb-vide"></div>
-    {%- endif -%}
+    {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '400, 600, 800, 1000, 1200', sizes: '(min-width: 1024px) 50vw, 100vw', alt: section.settings.alt }}
   </div>
+  {%- endif -%}
   <div class="txt">
-    <h2 class="t-titre h32">Comment reconnaître un tabouret de bar solide ?</h2>
+    <h2 class="t-titre h32">Comment reconnaître un tabouret de bar solide&nbsp;?</h2>
     <p>« Est-ce qu'il va tenir ? » C'est la question qu'on se pose avant de commander un siège haut sans l'avoir essayé. Quatre points font la différence entre une assise qui dure et une assise qui prend du jeu.</p>
     <ul>
       <li><strong>Le piétement</strong> : du métal ou du bois massif, avec des pieds bien écartés au sol. Plus l'emprise est large, moins le siège bascule quand on monte dessus.</li>

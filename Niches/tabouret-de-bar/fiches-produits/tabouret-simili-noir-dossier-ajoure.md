@@ -73,7 +73,7 @@ Voyez tous nos tabourets de bar noirs. Pour comparer, jetez un œil au {{PRODUIT
 | Un simili presque noir, c'est salissant ? | Une éponge humide suffit. Sur ce noir adouci, la poussière se voit moins que sur un noir profond. |
 | Quelle hauteur de tabouret pour mon îlot ? | Retirez 25 à 30 cm à la hauteur de votre plan. Réglable de 61,5 à 83,5 cm, ce tabouret convient aux plans de 90 à 110 cm environ. |
 | Quel poids supporte-t-il ? | Le fabricant ne l'indique pas. Nous le lui demandons avant de mettre le produit en vente. |
-| C'est compliqué à monter ? | Les acheteurs du fournisseur parlent d'un montage très simple. |
+| C'est compliqué à monter ? | Les acheteurs de ce modèle parlent d'un montage très simple. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)

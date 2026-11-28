@@ -73,7 +73,7 @@ Voyez tous nos tabourets de bar beiges. Pour comparer, jetez un œil au {{PRODUI
 | Un tissu beige, c'est salissant ? | Un tissu clair, couleur sable, marque plus vite qu'un simili : si les enfants y mangent tous les jours, préférez un coloris foncé. |
 | Quelle hauteur de tabouret pour mon îlot ? | Retirez 25 à 30 cm à la hauteur de votre plan. Réglable de 63 à 85 cm, ce tabouret convient aux plans de 90 à 110 cm environ. |
 | Est-ce qu'il est solide ? | Le fabricant annonce 120 kg, sur un vérin à gaz et un socle en métal de 41,5 cm. |
-| C'est compliqué à monter ? | Les acheteurs du fournisseur le disent facile à monter. Le vérin s'emboîte dans le socle, puis la coque se fixe dessus. |
+| C'est compliqué à monter ? | Les acheteurs de ce modèle le disent facile à monter. Le vérin s'emboîte dans le socle, puis la coque se fixe dessus. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)

@@ -44,7 +44,7 @@ La structure en acier est habillée de **résine tressée** noire, façon osier 
 
 ### Quelle hauteur de table pour ce tabouret de bar d'extérieur ?
 
-Son assise se situe à environ 75 cm, relevés sur le schéma du fournisseur : elle convient à un mange-debout de jardin ou à une table haute de terrasse de **100 à 105 cm**. Des barres tressées sur les quatre côtés servent de repose-pieds. Hauteur totale : 100 cm ; encombrement : 40 × 44 cm.
+Son assise se situe à environ 75 cm, relevés sur le schéma technique : elle convient à un mange-debout de jardin ou à une table haute de terrasse de **100 à 105 cm**. Des barres tressées sur les quatre côtés servent de repose-pieds. Hauteur totale : 100 cm ; encombrement : 40 × 44 cm.
 
 ### Un tabouret de bar stable sur la terrasse
 
@@ -60,7 +60,7 @@ Voyez tous nos tabourets de bar d'extérieur. Et pour varier les styles, voyez l
 | Assise | lattes d'acacia, carrée |
 | Dossier | une latte d'acacia |
 | Hauteur totale | 100 cm |
-| Hauteur d'assise | environ 75 cm (relevée sur le schéma du fournisseur) |
+| Hauteur d'assise | environ 75 cm (relevée sur le schéma technique) |
 | Plan conseillé | 100 à 105 cm |
 | Encombrement | 40 × 44 cm |
 | Repose-pieds | barres tressées sur les quatre côtés |
