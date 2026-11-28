@@ -22,3 +22,5 @@ updated: 2026-11-28
 **Q3. Lieu et canaux.** Travail sur place à l'école (HELMo). Communication par WhatsApp et Teams.
 
 **Q4. Ma position en arrivant.** But personnel : montrer ce que je sais faire, car j'ai déjà beaucoup d'expérience en création de boutique en ligne et en analyse de marché. La semaine demandait de combiner l'IA et nos connaissances, et je savais gérer les deux. Objectif : gagner le prix (concours entre équipes).
+
+**Q5. Lundi.** On se rend compte qu'on n'est que 5 sur 7 : coup au moral. On fait quand même connaissance ; je n'ai aucun mal à aller vers les gens, je me suis vite sociabilisé. Élodie (B3) pose beaucoup de questions à chaque membre pour connaître nos compétences ; elle est très surprise et contente quand elle découvre de quoi je suis capable. Ambiance fluide et drôle.
