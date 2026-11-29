@@ -22,5 +22,5 @@ const info = await page.evaluate(() => {
 });
 console.log('pays vu par Shopify (en-tête):', resp.headers()['cf-ipcountry'] || '?');
 console.log(JSON.stringify(info, null, 1));
-await page.screenshot({ path: OUT + 'cookies-be.jpg', type: 'jpeg', quality: 80 });
+await page.screenshot({ path: OUT + 'cookies-' + (process.env.PAYS || 'be') + '.jpg', type: 'jpeg', quality: 80 });
 await browser.close();
