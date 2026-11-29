@@ -8,6 +8,16 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-29] — Tabouret de bar : article n° 7 du robot blog et produit du jour n° 6 (matin, PC)
+
+- **Synchro git débloquée** en début de session : conflit avec le Mac sur `Niches/jouet-interactif-chien/_index.md`, deux lignes ajoutées en fin de fichier de chaque côté (28/11 18h « Promo Noël » côté Mac, 28/11 soir « Créas de Noël » côté PC). Les deux gardées dans l'ordre horaire, `updated: 2026-11-28`, rebase terminé.
+- **Article** : « Pourquoi mon tabouret de bar descend-il tout seul ? », https://le-tabouret-de-bar.com/blogs/actualites/pourquoi-mon-tabouret-de-bar-descend-il-tout-seul (PAA n° 28, lien `tabouret-de-bar-reglable`). Matière : la page qui tient la PAA (4 PIEDS, « Tabouret de bar qui grince », section vérin), deux fils commentreparer.com (2012 : chaises qui « descendent petit à petit » après deux ans ; 2016 : « redescend systématiquement »), les verbatims du persona (Trustpilot : « le vérin est redescendu » dès le montage ; Amazon : « Je pèse 63kg »), la fiche collection (pièce standard, maillet, course). Plan : pourquoi (joint usé, levier resté appuyé), test au mètre en deux minutes + tableau des symptômes, deux réglages avant de changer le vérin, parade du tube PVC, choisir un réglable qui tient sa hauteur, FAQ 5. Le changement de vérin tient en une ligne (article n° 34 de la file). Corrigé avant publication : « partie chromée » remplacé par « partie du vérin » (nos colonnes sont noires).
+- **Image** : ChatGPT du 1er coup, tabouret velours gris à accoudoirs (photo 02 en référence), l'un en position haute, l'autre affaissé, mètre ruban au sol. Contrôlée contre la photo du produit. WebP 1600 × 900.
+- **Vérifié en ligne** (vrai Chrome) : 200, H1, image, 2 boutons produits, FAQPage.
+- **Produit du jour n° 6** : tabouret de bar avec accoudoirs effet rotin, lin beige, réglable 65-85 cm, dans `tabouret-de-bar-avec-accoudoir`. Description de 166 à 452 mots. Devinettes : 4/8 au 1er passage (les juges voyaient le tabouret de bar sans les accoudoirs), 8/8 après renfort de l'accroche (« Accoudoirs tressés où poser les coudes, de 65 à 85 cm »), de l'intro, de la section réglage et de 2 réponses de FAQ. Puces et caractéristiques intactes. Maillage fait, vérification ok, accroche et FAQ vérifiées dans Shopify.
+- **Indexation** : code 4 à 10:02 UTC, 1re demande de la fournée d'hier à 10:21:07 UTC. Script d'attente lancé en arrière-plan (relance `liste` toutes les 30 s, sort sans rien lancer si un `node gsc_indexer` tourne déjà). Leçon : chercher les robots en cours avec `Get-CimInstance -Filter "Name='node.exe'"`, sinon la commande de recherche se trouve elle-même.
+- **Prochain article** : n° 17, « Où acheter une chaise de bar de 65 cm de hauteur ? ».
+
 ## [2026-11-28] — Tabouret de bar : accueil, un lien par page, vrais produits, H1 au milieu (après-midi, Mac)
 
 - **Demande de Raji** : chaque collection citée sur l'accueil mène à la bonne page, jamais deux fois le même lien sur l'accueil (règle des 2 liens, La Meute SEO On-Site leçon 16), vrais produits à la place des cartes fictives, texte du H1 au milieu sur PC et sur mobile.
