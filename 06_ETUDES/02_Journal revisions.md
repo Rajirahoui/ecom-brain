@@ -2,7 +2,7 @@
 type: journal
 title: Journal de révisions
 cerveau: ETUDES
-updated: 2026-11-26
+updated: 2026-11-30
 tags: [etudes, revisions]
 ---
 
@@ -75,6 +75,8 @@ tags: [etudes, revisions]
 | Logiciel d'édition | 05 — V. Corona : publipostage, texte conditionnel Si…Alors…Sinon, enveloppes et étiquettes | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
 | Logiciel d'édition | 06 — VI. Bibliographie : Zotero (récolte, collections, bibliographie, onglet Zotero dans Word) | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
 | Statistiques | 07 — Moyenne en continu (n = 518) · relation Mo / Mé / x̄ · moyennes géométrique, pondérée, quadratique · étendue, étendue réduite | 2026-11-26 | 1 (J+1) | 2026-11-27 | à faire |
+| Portfolio | 01 — Présentation du portfolio : journal de bord professionnel, site web perso, deux grandes parties (projet du bloc · métier ou secteur), compétences | 2026-11-30 | 1 (J+1) | 2026-12-01 | à faire |
+| Marketing | 11 — Marketing Lab : correction du test (le chemin d'analyse, analyse externe, fréquence, pénétration, distribution numérique) · poster · schéma de l'offre déodorant | 2026-11-30 | 1 (J+1) | 2026-12-01 | à faire |
 
 ## Examens à venir
 
@@ -91,6 +93,7 @@ tags: [etudes, revisions]
 | Mathématiques | ⚠️ dates à demander — écrit par partie (Q1, Q2), moyenne géométrique · interro formative après Programmation linéaire | Q1 : rappels, fonctions, ROI, indicateurs, programmation linéaire |
 | Anglais | ⚠️ date à demander — type d'exercice annoncé le 2026-10-08 : upgrader un texte de recommandations avec des structures (⚠️ examen écrit, à vérifier) · 2026-11-05 : examen plus pratique, plusieurs notions en situation de communication ; un chapitre peut être retiré (décision d'ici deux semaines) · vidéo jeu de rôle à rendre ⚠️ le 11/11 | tout le cours · connecteurs, recommander/conseiller, comparatif et superlatif, simple past et past continuous, auxiliaires de mode (obligation, absence d'obligation, permission, interdiction, conseil) · rapport écrit (speed meeting sur les stages) |
 | Recherche d'information | ⚠️ date à demander | tout le cours |
+| Portfolio | ⚠️ date de remise à demander · rien avant les examens de janvier · 2e séance de travail en février 2027 · présentation en fin d'année | partie 1 (Semaine digitale ou Semaine intégrée) · partie 2 (un métier ou un secteur) · prouver la compétence travaillée |
 
 ## Historique
 

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+<head><title>AGENCE WEB · 1 900 · KD 39 (accueil)</title></head>
+<body>
+<outline text="PAR VILLE">
+<outline text="Agence web Bruxelles · 1 300 · KD 53"/>
+<outline text="Agence web Namur · 720 · KD 25"/>
+<outline text="Agence web Liège · 590 · KD 23"/>
+<outline text="Agence web Wallonie · 480 · KD 30"/>
+<outline text="Agence web Charleroi · 390 · KD 11"/>
+<outline text="Agence web Brabant wallon · 320 · KD 40"/>
+<outline text="Agence web Mons · 210 · KD 10"/>
+<outline text="Agence web Luxembourg · 170 · KD 20"/>
+<outline text="Agence web Waterloo · 170 · KD 15"/>
+<outline text="Agence web Nivelles · 140 · KD 19"/>
+<outline text="Agence web Ardennes · 90 · KD n/d"/>
+<outline text="Agence web Verviers · 90 · KD n/d"/>
+<outline text="Agence web Wavre · 90 · KD n/d"/>
+<outline text="Agence web Herstal · 70 · KD n/d"/>
+<outline text="Agence web Huy · 70 · KD n/d"/>
+<outline text="Agence web Louvain-la-Neuve · 70 · KD n/d"/>
+</outline>
+<outline text="PAR SERVICE">
+<outline text="Agence web design · 390 · KD 15"/>
+<outline text="Agence web WordPress · 210 · KD 29"/>
+<outline text="Agence web e-commerce · 140 · KD 17"/>
+<outline text="Agence web création de sites internet · 110 · KD 38"/>
+<outline text="Agence web Odoo · 90 · KD n/d"/>
+</outline>
+<outline text="ACCUEIL (mots secondaires)">
+<outline text="Agence web Belgique · 1 300 · KD 50"/>
+<outline text="Agence web digitale · 390 · KD 36"/>
+</outline>
+<outline text="PAR SECTEUR">
+<outline text="Agence web tourisme · 170 · KD 6"/>
+<outline text="Agence web associations européennes · 90 · KD n/d"/>
+</outline>
+</body>
+</opml>

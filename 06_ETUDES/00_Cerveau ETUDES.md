@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau ÉTUDES — apprendre ce que le prof dit
 cerveau: ETUDES
-updated: 2026-11-06
+updated: 2026-11-30
 tags: [etudes, cours, apprentissage, revisions]
 aliases:
   - ETUDES
@@ -77,7 +77,7 @@ Une matière n'est **jamais** liée à une autre. Pas de wikilink croisé entre 
 | Statistiques pour marketeurs | `statistiques/` | 7 | janvier (Q1) · forme du graphique à déduire de Mo / Mé / x̄ | 2026-11-26 |
 | Introduction au droit | `droit/` | 5 | ⚠️ non daté | 2026-11-13 |
 | Anglais | `anglais/` | 9 | ⚠️ non daté · examen plus pratique (plusieurs notions en situation) · vidéo jeu de rôle à deux à rendre ⚠️ le 11/11 · test blanc de grammaire possible · 2e final task en classe (1 h) annoncée ⚠️ · séance de questions-réponses avant l'examen ⚠️ | 2026-11-21 |
-| Marketing | `marketing/` | 10 | ⚠️ non daté · défense orale après la Toussaint · « le plus gros chapitre de l'examen » = les indicateurs | 2026-11-21 |
+| Marketing | `marketing/` | 11 | ⚠️ non daté · défense orale après la Toussaint · « le plus gros chapitre de l'examen » = les indicateurs · poster Marketing Lab (dépôt Learn 7 déc. 9 h, présenté au dernier TP) | 2026-11-30 |
 | Techniques de communication en français | `francais/` | 2 | janvier — QCM sur PC + parcours guidé (30 %) · test 1 natures de mots | 2026-10-09 |
 | Néerlandais (Basis Nederlands) | `neerlandais/` | 10 | janvier (écrit, 1 h 30, au moins une écoute) + oral au Q2 · phrase pays/langues et phrase *aan het* annoncées · une question avec « est-ce que » · *geen* (« pas de ») · phrases avec complément de temps en tête (inversion, sans virgule) · consignes en néerlandais, phrases type *Wat zeg je in de volgende situatie?* · vocabulaire = liste de la plateforme · anciens examens bientôt sur la plateforme | 2026-11-21 |
 | Expérience client | `experience-client/` | 4 | vidéo de groupe + défense orale du 8 au 17 déc. 2026 · QCM écrit annoncé (⚠️ date non donnée) · interview obligatoire à déposer le [2 nov.] | 2026-10-23 |
@@ -86,6 +86,7 @@ Une matière n'est **jamais** liée à une autre. Pas de wikilink croisé entre 
 | Recherche d'information (Technique d'apprentissage, Senterre) | `recherche-d-information/` | 2 | travail déposé sur la plateforme · bibliographie APA 7 parfaite = prérequis (sinon 1/20) · ⚠️ date non donnée | 2026-11-08 |
 | Logiciel d'édition (UE 13, Word — Dejace, Vanderheyden) | `logiciel-d-edition/` | 6 | ⚠️ non daté · exercice de synthèse Word BELNATURA (2 h, /100) reçu le 2026-11-23 | 2026-11-23 |
 | Dynamique de groupe (UE Outils collaboratifs, Senterre) | `dynamique-de-groupe/` | 6 (slides archivées) | rapport réflexif « Moi dans le groupe » (Semaine digitale) à déposer le lun. 21/12/2026 minuit · −1,5 pt par absence | 2026-11-28 |
+| Portfolio | `portfolio/` | 1 | ⚠️ non daté · site web perso (journal de bord professionnel) présenté en fin d'année · rien avant janvier · 2e séance de travail en février 2027 · petite liste d'activités à préparer ⚠️ | 2026-11-30 |
 <!-- MATIERES:END -->
 
 ---
