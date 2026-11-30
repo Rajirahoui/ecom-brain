@@ -223,6 +223,20 @@ def test_calque_releve_vide():
     assert "textes.json: relevé vide, contrôle de calque impossible" in _calque("Accueil.dc.html", PROPRE, _releve([]))
 
 
+def test_calque_promesse_citee_dans_sections_json():
+    r = _releve(["Un autre texte du relevé, sans rapport avec la promesse de la page"])
+    (r / "sections.json").write_text(json.dumps({"marque": "Zoluxia", "pages": {"accueil": [{"promesse": "Le seul plaid qui garde la chaleur toute la nuit"}]}}), encoding="utf-8")
+    sortie = _calque("Accueil.dc.html", "<x-dc><p>Le seul plaid qui garde la chaleur toute la nuit</p></x-dc>", r)
+    assert any("8 mots repris du concurrent" in l for l in sortie), sortie
+
+
+def test_theme_huit_mots_du_concurrent():
+    t = _theme()
+    (t / "sections" / "hero.liquid").write_text("<h1>le plus doux de France, tissé pour durer des années</h1>", encoding="utf-8")
+    sortie = m.verifier_theme(t, _releve(["Le plaid le plus doux de France, tissé pour durer des années"]))
+    assert any(l.startswith("sections/hero.liquid: 8 mots repris du concurrent") for l in sortie), sortie
+
+
 def test_calque_en_ligne_de_commande():
     r = _releve(["Le plaid le plus doux de France, tissé pour durer des années"])
     d = _toile(_completes())

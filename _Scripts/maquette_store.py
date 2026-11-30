@@ -168,10 +168,12 @@ def lire_releve(releve: Path) -> tuple[set[tuple[str, ...]], list[str]] | None:
     except (OSError, ValueError):
         return None
     try:
-        marque = json.loads((releve / "sections.json").read_text(encoding="utf-8")).get("marque")
-    except (OSError, ValueError, AttributeError):
-        marque = None
-    suites = set().union(*(_suites(_mots(t)) for t in _chaines(textes))) if textes else set()
+        sections = json.loads((releve / "sections.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        sections = None
+    marque = sections.get("marque") if isinstance(sections, dict) else None
+    # une promesse ou un angle cité mot à mot dans sections.json se recopie aussi
+    suites = set().union(set(), *(_suites(_mots(t)) for t in _chaines(textes) + _chaines(sections)))
     return suites, [n for n in (releve.parent.name.lower(), marque) if isinstance(n, str) and n.strip()]
 
 
@@ -244,10 +246,12 @@ def verifier_theme(theme: Path, calque: Path | None = None) -> list[str]:
     import hashlib
     empreintes = {}
     interdits: list[str] = []
+    suites_releve: set = set()
     if calque is not None:
         empreintes = {hashlib.sha256(f.read_bytes()).hexdigest(): f.name for f in Path(calque).iterdir() if f.is_file() and f.suffix != ".json"}
         lu = lire_releve(Path(calque))
         interdits = lu[1] if lu else [Path(calque).parent.name.lower()]
+        suites_releve = lu[0] if lu else set()
     sorties = []
     for f in sorted(p for p in Path(theme).rglob("*") if p.is_file()):
         rel = f.relative_to(theme).as_posix()
@@ -263,6 +267,10 @@ def verifier_theme(theme: Path, calque: Path | None = None) -> list[str]:
         texte = octets.decode("utf-8", errors="replace")
         if "teardown/" in texte:
             sorties.append(f"{rel}: référence à teardown/")
+        if suites_releve:
+            reprise = next((x for x in _suites(_mots(texte)) if x in suites_releve), None)
+            if reprise:
+                sorties.append(f"{rel}: 8 mots repris du concurrent : « {' '.join(reprise)} »")
         mots = " " + " ".join(_mots(texte)) + " "
         for n in interdits:
             if (n.lower() in texte.lower()) if "." in n else (" " + " ".join(_mots(n)) + " " in mots):
