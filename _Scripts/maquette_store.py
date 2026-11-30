@@ -175,13 +175,27 @@ def lire_releve(releve: Path) -> tuple[set[tuple[str, ...]], list[str]] | None:
     return suites, [n for n in (releve.parent.name.lower(), marque) if isinstance(n, str) and n.strip()]
 
 
+ATTRIBUTS_CALQUE = ("aria-label", "value", "content")
+CHAINE = re.compile(r'"((?:[^"\\\n]|\\.)*)"|\'((?:[^\'\\\n]|\\.)*)\'|`((?:[^`\\]|\\.)*)`')
+
+
+def textes_de_scripts(brut: str) -> list[str]:
+    """Le texte porté par le code de la planche (scripts x-dc, data-props) : les chaînes littérales, chacune à part."""
+    import html as _html
+    codes = re.findall(r"<script\b[^>]*>([\s\S]*?)</script\s*>", brut, re.I)
+    codes += [_html.unescape(a or b) for a, b in re.findall(r"""\sdata-props\s*=\s*(?:"([^"]*)"|'([^']*)')""", brut, re.I)]
+    attributs = [_html.unescape(a or b) for a, b in re.findall(r"""\s(?:%s)\s*=\s*(?:"([^"]*)"|'([^']*)')""" % "|".join(ATTRIBUTS_CALQUE), brut, re.I)]
+    return [_html.unescape(next(g for g in m if g is not None)) for code in codes for m in CHAINE.findall(code) if any(m)] + attributs
+
+
 def _fautes_calque(chemin: Path, nom: str, suites: set, interdits: list[str]) -> list[str]:
     brut = chemin.read_text(encoding="utf-8")
     p = _Texte()
     p.feed(brut)
-    mots = _mots(" ".join(t for _, t in p.morceaux))
+    segments = [_mots(" ".join(t for _, t in p.morceaux))] + [_mots(t) for t in textes_de_scripts(brut)]
+    mots = [m for seg in segments for m in seg + ["|"]]
     sorties = []
-    reprise = next((s for s in _suites(mots) if s in suites), None)
+    reprise = next((s for seg in segments for s in _suites(seg) if s in suites), None)
     if reprise:
         sorties.append(f"{nom}: 8 mots repris du concurrent : « {' '.join(reprise)} »")
     if "teardown/" in brut:
@@ -202,6 +216,8 @@ def verifier(dossier: Path, calque: Path | None = None) -> list[str]:
         lu = lire_releve(Path(calque))
         if lu is None:
             return sorties + ["textes.json: relevé illisible ou absent, contrôle de calque impossible"]
+        if not lu[0]:
+            sorties.append("textes.json: relevé vide, contrôle de calque impossible")
         for f, _ in planches(dossier):
             chemin = Path(dossier) / f
             if NOM_PLANCHE.match(f) and chemin.is_file():

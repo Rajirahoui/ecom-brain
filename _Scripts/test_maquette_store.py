@@ -211,6 +211,18 @@ def test_calque_releve_illisible():
     assert "textes.json: relevé illisible ou absent, contrôle de calque impossible" in _calque("Accueil.dc.html", PROPRE, r)
 
 
+def test_calque_texte_des_scripts_et_attributs():
+    r = _releve(["Le plaid le plus doux de France, tissé pour durer des années"])
+    html = '<x-dc><script type="text/x-dc">const t = "le plus doux de France, tissé pour durer des années";</script><div aria-label="Zoluxia"></div></x-dc>'
+    sortie = _calque("Accueil.dc.html", html, r)
+    assert any("8 mots repris du concurrent" in l for l in sortie), sortie
+    assert "Accueil.dc.html: nom ou domaine du concurrent (Zoluxia)" in sortie
+
+
+def test_calque_releve_vide():
+    assert "textes.json: relevé vide, contrôle de calque impossible" in _calque("Accueil.dc.html", PROPRE, _releve([]))
+
+
 def test_calque_en_ligne_de_commande():
     r = _releve(["Le plaid le plus doux de France, tissé pour durer des années"])
     d = _toile(_completes())
