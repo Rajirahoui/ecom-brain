@@ -68,8 +68,10 @@ def test_accueil_hierarchie_seo():
         "Des tabourets de bar chiffrés au centimètre",
         "Vos questions sur les tabourets de bar",
         "Chaise ou tabouret de bar : comment bien choisir",
+        "Nos conseils pour choisir votre tabouret de bar",
     ]
-    assert len([1 for n, _, _ in hn if n == "h3"]) == 13
+    # 13 + le titre (H3) des cartes de la section blog (Raji, 30/11)
+    assert len([1 for n, _, _ in hn if n == "h3"]) == 14
     assert [t for n, t, _ in hn if n == "h4"] == [
         "Tabouret de bar pour un plan de travail de 90 cm", "Tabouret de bar pour un bar de 105 à 110 cm",
         "Un tabouret de bar réglable pour toute la famille"]
@@ -175,7 +177,7 @@ def test_construire_accueil_complet():
     f = tb.construire()
     index = json.loads(f["templates/index.json"])
     assert index["layout"] == "tb"
-    assert len(index["order"]) == 17
+    assert len(index["order"]) == 18
     assert index["sections"]["tb_avis"]["disabled"] is True
     assert index["sections"]["tb_chez_vous"]["disabled"] is True
     assert "<img" not in f["sections/tb-heros.liquid"]
@@ -187,7 +189,10 @@ def test_chaque_hn_de_l_accueil_contient_tabouret_de_bar():
     """Règle de Raji (13/11) : « tabouret de bar » dans TOUS les Hn, H1 à H4 ; il peut être coupé (« tabourets hauts de bar »)."""
     import re
     _, hn = _hn_accueil()
-    sans = [(n, t) for n, t, _ in hn if not re.search(r"tabourets?\b(?:\s+[\wéèêà'-]+){0,2}\s+de\s+bar", t, re.I)]
+    # Le titre d'un article (section blog, Raji 30/11) porte toujours le mot-clé : tb_blog.lint refuse
+    # de publier un article dont le H1 ne contient pas « tabouret de bar ».
+    sans = [(n, t) for n, t, s in hn if not re.search(r"tabourets?\b(?:\s+[\wéèêà'-]+){0,2}\s+de\s+bar", t, re.I)
+            and not (s == "tb-blog-accueil" and t == "{{ a.title | escape }}")]
     assert not sans, sans
 
 
@@ -398,3 +403,47 @@ def test_titres_fiche_point_d_interrogation_insecable():
     for nom in ("tb-p-hauteur", "tb-p-solidite"):
         for h in re.findall(r"<h2\b[^>]*>(.*?)</h2>", f[f"sections/{nom}.liquid"], re.S):
             assert " ?" not in h, (nom, h)
+
+
+# --- Section blog de l'accueil (Raji, 30/11 : « une section blog dans la page d'accueil, en dessous ») ---
+
+def _blog_accueil():
+    f, index, actives = _accueil_actif()
+    return f, index, actives, f["sections/tb-blog-accueil.liquid"].split("{% schema %}")[0]
+
+
+def test_accueil_section_blog_apres_le_texte_seo():
+    _, index, actives, _ = _blog_accueil()
+    assert index["order"].index("tb_blog_accueil") == index["order"].index("tb_texte_seo") + 1
+    assert "tb-blog-accueil" in actives
+
+
+def test_accueil_section_blog_un_lien_par_carte_et_cta_noir():
+    import re
+    _, _, _, corps = _blog_accueil()
+    assert re.findall(r"<h2\b[^>]*>(.*?)</h2>", corps, re.S) == ["Nos conseils pour choisir votre tabouret de bar"]
+    assert '<a class="btn btn-noir" href="/blogs/actualites">Voir tous nos guides</a>' in corps
+    carte = re.search(r"{%-? capture cartes -?%}(.*?){%-? endcapture -?%}", corps, re.S).group(1)
+    liens = re.findall(r"<a\b[^>]*>.*?</a>", carte, re.S)
+    assert len(liens) == 1 and "Lire le guide" in liens[0] and 'href="{{ a.url }}"' in liens[0]
+    assert "<img" not in liens[0] and "image_tag" not in liens[0] and "<h3" not in liens[0]
+    assert "<h3" in carte and "image_tag" in carte
+
+
+def test_accueil_section_blog_exclut_les_articles_deja_lies():
+    import re
+    f, index, actives, _ = _blog_accueil()
+    deja = {h for t in set(actives) if t != "tb-blog-accueil"
+            for h in re.findall(r'href="/blogs/actualites/([^"{]+)"', f[f"sections/{t}.liquid"].split("{% schema %}")[0])}
+    assert deja
+    exclus = index["sections"]["tb_blog_accueil"]["settings"]["exclus"]
+    assert {e.strip() for e in exclus.split(",")} == deja
+    schema = json.loads(f["sections/tb-blog-accueil.liquid"].split("{% schema %}")[1].split("{% endschema %}")[0])
+    assert {e.strip() for e in schema["settings"][0]["default"].split(",")} == deja
+
+
+def test_accueil_section_blog_trois_articles_et_rien_sans_article():
+    import re
+    _, _, _, corps = _blog_accueil()
+    assert re.search(r"{%-? if n == 3 -?%}\s*{%-? break -?%}", corps)
+    assert re.search(r"{%-? if n > 0 -?%}.*<h2", corps, re.S)

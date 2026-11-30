@@ -139,6 +139,12 @@
       "settings": {
         "img_1": "shopify://shop_images/accueil-47-lettre.jpg"
       }
+    },
+    "tb_blog_accueil": {
+      "type": "tb-blog-accueil",
+      "settings": {
+        "exclus": "quelle-hauteur-de-tabouret-de-bar-choisir, quelle-hauteur-de-tabouret-de-bar-pour-un-bar-de-90-cm, quelle-hauteur-de-tabouret-de-bar-pour-un-bar-de-110-cm"
+      }
     }
   },
   "order": [
@@ -157,6 +163,7 @@
     "tb_chez_vous",
     "tb_faq",
     "tb_texte_seo",
+    "tb_blog_accueil",
     "tb_reassurance",
     "tb_lettre"
   ]
