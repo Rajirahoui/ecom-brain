@@ -3,10 +3,14 @@
 
   python3 _Scripts/maquette_store.py verifier <dossier>
   python3 _Scripts/maquette_store.py capturer <dossier> --sortie <dir>
+
+Deux formes de version : la toile (canvas.json v3, une planche par .dc.html, autant que le store en demande, 60 au plus),
+ou l'ancienne forme à 5 pages fixes en ordinateur et téléphone, gardée pour les versions déjà faites.
 """
 
 import argparse
 import base64
+import json
 import functools
 import http.server
 import re
@@ -26,6 +30,34 @@ PAGES = ("accueil", "collection", "produit", "panier", "contenu")
 LARGEURS = {"ordinateur": 1440, "telephone": 390}
 MAX_OCTETS = 10 * 1024 * 1024
 RUNTIME = Path(__file__).resolve().parent / "dc-runtime.js"
+# Toile : planches exigées par nom de fichier (recette « maquette store », § 2), plafond technique par version.
+REQUISES_ORDINATEUR = tuple(f"{p.capitalize()}.dc.html" for p in PAGES)
+REQUISES_TELEPHONE = tuple(f"{p.capitalize()}Mobile.dc.html" for p in PAGES)
+REQUISES_AUTRES = ("MenuOuvert.dc.html", "TiroirPanier.dc.html", "Cgv.dc.html", "MentionsLegales.dc.html", "Confidentialite.dc.html", "Retractation.dc.html")
+PLANCHES_MAX = 60
+NOM_PLANCHE = re.compile(r"^[A-Za-z0-9_][A-Za-z0-9_.-]*\.dc\.html$")
+
+
+def lire_canvas(dossier: Path) -> dict | None:
+    """canvas.json v3 de la version ; None s'il n'y en a pas ; ValueError s'il est illisible."""
+    f = Path(dossier) / "canvas.json"
+    if not f.exists():
+        return None
+    try:
+        c = json.loads(f.read_text(encoding="utf-8"))
+    except (ValueError, OSError) as e:
+        raise ValueError("illisible") from e
+    if not isinstance(c, dict) or c.get("v") != 3 or not isinstance(c.get("boards"), dict):
+        raise ValueError("illisible")
+    return c
+
+
+def planches(dossier: Path) -> list[tuple[str, int]]:
+    """(fichier, largeur) de chaque planche, dans l'ordre du canvas."""
+    c = lire_canvas(dossier) or {"boards": {}, "order": []}
+    boards = c["boards"]
+    ordre = [f for f in c.get("order") or [] if f in boards] + [f for f in boards if f not in (c.get("order") or [])]
+    return [(f, int(boards[f].get("w") or 1440)) for f in ordre]
 
 
 def fautes_rendu(nom: str, texte: str) -> list[str]:
@@ -70,7 +102,48 @@ class _Texte(HTMLParser):
             self.morceaux.append((self.getpos()[0], data))
 
 
+def _fautes_planche(chemin: Path, nom: str) -> list[str]:
+    p = _Texte()
+    p.feed(chemin.read_text(encoding="utf-8"))
+    return [f"{nom}:{ligne}: {f}" for ligne, txt in p.morceaux for f in fautes(txt)]
+
+
+def _verifier_toile(dossier: Path) -> list[str]:
+    try:
+        lire_canvas(dossier)
+    except ValueError:
+        return ["canvas.json: illisible"]
+    liste = planches(dossier)
+    sorties = []
+    if len(liste) > PLANCHES_MAX:
+        sorties.append(f"canvas.json: {len(liste)} planches, {PLANCHES_MAX} au plus")
+    noms = {f for f, _ in liste}
+    sorties += [f"{r}: planche requise absente du canvas" for r in REQUISES_ORDINATEUR + REQUISES_TELEPHONE + REQUISES_AUTRES if r not in noms]
+    for f, _ in liste:
+        if not NOM_PLANCHE.match(f):
+            sorties.append(f"{f}: nom de planche refusé")
+            continue
+        chemin = Path(dossier) / f
+        if not chemin.is_file():
+            sorties.append(f"{f}: planche absente")
+            continue
+        sorties += _fautes_planche(chemin, f)
+    return sorties
+
+
+def cibles_capture(dossier: Path) -> list[tuple[str, int, str]]:
+    """(fichier, largeur, nom du webp) à capturer : chaque planche de la toile, plus les 10 noms historiques des 5 pages."""
+    historiques = [(f"{p.capitalize()}{'' if cote == 'ordinateur' else 'Mobile'}.dc.html", l, nom_capture(p, cote)) for p in PAGES for cote, l in LARGEURS.items()]
+    if lire_canvas(dossier) is None:
+        return historiques
+    toile = [(f, l, f.removesuffix(".dc.html") + ".webp") for f, l in planches(dossier) if NOM_PLANCHE.match(f)]
+    noms = {f for f, _, _ in toile}
+    return toile + [c for c in historiques if c[0] in noms]
+
+
 def verifier(dossier: Path) -> list[str]:
+    if (Path(dossier) / "canvas.json").exists():
+        return _verifier_toile(dossier)
     sorties = []
     for page, couple in pages_attendues(dossier).items():
         for chemin, nom in zip(couple, (f"{page.capitalize()}.dc.html", f"{page.capitalize()}Mobile.dc.html")):
@@ -107,7 +180,7 @@ def _webp(chrome, largeur: int, h: int, qualite: int) -> bytes:
 def capturer(dossier: Path, sortie: Path) -> tuple[list[str], list[str]]:
     from cdp_headless import Chrome
 
-    statiques = [l for l in verifier(dossier) if not l.endswith("page absente")]
+    statiques = [l for l in verifier(dossier) if not l.endswith(("page absente", "planche absente"))]
     if statiques:  # aucune capture tant que les sources ont des fautes
         return [], statiques
     support = Path(dossier) / "support.js"
@@ -125,9 +198,9 @@ def capturer(dossier: Path, sortie: Path) -> tuple[list[str], list[str]]:
     chrome = None
     try:
         chrome = Chrome(port=_port_libre(), profile=profil)
-        for page, couple in pages_attendues(dossier).items():
-            for chemin, (cote, largeur) in zip(couple, LARGEURS.items()):
-                nom = nom_capture(page, cote)
+        for fichier, largeur, nom in cibles_capture(dossier):
+                chemin = Path(dossier) / fichier
+                chemin = chemin if chemin.is_file() else None
                 court = nom.removesuffix(".webp")
                 (sortie / nom).unlink(missing_ok=True)  # jamais de capture périmée
                 if chemin is None:

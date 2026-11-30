@@ -29,7 +29,16 @@ Si un correctif de Raji est donné dans la consigne : partir de `Niches/<niche>/
 
 ## 2. Fichiers
 
-Modèle : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et sa page `Mobile`).
+La version est une **toile** au format Claude Design (spec maquette vivante du 30/11, § 5.1) : `canvas.json` (v3 : `boards` avec `title`, `w`, `h` par planche, `order`, `notes` de `kind: "title1"` pour les titres de rangées) et un `.dc.html` par planche. Autant de planches que le store en demande, **60 au plus**. Cortex l'affiche en toile vivante, et elle s'ouvre telle quelle dans Claude Design.
+
+Planches exigées (noms de fichiers exacts, le vérificateur les cherche) :
+- les 5 pages en ordinateur (`w` 1440) et en téléphone (`w` 390), tableau ci-dessous ;
+- composants : `MenuOuvert.dc.html`, `TiroirPanier.dc.html` ;
+- pages légales : `Cgv.dc.html`, `MentionsLegales.dc.html`, `Confidentialite.dc.html`, `Retractation.dc.html`.
+
+Le reste suit le store : `Faq.dc.html`, `Livraison.dc.html`, `APropos.dc.html`, `GuideTailles.dc.html`… Les rangées de `notes` : « Pages, ordinateur », « Téléphone 390 », « Composants », « Pages légales ».
+
+Modèle de page : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et sa page `Mobile`).
 
 | Page | Ordinateur | Téléphone |
 |---|---|---|
@@ -52,8 +61,9 @@ Modèle : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et sa page 
 
 ## 4. Fin de tâche (toujours depuis la racine du vault)
 
-1. `python3 _Scripts/maquette_store.py verifier Niches/<niche>/maquette/v<N>/` : corriger jusqu'à zéro faute.
-2. `python3 _Scripts/maquette_store.py capturer Niches/<niche>/maquette/v<N>/ --sortie "$CORTEX_RELAIS_SORTIE"` : écrit `<page>-ordinateur.webp` et `<page>-telephone.webp` pour les cinq pages.
-3. Compter les 10 fichiers webp dans `$CORTEX_RELAIS_SORTIE` avant de finir.
+1. `python3 _Scripts/maquette_store.py verifier Niches/<niche>/maquette/v<N>/` : corriger jusqu'à zéro faute (planches exigées, planches listées présentes, 60 au plus, textes).
+2. `python3 _Scripts/maquette_store.py capturer Niches/<niche>/maquette/v<N>/ --sortie "$CORTEX_RELAIS_SORTIE"` : écrit `<Planche>.webp` pour chaque planche de la toile, plus les 10 captures historiques `<page>-ordinateur.webp` et `<page>-telephone.webp`.
+3. Copier aussi dans `$CORTEX_RELAIS_SORTIE` toute la version : `canvas.json`, chaque `.dc.html` et `img/` (jamais `support.js`, Cortex sert le sien). Cortex affiche ainsi la toile vivante.
+4. Compter les captures (une par planche, plus les 10) avant de finir.
 
 Le vérificateur signale une faute qu'on ne sait pas corriger : s'arrêter et dire pourquoi, sans livrer de captures.
