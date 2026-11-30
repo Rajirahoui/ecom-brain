@@ -16,6 +16,8 @@ updated: 2026-11-16
   - Libellé « avis clients » et non « clients satisfaits » : le total inclut des avis à moins de 5 étoiles.
   - Promesses réelles de la fiche : livraison offerte, expédié sous 2 jours, paiement sécurisé. La garantie légale et le délai de 14 jours ne sont pas mis en avant comme un atout, parce que c'est interdit pour un droit légal.
   - Portraits : 3 personnes de 60 à 70 ans, générées par Codex (compte 2) le 30/11, briefs dans `portraits/`. Le texte est posé avec les polices de la marque (`banniere.py`), pour que le chiffre soit exact.
+  - **v2, retours de Raji** : portraits de 30 à 50 ans (34, 42 et 47 ans, Codex compte 2). Les anciens sont rangés dans `portraits/ecartes-60-70-ans/`, rien n'est supprimé. Le logo du site est seul, sans le dessin du tabouret. La pastille n'a plus ni étoile ni note et dit « PLUS DE 2 800 AVIS CLIENTS ».
+  - Raji voulait « plus de 2 870 clients satisfaits ». Refusé : la boutique a **0 commande** (`ordersCount`, 30/11), et les 2 870 avis viennent d'acheteurs des mêmes modèles chez le fournisseur. L'écrire serait une pratique commerciale trompeuse (refus de `00_CERVEAU_MERE/01_Constantes_Operateur` § 2). À revoir quand la boutique aura de vrais clients.
 
 ## [2026-11-30] — Tabouret de bar : article n° 8 du robot blog et produit du jour n° 7 (matin, PC)
 
