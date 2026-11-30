@@ -74,9 +74,9 @@ def banniere(avatars, nb_txt, note_txt, promesses, sortie):
     # 2. pastille d'avis
     ph = 72 * K; dia, chev = 62, 20
     ft, fn = dm(31, b"Bold"), dm(26, b"SemiBold")
-    lt = d.textlength(nb_txt, font=ft); ln = d.textlength(note_txt, font=fn)
+    lt = d.textlength(nb_txt, font=ft); ln = d.textlength(note_txt, font=fn) if note_txt else 0
     etoile = 24 * K; esp = 18 * K
-    total = lt + esp + etoile + 8 * K + ln
+    total = lt + ((esp + etoile + 8 * K + ln) if note_txt else 0)
     larg_av = (3 * dia - 2 * chev) * K
     pw = int(6 * K + larg_av + 22 * K + total + 32 * K); px, py = (W - pw) // 2, 136 * K
     d.rounded_rectangle((px, py, px + pw, py + ph), radius=ph // 2, fill=VERT)
@@ -87,11 +87,12 @@ def banniere(avatars, nb_txt, note_txt, promesses, sortie):
     d.text((tx, cy), nb_txt, font=ft, fill=BLANC, anchor="lm")
     bt = (0, 0, lt, 0)
     ex = tx + (bt[2] - bt[0]) + esp
-    import math
+    import math  # étoile + note seulement si note_txt (Raji 30/11 : ni étoile ni note)
     pts = [(ex + etoile/2 + (etoile/2 if k % 2 == 0 else etoile/4.6) * math.cos(math.radians(-90 + k*36)),
             cy - 2 * K + (etoile/2 if k % 2 == 0 else etoile/4.6) * math.sin(math.radians(-90 + k*36))) for k in range(10)]
-    d.polygon(pts, fill=(255, 205, 64))
-    d.text((ex + etoile + 8 * K, cy), note_txt, font=fn, fill=BLANC, anchor="lm")
+    if note_txt:
+        d.polygon(pts, fill=(255, 205, 64))
+        d.text((ex + etoile + 8 * K, cy), note_txt, font=fn, fill=BLANC, anchor="lm")
     # 3. promesses
     fp = dm(22, b"Medium"); it = 28
     blocs = []
@@ -114,7 +115,7 @@ def banniere(avatars, nb_txt, note_txt, promesses, sortie):
 
 if __name__ == "__main__":
     av = [ICI / "portraits" / f"portrait-{i}.jpg" for i in (1, 2, 3)]  # portraits 30-50 ans (Raji 30/11)
-    banniere(av, "PLUS DE 2 800 AVIS CLIENTS", "4,7/5",
+    banniere(av, "PLUS DE 2 800 AVIS CLIENTS", None,
              [("camion", "Livraison offerte"), ("colis", "Expédié sous 2 jours"), ("cadenas", "Paiement sécurisé")],
              ICI / sys.argv[1] if len(sys.argv) > 1 else ICI / "banniere.png")
     print("ok")
