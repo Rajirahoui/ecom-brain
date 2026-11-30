@@ -51,6 +51,22 @@ Lecture du 2026-11-30, de 16:14 à 16:27, en navigation privée.
 - **Sites qui reviennent le plus** : sortlist.be (26 pages sur 31) et la liste « meilleures agences » d'Emmanuelle Wiesemes (14). Viennent ensuite a2com.be et Produweb (11 chacun), Webecode (9), epic.net (8), synchrone.be et VR Agency (7).
 - **Lecture** : être cité dans les classements (Sortlist, listes « meilleures agences web à… ») et être sur la carte Google, c'est être visible sur la majorité de ces mots avant même de classer son propre site.
 
+## Google Maps (fiches Google Business) : concurrents et avis
+
+Liste Google Maps relevée le 2026-11-30 vers 16:50, en navigation privée, avec une adresse IP à Liège. Doublons retirés. Données : `_donnees-creation-sites-be-2026-11-30/google-maps-agences-2026-11-30.json`.
+
+| Recherche | Fiches | 0 avis | 1-9 | 10-29 | 30-99 | 100+ | 3 premiers (avis) | Médiane top 10 |
+|---|---|---|---|---|---|---|---|---|
+| agence web liège | 99 (~78 du web) | 27 | 32 | 24 | 12 | 4 | Ligne 1 (18), UPSTAND (2), Gigaweb (25) | 16 |
+| agence web namur | 115 | 29 | 37 | 24 | 15 | 10 | Pixl Agency (48), K.ractère (21), Agence Web Namur (4) | 29 |
+| agence web charleroi | 117 | 27 | 53 | 25 | 9 | 3 | CYGNUM (41), COM'plicité (15), Nearmi (18) | 28 |
+| agence web mons | 115 | 29 | 43 | 27 | 10 | 6 | Gigaweb (25), ZEO (21), Beativo (11) | 11 |
+| agence web bruxelles | 116 | 11 | 53 | 32 | 15 | 5 | Votre Site Pro (129), VR Agency (147), Local Web (135) | 79 |
+
+- Beaucoup de fiches, mais peu de fortes. Hors Bruxelles, le top 10 tourne autour de 10 à 30 avis.
+- Les avis ne décident pas tout : UPSTAND est 2e à Liège avec 2 avis, et « Agence Web Namur » est 3e à Namur avec 4. Google classe aussi sur la pertinence (catégorie « Web design », nom, description) et sur la distance avec la personne qui cherche.
+- La liste contient aussi des entreprises hors sujet (assurances, immobilier, coursiers). Les totaux de fiches sont donc à lire comme un ordre de grandeur.
+
 ## À vérifier
 
 - Des villages près de Verviers (Aubel, Battice, Herve, Thimister, Lontzen, Clermont, Eupen…) sortent chacun à 90-170 recherches/mois. C'est trop pour leur taille : sans doute une agence locale qui gonfle les chiffres, ou une estimation SEMrush ratée. Ils sont marqués en rouge.
