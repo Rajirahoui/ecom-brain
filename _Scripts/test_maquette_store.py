@@ -167,6 +167,58 @@ def test_cibles_de_capture_toile_et_noms_historiques():
     assert {"accueil-ordinateur.webp", "panier-telephone.webp"} <= noms  # la carte de l'Assistant garde ses 10 captures
 
 
+def _releve(textes: list[str], marque: str | None = "Zoluxia") -> Path:
+    r = Path(tempfile.mkdtemp()) / "teardown" / "zolux.fr" / "2026-11-30"
+    r.mkdir(parents=True)
+    (r / "textes.json").write_text(json.dumps({"accueil": [{"section": "hero", "texte": t, "date": "2026-11-30"} for t in textes]}), encoding="utf-8")
+    (r / "sections.json").write_text(json.dumps({"marque": marque, "pages": {}}), encoding="utf-8")
+    return r
+
+
+def _calque(planche: str, html: str, releve: Path) -> list[str]:
+    d = _toile(_completes())
+    (d / planche).write_text(html, encoding="utf-8")
+    return m.verifier(d, calque=releve)
+
+
+def test_calque_huit_mots_identiques_a_textes_json():
+    r = _releve(["Le plaid le plus doux de France, tissé pour durer des années"])
+    sortie = _calque("Accueil.dc.html", "<x-dc><h1>Notre PLAID : le plus doux de France ; tissé pour durer des années !</h1></x-dc>", r)
+    assert any(l.startswith("Accueil.dc.html:") and "8 mots repris du concurrent" in l for l in sortie), sortie
+    assert _calque("Accueil.dc.html", "<x-dc><h1>Le plus doux de France tissé pour vous</h1></x-dc>", r) == []
+
+
+def test_calque_reference_a_teardown():
+    r = _releve([])
+    sortie = _calque("Produit.dc.html", '<x-dc><img src="../../teardown/zolux.fr/2026-11-30/accueil-390.webp" alt=""></x-dc>', r)
+    assert "Produit.dc.html: référence à un fichier de teardown/" in sortie
+
+
+def test_calque_nom_ou_domaine_du_concurrent():
+    r = _releve([])
+    assert "Accueil.dc.html: nom ou domaine du concurrent (Zoluxia)" in _calque("Accueil.dc.html", "<x-dc><p>Plus doux que chez ZOLUXIA</p></x-dc>", r)
+    assert "Accueil.dc.html: nom ou domaine du concurrent (zolux.fr)" in _calque("Accueil.dc.html", '<x-dc><a href="https://zolux.fr">voir</a></x-dc>', r)
+
+
+def test_calque_note_avis_compteur_sans_source():
+    sortie = _calque("Produit.dc.html", "<x-dc><p>4,8/5 sur 312 avis</p></x-dc>", _releve([]))
+    assert any(l.startswith("Produit.dc.html:") and "avis ou note chiffrée" in l for l in sortie)
+
+
+def test_calque_releve_illisible():
+    r = _releve([])
+    (r / "textes.json").unlink()
+    assert "textes.json: relevé illisible ou absent, contrôle de calque impossible" in _calque("Accueil.dc.html", PROPRE, r)
+
+
+def test_calque_en_ligne_de_commande():
+    r = _releve(["Le plaid le plus doux de France, tissé pour durer des années"])
+    d = _toile(_completes())
+    (d / "Accueil.dc.html").write_text("<x-dc><p>le plus doux de France tissé pour durer des années</p></x-dc>", encoding="utf-8")
+    p = subprocess.run([sys.executable, str(SCRIPT), "verifier", str(d), "--calque", str(r)], capture_output=True, text=True)
+    assert p.returncode == 1 and "8 mots repris du concurrent" in p.stdout
+
+
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
     for nom, f in sorted(globals().items()):

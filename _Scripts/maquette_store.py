@@ -141,9 +141,72 @@ def cibles_capture(dossier: Path) -> list[tuple[str, int, str]]:
     return toile + [c for c in historiques if c[0] in noms]
 
 
-def verifier(dossier: Path) -> list[str]:
+CALQUE_MOTS = 8  # spec maquette vivante § 6.2 : 8 mots de suite identiques au relevé = faute
+
+
+def _mots(texte: str) -> list[str]:
+    """Comparaison normalisée : casse, ponctuation et espaces ignorés."""
+    return re.findall(r"[^\W_]+", texte.lower())
+
+
+def _suites(mots: list[str]) -> set[tuple[str, ...]]:
+    return {tuple(mots[i:i + CALQUE_MOTS]) for i in range(len(mots) - CALQUE_MOTS + 1)}
+
+
+def _chaines(x) -> list[str]:
+    if isinstance(x, str):
+        return [x]
+    if isinstance(x, dict):
+        x = list(x.values())
+    return [c for v in x for c in _chaines(v)] if isinstance(x, list) else []
+
+
+def lire_releve(releve: Path) -> tuple[set[tuple[str, ...]], list[str]] | None:
+    """Suites de 8 mots du relevé et noms interdits (domaine, marque) ; None si textes.json manque ou ne se lit pas."""
+    try:
+        textes = json.loads((releve / "textes.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    try:
+        marque = json.loads((releve / "sections.json").read_text(encoding="utf-8")).get("marque")
+    except (OSError, ValueError, AttributeError):
+        marque = None
+    suites = set().union(*(_suites(_mots(t)) for t in _chaines(textes))) if textes else set()
+    return suites, [n for n in (releve.parent.name.lower(), marque) if isinstance(n, str) and n.strip()]
+
+
+def _fautes_calque(chemin: Path, nom: str, suites: set, interdits: list[str]) -> list[str]:
+    brut = chemin.read_text(encoding="utf-8")
+    p = _Texte()
+    p.feed(brut)
+    mots = _mots(" ".join(t for _, t in p.morceaux))
+    sorties = []
+    reprise = next((s for s in _suites(mots) if s in suites), None)
+    if reprise:
+        sorties.append(f"{nom}: 8 mots repris du concurrent : « {' '.join(reprise)} »")
+    if "teardown/" in brut:
+        sorties.append(f"{nom}: référence à un fichier de teardown/")
+    texte = " " + " ".join(mots) + " "
+    for n in interdits:
+        domaine = "." in n  # un domaine se cherche partout (liens compris), une marque en mots entiers du texte visible
+        if (n.lower() in brut.lower()) if domaine else (" " + " ".join(_mots(n)) + " " in texte):
+            sorties.append(f"{nom}: nom ou domaine du concurrent ({n})")
+    return sorties
+
+
+def verifier(dossier: Path, calque: Path | None = None) -> list[str]:
     if (Path(dossier) / "canvas.json").exists():
-        return _verifier_toile(dossier)
+        sorties = _verifier_toile(dossier)
+        if calque is None:
+            return sorties
+        lu = lire_releve(Path(calque))
+        if lu is None:
+            return sorties + ["textes.json: relevé illisible ou absent, contrôle de calque impossible"]
+        for f, _ in planches(dossier):
+            chemin = Path(dossier) / f
+            if NOM_PLANCHE.match(f) and chemin.is_file():
+                sorties += _fautes_calque(chemin, f, *lu)
+        return sorties
     sorties = []
     for page, couple in pages_attendues(dossier).items():
         for chemin, nom in zip(couple, (f"{page.capitalize()}.dc.html", f"{page.capitalize()}Mobile.dc.html")):
@@ -252,13 +315,15 @@ class _Silencieux(http.server.SimpleHTTPRequestHandler):
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("verifier").add_argument("dossier", type=Path)
+    v = sub.add_parser("verifier")
+    v.add_argument("dossier", type=Path)
+    v.add_argument("--calque", type=Path, help="dossier du relevé teardown/<domaine>/<date>/ : contrôles de copie du calque")
     c = sub.add_parser("capturer")
     c.add_argument("dossier", type=Path)
     c.add_argument("--sortie", type=Path, required=True)
     a = ap.parse_args(argv)
     if a.cmd == "verifier":
-        lignes = verifier(a.dossier)
+        lignes = verifier(a.dossier, a.calque)
     else:
         try:
             manques, rendues = capturer(a.dossier, a.sortie)
