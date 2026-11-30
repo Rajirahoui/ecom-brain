@@ -220,6 +220,40 @@ def verifier(dossier: Path, calque: Path | None = None) -> list[str]:
     return sorties
 
 
+TEXTES_THEME = {".liquid", ".json", ".css", ".js", ".html", ".svg", ".txt", ".md"}
+
+
+def verifier_theme(theme: Path, calque: Path | None = None) -> list[str]:
+    """Avant tout push d'un thème tiré d'une maquette calquée : rien du relevé ne sort vers un thème (spec maquette vivante § 6.3)."""
+    import hashlib
+    empreintes = {}
+    interdits: list[str] = []
+    if calque is not None:
+        empreintes = {hashlib.sha256(f.read_bytes()).hexdigest(): f.name for f in Path(calque).iterdir() if f.is_file() and f.suffix != ".json"}
+        lu = lire_releve(Path(calque))
+        interdits = lu[1] if lu else [Path(calque).parent.name.lower()]
+    sorties = []
+    for f in sorted(p for p in Path(theme).rglob("*") if p.is_file()):
+        rel = f.relative_to(theme).as_posix()
+        if "teardown" in rel.lower():
+            sorties.append(f"{rel}: fichier de teardown dans le thème")
+            continue
+        octets = f.read_bytes()
+        source = empreintes.get(hashlib.sha256(octets).hexdigest())
+        if source:
+            sorties.append(f"{rel}: capture du concurrent ({source})")
+        if f.suffix.lower() not in TEXTES_THEME:
+            continue
+        texte = octets.decode("utf-8", errors="replace")
+        if "teardown/" in texte:
+            sorties.append(f"{rel}: référence à teardown/")
+        mots = " " + " ".join(_mots(texte)) + " "
+        for n in interdits:
+            if (n.lower() in texte.lower()) if "." in n else (" " + " ".join(_mots(n)) + " " in mots):
+                sorties.append(f"{rel}: nom ou domaine du concurrent ({n})")
+    return sorties
+
+
 def _port_libre() -> int:
     with socket.socket() as s:
         s.bind(("127.0.0.1", 0))
@@ -318,12 +352,17 @@ def main(argv=None) -> int:
     v = sub.add_parser("verifier")
     v.add_argument("dossier", type=Path)
     v.add_argument("--calque", type=Path, help="dossier du relevé teardown/<domaine>/<date>/ : contrôles de copie du calque")
+    t = sub.add_parser("verifier-theme")
+    t.add_argument("theme", type=Path)
+    t.add_argument("--calque", type=Path, help="dossier du relevé teardown/<domaine>/<date>/")
     c = sub.add_parser("capturer")
     c.add_argument("dossier", type=Path)
     c.add_argument("--sortie", type=Path, required=True)
     a = ap.parse_args(argv)
     if a.cmd == "verifier":
         lignes = verifier(a.dossier, a.calque)
+    elif a.cmd == "verifier-theme":
+        lignes = verifier_theme(a.theme, a.calque)
     else:
         try:
             manques, rendues = capturer(a.dossier, a.sortie)

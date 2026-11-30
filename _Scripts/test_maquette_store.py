@@ -219,6 +219,45 @@ def test_calque_en_ligne_de_commande():
     assert p.returncode == 1 and "8 mots repris du concurrent" in p.stdout
 
 
+def _theme() -> Path:
+    t = Path(tempfile.mkdtemp())
+    (t / "sections").mkdir()
+    (t / "assets").mkdir()
+    (t / "sections" / "hero.liquid").write_text("<h1>{{ section.settings.titre }}</h1>", encoding="utf-8")
+    (t / "assets" / "plaid.webp").write_bytes(b"RIFF0000WEBPnotre")
+    return t
+
+
+def test_theme_propre_sans_refus():
+    assert m.verifier_theme(_theme(), _releve([])) == []
+
+
+def test_theme_refuse_teardown():
+    r = _releve([])
+    (r / "accueil-390.webp").write_bytes(b"RIFF0000WEBPconcurrent")
+    t = _theme()
+    (t / "assets" / "teardown-accueil.webp").write_bytes(b"x")
+    (t / "sections" / "avis.liquid").write_text('<img src="teardown/z.webp">', encoding="utf-8")
+    (t / "assets" / "copie.webp").write_bytes(b"RIFF0000WEBPconcurrent")
+    sortie = m.verifier_theme(t, r)
+    assert "assets/teardown-accueil.webp: fichier de teardown dans le thème" in sortie
+    assert "sections/avis.liquid: référence à teardown/" in sortie
+    assert "assets/copie.webp: capture du concurrent (accueil-390.webp)" in sortie
+
+
+def test_theme_refuse_nom_ou_domaine_du_concurrent():
+    t = _theme()
+    (t / "sections" / "pied.liquid").write_text("<p>Inspiré de Zoluxia</p>", encoding="utf-8")
+    assert "sections/pied.liquid: nom ou domaine du concurrent (Zoluxia)" in m.verifier_theme(t, _releve([]))
+
+
+def test_theme_en_ligne_de_commande():
+    t = _theme()
+    (t / "assets" / "teardown.webp").write_bytes(b"x")
+    p = subprocess.run([sys.executable, str(SCRIPT), "verifier-theme", str(t), "--calque", str(_releve([]))], capture_output=True, text=True)
+    assert p.returncode == 1 and "fichier de teardown dans le thème" in p.stdout
+
+
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
     for nom, f in sorted(globals().items()):
