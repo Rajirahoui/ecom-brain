@@ -6,16 +6,25 @@
 //   Une page déjà sur Google n'est jamais redemandée : le quota (~10 demandes par 24 h) compte aussi les ratés.
 // Registre : quand (UTC) <tab> url <tab> état <tab> résultat. La liste du jour vient de _Scripts/tb_indexation.py.
 import { readFileSync, appendFileSync } from 'fs';
-const PORT = 9260;
+const PORT = Number(process.env.GSC_PORT || 9260);
+// Chrome gèle les onglets d'arrière-plan : une commande sans réponse arrête le robot au lieu de l'endormir
+// (30/11 : 5 h 25 bloqué sur la 1re page, rien noté, jusqu'à la fermeture de Chrome).
+const DELAI_CDP = Number(process.env.GSC_DELAI_CDP_MS || 60000);
 const [fichier, journal, ...opts] = process.argv.slice(2);
 const DEMANDER = opts.includes('--demander');
 const urls = readFileSync(fichier, 'utf8').split(/\r?\n/).map(s => s.trim()).filter(Boolean);
 const tab = (await (await fetch(`http://127.0.0.1:${PORT}/json/list`)).json()).find(t => t.type === 'page' && t.url.includes('search.google.com/search-console') && !t.url.includes('/sitemaps'));  // depuis Sitemaps, l'inspection ne se lance pas
 if (!tab) { console.error('onglet Search Console introuvable'); process.exit(1); }
+await fetch(`http://127.0.0.1:${PORT}/json/activate/${tab.id}`);   // le mettre au premier plan le dégèle
 const ws = new WebSocket(tab.webSocketDebuggerUrl); await new Promise(r => ws.onopen = r);
 let n = 0; const att = {};
 ws.onmessage = m => { const d = JSON.parse(m.data); if (att[d.id]) { att[d.id](d.error ? { erreur: d.error } : d.result); delete att[d.id]; } };
-const cmd = (method, params = {}) => new Promise(r => { const id = ++n; att[id] = r; ws.send(JSON.stringify({ id, method, params })); });
+const cmd = (method, params = {}) => new Promise(r => {
+  const id = ++n;
+  const garde = setTimeout(() => { console.error(`Chrome ne répond plus depuis ${DELAI_CDP / 1000} s (${method}) : onglet gelé ou fermé, arrêt.`); process.exit(1); }, DELAI_CDP);
+  att[id] = v => { clearTimeout(garde); r(v); };
+  ws.send(JSON.stringify({ id, method, params }));
+});
 const pause = ms => new Promise(r => setTimeout(r, ms));
 const hasard = (a, b) => a + Math.random() * (b - a);
 const ev = async expr => { const r = await cmd('Runtime.evaluate', { expression: expr, returnByValue: true, awaitPromise: true }); return r?.result?.value; };

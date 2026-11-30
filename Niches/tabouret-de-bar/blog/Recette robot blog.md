@@ -93,6 +93,9 @@ Après le produit du jour, même si les étapes d'avant ont échoué. But : tous
    - Un `node _Scripts/gsc_indexer.mjs` tourne déjà (une autre session Claude lance aussi le robot vers 11 h) : ne rien lancer.
    - « 0 page(s) à traiter » : tout est sur Google ou demandé. L'étape s'arrête.
 2. **Onglet** : `curl http://127.0.0.1:9260/json/list` doit montrer un onglet `search.google.com/search-console` hors page Sitemaps (Chrome debug Shopify, compte tabouretofficial, propriété `sc-domain:le-tabouret-de-bar.com`). Sinon, ouvrir la vue d'ensemble de la propriété dans ce Chrome.
+   - Chrome 9260 fermé : le relancer (commande dans la mémoire `chrome-debug-shopify-windows`), puis `curl -X PUT "http://127.0.0.1:9260/json/new?https://search.google.com/search-console?resource_id=sc-domain%3Ale-tabouret-de-bar.com"`. Le titre de l'onglet doit être « Vue d'ensemble » : sinon la session Google est perdue, et c'est Raji qui se reconnecte.
+   - Le robot met lui-même l'onglet au premier plan (`/json/activate`) avant de s'y brancher. Chrome gèle les onglets d'arrière-plan de ce profil. Le 30/11, sans cette activation, le robot a attendu 5 h 25 sur la 1re page.
 3. **Robot** : `node _Scripts/gsc_indexer.mjs <urls.txt> Niches/tabouret-de-bar/indexation-google.tsv --demander`, lancé en arrière-plan avec notification, jamais détaché. Il inspecte chaque page, passe celles déjà sur Google, demande les autres et s'arrête sur « Quota dépassé ».
 4. « Petit problème… » à chaque demande : ne pas relancer le même jour.
+   - Code 1 « Chrome ne répond plus depuis 60 s » : une commande CDP est restée 60 s sans réponse (onglet gelé, Chrome fermé). Lire la fin du registre : si aucune demande n'est partie aujourd'hui, refaire l'étape 2 puis relancer le robot. Tests : `node --test _Scripts/test_gsc_indexer.mjs`.
 5. **Trace** : `python -I _Scripts/tb_indexation.py bilan` (sur Google, demandés, restants), puis une ligne au `📜 Journal sessions`.
