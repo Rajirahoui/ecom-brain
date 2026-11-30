@@ -2,7 +2,7 @@
 type: methode
 title: Teardown concurrents — la recette complète (FR + international)
 cerveau: TECHNIQUE
-updated: 2026-08-20
+updated: 2026-11-30
 tags: [teardown, concurrents, funnel, carousel, ads, benchmark]
 aliases:
   - Teardown
@@ -104,6 +104,20 @@ Même logique pour les carousels : structures récurrentes (ex. hook problème �
 - `screenshots/` — preuves datées.
 
 **Génération des carousels de NOTRE produit (étape 9, pas ici)** : Raji choisit 2-3 concepts dans `Brief carousels.md` → génération `nanobanana` avec notre produit, slide par slide selon la structure choisie — **gate HALAL sur chaque image : zéro visage d'homme visible, aucune femme, produit fidèle**, zéro claim inventé sur les textes. Rien ne se génère avant le choix de Raji.
+
+### 6 bis. Relevé d'une boutique à calquer (tâche Cortex, depuis le 2026-11-30)
+
+Quand Raji choisit « Calquer une boutique » dans une demande de maquette, Cortex propose une tâche de relevé sur **une** boutique. Elle suit les règles du § 0 (anti-ban : règle 4) et écrit une sortie structurée, lue ensuite par la maquette et par les contrôles de copie :
+
+- Dossier : `Niches/<niche>/teardown/<domaine>/<AAAA-MM-JJ>/`. Un relevé de moins de 30 jours est réutilisé, pas refait.
+- Pages : accueil, collection phare, fiche produit phare, panier. Chaque page en 390 puis en ordinateur (1440). Arrêt avant le paiement : jamais l'adresse ni la carte.
+- Captures : `<page>-390.webp` et `<page>-ordinateur.webp` (page : accueil, collection, produit, panier).
+- `sections.json` : par page, les sections dans l'ordre, avec leur rôle, l'angle, la promesse et la mécanique d'offre.
+- `textes.json` : les textes relevés, datés et sourcés (page, section, date). C'est une donnée de contrôle : la maquette n'en reprend jamais 8 mots de suite.
+- `ecarts.json` : ce qui ne passe pas le gate HALAL ou le droit d'auteur (photos, avis, compteurs, fausse urgence, image avec une femme), avec la raison.
+- Les mêmes fichiers sont copiés dans `$CORTEX_RELAIS_SORTIE/toile/` : Cortex les garde dans son bucket privé, ils ne vont jamais dans un thème.
+
+Valider le relevé lance la maquette calquée (`Design_et_UX/Recette maquette store (Assistant)`).
 
 ## 7. Definition of done
 
