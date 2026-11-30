@@ -20,19 +20,6 @@ def gloock(taille):
     return ImageFont.truetype(str(POL / "Gloock-Regular.ttf"), taille * K)
 
 
-def tabouret(h):
-    """Le tabouret du favicon (variante G), noir sur fond transparent, hauteur h."""
-    S = 2048; u = S / 512
-    im = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    R = lambda *v: [c * u for c in v]
-    seat, bas, lw = (116, 36, 396, 110), 476, 44
-    for xt, xb in ((172, 104), (340, 408)):
-        d.polygon(R(xt - lw / 2, seat[3] - 10, xt + lw / 2, seat[3] - 10, xb + lw / 2, bas, xb - lw / 2, bas), fill=NOIR)
-    x_at = lambda xt, xb, y: xt + (xb - xt) * (y - (seat[3] - 10)) / (bas - (seat[3] - 10))
-    d.rectangle(R(x_at(172, 104, 344), 344 - 18, x_at(340, 408, 344), 344 + 18), fill=NOIR)
-    d.rounded_rectangle(R(*seat), radius=28 * u, fill=NOIR)
-    im = im.crop(im.getbbox())
-    return im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
 
 
 def avatar(chemin, diam, bord):
@@ -77,20 +64,16 @@ def centre_texte(d, xy, txt, f, fill):
 
 def banniere(avatars, nb_txt, note_txt, promesses, sortie):
     im = Image.new("RGBA", (W, H), BLANC + (255,)); d = ImageDraw.Draw(im)
-    # 1. logo : tabouret + logo en 3 étages du site
-    ic = tabouret(96 * K)
+    # 1. logo du site seul (Raji 30/11 : pas de dessin de tabouret) : « LE » / « Tabouret » en Gloock / « DE BAR »
     f1, f2, f3 = dm(15, b"Regular"), gloock(48), dm(16, b"Medium")
     l1, l2, l3 = "L E", "Tabouret", "D E   B A R"
-    larg = max(d.textbbox((0, 0), t, font=f)[2] for t, f in ((l1, f1), (l2, f2), (l3, f3)))
-    gap = 22 * K
-    x0 = (W - (ic.width + gap + larg)) // 2; y0 = 22 * K
-    im.alpha_composite(ic, (x0, y0)); xt = x0 + ic.width + gap + larg // 2
+    y0 = 22 * K; xt = W // 2
     centre_texte(d, (xt, y0 + 14 * K), l1, f1, NOIR)
     centre_texte(d, (xt, y0 + 50 * K), l2, f2, NOIR)
     centre_texte(d, (xt, y0 + 86 * K), l3, f3, NOIR)
     # 2. pastille d'avis
     ph = 72 * K; dia, chev = 62, 20
-    ft, fn = dm(33, b"Bold"), dm(26, b"SemiBold")
+    ft, fn = dm(31, b"Bold"), dm(26, b"SemiBold")
     lt = d.textlength(nb_txt, font=ft); ln = d.textlength(note_txt, font=fn)
     etoile = 24 * K; esp = 18 * K
     total = lt + esp + etoile + 8 * K + ln
@@ -130,8 +113,8 @@ def banniere(avatars, nb_txt, note_txt, promesses, sortie):
 
 
 if __name__ == "__main__":
-    av = [ICI / "portraits" / f"portrait-{i}.jpg" for i in (1, 2, 3)]
-    banniere(av, "2 870 AVIS CLIENTS", "4,7/5",
+    av = [ICI / "portraits" / f"portrait-{i}.jpg" for i in (1, 2, 3)]  # portraits 30-50 ans (Raji 30/11)
+    banniere(av, "PLUS DE 2 800 AVIS CLIENTS", "4,7/5",
              [("camion", "Livraison offerte"), ("colis", "Expédié sous 2 jours"), ("cadenas", "Paiement sécurisé")],
              ICI / sys.argv[1] if len(sys.argv) > 1 else ICI / "banniere.png")
     print("ok")
