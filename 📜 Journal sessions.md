@@ -8,6 +8,14 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-30] — Tabouret de bar : article n° 8 du robot blog et produit du jour n° 7 (matin, PC)
+
+- **Article** : PAA n° 17, « Où acheter une chaise de bar de 65 cm de hauteur ? », H1 reformulé en « Où acheter une chaise ou un tabouret de bar de 65 cm de hauteur ? » pour porter le mot-clé. Matière : PAA voisines (où trouver une chaise pour table haute de 90 cm, IKEA, Conforama…), fiches Maison Pavane qui tiennent la PAA (assise 65 cm pour îlot 90-95 cm, 25-30 cm d'écart), fiche collection `chaise-de-bar-65-cm`, verbatims Forum Construire (« Dur de faire ce genre d'achat par internet ou catalogue », « si les dossiers passaient sous le plan de travail », « hors prix » chez le cuisiniste). Les sujets des futurs articles (îlot central, plan snack, chaise ou tabouret, lot de 4, enseignes) n'y tiennent qu'en une ligne. Lint ok, voice-lint 0 signal. Image ChatGPT du premier coup (chaise transparente au plan, une 2e sortie du carton, mains sans visage). Publiée : https://le-tabouret-de-bar.com/blogs/actualites/ou-acheter-une-chaise-ou-un-tabouret-de-bar-de-65-cm-de-hauteur, vérifiée en vrai Chrome (200, titre, H1, image, 2 produits, FAQ).
+- **Produit du jour n° 7** : `tabouret-design-simili-croco-blanc-strass-reglable` → `tabouret-de-bar-design-blanc-effet-croco-strass-lot-de-2`, collection `tabouret-de-bar-design`. Description réécrite (151 → 382 mots, sémantique 7/12). Devinettes : 2/6 au 1er tour, puis 5/6 après 5 tours (« allure de designer » dans les H2, section 03 recentrée sur la ligne). Le bloc du haut reste « proche » : titre et puces sont figés et parlent de croco et de strass, et aucune des 7 accroches essayées n'a fait dire « design » aux juges. Publié quand même : maillage fait, vérification ok.
+- **Leçon** : un mot de collection abstrait (« design ») ne se gagne pas par l'accroche quand le titre et les puces décrivent une matière très visible. Seul un changement du titre ou des puces le ferait, et c'est à Raji d'en décider.
+- **À trancher par Raji** : la FAQ de la chaise terracotta 65 cm dit qu'elle (93 cm) passe sous un plan de 95 cm, ce qui est faux avec un plateau de 3 cm. L'article ne reprend pas cette affirmation.
+- **Prochain article** : n° 4, « Quelle hauteur de tabouret pour un îlot central ? ».
+
 ## [2026-11-29] — Tabouret de bar : article n° 7 du robot blog et produit du jour n° 6 (matin, PC)
 
 - **Synchro git débloquée** en début de session : conflit avec le Mac sur `Niches/jouet-interactif-chien/_index.md`, deux lignes ajoutées en fin de fichier de chaque côté (28/11 18h « Promo Noël » côté Mac, 28/11 soir « Créas de Noël » côté PC). Les deux gardées dans l'ordre horaire, `updated: 2026-11-28`, rebase terminé.
