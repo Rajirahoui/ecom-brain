@@ -33,6 +33,17 @@ updated: 2026-11-16
 - **Leçon** : un mot de collection abstrait (« design ») ne se gagne pas par l'accroche quand le titre et les puces décrivent une matière très visible. Seul un changement du titre ou des puces le ferait, et c'est à Raji d'en décider.
 - **À trancher par Raji** : la FAQ de la chaise terracotta 65 cm dit qu'elle (93 cm) passe sous un plan de 95 cm, ce qui est faux avec un plateau de 3 cm. L'article ne reprend pas cette affirmation.
 - **Indexation** : l'autre session Claude a lancé son robot à 10:22:39 UTC (PID 139140), 48 URL, l'article puis le produit du jour en tête. Mon script d'attente a vu ce robot à 10:22:42 et n'a rien lancé. Le bilan (`tb_indexation.py bilan`) se fera à la fin de sa fournée.
+  - **Robot bloqué 5 h 25, puis relancé** : celui de 10:22:39 UTC n'a rien noté. L'onglet Search Console, gelé par Chrome en arrière-plan, ne répondait plus. Le robot s'est arrêté (code 13) à la fermeture du Chrome 9260 vers 15:48 UTC. Aucune demande partie, donc le quota était intact.
+  - Correctif (commit 22012e16, tests `node --test _Scripts/test_gsc_indexer.mjs`) :
+    - le robot met l'onglet au premier plan (`/json/activate`) avant de s'y brancher ;
+    - une commande CDP sans réponse en 60 s l'arrête (code 1).
+    La recette (étape 13.2 et 13.4) dit comment rouvrir ce Chrome.
+  - Fournée relancée à 15:51 UTC : 48 pages en 22 min, **aucun « délai dépassé »** (22 à 45 par fournée jusqu'ici). Ces délais venaient donc aussi de l'onglet gelé. Résultat :
+    - 9 pages demandées, dont l'article « 65 cm » ;
+    - 38 pages déjà sur Google ;
+    - 1 erreur après 2 essais : le produit du jour, le croco blanc, retenté à la prochaine fournée.
+    - **Bilan : 101 produits sur Google sur 138 (63 hier), 36 demandés, 1 restant.**
+  - Prochaine fournée : pas le 1/12 à 10 h 47 (24 h comptées depuis 15:53 UTC). Elle reviendra le 2/12.
 - **Prochain article** : n° 4, « Quelle hauteur de tabouret pour un îlot central ? ».
 
 ## [2026-11-29] — Tabouret de bar : article n° 7 du robot blog et produit du jour n° 6 (matin, PC)
