@@ -4,7 +4,7 @@ niche: "Plaid"
 produit: "plaids de canapé et de lit, plaid enfant, coffret soirée cocooning"
 marque: "Douce Veillée"
 domaine: "douceveillee.fr (douceveillee.com aussi libre)"
-statut_brief: en cours
+statut_brief: validé
 date: 2026-10-11
 ---
 
