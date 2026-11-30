@@ -74,6 +74,38 @@ def _texte(h: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)).strip()
 
 
+STRONG_MIN, STRONG_MAX, STRONG_PAR_SECTION, STRONG_MOTS = 18, 25, 6, 7
+
+
+def _lint_strong(visible: str) -> list[str]:
+    """Raji, 30/11 : une vingtaine de <strong> par article, bien répartis : le mot-clé
+    principal et les mots-clés sémantiques. Le libellé « Conseil : » ne compte pas."""
+    err = []
+    morceaux = re.split(r"(?=<h2)", visible)
+    tous = []
+    for i, m in enumerate(morceaux):
+        forts = [_texte(s) for s in re.findall(r"<strong>(.*?)</strong>", m, re.S | re.I)]
+        forts = [s for s in forts if not re.fullmatch(r"conseil\s*:?", s, re.I)]
+        tous += forts
+        nom = "intro" if i == 0 else f"section « {_texte(re.match(r'<h2[^>]*>(.*?)</h2>', m, re.S).group(1))} »"
+        if not forts:
+            err.append(f"aucun <strong> dans l'{nom}" if i == 0 else f"aucun <strong> dans la {nom}")
+        elif len(forts) > STRONG_PAR_SECTION:
+            err.append(f"{len(forts)} <strong> dans la {nom} ({STRONG_PAR_SECTION} au plus : les répartir)")
+    if not STRONG_MIN <= len(tous) <= STRONG_MAX:
+        err.append(f"{len(tous)} <strong> (une vingtaine : {STRONG_MIN} à {STRONG_MAX})")
+    vus = set()
+    for s in tous:
+        if _norm(s) in vus:
+            err.append(f"<strong> en double : {s}")
+        vus.add(_norm(s))
+        if len(s.split()) > STRONG_MOTS:
+            err.append(f"<strong> de {len(s.split())} mots ({STRONG_MOTS} au plus) : {s}")
+    if sum(1 for s in tous if MOT_CLE.search(s)) < 2:
+        err.append("mot-clé principal « tabouret de bar » en <strong> 2 fois au moins (formes variées)")
+    return err
+
+
 def lint(html: str, titre: str) -> list[str]:
     """Contrôles bloquants avant publication. Liste vide = conforme."""
     err = []
@@ -97,8 +129,7 @@ def lint(html: str, titre: str) -> list[str]:
     for carte in re.findall(r'<div class="tb-produit">(.*?)</div>', visible, re.S):
         if re.search(r"<p(?![^>]*tb-produit-nom)", carte):
             err.append("description sous un produit : image, nom et bouton seulement (Raji, 23/11)")
-    if len(re.findall(r"<strong>", visible, re.I)) < 8:
-        err.append("trop peu de <strong> (8 au moins)")
+    err += _lint_strong(visible)
     # Raji, 26/11 : des listes à puces dans chaque article (2 au moins, 2 points chacune)
     listes = [u for u in re.findall(r"<ul[^>]*>(.*?)</ul>", visible, re.S | re.I)
               if len(re.findall(r"<li[\s>]", u, re.I)) >= 2]

@@ -31,11 +31,17 @@ Toutes les commandes se lancent depuis la racine du vault, avec `PYTHONIOENCODIN
    - **Aucun style en ligne** : la DA (polices, couleurs, tailles) vient du thème, `assets/tb-blog.css`. Le lint le refuse.
    - Environ 6 H2, 2 H3 chacun, « tabouret de bar » dans chaque Hn, sans commencer tous les H2 par le mot-clé suivi de deux-points.
    - Encadré « Conseil » (`<blockquote><p><strong>Conseil :</strong> …</p></blockquote>`), un tableau si utile, FAQ de 5 questions en H3 + JSON-LD FAQPage identique.
-   - 8 `<strong>` au moins, utiles au SEO. Ni tiret long, ni `**`, ni bloc Sources.
+   - **Une vingtaine de `<strong>`, bien répartis** (Raji, 30/11 : « par blog une vingtaine de mots en strong, et tu les répartis bien »). Le lint l'exige :
+     - 18 à 25 `<strong>` (le libellé « Conseil : » ne compte pas) ;
+     - le **mot-clé principal** 2 fois au moins, sous des formes variées (« tabouret de bar », « tabourets de bar de cuisine », « tabouret haut de bar ») ;
+     - le reste = **mots-clés sémantiques** de la collection liée et de la PAA (hauteur d'assise, îlot de cuisine, plan de travail, repose-pieds, vérin à gaz, velours…), longues traînes, critères d'achat ;
+     - 1 au moins dans l'intro et dans chaque section H2 (FAQ comprise), 6 au plus par section ;
+     - jamais deux fois la même expression, 7 mots au plus par `<strong>` (jamais une phrase entière).
+   - Ni tiret long, ni `**`, ni bloc Sources.
    - **2 listes à puces au moins** (`<ul>`, 2 points au moins chacune) dans le corps (Raji, 26/11 : « il faut des blogs avec aussi des listes à puces »). Le lint le refuse sinon.
 6 bis. **Écrire pour être lu** (Raji, 23/11 : « l'utilisateur doit pouvoir aimer lire, s'intéresser ») : skill `copywriting` avant d'écrire.
    - **L'intro** : 2 à 4 phrases. La 1re phrase RÉPOND à la question, chiffres compris. La dernière donne envie de lire la suite (une promesse concrète : « trois détails font la différence entre le tabouret qu'on adore et celui qu'on renvoie »).
-   - **Le corps** : une progression (la règle, pourquoi elle marche, les pièges, le choix), paragraphes de 2 à 4 phrases, des listes à puces dans chaque article (2 au moins) et un tableau quand ça se scanne mieux, scènes concrètes tirées des clients (`Persona et verbatims`) plutôt que des adjectifs. Le mot-clé dans les titres, pas dans chaque phrase du texte. Aucun chiffre inventé.
+   - **Le corps** : une progression (la règle, pourquoi elle marche, les pièges, le choix), paragraphes de 2 à 4 phrases, des listes à puces dans chaque article (2 au moins) et un tableau quand ça se scanne mieux, scènes concrètes tirées des clients (`Persona et verbatims`) plutôt que des adjectifs. Le mot-clé dans les titres et dans ses `<strong>`, pas dans chaque phrase du texte. Aucun chiffre inventé.
    - **Écrire comme un humain** (Raji, 27/11) : on parle au lecteur comme en vrai (« on a relevé », « faites le compte », « vous allez vite la sentir »), phrases de longueurs variées, mots de tous les jours. Jamais de formule de fin qui sonne comme une maxime (« le bon prix, c'est celui que vous ne payez pas deux fois »), ni « Résultat : », ni « Le vrai X ». La dernière phrase donne une action concrète.
    - Modèles : l'article du 2026-11-23 (version finale) et l'article du 2026-11-27 réécrit (ancienne version gardée dans `corps-v1-publie.html` ; avis de Raji attendu). Puis `python .claude/skills/copy-qa-voice/scripts/voice-lint.py <texte sans balises>` : 0 signal.
 7. **Contrôle** : `python _Scripts/tb_blog.py lint <dossier>` jusqu'à `ok: true`.

@@ -8,6 +8,12 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-30] — Tabouret de bar : une vingtaine de <strong> par article de blog (soir, PC)
+
+- **Demande de Raji** : pour les prochains articles (pas les anciens), « une vingtaine de mots en strong, bien répartis » : le mot-clé principal et les mots-clés sémantiques.
+- **Règle** dans `Niches/tabouret-de-bar/blog/Recette robot blog.md` (étape 6) et dans la mémoire du blog. `_Scripts/tb_blog.py lint` l'exige : 18 à 25 `<strong>` (« Conseil : » exclu), le mot-clé 2 fois au moins, 1 au moins dans l'intro et dans chaque section H2, 6 au plus par section, aucun en double, 7 mots au plus. 9 tests ajoutés, 262 tests `test_tb_*` passent. L'article du 30/11 aurait été refusé (15 `<strong>`, 2 sections sans).
+- **Section blog sur l'accueil** : plan présenté à Raji, rien de construit avant son accord.
+
 ## [2026-11-30] — Tabouret de bar : bouton « Payer maintenant » au paiement, livraison vérifiée (après-midi, PC)
 
 - **Demande de Raji** : pas de frais de livraison (France, Belgique, partout), et un bouton « Payer » au lieu de « Vérifier la commande ».
