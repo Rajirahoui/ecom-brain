@@ -117,6 +117,7 @@ IA autorisée pour préparer le guide **selon le protocole du cours** (générer
 - **À faire par Raji** : les **6 questions** d'interview de l'atelier 1 de la séance 2 (la note de Raji s'arrête au titre « Préparation interview »).
 - **To-do partagée de la vidéo** (créée le 2026-11-24, Google Docs du compte tahraouir0) : [To-do vidéo Expérience client · Meubles Mailleux](https://docs.google.com/document/d/1FuJ1I2J4supMQtXlpV26kQ7fUua4lQBHy0EZ0RUcPFI/edit). Dates calculées sur le pire cas (défense le 8 déc., dépôt le 6). Membre connu de l'équipe : Louis (adresse mail pas encore notée).
 - **Script vidéo v2** (2026-11-29, groupe à 4 : Esteban retiré, interview non déposée) : `travaux/Script_video_groupe_Mailleux.pdf` (la v1 à 5 est gardée à côté). Reda reprend l'étape 1, les chiffres d'Esteban passent à Matis et Yoni. Texte de Reda à lire mot à mot : [[06_ETUDES/experience-client/travaux/2026-11-29-texte-video-reda]]. Diaporama de la vidéo (20 diapos, une série par intervenant) : https://claude.ai/artifact/RBWsanf77zeV88RNjxxL5G
+- **Script calé sur le diaporama** (2026-11-30) : `travaux/Script_video_groupe_Mailleux_avec_diapos.pdf`, une page par passage, un marqueur orange « clic · diapo N » à chaque changement de diapo (calé sur les notes de chaque diapo). Version de Reda seule, sur une page : `travaux/Texte_video_Reda_Mailleux.pdf`.
 - **Ressource utile pour l'équipe meubles** : le **cycle de vie familial** (séance 3, slide 22) prend le mobilier comme exemple.
 
 **Programme annoncé :**
