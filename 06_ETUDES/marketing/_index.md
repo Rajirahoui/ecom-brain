@@ -101,6 +101,10 @@ _Alimenté à chaque session d'apprentissage._
 | Notion | Chapitre | Raté le | Revu le |
 |---|---|---|---|
 | Optique **produit** confondue avec optique production (quiz Q9 : stylo Dupont, matières nobles, série limitée → produit) | 02 | 2026-09-29 (quiz Learn, tentative 1) | |
+| Classement en 3 cases (externe / interne · macro / micro · case) : tendance générale prise pour du micro, et l'inverse. Quiz chips de Lucien (LSA, Lavabre 2022) : « 63 % des Français préfèrent l'origine France » → externe · macro · socioculturel ; « les grands-parents choisissent des chips selon les goûts des petits-enfants » → externe · micro · demande ; occasions d'apéritif, panier moyen, fréquence d'achat → externe · micro · demande | 04, 09, 10 | 2026-11-30 (quiz Learn) | |
+| Santé physique (trop de sel) = macro **naturel** (« état de l'espèce humaine »), pas socioculturel. Quiz Jardin Bio Étic, 30 % de sel en moins → externe · macro · naturel | 04 | 2026-11-30 (quiz Learn) | |
+| « Le marché des snacks salés pesait 2000 T » → indicateur de l'**offre** + ventes en **volume** (tonnes = volume, euros = valeur) | 05, 07 | 2026-11-30 (quiz Learn) | |
+| Le besoin sert à définir le marché **générique** ; une fois le générique trouvé, on cerne **l'offre dans son ensemble** (principal + substituts = concurrence directe + indirecte) | 03, 06, 07 | 2026-11-30 (quiz Learn) | |
 | « L'essentiel, c'est la satisfaction de la demande actuelle » répondu Vrai → **Faux** : il faut aussi anticiper la demande future (quiz Q10) | 02 | 2026-09-29 (quiz Learn, tentative 1) | 2026-09-29 ✅ (session, les deux cas justes, mot « cash » manquant) |
 | Optique **marketing** prise pour optique **produit** dès que le produit est nouveau (cas du yaourt à boire : l'entreprise interroge ses clients → marketing). Signal à lire : « part d'un besoin étudié » ; l'innovation seule ne fait pas l'optique produit | 02 | 2026-09-29 (session) | |
 | Moyens de l'optique **vente** : a cité « la distribution » (= optique production) au lieu de vente + promotion | 02 | 2026-09-29 (session) | |
