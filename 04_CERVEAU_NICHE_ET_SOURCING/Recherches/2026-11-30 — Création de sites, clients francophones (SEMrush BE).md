@@ -20,10 +20,14 @@ Tableur : `2026-11-30 — Création de sites, clients francophones (SEMrush BE).
 
 ## Chiffres
 
-- 85 graines (vague 1 large, vague 2 prestataires, villes et métiers), environ 430 appels, puis une boule de neige de 187 graines (mots clients de 70 recherches ou plus).
-- Sur 29 816 mots relevés en Belgique : **9 618 mots clients francophones, 77 460 recherches/mois**, soit 6 580 lignes une fois les graphies regroupées.
+- 85 graines (vague 1 large, vague 2 prestataires, villes et métiers), environ 430 appels, puis une boule de neige de 187 graines (mots clients de 70 recherches ou plus, 266 appels, aucune erreur). La boule de neige n'a ajouté que de la petite traîne : +710 recherches/mois.
+- Sur 31 920 mots relevés en Belgique : **10 755 mots clients francophones, 78 170 recherches/mois** en comptant toutes les graphies. Une fois les graphies regroupées, il reste 7 348 lignes et 50 590 recherches/mois, une seule forme comptée par mot.
 
-## Deux options de mot principal (choix de Raji)
+## Décision : option A, « agence web » (Raji, 2026-11-30)
+
+Raji veut des clients, pas des gens qui cherchent à créer leur site eux-mêmes. L'accueil vise « agence web » (1 900, KD 39), avec « agence web belgique » (1 300, KD 50) en secondaire. Chaque page-ville peut prendre « création site internet + ville » en mot secondaire : avec une ville, ce mot montre aussi des agences locales sur Google.
+
+## Les deux options comparées
 
 | | Option A : **agence web** | Option B : **création site internet** |
 |---|---|---|
@@ -38,6 +42,14 @@ Tableur : `2026-11-30 — Création de sites, clients francophones (SEMrush BE).
 - **« création site internet namur »** : le premier site est en haut de page (474 px) et ce sont de petites agences. Les pages-villes ont un KD de 5 à 17 : c'est la cible la plus facile.
 - **La carte Google « Entreprises » passe avant les sites** sur presque tous les mots clients. Les agences qui y figurent ont 18 à 33 avis à 5 étoiles. Une fiche Google Business à Liège avec des avis est une autre porte d'entrée, peut-être plus rapide que le SEO du site.
 - **Sortlist** (annuaire d'agences) ressort sur presque chaque mot.
+
+## Google Belgique sur les 31 cases de l'option A
+
+Lecture du 2026-11-30, de 16:14 à 16:27, en navigation privée.
+- **30 pages sur 31 sont basses** : le premier site arrive après 860 px. Seule « agence web waterloo » est moyenne (516 px). « agence web louvain-la-neuve » est basse, mais de peu (952 px).
+- **Avant le premier site** : des pubs sur 22 pages, la carte Google sur 15, l'Aperçu IA sur 15.
+- **Sites qui reviennent le plus** : sortlist.be (26 pages sur 31) et la liste « meilleures agences » d'Emmanuelle Wiesemes (14). Viennent ensuite a2com.be et Produweb (11 chacun), Webecode (9), epic.net (8), synchrone.be et VR Agency (7).
+- **Lecture** : être cité dans les classements (Sortlist, listes « meilleures agences web à… ») et être sur la carte Google, c'est être visible sur la majorité de ces mots avant même de classer son propre site.
 
 ## À vérifier
 

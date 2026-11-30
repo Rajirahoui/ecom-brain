@@ -112,7 +112,7 @@ wb = Workbook()
 # 1. Méga menu
 ws = wb.active
 ws.title = 'Méga menu'
-r = header(ws, 'Méga menu — deux options de mot principal (à toi de choisir)',
+r = header(ws, 'Méga menu — option A « agence web » choisie par Raji le 2026-11-30 (option B gardée pour mémoire)',
            ['Colonne', 'Mot-clé (forme exacte la plus cherchée)', 'Volume', 'KD', 'Autres graphies (même page)', 'Remarque'],
            [30, 44, 10, 7, 60, 40])
 used_A = set()

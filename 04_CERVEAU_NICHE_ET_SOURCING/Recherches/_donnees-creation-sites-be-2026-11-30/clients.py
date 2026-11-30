@@ -28,7 +28,7 @@ HIRE = [
     rf"\b(freelance|independant|zelfstandige)\b.*\b({SITE}|web)\b", rf"\b({SITE}|web)\b.*\b(freelance|independant)\b",
 ]
 HIRE = [re.compile(p) for p in HIRE]
-DIY = re.compile(r"\b(gratuit|gratuite|gratuitement|gratis|free|comment|hoe|tuto|tutoriel|tutorial|formation|formations|cours|opleiding|"
+DIY = re.compile(r"\b(gratuit|gratuite|gratuitement|gratis|free|facile|builder|constructeur|comment|hoe|tuto|tutoriel|tutorial|formation|formations|cours|opleiding|"
                  r"salaire|salaris|loon|emploi|job|jobs|vacature|vacatures|stage|stagiaire|offre d'emploi|recrutement|cv|"
                  r"logiciel|application|appli|app|wix|jimdo|canva|google site|google sites|soi-meme|soi meme|zelf|"
                  r"definition|c'est quoi|qu'est ce|wat is|betekenis|ecole|etudes|etudiant|bachelier|master|diplome|"
