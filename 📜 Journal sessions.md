@@ -8,6 +8,13 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-30] — Tabouret de bar : bouton « Payer maintenant » au paiement, livraison vérifiée (après-midi, PC)
+
+- **Demande de Raji** : pas de frais de livraison (France, Belgique, partout), et un bouton « Payer » au lieu de « Vérifier la commande ».
+- **Bouton** : la cause est la case « Exiger une étape de confirmation » (`order-processing.confirmationPage`), cochée dans **Paramètres > Général** et non plus dans Paramètres > Paiement. Décochée et enregistrée par le Chrome debug 9260, avec l'accord de Raji (« je te laisse contrôler mon Shopify »), puis relue décochée après rechargement. Vérifié sur une nouvelle session de paiement : « Payer maintenant 469,90 € ». Une session déjà ouverte gardait « Vérifier la commande » jusqu'au vidage du panier.
+- **Livraison** : déjà gratuite. Shopify a transféré l'expédition vers Marchés. Le marché « France & Belgique » n'a qu'une option active : « Livraison offerte », gratuite, 2 à 4 jours ouvrables, tous les produits. Vérifié au paiement en France (Paris 75001) et en Belgique (Bruxelles 1000), produit du jour à 469,90 € : 0 € de frais. L'API `deliveryProfiles` montre encore d'anciens tarifs (Standard 7,99 € sous 65 €, Express 10,99 €) qui ne s'appliquent plus. Je n'y ai pas touché.
+- Frais vus par Raji : pas reproduits. Piste probable : une ancienne session de paiement ouverte. Capture demandée s'il les revoit. Vendre hors France et Belgique demande d'ajouter des pays au marché : rien n'est fait sans son accord.
+
 ## [2026-11-30] — Tabouret de bar : favicon en ligne et bannière de confiance (après-midi, PC)
 
 - **Favicon** (demande de Raji : « 3 lettres de la marque sur fond blanc ou un tabouret de bar, fais au mieux ») : 6 variantes comparées à 16, 32 et 48 px, ainsi que dans un onglet et un résultat Google (`Niches/tabouret-de-bar/assets/favicon/planche-tailles-reelles.png`). Les lettres « TdB » et « LTB » deviennent une tache à 16 px. Retenu : un tabouret haut aux pieds écartés, noir `#171717` sur fond blanc. Envoyé dans Files (`favicon-le-tabouret-de-bar.png`) et réglé dans `config/settings_data.json` du thème MAIN `212593967429`. Shopify a d'abord refusé le réglage (« must be a valid shopify url »), puis l'a accepté quelques secondes plus tard, une fois le fichier indexé. Vérifié en ligne sur l'accueil et sur l'article du jour.
