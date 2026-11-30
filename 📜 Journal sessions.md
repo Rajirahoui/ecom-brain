@@ -14,6 +14,7 @@ updated: 2026-11-16
 - **Produit du jour n° 7** : `tabouret-design-simili-croco-blanc-strass-reglable` → `tabouret-de-bar-design-blanc-effet-croco-strass-lot-de-2`, collection `tabouret-de-bar-design`. Description réécrite (151 → 382 mots, sémantique 7/12). Devinettes : 2/6 au 1er tour, puis 5/6 après 5 tours (« allure de designer » dans les H2, section 03 recentrée sur la ligne). Le bloc du haut reste « proche » : titre et puces sont figés et parlent de croco et de strass, et aucune des 7 accroches essayées n'a fait dire « design » aux juges. Publié quand même : maillage fait, vérification ok.
 - **Leçon** : un mot de collection abstrait (« design ») ne se gagne pas par l'accroche quand le titre et les puces décrivent une matière très visible. Seul un changement du titre ou des puces le ferait, et c'est à Raji d'en décider.
 - **À trancher par Raji** : la FAQ de la chaise terracotta 65 cm dit qu'elle (93 cm) passe sous un plan de 95 cm, ce qui est faux avec un plateau de 3 cm. L'article ne reprend pas cette affirmation.
+- **Indexation** : l'autre session Claude a lancé son robot à 10:22:39 UTC (PID 139140), 48 URL, l'article puis le produit du jour en tête. Mon script d'attente a vu ce robot à 10:22:42 et n'a rien lancé. Le bilan (`tb_indexation.py bilan`) se fera à la fin de sa fournée.
 - **Prochain article** : n° 4, « Quelle hauteur de tabouret pour un îlot central ? ».
 
 ## [2026-11-29] — Tabouret de bar : article n° 7 du robot blog et produit du jour n° 6 (matin, PC)
