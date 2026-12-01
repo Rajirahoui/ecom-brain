@@ -2,7 +2,7 @@
 type: journal
 title: Journal de révisions
 cerveau: ETUDES
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [etudes, revisions]
 ---
 
@@ -77,6 +77,8 @@ tags: [etudes, revisions]
 | Statistiques | 07 — Moyenne en continu (n = 518) · relation Mo / Mé / x̄ · moyennes géométrique, pondérée, quadratique · étendue, étendue réduite | 2026-11-26 | 1 (J+1) | 2026-11-27 | à faire |
 | Portfolio | 01 — Présentation du portfolio : journal de bord professionnel, site web perso, deux grandes parties (projet du bloc · métier ou secteur), compétences | 2026-11-30 | 1 (J+1) | 2026-12-01 | à faire |
 | Marketing | 11 — Marketing Lab : correction du test (le chemin d'analyse, analyse externe, fréquence, pénétration, distribution numérique) · poster · schéma de l'offre déodorant | 2026-11-30 | 1 (J+1) | 2026-12-01 | à faire |
+| Néerlandais | 11 — Hoofdstuk 5 B Wat zijn je hobby's ? : « aimer » avec graag (verbe) ou houden van (nom), (helemaal) niet, aan sport doen, Oefenen 2-3-4, 7, Luisteren 8 (track 23), Oefenen 10 avec ik stop met (p. 174-178) | 2026-11-26 | 1 (J+1) | 2026-12-02 | à faire |
+| Néerlandais | 12 — Hoofdstuk 6 : half / stief / schoon, l'arbre généalogique (Hoe heet je …?, zijn / haar), le déterminant possessif (ons / onze), le pluriel des substantifs, Oefenen 3 (p. 188-202) | 2026-12-01 | 1 (J+1) | 2026-12-02 | à faire |
 
 ## Examens à venir
 

@@ -7,7 +7,7 @@ etablissement: HELMo Campus Guillemins — B1-MKT-NL (Q1, 2026-2027)
 prof: B. Nyssen & C. Luthers
 examen: écrit en janvier (fin Q1) + oral au Q2
 created: 2026-09-24
-updated: 2026-11-21
+updated: 2026-12-01
 tags: [etudes, neerlandais]
 ---
 
@@ -27,6 +27,8 @@ Cours déposé le 2026-11-06 (notes seules) : **au téléphone** (*U spreekt met
 Cours déposé le 2026-11-13 : **Hoofdstuk 4 — De datum & het uur**. Fin de l'**Oefenen 8** (traduire avec un complément de temps : inversion, *op* devant les jours, *in* devant les mois, *'s morgens*, *thuis* / *naar huis*, p. 116-117), **exprimer l'heure** (p. 119), **Spreken 1** et dictée **Luisteren 2** (p. 120), **les prépositions de l'heure** et *binnen* / *over* (p. 123), **Luisteren 3** (track 19) et **Oefenen 4** (p. 123-124).
 Cours déposé le 2026-11-13, en second (il vient **avant** le chapitre 08 dans le syllabus) : **les démonstratifs** *deze / die / dit / dat* (p. 98) et traductions spontanées, **Oefenen 6** (traductions, p. 102), **Spreken 7-8** à l'oral (p. 102-103), *geen* = « pas de », puis **Hoofdstuk 4** : partie A passée (p. 108-111), **les jours, les mois, les saisons** (Oefenen 1 à 6, p. 112-113), les moments de la journée (p. 115). Ordre de révision : 07 → 09 → 08.
 Cours déposé le 2026-11-21 : **les pronoms personnels sujets et compléments** (p. 139-143) et 5 traductions de la prof (*met haar*, *mag ik*, *haar gsm … hem*, *ik wil die kopen*), la **partie négation passée** (p. 150-161), puis **Hoofdstuk 5 — De vrije tijd** : *Hoe ziet je dag eruit?* (Oefenen 1, Luisteren 2 et 3, Oefenen 4 et 5, p. 168-173). ⚠️ Aucun dépôt pour les p. 125-138 (auxiliaires de mode, futur).
+Cours déposé le 2026-11-26 (page écrite le 2026-12-01) : **Hoofdstuk 5 B, Wat zijn je hobby's?** Dire « aimer » avec *graag* (+ verbe) ou *houden van* (+ nom), la négation *(helemaal) niet*, *aan sport doen*, Oefenen 2-3-4, l'exercice oral (Spreken 6 ⚠️), Oefenen 7, Luisteren 8 (track 23), Oefenen 10 avec *ik stop met* (p. 174-178). ⚠️ Luisteren 9 absent.
+Cours du 2026-12-01 : **Hoofdstuk 6, Je familie**. *half- / stief- / schoon-* (Woordenschat 8, p. 189), **Spreken 9** (l'arbre généalogique du partenaire, *Hoe heet je …?*, présenter avec *zijn* / *haar*), **le déterminant possessif** (p. 191, *ons* / *onze*), Spreken 1 à l'oral (p. 191-193), le type d'examen, puis **le pluriel des substantifs** (p. 199-201) et l'**Oefenen 3** n° 1-10 (p. 202). ⚠️ Le début du Hoofdstuk 6 (p. 183-187) n'est pas dans la transcription.
 Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/artifact/LY3h9ZYmLmAQ2q9VB8GcSU
 10 mots par jour (voix belge, un pack par jour) : https://claude.ai/artifact/31qmLwpJ92tpaZigmGia3y · mots donnés et file d'attente : [[06_ETUDES/neerlandais/mots-du-jour]]
 
@@ -44,6 +46,8 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 | 08 | [[06_ETUDES/neerlandais/08-la-date-et-l-heure\|Hoofdstuk 4 : la date (Oefenen 8, op / in / thuis / naar, inversion) et l'heure (kwart, half, over/voor, prépositions, binnen/over, p. 116-124)]] | 2026-11-13 | oui (syllabus) + transcription + notes | 27 doutes · Oefenen 8 : 19 phrases par Claude (pas dans la transcription) · heures en mots du Spreken 1 par Claude · Luisteren 3 d'après l'audio · dictée Luisteren 2 incomplète |
 | 09 | [[06_ETUDES/neerlandais/09-demonstratifs-jours-mois-saisons\|Les démonstratifs (deze, die, dit, dat), Oefenen 6 et Spreken 7-8, Hoofdstuk 4 : les jours, les mois, les saisons (p. 98-115)]] — **à réviser avant le 08** | 2026-11-13 | oui (syllabus) + transcription + notes | 22 doutes · fin de la phrase 1 de l'Oefenen 6 reconstruite · réponses 5-7 de l'Oefenen 2 et de l'Oefenen 6 (sauf 9-10) par Claude · 4 phrases du Spreken 7-8 reconstruites |
 | 10 | [[06_ETUDES/neerlandais/10-pronoms-complements-et-hoe-ziet-je-dag-eruit\|Les pronoms personnels compléments, traductions de la prof (p. 139-143), Hoofdstuk 5 : Hoe ziet je dag eruit ? (p. 168-173)]] | 2026-11-21 | oui (syllabus) + transcription + notes + audio pistes 21-22 | 30 doutes · Oefenen 4 n° 5-10 par Claude · Luisteren 2-3 d'après l'audio |
+| 11 | [[06_ETUDES/neerlandais/11-graag-houden-van-et-wat-zijn-je-hobbys\|Hoofdstuk 5 B : Wat zijn je hobby's ? « aimer » avec graag et houden van, (helemaal) niet, Oefenen 2-3-4, 7 et 10, Luisteren 8 (p. 174-178)]] | 2026-11-26 | oui (syllabus) + transcription + notes + audio piste 23 | 28 doutes · réponses de plusieurs Oefenen 2-3-4 par Claude · Oefenen 10 n° 1 et 13 absents · Luisteren 9 absent |
+| 12 | [[06_ETUDES/neerlandais/12-la-famille-possessifs-et-pluriel\|Hoofdstuk 6 : la belle-famille (half / stief / schoon), l'arbre généalogique (Spreken 9), le déterminant possessif (ons / onze), le pluriel des substantifs, Oefenen 3 (p. 188-202)]] | 2026-12-01 | oui (syllabus) + transcription + notes | 24 doutes · Oefenen 3 n° 11-20 par Claude · 3 pluriels de ta note corrigés (*bodems*, *dokters*, *leraars* sans apostrophe) · ⚠️ « pas d'écoute » à l'examen, contredit le chapitre 09 |
 
 ## Ce que le prof attend
 
@@ -77,6 +81,14 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 - **Pronoms** : les fiches récapitulatives (tableaux) suffisent, pas toute la théorie · *ze* / *hen* : la prof n'insiste pas (⚠️ phrase sur l'examen coupée) · exercices sur la plateforme.
 - **Négation (p. 150-161)** : passée en classe le 2026-11-21 (⚠️ rien dit sur l'examen). **Hoofdstuk 5** : surtout du vocabulaire, pas de nouvelle matière ; les deux dernières semaines, entraînement sur tout.
 - **Écoute** : s'exercer l'oreille dès maintenant (l'année prochaine, avec la collègue, il y aura de l'écoute). La prof enseigne la forme écrite correcte, même si l'audio dit autrement.
+- **Examen (chapitre 11)** : au moins une phrase sur ce que tu aimes faire pendant ton temps libre (*In mijn vrije tijd … ik (niet) graag …*) · une ou deux questions avec « est-ce que » : on ne le traduit pas, on inverse (*Loopt hij vandaag?*).
+- ***graag* ou *houden van*** : on choisit selon qu'il y a un verbe (*graag*) ou un nom (*houden van*), « pas selon l'humeur ». *niet* et *helemaal niet* se placent devant *graag* et devant *van*. Au fluo : *aan sport doen*, *voorstellen* (proposer, présenter).
+- **Orthographe (chapitre 11)** : *kok* au lieu de *kook* coûte des points (⚠️ « −0,33 », phrase coupée). Pas d'article devant les noms de l'Oefenen 2. À l'oral : les nouveaux mots de la p. 174, jamais deux fois la même activité.
+- **Type d'examen (chapitre 12)** : *Wat zeg je in de volgende situatie?* (réagir spontanément ; à un ami, on tutoie) · **continuer des phrases** en recopiant toute la phrase, avec un vocabulaire différent à chaque fois · des traductions · un exercice pas vu cette année ne tombera pas. « Étudier le dictionnaire dans sa tête » sans s'entraîner ne suffit pas.
+- ⚠️ **Écoute à l'examen** : le 2026-12-01, la transcription dit « **pas d'écoute non plus** ». Ça contredit « au moins une écoute » (chapitre 09). Phrase coupée, peut-être au sujet de l'ancien examen de la collègue. **À demander à la prof.**
+- **Possessifs** : la **forme atone** surtout (colonne de gauche + formes du milieu) · *ons* = nom en *het* au singulier, *onze* partout ailleurs · théorie en plus : plateforme, *Document complémentaire, grammaire*, chapitre des déterminants.
+- **Pluriel** : p. 200 (les mots en -s) à connaître, p. 201 « à retenir » · *kinderen* : « beaucoup de chances » à l'examen · *eieren* au Q2 (alimentation) · « retenez la règle » même sans la raison.
+- **Famille** : *Hoe heet je …?* (jamais *Wat is de naam van …*) · présenter avec *zijn* / *haar* et le verbe *heten*, sans répéter le prénom.
 
 ## Points faibles
 

@@ -5,9 +5,9 @@ cerveau: ETUDES
 matiere: anglais
 etablissement: MKT B1 UE10 (autumn term)
 prof: ⚠️ non communiqué
-examen: ⚠️ non daté
+examen: janvier 2027 · écrit 70 % + oral 30 % (à deux + individuel) · contenu officiel raw/cours/anglais/2026-12-01-contenu-examen-janvier-2027.md
 created: 2026-09-20
-updated: 2026-11-21
+updated: 2026-12-01
 tags: [etudes, anglais]
 ---
 
@@ -18,7 +18,7 @@ tags: [etudes, anglais]
 Cours : **English for the working environment**, MKT B1 UE10 (autumn term).
 Partie **1. Selling a product** → **1.1 Consumer behaviour**.
 
-⚠️ Prof et date d'examen non communiqués — à compléter.
+⚠️ Prof non communiqué. Examen : janvier 2027, jour non donné.
 
 ## Chapitres
 
@@ -33,8 +33,12 @@ Partie **1. Selling a product** → **1.1 Consumer behaviour**.
 | 07 | [[06_ETUDES/anglais/07-simple-past-past-continuous-et-situations\|Les temps du passé : simple past ou past continuous (when / while) + situations au travail (background, unexpected event, consequence)]] | 2026-11-05 | en partie (syllabus de grammaire p. 15-20 + audio bruité + notes de voc) | 41 |
 | 08 | [[06_ETUDES/anglais/08-partager-logement-obligation-interdiction-conseil\|Partager un logement : les règles en quatre cases (obligation, absence d'obligation, interdiction, conseil) + must, have to, don't have to, mustn't, should]] | 2026-11-13 (cours du 2026-11-12 ⚠️) | en partie (syllabus de grammaire ch. 11, p. 84-87 + audio bruité + 2 notes de voc) | 35 |
 | 09 | [[06_ETUDES/anglais/09-regles-au-travail-speed-meeting-stage-et-rapport\|Les règles au travail (obligation, nécessité, absence d'obligation, permission, interdiction, conseil) + speed meeting sur les stages et rapport écrit]] | 2026-11-21 (cours du 2026-11-18 et du 2026-11-19 ⚠️) | en partie (syllabus de grammaire ch. 11, p. 84-87 + notes de Raji + 2 audios très bruités) | 69 |
+| 10 | [[06_ETUDES/anglais/10-leonardo-journee-chaotique-background-event-consequence|Situation 1, la journée chaotique de Leonardo : background (past continuous), événement inattendu (simple past), conséquence (had to)]] | 2026-12-01 (cours du 2026-11-04) | oui (syllabus de cours ch. 2, p. 26-28 + notes de Raji + audio très bruité) | 15 |
+| 11 | [[06_ETUDES/anglais/11-reussites-entreprise-present-perfect-et-modaux|Les réussites d'une entreprise (company achievements) : present perfect simple et continu, have you ever + fin des auxiliaires de mode]] | 2026-12-01 (cours du 2026-11-25 et du 2026-11-26 ⚠️) | oui (syllabus de cours ch. 3, p. 39-43 + syllabus de grammaire + tableau des modaux + notes de Raji + 2 audios très bruités) | 19 |
 
-⚠️ Cours du 2026-11-04 (simple past à la forme affirmative, situation 1 avec Leonardo) : pas déposé.
+Cours du 2026-11-04 déposé le 2026-12-01 → chapitre 10.
+⚠️ Cours du 2026-09-23 et du 2026-09-30 : pas de notes (Raji ne les a pas). La matière est dans le syllabus de cours (chapitre 1) et le syllabus de grammaire (présent p. 9-14, questions p. 65-68).
+Cours du 2026-11-25 et du 2026-11-26 déposés → chapitre 11.
 
 ## Annonces du prof
 
@@ -55,6 +59,16 @@ Partie **1. Selling a product** → **1.1 Consumer behaviour**.
 - 2026-11-18 · Suggestion du prof : une activité faite avec International Business 2e année (« it's amazing »), réponse par e-mail. ⚠️ nature de l'activité non captée.
 - 2026-11-18 · « We have this difference between *have to* and *must* » : le prof y revient ⚠️ je lis la semaine prochaine.
 - 2026-11-18 · Rapport du speed meeting à écrire sur papier et à remettre au prof : fait en classe le 2026-11-19.
+- 2026-11-25 · **Examen** (chapitre 11, §5) : présenté « dès la semaine prochaine » ; remobiliser tous les outils vus dans de petites tâches de communication ; « du vocabulaire précis » ; la *final task* faite en classe est « typiquement ce type de tâche » ; « il y en a une qui est déjà publiée sur la plateforme » ⚠️ (on ne sait pas quoi : exemple de *final task*, corrigé ou exemple d'examen) ; « il y aura des écoutes » ⚠️ ; consignes à venir pour l'oral et pour l'écrit. La troisième personne (*-s*) pénalise la cotation. Les modaux, « d'habitude un thème catastrophique ».
+- 2026-12-01 · **Contenu officiel de l'examen de janvier 2027** (document du prof, classe 1ML8, archivé : `raw/cours/anglais/2026-12-01-contenu-examen-janvier-2027.md`). **Écrit 70 %** : des situations à vivre et une tâche à faire, très proches des exercices et des *final tasks* des chapitres. Matière : habitudes d'achat, comportement du consommateur, étude de marché, recommandations à partir de données, comparer et recommander des produits, événements passés, règles à suivre, réussites d'une entreprise, présent / passé / present perfect (simple et continu, affirmatif, négatif, questions), modaux (obligation, nécessité, permission, interdiction, absence d'obligation, conseil), chiffres et nombres. **Oral 30 %** : (1) conversation à deux sur une fiche en français, A pose les questions sur les habitudes d'achat, B répond ; (2) individuel sur une fiche d'entreprise en français : répondre aux questions du prof, puis présenter les autres étapes clés (*milestones*) dont il n'a pas parlé. Inscription à l'oral selon les consignes du prof. ⚠️ Le document dit **UE11**, cette page dit UE10 : à vérifier.
+- 2026-12-01 · **Syllabus de cours complet archivé** (p. 1 à 51) : chapitre 1 *Selling a product* p. 1-25 (`raw/cours/anglais/2026-12-01-syllabus-cours-ch1-selling-a-product.pdf`), chapitre 2 *Daily conversations* p. 26-38 (`…-ch2-daily-conversations.pdf` ; ⚠️ les 6 dernières pages portent les numéros 26-31 en pied de page, ce sont les p. 33-38), chapitre 3 *Company achievements* p. 39-51 (`…-ch3-company-achievements.pdf`, dont la *final task* Spotify / Gymshark, même format que l'oral individuel). Le syllabus de grammaire renvoyé le même jour est identique à celui du 2026-10-29.
+- 2026-12-01 · **Corrigés de grammaire archivés** : présent simple et continu, questions (+ *question tags* et réponses brèves), comparatifs et superlatifs, et un tableau des auxiliaires de mode (`raw/cours/anglais/2026-12-01-solutions-grammaire-*` et `…-tableau-auxiliaires-de-mode.*`). Les corrigés des comparatifs suivent les exercices p. 80-82 du syllabus de grammaire. ⚠️ Les corrigés du présent et des questions ont plus de numéros que les exercices du syllabus (exercice 1 du présent : 49 réponses pour 19 phrases p. 13) : ils suivent une liste d'exercices plus longue que celle du syllabus. ⚠️ Coquille du corrigé des comparatifs : « ore impolite » = *more impolite*.
+- 2026-12-01 · **Lu sur HELMo Learn** (cours « MKT - Bloc 1 - UE 11 - English for the working environment », section de Ms Reyners) :
+  - **Rattrapage de grammaire** facultatif, ouvert à tous les groupes : **lundi 07/12 à 8 h 15**. Inscription obligatoire par le sondage du cours, **jusqu'au 4/12 à 23 h 59** ; on y choisit les thèmes à revoir. Si c'est complet : a.mommer@helmo.be.
+  - **Inscription à l'oral** : écrire le nom de son binôme (partie *Conversation in pairs*) dans le document Word partagé « Oral exam registration sheet ». ⚠️ pas encore vérifié si Raji y est inscrit.
+  - **Calendrier mis à jour** : 02/12 et 03/12 chapitre 3 · 09/12 et 10/12 *Extra unit : Black Friday and Christmas* · 16/12 et 17/12 **révisions**. Le devoir du 25/11 était des exercices supplémentaires sur les modaux (feuille imprimée p. 1-2, pas archivée). Le 04/11 commençait par la *final task* du chapitre 1.
+  - **Seule tâche publiée** dans la section : « Chapter 1 - Final task », le dépôt de la vidéo du jeu de rôle (une vidéo par binôme, nom `Video_Nom1_AND_Nom2`, à rendre le 11/11). Statut le 01/12 : **aucun travail remis**. C'est sans doute la tâche « déjà publiée sur la plateforme » du 25/11 (chapitre 11, §5) ⚠️. Aucun exemple d'examen publié.
+  - Aussi en ligne : *Useful phrases for reporting* (archivé : `raw/cours/anglais/2026-12-01-useful-phrases-for-reporting.docx`), le fichier audio *Online Shopping*, des tests en ligne sur les verbes irréguliers (1 à 124). Le document « January exam - Topics » est identique à celui reçu le 01/12.
 
 ## Points faibles
 
@@ -83,3 +97,7 @@ _Alimenté à chaque session d'apprentissage._
 | Fréquence : *calls often* (adverbe après le verbe en fin de phrase) ; *never* évité au profit de *doesn't*, ce qui perd le sens « jamais » | — (diagnostic présent simple, 10 phrases longues) | 2026-10-26 | |
 | Fautes regroupées en fin de phrase longue (phrases 2, 4, 7, 8, 9, 10) ; la dernière règle apprise déborde là où elle ne va pas (*on evening*, *with us* pour « eux »). Truc : relire la phrase en partant de la fin | — (diagnostic présent simple, 10 phrases longues) | 2026-10-26 | |
 | Vocabulaire confondu : pendant / cependant (*however*), *once* / *only*, *soon* (bientôt) / *early* (tôt), *tonight* / *in the evening*, *clothe* (toujours *clothes*), *ouders* (néerlandais) pour *parents*, ou → *or* inconnu | — (diagnostic présent simple, 10 phrases longues) | 2026-10-26 | |
+| Écoute : l'audio de Leonardo n'est presque pas compris (« je ne comprends rien », note de Raji) | 10 | 2026-11-04 | |
+| Past continuous écrit avec *has* : *he has preparing* au lieu de *he was preparing* (confusion avec le present perfect) | 10 | 2026-11-04 | |
+| *company* (entreprise) confondu avec *campaign* (campagne) : « Campagne achèvement », « The campaign has increased its profit » dans les notes | 11 | 2026-11-25 | |
+| *this years* au lieu de *this year* (pas de -s après *this*) | 11 | 2026-11-25 | |
