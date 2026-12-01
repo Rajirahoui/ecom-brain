@@ -15,6 +15,7 @@ updated: 2026-11-16
 - **Indexation, fournée du 30/11** (robot de l'autre session) : 9 pages demandées, 38 déjà sur Google, 1 erreur après 2 essais (le produit croco du 30/11). Bilan au 01/12 avant la fournée du jour : 138 produits, 101 sur Google, 36 demandés, 1 restant.
 - **Indexation du jour** : mon script attend l'échéance (10:22:39 UTC) et ne lance rien si un autre robot tourne déjà.
   - Correction (autre session, 10:17 UTC) : l'échéance était **15:53:19 UTC**. La fournée du 30/11, bloquée le matin, a été relancée à 15:51 et sa 1re demande date de 15:53. À 10:17, `liste` rend toujours le code 4, et aucun script d'attente ni robot ne tourne. **Pas de fournée le 1/12**, comme prévu le 30/11. Reprise le 2/12 au passage du matin. L'article et le produit du 1/12 passeront en tête.
+  - Mon script d'attente s'est arrêté seul à 11:07 UTC (60 min, toujours code 4), sans rien lancer. Bilan à 11:08 UTC : 139 produits, 101 sur Google, 36 demandés, 1 pas encore vu, 2 restants.
 - **Prochain article** : n° 5, « Quelles sont les dimensions standard d'un tabouret de bar ? ».
 
 ## [2026-11-30] — Tabouret de bar : une vingtaine de <strong> par article de blog (soir, PC)
