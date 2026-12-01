@@ -226,3 +226,8 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 ## [2026-12-01 ~20h15] Skill carte-avatar ajouté au cerveau (Mac, outillage)
 - **Skill `carte-avatar`** (SOP de Samy Carter, coach Qamar Ecom) installé dans `.claude/skills/carte-avatar/` et `.agents/skills/carte-avatar/` (copie Codex, identique). Texte d'origine gardé ; une section « Dans Ecom Brain » ajoutée : lire d'abord la méthode du produit (Angle Switch = carte complète, Early ou Proof Market = la carte nourrit la page, les créas restent la copie de la preuve), wiki Meta à lire, TrendTrack par API via `playwright-meta`, sortie dans `Campagnes/<Produit>/<date> - Carte avatar.md`.
 - Branché : PLAYBOOK Meta étape 0.2 (point 6), hub § 5 Skills, route `carte avatar` · `sous-avatar` · `verbatims`… dans `00_CERVEAU_MERE/00_Orchestrateur` § 3A (lint OK, aucune collision), `_Systeme/Skills — carte d'intégration` (§ 3 et § 3bis, partagé avec le persona du pipeline), ligne **Persona** au Lexique formation.
+
+## [2026-12-01 ~20h40] Réponse du coach : pas de hooks ajoutés en Early Market (Mac)
+- Question de Raji au coach : en testing Early Market, chaque ad set = la vidéo du concurrent en 3 hooks différents ? **Réponse du coach** : dans chaque ad set, on copie le funnel du concurrent et on fait comme lui, sans découper en 3 hooks.
+- Inscrit dans le PLAYBOOK Meta (Étape 2 point 2, Étape 3 point 3) et dans les Règles du cerveau Meta, Leçons d'erreurs, règle 8. J'avais dit à Raji que ses hooks ajoutés étaient conformes (058 v1, 059 v2) : erreur notée.
+- Ardoise : les pubs `n.2` et `n.3` de B001 à B008 sont des hooks ajoutés par nous. Rien n'est touché dans Meta ; la suite est à décider par Raji.
