@@ -1,0 +1,50 @@
+{
+ "_note": "Fauteuil de bar d'extérieur : assise et haut dossier d'une seule toile textilène rouge brique (fin quadrillage tissé plus clair), tendue sur un cadre en métal laqué brun-noir ; deux accoudoirs plats incurvés, enroulés à l'avant jusqu'au cadre de l'assise ; piètement de quatre pieds cintrés qui partent d'un moyeu sous l'assise et s'écartent vers le sol, anneau repose-pieds rond ; assise fixe à 70 cm, hauteur totale 123 cm, largeur d'assise 58 cm, base 64 cm, lot de 2 (Temu 609862452904799). PC, 02-12. Le fournisseur l'annonce pivotant (« 360° », « swivel ») : jamais montré ni écrit (règle de Raji) ; la photo galerie/06 (360°) n'a pas servi. Fiche et photos : un fauteuil d'extérieur, posé ici dans une cuisine comme les autres extérieurs (N18, N55, N69). Décor D24 (îlot en pierre grise brute, mur à tasseaux de chêne : le rouge ressort). Références : 1 = galerie/01 (deux fauteuils sur fond blanc), 2 = galerie/03 recadrée (trois-quarts, cotes ignorées), 3 = galerie/05 recadrée (un fauteuil sur une terrasse, encarts retirés), 5 = galerie/03 (cotes : 27,5 in = 70 cm, 48,4 in = 123 cm, 22,8 in = 58 cm, 25,2 in = 64 cm), 6 = galerie/07 recadrée (toile et accoudoir de près, macro). Pas de vraie vue de dos : 9 = trois-quarts droite, 10 = gros plan des pieds. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar armchair",
+ "objets": "bar armchairs",
+ "un": "bar armchair",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the chairs in them (garden, terrace, fence, arrows, numbers, any text, icons), only the chairs matter. Image 1 = supplier picture of two of these bar armchairs on white: the exact shape. Image 2 = supplier picture of one of them in three-quarter view (ignore the lines and numbers drawn on it). Image 3 = supplier picture of one of them, the curved armrests and the base seen closer.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar armchair whose SEAT and TALL BACKREST are ONE continuous sling of BRICK-RED TEXTILENE (tight woven outdoor mesh with a fine lighter check texture, matte), stretched on a thin frame of DARK BROWN-BLACK lacquered metal;\n- the backrest is tall (about half the total height), slightly reclined, with rounded top corners;\n- two CURVED flat metal ARMRESTS: each runs forward from the backrest frame, then curls down in a smooth C-shaped scroll at the front to meet the seat frame;\n- the BASE: four CURVED tubular metal legs that start from a small round hub just under the seat and spread outward in an arc down to the floor, with a round FOOTREST RING (64 cm wide) fixed to the legs in their lower third; small dark foot caps;\n- all metal parts in the same dark brown-black satin lacquer.\nSeat height 70 cm, fixed; total height 123 cm; seat width 58 cm. No cushion, no wood, no chrome, no gas lift, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: brick-red woven textilene mesh with a visible fine weave, dark brown-black satin lacquered metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the tall red sling backrests, the curved armrests and the round footrest rings face the camera",
+ "decor": "D24",
+ "h": 97,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 55,
+ "dossier_plan": "the tall red backrests rise well above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the vertical oak slat wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The brick-red slings stand out strongly against the grey stone island and the light oak slats.",
+ "vues": {
+  "02-gauche": ", the tall red sling backrest, the curved armrest scrolling down at the front, the red sling seat, the four curved legs and the round footrest ring",
+  "02-droite": ": the armchair seen from the front, the tall red backrest centered above the seat, both curved armrests symmetrical, the curved legs and the round footrest ring",
+  "06": ": the armchair seen exactly from the side: the tall red backrest slightly reclined, the curved armrest drawn as one flowing line from the backrest down to its front scroll, the sling seat edge-on, the curved legs spreading front and back and the footrest ring seen edge-on as a straight line",
+  "08": ": the tall red sling backrest centered, both curved armrests symmetrical, the red seat, the curved legs and the round footrest ring"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "curved metal legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the small round hub under the red sling seat, the four curved dark metal legs spreading out from it, the round footrest ring fixed to them and the small dark foot caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-textilene",
+  "refs": [
+   "refs/6-fournisseur-toile.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the bar armchair. Image 1 = the red textilene sling and one dark metal armrest seen close. Image 2 = two of the armchairs. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the place where one armrest meets the side of the backrest.\n\nCOMPOSITION\n- The brick-red textilene sling fills most of the frame, its tight woven mesh with a fine lighter check clearly readable; the flat dark brown-black metal armrest crosses the lower part of the frame, the thin metal frame of the backrest along one side.\n- Macro lens, shallow depth of field: the weave near the armrest is sharp, the rest melts into blur. Soft directional light from the upper left, so the weave and the satin lacquer read.\n\nTHE MATERIAL\n- BRICK-RED woven textilene mesh (not orange, not pink, not plain fabric, not leather); DARK BROWN-BLACK satin lacquered metal.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
