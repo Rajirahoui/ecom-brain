@@ -1,6 +1,7 @@
 ---
 type: brief-campagne
 produit: "Ardoise lumineuse LED (Tildane)"
+methode: "Early Market (preuve : Lekverk, Norvège) — confirmé par Raji le 2026-12-01"
 created: 2026-11-22
 statut: brouillon complet, non publié
 ---
