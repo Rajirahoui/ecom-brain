@@ -2,7 +2,7 @@
 type: source-index
 title: Formation Qamar Ecom v2 — Sommaire (nouvelle plateforme)
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-01
 tags: [meta-ads, formation, qamar-ecom, v2]
 ---
 
@@ -120,3 +120,30 @@ Nouvelle version de la formation, publiée sur **learn.qamar-ecom.com** (remplac
 - `063-7-analyse-du-testing-partie-1` — 7 - Analyse du testing Partie 1 (15:21) — **NOUVEAU v2** → `063-7-analyse-du-testing-partie-1.md`
 - `064-8-benchmark-kpi` — 8 - Benchmark KPI (13:00) — **NOUVEAU v2** → `064-8-benchmark-kpi.md`
 - `065-9-analyse-de-testing-partie-2` — 9 - Analyse de testing Partie 2 (16:17) — **NOUVEAU v2** → `065-9-analyse-de-testing-partie-2.md`
+## Ajouts du 2026-12-01
+
+Neuf vidéos parues après le relevé du 2026-11-03 (relevé du Mac du 2026-12-01), numérotées à la suite des 65 premières : 066 à 074. Transcrites toutes les neuf sur le PC Windows.
+
+### 1 - Recherche de produit
+
+- `066-8-1-connecter-claude-a-trendtrack` — 8.1 - Connecter Claude à Trendtrack (02:14) — **NOUVEAU v2** → `066-8-1-connecter-claude-a-trendtrack.md`
+- `067-8-2-methode-avec-claude` — 8.2 - Méthode avec Claude (04:10) — **NOUVEAU v2** → `067-8-2-methode-avec-claude.md`
+
+### Module persona avancé (phase 2)
+
+- `068-introduction-marketing-et-acquisiton` — Introduction marketing et acquisiton. (17:05) — **NOUVEAU v2** → `068-introduction-marketing-et-acquisiton.md`
+- `069-2-analyser-le-funnel-d-ads-en-3-secondes` — 2 - Analyser le funnel d'ads en 3 secondes. (21:57) — **NOUVEAU v2** → `069-2-analyser-le-funnel-d-ads-en-3-secondes.md`
+- `070-3-maitriser-le-copywriting-dtc` — 3 - Maîtriser le Copywriting DTC (20:06) — **NOUVEAU v2** → `070-3-maitriser-le-copywriting-dtc.md`
+
+### Live Malcom
+
+- `071-automatisation-e-commerce-avec-des-agents-ia` — Automatisation e-commerce avec des agents IA (1:01:50) — **NOUVEAU v2** → `071-automatisation-e-commerce-avec-des-agents-ia.md`
+
+### Live Amine (étudiant en science)
+
+- `072-comprendre-et-reussir-sa-hijra-rediffusion-du-22-11-2026` — Comprendre et réussir sa hijra (Rediffusion du 22/11/2026) (1:00:24) — **NOUVEAU v2** → `072-comprendre-et-reussir-sa-hijra-rediffusion-du-22-11-2026.md`
+- `073-l-intention` — L'intention (59:02) — **NOUVEAU v2** → `073-l-intention.md`
+- `074-les-cles-de-la-reussite-en-islam` — Les clés de la réussite en islam. (54:56) — **NOUVEAU v2** → `074-les-cles-de-la-reussite-en-islam.md`
+
+Lecteur toujours en panne sur la plateforme le 2026-12-01 : « 2 - Prompt » et « Coaching Analyse et Persona 22/05/26 » (transcriptions v1 conservées).
+

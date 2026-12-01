@@ -7,7 +7,7 @@ version: v2
 ordre: 72
 video_slug: comprendre-et-reussir-sa-hijra-rediffusion-du-22-11-2026
 duree: "1:00:24"
-created: 2026-11-03
+created: 2026-12-01
 tags: [meta-ads, formation, qamar-ecom, v2]
 ---
 

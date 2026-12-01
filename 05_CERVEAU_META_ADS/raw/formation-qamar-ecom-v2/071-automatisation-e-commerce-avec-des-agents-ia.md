@@ -7,7 +7,7 @@ version: v2
 ordre: 71
 video_slug: automatisation-e-commerce-avec-des-agents-ia
 duree: "1:01:50"
-created: 2026-11-03
+created: 2026-12-01
 tags: [meta-ads, formation, qamar-ecom, v2]
 ---
 

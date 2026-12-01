@@ -2,7 +2,7 @@
 type: tache
 created: 2026-12-01
 pour: PC Windows (RTX 3060)
-statut: à faire
+statut: faite
 tags: [formation, qamar-ecom, v2, transcription]
 ---
 

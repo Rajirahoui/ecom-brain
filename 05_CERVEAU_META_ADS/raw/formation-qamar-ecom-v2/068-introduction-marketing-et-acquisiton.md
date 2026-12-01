@@ -7,7 +7,7 @@ version: v2
 ordre: 68
 video_slug: introduction-marketing-et-acquisiton
 duree: "17:05"
-created: 2026-11-03
+created: 2026-12-01
 tags: [meta-ads, formation, qamar-ecom, v2]
 ---
 

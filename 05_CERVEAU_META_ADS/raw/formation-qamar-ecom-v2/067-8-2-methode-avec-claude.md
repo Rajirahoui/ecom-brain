@@ -7,7 +7,7 @@ version: v2
 ordre: 67
 video_slug: 8-2-methode-avec-claude
 duree: "04:10"
-created: 2026-11-03
+created: 2026-12-01
 tags: [meta-ads, formation, qamar-ecom, v2]
 ---
 

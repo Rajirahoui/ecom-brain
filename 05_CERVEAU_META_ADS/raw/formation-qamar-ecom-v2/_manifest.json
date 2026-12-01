@@ -648,5 +648,95 @@
   "statut": "NOUVEAU v2",
   "transcription": "065-9-analyse-de-testing-partie-2.md",
   "v1_slug": null
+ },
+ {
+  "n": 66,
+  "module": "1 - Recherche de produit",
+  "title": "8.1 - Connecter Claude à Trendtrack",
+  "video_slug": "8-1-connecter-claude-a-trendtrack",
+  "duration": 134,
+  "statut": "NOUVEAU v2",
+  "transcription": "066-8-1-connecter-claude-a-trendtrack.md",
+  "v1_slug": null
+ },
+ {
+  "n": 67,
+  "module": "1 - Recherche de produit",
+  "title": "8.2 - Méthode avec Claude",
+  "video_slug": "8-2-methode-avec-claude",
+  "duration": 250,
+  "statut": "NOUVEAU v2",
+  "transcription": "067-8-2-methode-avec-claude.md",
+  "v1_slug": null
+ },
+ {
+  "n": 68,
+  "module": "Module persona avancé (phase 2)",
+  "title": "Introduction marketing et acquisiton.",
+  "video_slug": "introduction-marketing-et-acquisiton",
+  "duration": 1025,
+  "statut": "NOUVEAU v2",
+  "transcription": "068-introduction-marketing-et-acquisiton.md",
+  "v1_slug": null
+ },
+ {
+  "n": 69,
+  "module": "Module persona avancé (phase 2)",
+  "title": "2 - Analyser le funnel d'ads en 3 secondes.",
+  "video_slug": "2-analyser-le-funnel-d-ads-en-3-secondes",
+  "duration": 1317,
+  "statut": "NOUVEAU v2",
+  "transcription": "069-2-analyser-le-funnel-d-ads-en-3-secondes.md",
+  "v1_slug": null
+ },
+ {
+  "n": 70,
+  "module": "Module persona avancé (phase 2)",
+  "title": "3 - Maîtriser le Copywriting DTC",
+  "video_slug": "3-maitriser-le-copywriting-dtc",
+  "duration": 1206,
+  "statut": "NOUVEAU v2",
+  "transcription": "070-3-maitriser-le-copywriting-dtc.md",
+  "v1_slug": null
+ },
+ {
+  "n": 71,
+  "module": "Live Malcom",
+  "title": "Automatisation e-commerce avec des agents IA",
+  "video_slug": "automatisation-e-commerce-avec-des-agents-ia",
+  "duration": 3710,
+  "statut": "NOUVEAU v2",
+  "transcription": "071-automatisation-e-commerce-avec-des-agents-ia.md",
+  "v1_slug": null
+ },
+ {
+  "n": 72,
+  "module": "Live Amine (étudiant en science)",
+  "title": "Comprendre et réussir sa hijra (Rediffusion du 22/11/2026)",
+  "video_slug": "comprendre-et-reussir-sa-hijra-rediffusion-du-22-11-2026",
+  "duration": 3624,
+  "statut": "NOUVEAU v2",
+  "transcription": "072-comprendre-et-reussir-sa-hijra-rediffusion-du-22-11-2026.md",
+  "v1_slug": null
+ },
+ {
+  "n": 73,
+  "module": "Live Amine (étudiant en science)",
+  "title": "L'intention",
+  "video_slug": "l-intention",
+  "duration": 3542,
+  "statut": "NOUVEAU v2",
+  "transcription": "073-l-intention.md",
+  "v1_slug": null
+ },
+ {
+  "n": 74,
+  "module": "Live Amine (étudiant en science)",
+  "title": "Les clés de la réussite en islam.",
+  "video_slug": "les-cles-de-la-reussite-en-islam",
+  "duration": 3296,
+  "statut": "NOUVEAU v2",
+  "transcription": "074-les-cles-de-la-reussite-en-islam.md",
+  "v1_slug": null
  }
 ]

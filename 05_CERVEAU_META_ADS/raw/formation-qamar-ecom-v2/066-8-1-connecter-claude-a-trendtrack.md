@@ -7,7 +7,7 @@ version: v2
 ordre: 66
 video_slug: 8-1-connecter-claude-a-trendtrack
 duree: "02:14"
-created: 2026-11-03
+created: 2026-12-01
 tags: [meta-ads, formation, qamar-ecom, v2]
 ---
 

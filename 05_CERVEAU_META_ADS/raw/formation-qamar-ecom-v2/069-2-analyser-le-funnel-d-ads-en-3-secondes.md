@@ -7,7 +7,7 @@ version: v2
 ordre: 69
 video_slug: 2-analyser-le-funnel-d-ads-en-3-secondes
 duree: "21:57"
-created: 2026-11-03
+created: 2026-12-01
 tags: [meta-ads, formation, qamar-ecom, v2]
 ---
 
