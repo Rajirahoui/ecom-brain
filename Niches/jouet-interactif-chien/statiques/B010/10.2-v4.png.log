@@ -1,0 +1,5 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a232cd-df8d-7183-a8ed-88c4c1236402"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Exceeded skills context budget. All skill descriptions were removed and 182 additional skills were not included in the model-visible skills list."}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"Je prépare la génération en m’appuyant sur l’image fournie, avec uniquement l’agrandissement demandé du sous-titre."}}
