@@ -8,6 +8,14 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-12-01] — Tabouret de bar : article n° 9 du robot blog et produit du jour n° 8 (matin, PC)
+
+- **Article** : PAA n° 4, « Quelle hauteur de tabouret pour un îlot central ? », H1 reformulé en « Quelle hauteur de tabouret de bar pour un îlot central ? ». Matière : PAA voisines (îlot de 90 et 92 cm, espace autour de l'îlot, chaise haute pour îlot), pages qui tiennent la PAA (Chaisier : îlot de 90 cm → 60 à 65 cm ; 4 Pieds : circulation de 90 cm à 1 m, coin table à 75 cm ; Maison Pavane : îlot de 92 cm → 62 à 67 cm, mesurer sous le plateau), fiche collection `tabouret-de-bar-cuisine` (débord de 25 à 35 cm, 60 cm par personne), verbatims (« c pour manger midi et soir », « Nous avons dû les recouper », « l'endroit où on parle »). L'écart entre deux tabourets et le plan snack, futurs articles, n'y tiennent qu'en une ligne. Premier article à la règle des `<strong>` du 30/11 : 24 (hors « Conseil : »), répartis dans chaque section. Lint ok, voice-lint 0 signal. Image ChatGPT du premier coup (3 tabourets terracotta sous le débord d'un îlot vert sauge, mains sans visage qui mesurent au mètre ruban). Publié : https://le-tabouret-de-bar.com/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-pour-un-ilot-central, vérifié en vrai Chrome (200, titre, H1, image, 2 produits, FAQ).
+- **Produit du jour n° 8** : `tabouret-metal-noir-empilable-61-cm-lot-4` → `tabouret-de-bar-metal-noir-empilable-61-cm-lot-de-4`, collection `tabouret-de-bar-metal`. Description réécrite (151 → 315 mots, 8 `<strong>`, sémantique 6/12). Devinettes : 3/6 au 1er tour (les juges disaient « noir empilable » sans le métal), 6/6 au 2e après l'ajout de « métallique » dans l'accroche (« Siège d'atelier tout métallique, empilable par 4 »), l'intro et le H2 de la hauteur. Maillage fait, vérification ok.
+- **Indexation, fournée du 30/11** (robot de l'autre session) : 9 pages demandées, 38 déjà sur Google, 1 erreur après 2 essais (le produit croco du 30/11). Bilan au 01/12 avant la fournée du jour : 138 produits, 101 sur Google, 36 demandés, 1 restant.
+- **Indexation du jour** : mon script attend l'échéance (10:22:39 UTC) et ne lance rien si un autre robot tourne déjà.
+- **Prochain article** : n° 5, « Quelles sont les dimensions standard d'un tabouret de bar ? ».
+
 ## [2026-11-30] — Tabouret de bar : une vingtaine de <strong> par article de blog (soir, PC)
 
 - **Demande de Raji** : pour les prochains articles (pas les anciens), « une vingtaine de mots en strong, bien répartis » : le mot-clé principal et les mots-clés sémantiques.
