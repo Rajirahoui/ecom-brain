@@ -198,3 +198,4 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - **« CBO – Testing – Ardoise lumineuse » : Active, 50,00 € Quotidien.** La règle « UNE SEULE FOIS mardi 01/12 » a bien rallumé la campagne cette nuit. « Warmup page Tildane » reste « Désactivé ».
 - **Aujourd'hui (1/12, jusqu'à ~7h35)** : 22,03 € dépensés · 421 impressions · 381 personnes touchées · 0 achat. CPM ≈ 52 €, au niveau d'avant la pause. La campagne dépense encore surtout la nuit et tôt le matin.
 - Rien n'a été modifié. La règle `1124666210546414` existe toujours ; elle ne peut plus rien rallumer (dépense totale > 139 €), la supprimer reste plus propre.
+- **~7h40, colonnes « Qamar KPI »** (remises sur « Performance » après lecture) : 23,29 € · **13 clics sur le lien** · CPC 1,81 € · CTR lien 2,92 % · hook rate 23,82 % (35,67 % avant la pause) · CPM 52,81 € · 10 vues de page (76,92 % des clics) · 0 ajout au panier · 0 achat.
