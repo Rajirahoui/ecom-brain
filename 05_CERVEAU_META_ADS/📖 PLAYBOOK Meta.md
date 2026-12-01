@@ -49,6 +49,7 @@
 3. Leurs pubs (Ads Library actives) : angle, bénéfice, cible, awareness, hook, preuves.
 4. Avis Amazon (5★ douleurs/bénéfices verbatim ; 1★ idées V2 ; 3-4★ manques). Reddit/forums (produit = product aware ; solution = solution aware).
 5. Sortie : douleur → émotion → angle + objection → preuve → alimente créas (hooks des 3 variantes) et page produit. Pour l'Angle Switch : chercher la douleur forte dont personne ne parle sur Meta.
+6. **Carte avatar complète : skill `carte-avatar`** (SOP de Samy Carter, coach Qamar, ajouté le 2026-12-01). Il déroule les points 1-5 en entier : 40 verbatims sourcés dont 10 en français, avatar principal à un seul désir, 4 à 8 sous-avatars avec 3 hooks chacun, carte des concurrents, sous-avatars libres notés sur 15. C'est l'outil de l'**Angle Switch** et du marché bouché ; il dépasse le timebox d'1 h. En **Early Market** et **Proof Market**, les créas restent la copie de la preuve ([[Règles du cerveau Meta]] § Leçons d'erreurs, règle 7) : la carte nourrit la page produit, ses hooks attendent un futur Angle Switch. Sortie : `Campagnes/<Produit>/<date> - Carte avatar.md`.
 
 ## Étape 0.3 — Boutique de testing [v2]
 > Recette complète : [[05_CERVEAU_META_ADS/_Ressources/Checklist - Création boutique testing]] · wiki [[2026-11-03-qamar-v2-boutique]]. **2 jours, 3 maxi.**

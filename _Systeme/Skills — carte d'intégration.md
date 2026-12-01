@@ -155,6 +155,7 @@ Overlap assumé : `serp_analysis`, `backlinks*`, `site_audit`, `pagespeed_audit`
 
 | Skill | Quand / produit → atterrit dans |
 |---|---|
+| `carte-avatar` | Étape 0.2 Persona du `05_CERVEAU_META_ADS/📖 PLAYBOOK Meta`, ou sur « carte avatar ». SOP de Samy Carter (coach Qamar, ajouté le 2026-12-01) : 40 verbatims sourcés, avatar principal, 4-8 sous-avatars avec hooks, carte des concurrents, sous-avatars libres notés sur 15 → `05_CERVEAU_META_ADS/Campagnes/<Produit>/<date> - Carte avatar.md`. Outil de l'Angle Switch ; en Early ou Proof Market, la carte nourrit la page et les créas restent la copie de la preuve. Section « Dans Ecom Brain » du skill = adaptations au vault (TrendTrack par API, `playwright-meta`, chemins). |
 | `marketing-skills:launch-strategy` | En premier. Produit : plan 30 j séquencé sur `persona.ou_il_traine` → `05_CERVEAU_META_ADS/_Archives/Ancien cerveau 05 (2026-11-10)/Plan lancement (template)`. |
 | `marketing-skills:analytics-tracking` | AVANT le premier euro d'ads. Produit : plan de mesure (événements, UTM) → Plan lancement § tracking. |
 | `marketing-skills:paid-ads` | Si budget ads. Produit : structure campagnes + audiences → Plan lancement (lancement effectif = manuel, cf § 7). |
@@ -180,6 +181,7 @@ Overlap assumé : `serp_analysis`, `backlinks*`, `site_audit`, `pagespeed_audit`
 | `keyword-research` | persona (étape 2) · SEO (étape 7) | persona : seeds depuis les verbatims · SEO : cluster/longue traîne |
 | `playwright-cli` | build (étape 6) · SHIP GATE (étape 8) | build : vérif visuelle · gate : test checkout + viewport mobile |
 | nanobanana (`gemini_*`) | build (images produit) · marketing (créas ads) | usages différents |
+| `carte-avatar` | META (étape 0.2 Meta) · persona (étape 2b) | META : sous-avatars = angles de pub, selon la méthode du produit · persona : verbatims, objections et vocabulaire → `Niches/<niche>/BRIEF NICHE.md` § 1-3, 5-8 |
 
 Tous les autres skills sont **propres** (ex. `ui-ux-pro-max` → design, `marketing-skills:pricing-strategy` → offres, `humanizer` → copy). En cas de doute sur l'appartenance : un skill est propre par défaut ; il n'est partagé que s'il figure dans ce tableau.
 

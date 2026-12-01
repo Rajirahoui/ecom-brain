@@ -27,6 +27,7 @@ Hub : [[05_CERVEAU_META_ADS/00_Cerveau META|META]] · règle d'usage : [[Règles
 | **Hook** | début, accroche, les premières secondes | hook, 3 premières secondes, 10 premières secondes | crochet | `hook\|accroche\|crochet\|premi[eè]res secondes` |
 | **Gros texte sur l'image** | gros titre, titre sur la créa, texte dessus | headline, promesse, texte dessus | — | `headline\|texte dessus\|promesse\|gros titre` |
 | **Texte de la pub** | texte, description, légende | ad copy, texte principal, copywriting, titre (champ Meta) | — | `ad copy\|texte principal\|copywriting\|titre` |
+| **Persona** | persona, avatar, sous-avatar, cible, client idéal, à qui je parle | persona, avatar client, cible, audience. ⚠️ « avatar » seul désigne aussi la personne filmée (UGC, avatar IA) : lire le contexte | — | `persona\|avatar\|cible\|audience\|client id[ée]al` |
 | **ROAS** | rentabilité, retour | ROAS, retour sur dépenses publicitaires | ROS, R.O.S | `ROAS\|\bROS\b\|R\.O\.S\|retour sur les d[ée]penses\|retour sur d[ée]penses` |
 | **Seuil de rentabilité** | rentable ou pas, point mort | break-even, ROAS BE, BE, CPA max | breakeven | `break-even\|breakeven\|\bBE\b\|CPA max` |
 | **Ajout au panier** | panier, mis au panier | ATC, add to cart, coût par ajout au panier | CPATC, coût par agé, coût paragé, coup parage | `\bATC\b\|CPATC\|ajout au panier\|ajouts au panier\|par ag[ée]\|parag[ée]\|coup parage` |

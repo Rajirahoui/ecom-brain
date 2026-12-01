@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau META ADS — créer la demande par interruption
 cerveau: META
-updated: 2026-11-20
+updated: 2026-12-01
 tags: [meta-ads, paid-social, creative, interruption, qamar-v2]
 aliases:
   - META
@@ -72,6 +72,7 @@ Le vault n'a pas de cerveau rétention : la base que la publicité a payée se m
 
 | Skill (nom exact) | Quand |
 |---|---|
+| `carte-avatar` | carte avatar d'un produit (PLAYBOOK Meta, étape 0.2 Persona) : verbatims sourcés, sous-avatars, sous-avatars libres d'un marché bouché. Outil de l'Angle Switch ; en Early ou Proof Market, il nourrit la page, pas les créas. SOP de Samy Carter (Qamar) |
 | `marketing-skills:paid-ads` | structure de testing, budgets, logique d'achat média |
 | `marketing-skills:ad-creative` | déclinaisons d'un angle, variantes de hooks |
 | `marketing-skills:ab-test-setup` | une variable, une durée, un seuil décidés d'avance |
