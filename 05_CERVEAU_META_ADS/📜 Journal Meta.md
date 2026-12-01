@@ -240,3 +240,9 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 ## [2026-12-01 ~21h30] Réponse du coach : 5 ad sets à 50 €/j (Mac)
 - Raji rapporte la réponse du coach : avec un budget de 50 €/j, on met **5 ad sets**, une créa différente par ad set. La 059 v2 [06:48-07:16] gardait 8 ad sets même bridé à 50 € : la réponse du coach passe devant. Inscrit au PLAYBOOK Meta, Étape 3 point 3.
 - Stratégie Early de Raji à ce jour : 1 CBO Ventes à 50 €/j · 5 ad sets · 1 créa différente du concurrent par ad set, copiée comme lui la fait tourner, sans hooks ajoutés (coach, même jour).
+
+## [2026-12-01 ~22h] Ardoise : sélection des 5 ensembles en Early Market (Mac, lecture seule)
+- Demande de Raji : 5 ensembles à 50 €/j, garder les 2 qui ont vendu, ajouter des statiques. Analyse : `Campagnes/Ardoise-LED/2026-12-01 - Sélection des 5 ensembles (Early).md` (relevé Lekverk de 17h40, planche des statiques dans `_donnees-2026-12-01/`).
+- Constat : la pub n°2 de Lekverk (dynamique, 61 j) montre l'image du contenu de la boîte, donc B009 copie une statique validée. B010 (rang 20) et B011 (rang 41) sont valides aussi. Les rangs 9 (« La kreativiteten lyse ») et 10 (« Små streker. Stor magi. ») passent devant B010 et B011, mais restent à produire.
+- Trois choix laissés à Raji : quelles 3 statiques, les variantes .2/.3 (règle du coach), et B003/B004/B006/B008 sous 30 € (la 065 dit de ne pas les toucher). Rien n'est modifié dans Meta.
+- Correction donnée à Raji : le coaching 063 [1:24:59-1:25:19] parle bien du budget à 50 €/j (en nombre de créas). Leçons d'erreurs, règle 9.
