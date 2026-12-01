@@ -8,10 +8,12 @@
 {%- assign n = 0 -%}
 {%- capture cartes -%}
   {%- for a in blogs.actualites.articles -%}
+    {%- comment -%} a.handle vaut « actualites/<handle> » : on garde la fin. {%- endcomment -%}
+    {%- assign ah = a.handle | split: '/' | last -%}
     {%- assign saute = false -%}
     {%- for e in exclus -%}
       {%- assign h = e | strip -%}
-      {%- if a.handle == h -%}{%- assign saute = true -%}{%- endif -%}
+      {%- if ah == h -%}{%- assign saute = true -%}{%- endif -%}
     {%- endfor -%}
     {%- unless saute -%}
       <article class="blog-accueil-carte">

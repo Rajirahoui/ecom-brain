@@ -447,3 +447,12 @@ def test_accueil_section_blog_trois_articles_et_rien_sans_article():
     _, _, _, corps = _blog_accueil()
     assert re.search(r"{%-? if n == 3 -?%}\s*{%-? break -?%}", corps)
     assert re.search(r"{%-? if n > 0 -?%}.*<h2", corps, re.S)
+
+
+def test_accueil_section_blog_compare_le_handle_sans_le_blog():
+    """En ligne, article.handle vaut « actualites/<handle> » (trace en préversion, 30/11) : sans retirer
+    le blog, aucun article n'est jamais exclu et l'article « bar de 110 cm » apparaissait deux fois."""
+    import re
+    _, _, _, corps = _blog_accueil()
+    assert re.search(r"assign ah = a\.handle \| split: '/' \| last", corps)
+    assert "if ah == h" in corps and "a.handle == h" not in corps
