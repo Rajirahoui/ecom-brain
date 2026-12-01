@@ -21,7 +21,7 @@ Hub : [[05_CERVEAU_META_ADS/00_Cerveau META|META]] · règle d'usage : [[Règles
 |---|---|---|---|---|
 | **Statique** | image, créa image, pub image, visuel, photo, affiche | statique, créa statique, créative statique, static ad, image fixe, native, carrousel | créastatique, stratique | `statique\|static\|stratique\|image fixe\|créa image\|crea image\|visuel\|native\|carrousel\|carousel` |
 | **Vidéo** | vidéo, film, reel | créa vidéo, UGC, head talking, face caméra, motion design | — | `vid[ée]o\|UGC\|head talking\|face cam[ée]ra\|motion` |
-| **Ensemble de pubs** | ensemble, groupe, B001… | ad set, ensemble de publicités | ADCET, ACET, CET, AD7, « la de 7 », adcet, ad-set, add-set | `ad set\|adset\|ad-set\|add-set\|adcet\|acet\|\bCET\b\|AD7\|de 7\|ensemble de pub` |
+| **Ensemble de pubs** | ensemble, groupe, asset (« dans chaque asset »), B001… | ad set, ensemble de publicités | ADCET, ACET, CET, AD7, « la de 7 », adcet, ad-set, add-set | `ad set\|adset\|ad-set\|add-set\|asset\|adcet\|acet\|\bCET\b\|AD7\|de 7\|ensemble de pub` |
 | **Pub** | pub, créa, annonce | publicité, ad, créative, creative | — | `\bpub\b\|\bpubs\b\|publicit\|\bad\b\|\bads\b\|cr[ée]a\b\|cr[ée]as\b\|cr[ée]ative` |
 | **Variante** | version, déclinaison, 1.1 / 1.2 / 1.3 | variante, V1 V2 V3, dupliquer | — | `variante\|\bV[123]\b\|d[ée]clinaison\|dupliqu` |
 | **Hook** | début, accroche, les premières secondes | hook, 3 premières secondes, 10 premières secondes | crochet | `hook\|accroche\|crochet\|premi[eè]res secondes` |
