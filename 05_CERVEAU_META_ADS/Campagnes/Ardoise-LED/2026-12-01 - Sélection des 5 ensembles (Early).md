@@ -63,3 +63,4 @@ Statiques de plus d'un mois qui diffusent encore, dans l'ordre des impressions (
 3. **B003, B004, B006, B008** (moins de 30 € chacun).
    - Passer à 5 ensembles veut dire les couper. La 065 dit de ne pas toucher un ensemble sous 30 € [01:53], [09:29].
    - Les deux règles se contredisent. À trancher par Raji, ou à demander au coach.
+   - **Décision de Raji (01-12, ~22h)** : on revient à la structure annoncée, donc on coupe les ensembles qui n'ont pas vendu et qui ont eu le moins d'actions. À relire en direct dans le Gestionnaire juste avant de couper : une vente arrivée depuis 13h45 change la liste.
