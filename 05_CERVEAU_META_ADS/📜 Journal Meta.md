@@ -236,3 +236,7 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - Lu dans le Chrome de Raji (extension Playwright). 74 vidéos ouvertes (phase 1 + « Module persona avancé » de la phase 2), sur 109 annoncées ; le reste est le Scaling, verrouillé jusqu'au badge 1 000 €/jour. Pas de « v3 » : la v2 s'est enrichie.
 - Les 65 vidéos du sommaire v2 sont toutes encore en ligne, **aucune durée n'a changé** (aucune vidéo refaite). « 2 - Prompt » et « Coaching Analyse et Persona 22/05/26 » ont toujours un lecteur en panne (transcriptions v1 gardées).
 - **Manquent** : 8.1 Connecter Claude à Trendtrack (2:14) · 8.2 Méthode avec Claude (4:10) · Module persona avancé : Introduction marketing et acquisition (17:05), Analyser le funnel d'ads en 3 secondes (21:57), Maîtriser le Copywriting DTC (20:06) · Live Malcom : Automatisation e-commerce avec des agents IA (61:50) · Live Amine (religion) : Comprendre et réussir sa hijra (60:24), L'intention (59:02), Les clés de la réussite en islam (54:56). Transcription : à décider par Raji.
+
+## [2026-12-01 ~21h30] Réponse du coach : 5 ad sets à 50 €/j (Mac)
+- Raji rapporte la réponse du coach : avec un budget de 50 €/j, on met **5 ad sets**, une créa différente par ad set. La 059 v2 [06:48-07:16] gardait 8 ad sets même bridé à 50 € : la réponse du coach passe devant. Inscrit au PLAYBOOK Meta, Étape 3 point 3.
+- Stratégie Early de Raji à ce jour : 1 CBO Ventes à 50 €/j · 5 ad sets · 1 créa différente du concurrent par ad set, copiée comme lui la fait tourner, sans hooks ajoutés (coach, même jour).
