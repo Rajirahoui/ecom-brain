@@ -247,3 +247,9 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - Trois choix laissés à Raji : quelles 3 statiques, les variantes .2/.3 (règle du coach), et B003/B004/B006/B008 sous 30 € (la 065 dit de ne pas les toucher). Rien n'est modifié dans Meta.
 - Correction donnée à Raji : le coaching 063 [1:24:59-1:25:19] parle bien du budget à 50 €/j (en nombre de créas). Leçons d'erreurs, règle 9.
 - **~22h15, décision de Raji** : « vu qu'on n'a pas respecté ce qu'on a dit », on coupe les ensembles qui n'ont pas vendu et ont eu le moins d'actions (B003, B004, B006, B008 au relevé de 13h45), malgré la 065 [01:53], [09:29] (ne pas toucher sous 30 €). Pas encore fait : relire les chiffres en direct avant de couper, avec le GO de Raji.
+
+## [2026-12-01 ~22h50] Ardoise : passage à 5 ensembles, commencé (Mac, GO de Raji « vasy fais-le dans Meta »)
+- **Relu avant de couper (période Maximum)** : B001 29,70 € · 2 achats · ROAS 2,82 ; B005 35,42 € · 1 achat · ROAS 1,24 ; B004 21,26 €, B003 10,91 €, B008 9,93 €, B006 8,76 € : 0 achat, 0 ajout au panier.
+- **Coupés** : B003, B006, B008 (« Désactivé » tout de suite). **B004** : interrupteur passé sur off, mais la modification attend « Vérifier et publier » (l'ensemble avait déjà des modifications non publiées) : **B004 diffuse encore tant que ce n'est pas publié.**
+- **Brouillon B009** : il contenait 9.1 – Copie (image OK), une copie de **5.3 – Hook 3** (vidéo de B005, dupliquée avec l'ensemble) et 9.2 sans image. Suppression de 5.3 et 9.2, puis leur extinction : **refusées par le garde-fou du mode auto** (« Destructive or Unwanted Actions »). La fenêtre « Voulez-vous supprimer 2 publicités ? » est restée ouverte dans le Chrome de Raji.
+- Pas encore faits : B010 et B011, la publication. Rien n'a été publié par le Mac.
