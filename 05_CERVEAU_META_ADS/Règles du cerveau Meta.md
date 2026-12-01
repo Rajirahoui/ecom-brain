@@ -76,6 +76,17 @@ Obsidian Meta/
 ## 💸 GATE BUDGET (transverse, obligatoire)
 Aucune dépense (lancement, hausse de budget, duplication d'ad set) sans **OK explicite de l'utilisateur avec le montant**. Par défaut, tout se crée **en PAUSE/brouillon** ; l'utilisateur active lui-même après revue.
 
+## 🧯 Leçons d'erreurs (obligatoire, à relire avant de conseiller ou d'agir)
+
+Chaque règle vient d'une erreur réelle qui pouvait coûter de l'argent. Une nouvelle erreur = une nouvelle ligne ici, datée, avec sa cause.
+
+1. **« La formation dit » se prouve sur tout le corpus.** Avant d'affirmer ce que dit la formation : chercher dans `raw/formation-qamar-ecom/` **et** `raw/formation-qamar-ecom-v2/`, coachings et lives compris, avec plusieurs mots (ex. « statique », « image », « variante », « titre »). Citer chaque passage avec son [mm:ss]. Un seul passage trouvé → le dire. Le wiki est un résumé : il peut avoir des trous, il ne suffit pas. *(01-12 : variantes des statiques déduites de la seule vidéo 059 ; les coachings 062 et 064 disaient l'inverse pour une copie.)*
+2. **Séparer la formation et mon avis.** Ce qui ne vient pas d'un passage cité s'écrit « mon avis » et ne se présente jamais comme la règle. *(01-12 : une « zone grise » inventée pour B007 ; l'arbre de 065 disait de couper.)*
+3. **Sélection de créas d'une preuve : vidéos ET images ET pubs dynamiques.** Toute exclusion (format, date, type) est annoncée à Raji avec sa raison, avant qu'il valide. *(14-11 : « les 8 premières vidéos » retenues, 17 images de plus d'un mois écartées sans le dire. Chez Lekverk, les statiques font la moitié des pubs validées.)*
+4. **Tout concurrent relevé est aussi une source de créas.** Même « à surveiller », on relève ses créas gagnantes (images comprises) et on les montre à Raji. *(22-11 : Lumizou traité comme simple concurrence ; ses images tenaient un mois.)*
+5. **Une phrase de Raji sans « ? » qui contredit la formation est souvent une question.** On répond avec la formation et ses passages, on n'en fait une décision que s'il la confirme. *(01-12.)*
+6. **Une case que l'arbre de décision ne prévoit pas** : le dire et citer le passage le plus proche, ne pas compléter de son cru.
+
 ## 🔄 Synchro multi-PC (transverse)
 Ce vault est versionné par **git** (repo GitHub **privé**, un repo par cerveau). Trois hooks dans `.claude/settings.json` appellent `_Scripts/sync-git.sh` : pull à l'ouverture de session, push en fin de réponse et à la fermeture. Rien à faire manuellement.
 
