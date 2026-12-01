@@ -231,3 +231,8 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - Question de Raji au coach : en testing Early Market, chaque ad set = la vidéo du concurrent en 3 hooks différents ? **Réponse du coach** : dans chaque ad set, on copie le funnel du concurrent et on fait comme lui, sans découper en 3 hooks.
 - Inscrit dans le PLAYBOOK Meta (Étape 2 point 2, Étape 3 point 3) et dans les Règles du cerveau Meta, Leçons d'erreurs, règle 8. J'avais dit à Raji que ses hooks ajoutés étaient conformes (058 v1, 059 v2) : erreur notée.
 - Ardoise : les pubs `n.2` et `n.3` de B001 à B008 sont des hooks ajoutés par nous. Rien n'est touché dans Meta ; la suite est à décider par Raji.
+
+## [2026-12-01 ~21h] Relevé de la plateforme Qamar : 9 vidéos manquent au vault (Mac, lecture seule)
+- Lu dans le Chrome de Raji (extension Playwright). 74 vidéos ouvertes (phase 1 + « Module persona avancé » de la phase 2), sur 109 annoncées ; le reste est le Scaling, verrouillé jusqu'au badge 1 000 €/jour. Pas de « v3 » : la v2 s'est enrichie.
+- Les 65 vidéos du sommaire v2 sont toutes encore en ligne, **aucune durée n'a changé** (aucune vidéo refaite). « 2 - Prompt » et « Coaching Analyse et Persona 22/05/26 » ont toujours un lecteur en panne (transcriptions v1 gardées).
+- **Manquent** : 8.1 Connecter Claude à Trendtrack (2:14) · 8.2 Méthode avec Claude (4:10) · Module persona avancé : Introduction marketing et acquisition (17:05), Analyser le funnel d'ads en 3 secondes (21:57), Maîtriser le Copywriting DTC (20:06) · Live Malcom : Automatisation e-commerce avec des agents IA (61:50) · Live Amine (religion) : Comprendre et réussir sa hijra (60:24), L'intention (59:02), Les clés de la réussite en islam (54:56). Transcription : à décider par Raji.
