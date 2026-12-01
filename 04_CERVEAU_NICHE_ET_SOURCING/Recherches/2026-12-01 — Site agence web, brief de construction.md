@@ -128,6 +128,7 @@ Le Code de droit économique impose sur le site : le nom et prénom de Raji, sa 
 **Étape 5 · Après la mise en ligne**
 - Google Search Console : ajouter le domaine, envoyer le sitemap.
 - Fiche Google Business (Raji) : catégorie « Concepteur de sites Web », mode « zone desservie » (adresse cachée), vrai nom d'entreprise. La vérification se fait souvent par vidéo et prend de quelques jours à 2 semaines.
+  - **Créée le 2026-12-02** par Claude, depuis le Chrome dédié (CDP 9310), compte Google de l'agence. Nom « Agence web », zone Liège, téléphone et site renseignés. La catégorie « Concepteur de sites Web » n'existe pas dans la liste française de Google : la bonne est **« Web design »**. Seule méthode de validation proposée : la vidéo en direct (rue + nom de l'entreprise + preuve de gestion, en une prise). Horaires (9 h–18 h, 7 j/7) et description encore à poser.
 - Sortlist : la recherche du 2026-11-30 montre sortlist.be sur 26 des 31 pages Google de la carte. Y créer un profil.
 - Avis Google : en demander à chaque client livré. Hors Bruxelles, le top 10 de Google Maps tourne autour de 10 à 30 avis.
 
