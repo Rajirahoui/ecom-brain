@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en bois massif clair (finition miel naturelle, légèrement brossée) : dossier = cadre rectangulaire en bois (31,5 cm de haut) entre les deux pieds arrière, qui montent au-dessus de l'assise, tenant un panneau de cannage naturel ; assise carrée = coussin rembourré en lin beige posé sur une ceinture en bois ; quatre pieds droits de section carrée ; quatre traverses basses en rectangle (pas en H : la fiche dit « en H », les photos 05 et 06 montrent un cadre), à environ 22 cm du sol, celle de devant sert de repose-pieds ; assise fixe à 67 cm, hauteur totale 98 cm, largeur 50 cm, lot de 2 (Temu 609782190720262). PC, 02-12. Décor D20 (îlot bleu nuit, plan en marbre blanc, parquet noyer en chevrons : le bois miel et le lin beige ressortent). Références : 1 = galerie/01 (deux tabourets devant un îlot), 2 = galerie/04 (de face, fond blanc), 3 = galerie/05 (trois-quarts arrière, fond blanc), 4 = galerie/06 (vrai dos), 5 = galerie/07 (cotes : 67, 98, dossier 31,5, 50, assise 41 x 44, traverses à 22 ; schéma sur une version grise), 6 = galerie/08 (cannage de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the flowers, the cups, the bottles), only the stools matter. Image 1 = supplier picture of two of these stools at a kitchen island. Image 2 = supplier picture of one stool seen from the front on white. Image 3 = supplier picture of one stool seen from three-quarter back on white.",
+ "ref4": "Image 4 = supplier picture of the stool seen straight from behind: the back of the cane panel in its wooden frame, the back of the seat apron and the four legs with the low stretchers.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a frame in SOLID WOOD with a NATURAL LIGHT HONEY finish (warm light oak tone, visible grain, slightly brushed, matte);\n- a BACKREST: a RECTANGULAR wooden frame (31.5 cm high, wider than tall) set between the two back legs, which rise straight above the seat, holding a panel of natural CANE webbing (open octagonal weave, honey colour); a wooden rail along the bottom of the panel, a little above the seat;\n- a SQUARE seat: a thick padded cushion upholstered in plain BEIGE LINEN (light cream-beige, matte woven fabric), sitting on a straight wooden apron;\n- FOUR straight square-section wooden legs, not splayed;\n- FOUR low wooden stretchers forming a rectangle all around the legs, about 22 cm above the floor; the front one is the footrest.\nSeat height 67 cm, fixed; total height 98 cm; width 50 cm. No armrests, no swivel, no metal, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (like image 4): the back of the rectangular cane panel in its light wooden frame between the two back legs, the back of the wooden seat apron with the edge of the beige cushion above it, the four light wooden legs and the low stretchers.",
+ "fini": "Real photograph look: light honey solid wood with a visible grain, natural cane webbing, soft woven beige linen. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the cane backrests, the beige linen cushions and the light wood frames face the camera",
+ "decor": "D20",
+ "h": 92,
+ "ecart": 25,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 48,
+ "dossier_plan": "the tops of the backrests rise just above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few eucalyptus branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the white marble backsplash just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The light honey wood and the beige linen cushions stand out clearly against the deep navy-blue island front.",
+ "vues": {
+  "02-gauche": ", the cane backrest in its light wood frame, the beige linen cushion, the four light wood square legs and the low stretchers",
+  "02-droite": ": the stool seen from the front, the cane backrest centered above the beige cushion, the four straight legs and the front footrest stretcher",
+  "06": ": the stool seen exactly from the side: the backrest edge-on above the back leg, the beige cushion edge-on on its wooden apron, only TWO light wood legs (the far legs hidden exactly behind them) and the side stretcher low down",
+  "08": ": the cane backrest centered above the beige linen cushion, the four light wood legs straight and symmetrical and the front footrest stretcher"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "wooden legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-cannage",
+  "refs": [
+   "refs/6-fournisseur-cannage.jpg",
+   "refs/2-fournisseur-face.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the cane backrest seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one lower corner of the backrest, seen from the front.\n\nCOMPOSITION\n- The corner of the light honey wooden frame fills the frame, the natural cane webbing panel inside it with its open octagonal weave catching the light, a hint of the beige linen cushion blurred below.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper right, so the wood grain and the cane strands read.\n\nTHE MATERIAL\n- LIGHT HONEY solid wood with a visible grain; natural honey-coloured CANE webbing. Not dark wood, not grey, not plastic-looking.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
