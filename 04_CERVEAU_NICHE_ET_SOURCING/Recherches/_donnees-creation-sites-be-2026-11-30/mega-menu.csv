@@ -1,0 +1,68 @@
+Colonne,Mot-clé (forme exacte la plus cherchée),Volume,KD,Autres graphies (même page),Remarque
+Option A — accueil « agence web »
+Accueil (mot principal + synonymes),agence web,1900,39,"agence de web (210), agences web (90), l agence web (20)"
+Accueil (mot principal + synonymes),agence web belgique,1300,50,agences web belgique (210)
+Accueil (mot principal + synonymes),agence web digitale,390,36
+Accueil (mot principal + synonymes),agence web digital,320,28
+Villes / provinces,agence web bruxelles,1300,53,agences web bruxelles (210)
+Villes / provinces,agence web namur,720,25
+Villes / provinces,agence web liège,590,23,agence web liege (320)
+Villes / provinces,agence web wallonie,480,30
+Villes / provinces,agence web charleroi,390,11
+Villes / provinces,agence web brabant wallon,320,40
+Villes / provinces,agence web mons,210,10
+Villes / provinces,agence web luxembourg,170,20
+Villes / provinces,agence web waterloo,170,15
+Villes / provinces,agence web nivelles,140,19
+Villes / provinces,agence web ardennes,90
+Villes / provinces,agence web verviers,90
+Villes / provinces,agence web wavre,90
+Villes / provinces,agence web herstal,70
+Villes / provinces,agence web huy,70
+Villes / provinces,agence web louvain-la-neuve,70,,agence web louvain la neuve (40)
+Services,agence web design,390,15,agence de web design (320)
+Services,agence web wordpress,210,29,"agence web specialiste wordpress (140), agence web spécialisée wordpress (110)"
+Services,agence web design liège,140,16
+Services,agence web e-commerce,140,17,"agence web e commerce (110), agence web ecommerce (40)"
+Services,agence web création de sites internet,110,38,"agence web création site internet (110), agence web création de site internet (90), agence web creation site internet (20)"
+Services,agence web design belgique,110
+Services,agence web eshop,110,18
+Services,agence web site e-commerce,90,,agence web site e commerce (40)
+Services,agence web e-shop,90
+Services,agence web odoo,90,,agence web specialisée odoo (50)
+Secteurs,agence web tourisme,170,6,"agence web specialisée tourisme (110), agence web spécialisée tourisme (110)"
+Secteurs,agence web associations européennes,90
+Option B — accueil « création site internet »
+Accueil (mot principal + synonymes),création site internet,1000,68,"création site web (880), création de site internet (590), création de site web (590), creation site internet (480), creation de site web (390), creation site web (260), creation de site internet (170), création sites internet (170), creation de sites internet (140), création de sites internet (140), création de sites web (70), création des sites web (70), creation de sites web (50), creation du site web (20), la creation de site web (20), la création de site web (20), creation du site internet (10), creation sites web (10), création du site web (10)"
+Villes / provinces,création site internet liège,480,12,"création site web liège (320), création de site internet liège (140), creation de site web liege (90), creation site internet liege (70), creation site web liege (40), creation de site internet liege (30), création site internet liege (30), création de site web liège (30), création de site internet liege (20), creation site web liège (10)"
+Villes / provinces,création site internet bruxelles,390,15,"création site web bruxelles (140), creation site internet bruxelles (110), création de site internet bruxelles (90), creation de site internet bruxelles (40), creation site web bruxelles (40), création sites internet bruxelles (30), creation de site web bruxelles (30), création de site web bruxelles (30), création sites web bruxelles (30)"
+Villes / provinces,création site internet namur,260,10,"creation de site internet namur (140), création site web namur (140), création de site internet namur (90), creation site internet namur (40), creation site web namur (20)"
+Villes / provinces,création site internet verviers,260,11,création site web verviers (50)
+Villes / provinces,création site internet wallonie,210,5,"creation de site internet en wallonie (90), création de site internet en wallonie (50), creation site internet wallonie (20), création de sites web wallonie (20), création de site internet wallonie (10)"
+Villes / provinces,création site internet eupen,140,4,,Volume à vérifier : village près de Verviers
+Villes / provinces,création site internet charleroi,110,5,"création site web charleroi (110), création de site internet charleroi (40), creation site internet charleroi (30), création de sites web charleroi (30)"
+Villes / provinces,création site internet malmedy,90
+Villes / provinces,création site internet waterloo,90,,"création de site internet waterloo (50), creation de site web waterloo (40), création site web waterloo (40), creation de site internet waterloo (30), création de site web waterloo (10)"
+Villes / provinces,création site internet dinant,70,,création de site internet dinant (30)
+Villes / provinces,création site internet mons,70,,"création de site internet mons (40), creation site internet mons (20)"
+Villes / provinces,création site internet nivelles,70,,"création de site internet nivelles (40), création site web nivelles (20)"
+Villes / provinces,création de site internet ciney,50
+Types de site,création site internet professionnel,320,70,"création site internet professionel (210), création site web professionnel (40), creation de site internet professionnel (20), création de site internet professionnel (20), création de sites internet professionnels (20), création de site web professionnel (20), creation de site web professionnel (10), creation site web professionnel (10)"
+Types de site,création site e-commerce,320,33,"creation site e commerce (210), création de site e-commerce (210), création site e commerce (90), creation site ecommerce (90), création site ecommerce (90), creation de site e commerce (70), creation site e-commerce (10), création de site e commerce (10), création de sites e commerce (10), création sites e commerce (10), création sites e-commerce (10), creation de site ecommerce (10), création de site ecommerce (10)"
+Types de site,creation de site internet vitrine namur,140,9
+Types de site,création site internet wordpress,140,37,"création site web wordpress (50), création de site internet wordpress (40), creation de site web wordpress (20), creation site web wordpress (20), création de site web wordpress (20), creation site internet wordpress (10)"
+Types de site,création de site vitrine,140,11,"création site vitrine (140), creation site vitrine (70), creation de site vitrine (50), création de sites vitrine (50), création de sites vitrines (10)"
+Types de site,creation de site internet vitrine belgique,110
+Types de site,creation boutique en ligne,90,,"création boutique en ligne (70), creation de boutique en ligne (20), création de boutique en ligne (20)"
+Types de site,création site ecommerce namur,70,,création site e-commerce namur (10)
+Types de site,création site internet e commerce prix,50
+Prix,prix site internet,210,21,"prix site web (170), prix des sites web (20), prix du site internet (10), prix de site web (10)"
+Prix,prix création site internet,140,23,"prix création site web (110), prix création de site internet (20), prix de creation site internet (20), prix creation de site web (20), prix creation site web (20), prix création de site web (20), prix creation site internet (10)"
+Prix,prix création site internet belgique,140,,prix création site web belgique (140)
+Prix,prix création site internet wallonie,140,,prix création site web wallonie (140)
+Prix,devis site internet,140,13,devis site web (90)
+Prix,cout création site internet,110,,"cout création site web (110), cout creation site internet (20), cout creation site web (20), coût création site internet (10), coût création site web (10)"
+Prix,devis création site internet,110,,"devis création site web (40), devis creation de site internet (20), devis creation site internet (20), devis création de site internet (20), devis creation site web (20), devis creation de site web (10), devis création de site web (10)"
+Prix,prix création site internet liège,110
+Prix,cout site internet,110,,cout site web (110)
+"Règles appliquées : chaque case du menu contient le mot principal ; volume du mot exact, jamais la somme des graphies ; colonnes triées par volume. « agence web marketing / référencement / communication » sont rangés dans l'onglet Voisins."

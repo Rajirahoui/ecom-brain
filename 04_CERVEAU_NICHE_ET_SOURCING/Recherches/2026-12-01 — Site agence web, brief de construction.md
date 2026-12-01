@@ -71,6 +71,18 @@ Chaque page ville peut prendre en mot secondaire « création site internet + vi
 
 Total : 1 accueil + 23 pages du menu + 3 pages = 27 pages.
 
+## Données SEO complètes (à lire avant d'écrire une page)
+
+Tout ce que SEMrush a relevé le 2026-11-30 est dans le vault. Le méga menu ci-dessus (identique à la carte MindMeister) fait foi pour la liste des pages. Les fichiers ci-dessous servent à écrire chaque page avec les bons mots.
+
+Dans `_donnees-creation-sites-be-2026-11-30/` (ce même dossier `Recherches/`), en CSV lisible sans Excel ni Python :
+- `mega-menu.csv` : chaque case du méga menu avec son volume, son KD et ses **autres graphies** (par exemple « agence web liege » 320 pour la page Liège). Les autres graphies vont dans le texte de la page, jamais sur une page à part. Le fichier contient aussi l'option B (« création site internet ») : elle n'est pas retenue pour l'accueil, mais ses lignes villes donnent les mots secondaires des pages villes. Il liste quelques candidats que la carte finale a écartés (« agence web eshop », « agence web design belgique »…) : ne pas en faire des pages.
+- `mots-clients-fr.csv` : les 7 348 mots clients francophones (graphies regroupées), avec volume, KD, CPC, **famille** et **ville**. Pour chaque page, filtrer sur sa ville ou sa famille pour trouver les mots secondaires et les questions à traiter dans le texte.
+- `google-be-en-direct.csv` : ce que montre Google Belgique sur chaque mot (blocs avant le premier site, hauteur, 10 premiers sites). Sert à voir les concurrents de chaque page.
+- `Mega menu agence web.opml` : la carte MindMeister finale.
+
+Le classeur complet, avec les mêmes onglets plus « À vérifier » et « Voisins » : `2026-11-30 — Création de sites, clients francophones (SEMrush BE).xlsx`. La note qui explique la recherche et les chiffres Google Maps : [[2026-11-30 — Création de sites, clients francophones (SEMrush BE)]].
+
 ## Règles SEO de Raji
 
 - **Le mot-clé principal appartient à l'accueil**, jamais à une autre page (sinon les pages se font concurrence entre elles).
