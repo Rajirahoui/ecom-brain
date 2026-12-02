@@ -282,3 +282,11 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - Les 6 ajouts au panier et le paiement initié de B005 chez Meta sont les tests de Raji depuis la Belgique (confirmé par Raji : les visites belges en accès direct, c'est lui). Meta les attribue par la fenêtre « vue ou interaction à 1 jour ». Les KPI panier de B005 sont faux.
 - Dépense de la campagne Testing depuis le lancement : 231,23 € (24/11 46,80 · 25/11 45,80 · 26/11 45,83 · 27-30/11 0 · 01/12 49,89 · 02/12 42,91 à 14h).
 - Nouveau préréglage de colonnes « Qamar KPI + valeur panier » (Qamar KPI + nombre et valeur des ajouts au panier et des paiements initiés). Qamar KPI inchangé.
+
+## [2026-12-02 ~22h15] Ardoise : relevé de Lekverk, la preuve (Mac, lecture seule)
+- Bibliothèque publicitaire, page Lekverk, tous pays, actives, tri par impressions, même méthode que le 01-12 (onglet ouvert puis fermé dans le Chrome de Raji, profil 16). Données : `Campagnes/Ardoise-LED/_donnees-2026-12-02/` (`brut-lekverk-active.json`, `lekverk-active.json`, extraction par `_donnees-2026-11-16/extraire.py`).
+- **Rien n'a bougé depuis le 01-12** : 82 pubs actives, aucune nouvelle, aucune coupée, même ordre dans le top 25 (seuls les rangs 16 à 18 permutent).
+- **Depuis le 22-11** : une seule coupe (Halloween « Tegn et gresskar », rang 82) et une seule nouvelle pub (image du 25-11, rang 6, un jour de diffusion). Aucune pub nouvelle depuis le 25-11 : Lekverk exploite, il ne teste plus.
+- Diffusion : 37 pubs ont diffusé le 02-12 à 22h15, 24 le 01-12. La Bibliothèque se met à jour avec retard, le chiffre du jour est partiel.
+- **Nos 5 sources sont actives** : B001 (rang 1), B009 (rang 2), B010 (rang 20) ont diffusé le 02-12 ; B005 (rang 8) et B011 (rang 42) le 01-12. À revoir le 03-12 si B005 et B011 restent au 01-12.
+- Offre inchangée sur la fiche (`/products/lystavle-led-tegnetavle-med-12-fargepenner.js`) : 7 feutres 449 kr (barré 599), 14 feutres 498 kr (barré 648). 78 pubs sur 82 mènent à la fiche, 4 à l'article « 8 grunner ».
