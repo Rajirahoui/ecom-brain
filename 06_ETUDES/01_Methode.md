@@ -132,7 +132,7 @@ Une page lie `_index.md` de sa matière et le hub. Jamais un fichier d'une autre
 
 Déclenché **uniquement** sur demande : « apprends-moi X », « fais-moi réviser Y », « c'est quoi Z dans mon cours ».
 
-1. **Relire la page** avant de parler. Jamais de mémoire.
+1. **Relire la page** avant de parler. Jamais de mémoire. **Partir de ce que Raji a fait en classe**, dans cet ordre de priorité : ses **notes** (`raw/cours/<matiere>/*notes*`), qui disent ce qu'il doit étudier, puis la **transcription**, puis le support du prof. On n'enseigne pas une règle qui n'a pas été vue au cours ; une astuce de Claude se présente comme une astuce, jamais comme une règle du cours. Demandé par Raji le 2026-12-02.
 2. **Enseigner le bloc « Le cours »** — les mots du prof, ses exemples, son plan. Pas la version manuel, pas la version Wikipédia.
 3. **Signaler les limites** : sur un passage `⚠️`, le dire (« ici ta note était trouée, j'ai reconstruit — vérifie »).
 4. **Si ce n'est pas dans la page** : « le prof ne l'a pas dit ». Puis proposer d'ajouter le complément dans le chat, si Raji le veut.

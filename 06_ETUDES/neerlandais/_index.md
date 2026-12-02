@@ -49,6 +49,29 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 | 11 | [[06_ETUDES/neerlandais/11-graag-houden-van-et-wat-zijn-je-hobbys\|Hoofdstuk 5 B : Wat zijn je hobby's ? « aimer » avec graag et houden van, (helemaal) niet, Oefenen 2-3-4, 7 et 10, Luisteren 8 (p. 174-178)]] | 2026-11-26 | oui (syllabus) + transcription + notes + audio piste 23 | 28 doutes · réponses de plusieurs Oefenen 2-3-4 par Claude · Oefenen 10 n° 1 et 13 absents · Luisteren 9 absent |
 | 12 | [[06_ETUDES/neerlandais/12-la-famille-possessifs-et-pluriel\|Hoofdstuk 6 : la belle-famille (half / stief / schoon), l'arbre généalogique (Spreken 9), le déterminant possessif (ons / onze), le pluriel des substantifs, Oefenen 3 (p. 188-202)]] | 2026-12-01 | oui (syllabus) + transcription + notes | 24 doutes · Oefenen 3 n° 11-20 par Claude · 3 pluriels de ta note corrigés (*bodems*, *dokters*, *leraars* sans apostrophe) · ⚠️ « pas d'écoute » à l'examen, contredit le chapitre 09 |
 
+## Révision d'examen : où on en est
+
+_À lire avant de reprendre. Mis à jour après chaque test._
+
+**Plan voulu par Raji (2026-12-02)** : d'abord les règles d'orthographe, puis le vocabulaire, puis comment formuler une phrase. Toujours à partir de **ses notes** de classe, puis la transcription, puis le syllabus.
+
+**Session du 2026-12-02 (soir)** : règles pour écrire (conjugaison et orthographe du ch. 02, pluriel du ch. 12, majuscules ch. 05/08/09, nombres ch. 06), puis les prépositions et les démonstratifs.
+
+| Test | Sur quoi | Score | Faute |
+|---|---|---|---|
+| 1 | *hij* + maken, zitten, schrijven, reizen, wandelen | 5/5 | |
+| 2 | telefoneren, versieren, uitleggen, *Woon je?*, pluriel de *brief* | 5/5 sur les règles | sujet oublié (*legt de les uit*), majuscule à *Luik* |
+| 3 | pluriels man, huis, tafel, hobby, kind + *wit* accordé | 4/5 | ~~tafellen~~ ; *wit* sans réponse |
+| 4 | moeder, pen, leraar, foto, bus | 4/5 | ~~pens~~ |
+| 5 | les, vader, bed, week, computer | 2/5 | ~~beeden~~, ~~weeken~~, ~~computeren~~ |
+| 6 | kat, boom, straat, zus, kamer | pas fait | |
+| 7 | majuscules et nombres en lettres | pas fait | |
+| 8 | prépositions + *deze / die* | posé | |
+
+**Acquis** : conjugaison au présent avec les règles d'orthographe · pluriels en *'s* et *-eren*.
+**À retravailler** : pluriel en *-en* : son court → doubler la consonne, son long → enlever une voyelle (refaire le test 6) · *-s* des mots en *-el*, *-er* (e muet).
+**Ensuite** : tests 6 et 7, puis la structure de la phrase · le trou des modaux et du futur (p. 130-139) avant l'examen.
+
 ## L'examen : le modèle reçu le 2026-12-02
 
 La prof l'a dit : l'examen de janvier **ressemblera à ça**. Énoncé : `raw/cours/neerlandais/2026-12-02-hoe-ziet-het-examen-eruit-januari.pdf` · corrigé de la prof : `raw/cours/neerlandais/2026-12-02-hoe-ziet-het-examen-eruit-januari-oplossingen.pdf`.
@@ -120,11 +143,11 @@ _Ce que Raji a raté en session d'apprentissage. Alimenté à chaque test. C'est
 |---|---|---|---|
 | Découpe en syllabes : une consonne seule entre deux voyelles part dans la syllabe suivante (a coupé *won-en* au lieu de *wo-nen*) | 02 | 2026-09-29 | |
 | Longueur du son : croit que retirer une voyelle rend le son court (*naam → namen*) ; a pris *man* pour un son long | 02 | 2026-09-29 | |
-| e muet non repéré : *proper* → ~~properre~~ (propere) | 02 | 2026-09-29 | |
-| Z → S en fin de syllabe oublié : *kiezen* → ~~kiez~~ (kies) | 02 | 2026-09-29 | |
-| Son long en syllabe fermée = deux voyelles : *telefoneren* → ~~telefoner~~ (telefoneer). Confond ce *e* long (accentué, « é ») avec le *e* muet de *luisteren*. Même erreur sur *vernemen* → ~~vernem~~ (verneem) et *lezen* → ~~hij lest~~ (hij leest) : s'arrête après avoir enlevé -en | 02 | 2026-09-29 | |
-| Garde la double consonne avant le -t : *uitleggen* → ~~hij leggt~~ (legt). Le radical se fait d'abord (*leg*), le -t s'ajoute ensuite | 02 | 2026-09-29 | |
-| Diphtongue : double la voyelle alors que *ie* échappe aux règles (*versieren* → ~~versieer~~, versier) | 02 | 2026-09-29 | |
+| e muet non repéré : *proper* → ~~properre~~ (propere) | 02 | 2026-09-29 | 2026-12-02 ✅ sur un verbe (*wandelen* → hij wandelt) · adjectif pas retesté |
+| Z → S en fin de syllabe oublié : *kiezen* → ~~kiez~~ (kies) | 02 | 2026-09-29 | 2026-12-02 ✅ (*reizen* → hij reist) |
+| Son long en syllabe fermée = deux voyelles : *telefoneren* → ~~telefoner~~ (telefoneer). Confond ce *e* long (accentué, « é ») avec le *e* muet de *luisteren*. Même erreur sur *vernemen* → ~~vernem~~ (verneem) et *lezen* → ~~hij lest~~ (hij leest) : s'arrête après avoir enlevé -en | 02 | 2026-09-29 | 2026-12-02 ✅ (*maken* → hij maakt, *telefoneren* → ik telefoneer) |
+| Garde la double consonne avant le -t : *uitleggen* → ~~hij leggt~~ (legt). Le radical se fait d'abord (*leg*), le -t s'ajoute ensuite | 02 | 2026-09-29 | 2026-12-02 ✅ (*zitten* → hij zit · *uitleggen* → legt … uit, particule en fin) |
+| Diphtongue : double la voyelle alors que *ie* échappe aux règles (*versieren* → ~~versieer~~, versier) | 02 | 2026-09-29 | 2026-12-02 ✅ (hij versiert) |
 | Laisse l'infinitif au lieu de conjuguer pour le sujet : E3 *vertellen jullie?* → ~~vertellen~~ (vertel je?) ; E5 *Daarom … (gaan) ik* → ~~gaan~~ (ga). Ne repère pas le sujet placé après le verbe (inversion, verbe en 2e position) | 02 | 2026-09-29 | |
 | Écoute des nombres : confond *veertig* (40) et *vijftig* (50) : piste 17 n°5 (46 → 56) et n°7 (40 → 50), test voix flamande n°4 (6 045 → 6 550). Corrigé à la réécoute | 06 | 2026-11-07 | |
 | Écoute des grands nombres : *duizend* seul au début non lu comme 1 000 (*duizend vijfennegentig* → ~~5 099~~ 1 095) ; *elf* / *twaalf* (412 → 411) ; *honderdvijftigduizend* → ~~500 000~~ puis ~~105 000~~ (150 000) : applique « de droite à gauche » là où il n'y a pas de *en*. Décroche sur les nombres longs à vitesse normale, comprend à vitesse lente | 06 | 2026-11-07 | |
@@ -134,3 +157,7 @@ _Ce que Raji a raté en session d'apprentissage. Alimenté à chaque test. C'est
 | L'heure, *voor* et *half* : dit l'heure de la montre au lieu de l'heure qui arrive (+1) : 7 h 30 → ~~halfzeven~~ (halfacht), 4 h 30 → ~~halfacht~~ puis ~~halfvier~~ (halfvijf), 5 h 50 → ~~tien voor vijf~~ (tien voor zes), 4 h 45 → ~~kwart voor vier~~ (kwart voor vijf). Débloqué par « *voor* = « moins » en français » et le truc de la prof « dire = +1, écrire = −1 » | 08 | 2026-11-13 | |
 | L'heure : *vijftig over zes* pour 6 h 50 (logique française ; *over* s'arrête à 20 min) · *kwart twee* sans *over* (2 h 15) · *tien over tien* pour 11 h 10 (*elf* / *twaalf* confondus) · *zus* pour *zes* | 08 | 2026-11-13 | |
 | L'heure, zone :20-:40 (dire) : part de l'heure au lieu de la demie : 10 h 25 → ~~vijfentwintig over tien~~ (vijf voor halfelf), 10 h 35 → ~~vijf over tien~~ (vijf over halfelf). Le sens over = « et », voor = « moins » est compris ; le point de départ « demie » pas encore | 08 | 2026-11-13 | |
+| Forme d'examen : phrase à compléter rendue sans son sujet (*legt de les uit*, sans *Hij*) alors que l'examen exige de **recopier toute la phrase** · pas de majuscule au nom de ville ni en début de question (*woon je in luik* → *Woon je in Luik?*) | examen | 2026-12-02 | |
+| Pluriel : *de tafel* → ~~tafellen~~ (tafels). A appliqué « 1 voyelle + 1 consonne → doubler » sur un mot en **-el**, qui prend **-s** (comme -en, -er, -aar(d), -je). Le *e* de *-el* est muet, il ne se double jamais. Test 3 : 4/5 sur les pluriels (mannen, huizen, hobby's, kinderen justes) · *wit* accordé non répondu. **Sur-correction juste après** (test 4) : *de pen* → ~~pens~~ (pennen), même après l'avertissement. S'est fait la règle « un *e* à la fin ou avant la fin → -s », qui ne vaut que pour un *e* muet (2 syllabes ou plus) ; un mot d'une syllabe prend -en (*pen, les, bed*). Test 4 : 4/5 (moeders, leraars, foto's, bussen justes). Test 5 : *de computer* → ~~computeren~~ (computers), règle -er oubliée | 12 | 2026-12-02 | |
+| Pluriel en -en, **voyelle et consonne inversées** (test 5, 2/5) : *het bed* → ~~beeden~~ (bedden) : a doublé la voyelle au lieu de la consonne · *de week* → ~~weeken~~ (weken) : a gardé les deux voyelles alors que *we-* est une syllabe ouverte. Règle donnée : son court → on double la **consonne** ; son long écrit avec 2 voyelles → on en **enlève une** ; au pluriel on n'ajoute jamais de voyelle. *lessen* et *vaders* justes | 02, 12 | 2026-12-02 | |
+| Test 8 (quiz une à une) · Q1 « J'écoute la radio » → ~~Ik luister naar radio~~ (naar **de** radio) : article oublié après la préposition · Q2 « D'où viens-tu ? Je viens de Belgique » → ~~Waar woon je? Ik kom in belgie~~ (*Waar kom je vandaan? Ik kom uit België.*) : question de position (*woon*) au lieu de l'origine (*kom … vandaan*), *in* au lieu de *uit*, *België* sans majuscule ni tréma · Q3 « Le lundi, je vais à l'école en bus » → ~~De Mondag ga ik op school in bus~~ (*Op maandag ga ik met de bus naar school.*) : *de* au lieu de *op* devant le jour, *maandag* mal écrit et avec majuscule, *op school* (position) au lieu de *naar school* (déplacement), *in bus* au lieu de *met de bus*, ordre T-M-L. Inversion juste (*ga ik*) | 03, 04, 05, 08 | 2026-12-02 | |
