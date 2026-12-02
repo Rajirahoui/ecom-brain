@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planning de révision janvier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: calme et concret, un planning d'étudiant qu'on suit chaque jour, sans discours
+   IDEA: une page d'agenda scolaire — papier quadrillé, marge rouge, encre bleue de stylo bille
+   PICTURE: la mission du jour en haut, grandes heures en marge, cases à cocher
+   COLOUR and TYPE: papier blanc, encre bleue dominante, marge rouge en accent ; Instrument Sans + Inter
+   LAYOUT: titre + compteur, aujourd'hui, liens de semaines, jours, tableau des cours, méthode */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e1426);--grid:light-dark(#e8eefb,#17213b);--ink:light-dark(#141a2e,#e7ecfa);
+  --soft:light-dark(#55607a,#a3aecb);--blue:light-dark(#1d3fbf,#8fa8ff);--red:light-dark(#d9363e,#ff6b70);
+  --line:light-dark(#dfe5f2,#243154);--card:light-dark(#ffffffee,#111a31ee);--tint:light-dark(#eef2fd,#16224a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;
+  background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px);position:relative}
+.wrap::before{content:"";position:absolute;top:0;bottom:0;left:max(4vw,16px);margin-left:70px;width:2px;background:var(--red);opacity:.55;z-index:-1}
+@media(max-width:600px){.wrap::before{margin-left:58px}}
+header{padding:clamp(28px,5vw,56px) 0 18px}
+h1,h2,h3{font-family:"Instrument Sans",Inter,sans-serif;color:var(--blue);margin:0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;text-wrap:balance;font-weight:700;padding-left:76px}
+.sub{padding-left:76px;color:var(--soft);margin:10px 0 18px;max-width:62ch}
+.meter{margin-left:76px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{flex:1 1 220px;height:12px;border-radius:6px;background:var(--tint);overflow:hidden;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:var(--blue);width:0;transition:width .4s}
+.meter b{font-variant-numeric:tabular-nums;white-space:nowrap}
+h2{font-size:26px;line-height:1.1;margin:40px 0 14px;padding-left:76px}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:10px 0 10px 76px;position:sticky;top:0;z-index:5;background:var(--bg)}
+nav a{flex:none;color:var(--blue);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:500;background:var(--card);min-height:40px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{border-color:var(--blue);outline:none}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 14px;overflow:hidden}
+.day>header{padding:12px 16px 10px 76px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.day>header h3{font-size:20px}
+.day>header span{color:var(--soft);font-size:14px}
+.day.now{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue)}
+.dl{margin:10px 16px 0 76px;color:var(--red);font-weight:600;font-size:15px}
+.ev{display:grid;grid-template-columns:64px minmax(0,1fr) 44px;gap:0 12px;padding:12px 16px 12px 0;border-top:1px dashed var(--line)}
+.ev:first-of-type{border-top:0}
+.t{text-align:right;font-family:"Instrument Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.t b{display:block;font-size:19px;color:var(--blue);line-height:1.1}
+.t small{color:var(--soft);font-size:13px}
+.body h4{margin:0 0 4px;font-size:17px;font-weight:600;display:flex;gap:8px;align-items:center}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.body ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.body li{margin:2px 0}
+.ev.done .body{opacity:.45}.ev.done h4{text-decoration:line-through}
+.ck{appearance:none;width:30px;height:30px;margin:2px 0 0 7px;border:2px solid var(--blue);border-radius:7px;cursor:pointer;display:grid;place-content:center;background:var(--bg)}
+.ck:checked{background:var(--blue)}
+.ck:checked::after{content:"";width:12px;height:7px;border:3px solid var(--bg);border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-2px)}
+.ck:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.off{padding:14px 16px 14px 76px;color:var(--soft)}
+#today .day{border-width:2px;border-color:var(--blue)}
+#today .t b{font-size:22px}
+.note{margin:0 0 14px 76px;padding:12px 16px;border-left:3px solid var(--red);background:var(--card);border-radius:0 10px 10px 0;font-size:15px}
+.note ul{margin:6px 0 0;padding-left:18px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-family:"Instrument Sans",sans-serif;color:var(--blue);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl{margin-left:76px}
+ol.rules{margin:0 0 0 76px;padding-left:22px}
+ol.rules li{margin:6px 0}
+footer{padding:30px 0 50px 76px;color:var(--soft);font-size:14px}
+@media(max-width:600px){h1,.sub,h2{padding-left:62px}.meter,.tbl,.note,ol.rules{margin-left:62px}.day>header,.dl{padding-left:62px;margin-left:0}.dl{padding-right:16px}nav.scroll{padding-left:62px}
+ .ev{grid-template-columns:54px minmax(0,1fr) 40px;gap:0 8px}.t b{font-size:16px}#today .t b{font-size:17px}.ck{margin-left:4px}.off{padding-left:62px}.tbl{margin-left:0}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Mon blocus, jour par jour</h1>
+  <p class="sub">Méthode de Mme Senterre : tout vu une fois le 31 décembre, une mission chiffrée chaque jour, autotest le matin, rappel libre le soir, examen blanc le dimanche. Du mercredi 2 décembre au dimanche 3 janvier.</p>
+  <div class="meter"><div class="bar"><i id="barFill"></i></div><b id="count">0 séance cochée</b></div>
+</header>
+<nav class="scroll" id="nav"></nav>
+<section id="aujourdhui"><h2 id="todayTitle">Aujourd'hui</h2><div id="today"></div></section>
+<section id="jours"><h2>Tous les jours</h2><div id="days"></div></section>
+<section id="cours"><h2>Les cours : pages, découverte, récupération</h2>
+  <div class="tbl"><table class="stack"><thead><tr><th>Matière</th><th>Contenu</th><th>Pages</th><th>Découverte</th><th>Récupération</th><th>1re séance</th></tr></thead><tbody id="courses"></tbody></table></div>
+</section>
+<section id="methode"><h2>La méthode et les hypothèses</h2><ol class="rules" id="rules"></ol><div class="note" id="hyp"></div></section>
+<footer>Une page = 500 mots de ta synthèse du vault, environ une page A4. Les cases cochées restent dans ce navigateur. Le même planning est dans <code>06_ETUDES/_pages/planning-blocus.ics</code>, à importer dans ton calendrier.</footer>
+</div>
+<script>
+{
+const DATA=/*DATA*/null;
+const J=["dim","lun","mar","mer","jeu","ven","sam"],M=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
+const dOf=iso=>{const[y,m,d]=iso.split("-").map(Number);return new Date(y,m-1,d)};
+const lab=iso=>{const d=dOf(iso);return `${J[d.getDay()]} ${d.getDate()} ${M[d.getMonth()]}`};
+const fp=p=>String(p).replace(".",",");
+let done={};try{done=JSON.parse(localStorage.getItem("blocus-v1")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("blocus-v1",JSON.stringify(done))}catch(e){}};
+const color=s=>(DATA.subjects[s]||{}).color||(s==="exam"?"var(--red)":"var(--blue)");
+const evHtml=ev=>`<div class="ev${done[ev.id]?" done":""}" data-row="${ev.id}">
+  <div class="t"><b>${esc(ev.start)}</b><small>${esc(ev.end)}</small></div>
+  <div class="body"><h4><span class="dot" style="background:${color(ev.subj)}"></span>${esc(ev.title)}</h4><ul>${ev.lines.map(l=>`<li>${esc(l)}</li>`).join("")}</ul></div>
+  <input class="ck" type="checkbox" aria-label="Fait : ${esc(ev.title)}" data-id="${ev.id}"${done[ev.id]?" checked":""}></div>`;
+const dayHtml=(day,id)=>`<article class="day" ${id?`id="${id}"`:""} data-date="${day.date}">
+  <header><h3>${lab(day.date)}</h3><span>${esc(DATA.kind[day.kind]||"")}</span></header>
+  ${day.deadlines.map(x=>`<p class="dl">${esc(x)}</p>`).join("")}
+  ${day.events.length?day.events.map(evHtml).join(""):`<p class="off">Congé. Tu souffles.</p>`}</article>`;
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const t0=iso(new Date()),first=DATA.days[0].date,last=DATA.days[DATA.days.length-1].date;
+const tday=t0<first?first:t0>last?last:t0;
+document.getElementById("todayTitle").textContent=t0===tday?"Aujourd'hui":t0<first?"Premier jour":"Dernier jour du planning";
+document.getElementById("today").innerHTML=dayHtml(DATA.days.find(d=>d.date===tday));
+// semaines
+const weeks=[];DATA.days.forEach(d=>{const x=dOf(d.date),w=(x.getDay()+6)%7;if(!weeks.length||w===0)weeks.push([]);weeks[weeks.length-1].push(d)});
+document.getElementById("days").innerHTML=weeks.map((w,i)=>`<div id="semaine-${i+1}">${w.map(d=>dayHtml(d)).join("")}</div>`).join("");
+document.getElementById("nav").innerHTML=`<a href="#aujourdhui">Aujourd'hui</a>`+weeks.map((w,i)=>`<a href="#semaine-${i+1}">${lab(w[0].date)} → ${lab(w[w.length-1].date)}</a>`).join("")+`<a href="#cours">Les cours</a><a href="#methode">La méthode</a>`;
+document.querySelectorAll(`#days .day[data-date="${tday}"]`).forEach(e=>e.classList.add("now"));
+document.getElementById("courses").innerHTML=DATA.courses.map(c=>`<tr><td><span class="dot" style="display:inline-block;margin-right:8px;background:${c.color}"></span>${esc(c.label)}</td><td>${esc(c.chapters)}</td><td class="n">${fp(c.pages)} p.</td><td class="n">${c.sessions} séances · ${c.hours} h</td><td>≈ ${fp(c.recup)} h (J+1, J+7, examen blanc, J+30)</td><td class="n">${c.first?lab(c.first):""}</td></tr>`).join("");
+const head=[...document.querySelectorAll("#cours thead th")].map(t=>t.textContent);
+document.querySelectorAll("#courses tr").forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=head[i]));
+document.getElementById("rules").innerHTML=DATA.rules.map(r=>`<li>${bold(r)}</li>`).join("");
+document.getElementById("hyp").innerHTML=`<strong>À remplacer dès que tu as l'horaire</strong><ul>${DATA.hyp.map(h=>`<li>${esc(h)}</li>`).join("")}</ul>`;
+const total=DATA.days.reduce((n,d)=>n+d.events.length,0);
+const refresh=()=>{const n=Object.keys(done).filter(k=>done[k]).length;
+  document.getElementById("count").textContent=`${n} / ${total} séances cochées`;
+  document.getElementById("barFill").style.width=(n/total*100)+"%"};
+document.addEventListener("change",e=>{const c=e.target.closest(".ck");if(!c)return;const id=c.dataset.id;
+  if(c.checked)done[id]=1;else delete done[id];save();
+  document.querySelectorAll(`.ck[data-id="${id}"]`).forEach(x=>x.checked=c.checked);
+  document.querySelectorAll(`[data-row="${id}"]`).forEach(x=>x.classList.toggle("done",c.checked));refresh()});
+refresh();
+}
+</script>
+</body>
+</html>

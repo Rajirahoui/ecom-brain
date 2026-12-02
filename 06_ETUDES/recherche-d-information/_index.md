@@ -4,7 +4,7 @@ title: Recherche d'information
 cerveau: ETUDES
 matiere: recherche-d-information
 prof: Géraldine Senterre (cours « Technique d'apprentissage — Recherche documentaire », 8 h)
-examen: travail à déposer sur la plateforme (recherche documentaire selon la méthode) · bibliographie APA 7 parfaite = prérequis, sinon 1/20 · ⚠️ date de remise non connue
+examen: travail à déposer sur la plateforme (recherche documentaire selon la méthode) · bibliographie APA 7 parfaite = prérequis, sinon 1/20 · **à déposer le vendredi 18 décembre 2026** (consigne donnée en classe le 2026-12-02)
 created: 2026-10-23
 updated: 2026-11-08
 tags: [etudes, recherche-d-information]
@@ -31,7 +31,7 @@ Le cours apprend à **faire une recherche documentaire** (« c'est ça le taff �
 
 **Évaluer une source** : pertinence + 6 critères (fiabilité de la source, crédibilité de l'auteur, validité, objectivité, exactitude, actualité), test rapide, méthode SIFT (chapitre 02).
 
-⚠️ Date de remise du travail non connue.
+**Remise : vendredi 18 décembre 2026, sur la plateforme** (cours du 2026-12-02, `raw/cours/recherche-d-information/2026-12-02-consigne-travail-et-exercice-memoire-partie-1.md`). Ce que la prof vérifie, dans cet ordre : la bibliographie d'abord (APA 7 exacte à 100 %, seule sur sa page, ordre alphabétique, pas de numérotation, interligne identique, retrait à partir de la 2e ligne, l'IA citée), puis la justification de chaque source par les critères de qualité. Bibliographie fausse ou sources non justifiées = échec ; les deux bonnes = au moins 10/20. Garder les 5 meilleures sources sur une dizaine. Annexes après la bibliographie : capture de la première page de chaque source, déclaration d'utilisation de l'IA et les prompts. Environ une page et demie de rapport.
 
 ## Travaux
 

@@ -1,0 +1,2101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ecom Brain//Planning blocus//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blocus (révisions)
+X-WR-TIMEZONE:Europe/Brussels
+BEGIN:VTIMEZONE
+TZID:Europe/Brussels
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:blocus-20261202-e1@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261202T174500
+DTEND;TZID=Europe/Brussels:20261202T184500
+SUMMARY:Marketing : 5\,5 p.
+DESCRIPTION:Ch. 01 Chapitre 1 : INTRO : de « Plan du chapitre (slide 2) »
+  à « B. Du simple canal vers l'omnicanal » (≈ 5\,5 p.)\nSi le chapitr
+ e a un exercice corrigé (schéma de l'offre\, indicateurs)\, refais-le d'
+ abord seul.\nFin de séance (10 min) : page fermée\, réponds aux « Ques
+ tions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261202-e2@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261202T190000
+DTEND;TZID=Europe/Brussels:20261202T200000
+SUMMARY:Néerlandais : 8 p.
+DESCRIPTION:Ch. 01 Vocabulaire — Hoofdstuk 1\, iemand begroeten (pages 1 
+ à… : en entier (≈ 7 p.)\nCh. 02 Indicatif présent et règles d'ortho
+ graphe : de « 1. Être et avoir : zijn et hebben (slides… » à « 2. T
+ ous les autres verbes (slides 4-5… » (≈ 1 p.)\nRefais les Oefenen du 
+ syllabus cités dans le chapitre\, page fermée\, puis vérifie.\nFin de s
+ éance (10 min) : page fermée\, réponds aux « Questions du prof » des 
+ chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261202-e3@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261202T203000
+DTEND;TZID=Europe/Brussels:20261202T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 01 1.1 Consumer behaviour — Listening : the ethnographer
+ … : de « 1. Présentation de l'invitée » à « 4. Hommes vs femmes »
+  (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de grammaire sur le mêm
+ e point (correctifs sur la plateforme). Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261202-e4@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261202T213000
+DTEND;TZID=Europe/Brussels:20261202T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nMarketing ch. 01 Chapitre 1 :
+  INTRO\nNéerlandais ch. 01 Vocabulaire — Hoofdstuk 1\, iemand begroeten
+  (pages 1 à…\nNéerlandais ch. 02 Indicatif présent et règles d'ortho
+ graphe\nAnglais ch. 01 1.1 Consumer behaviour — Listening : the ethnogra
+ pher…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261203-e5@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261203T173000
+DTEND;TZID=Europe/Brussels:20261203T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (02/12) :\nMarketing ch. 01 Chapitre 1 : INTRO\nNéerlandais ch. 01 Voc
+ abulaire — Hoofdstuk 1\, iemand begroeten (pages 1 à…\nNéerlandais c
+ h. 02 Indicatif présent et règles d'orthographe\nAnglais ch. 01 1.1 Cons
+ umer behaviour — Listening : the ethnographer…\nPuis vérifie dans tes
+  synthèses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261203-e6@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261203T174500
+DTEND;TZID=Europe/Brussels:20261203T184500
+SUMMARY:Expérience client : 2\,5 p.
+DESCRIPTION:Prépa défense : ta propre interview + les concepts (vidéo à
+  déposer 48 h avant la défense).\nCh. 01 Séance 2 · Influences interne
+ s — Ce que votre cerveau… : de « Objectifs de compétence (slide 2) 
+ » à « 2. La hiérarchie des besoins de Maslow… » (≈ 2\,5 p.)\nFin 
+ de séance (10 min) : page fermée\, réponds aux « Questions du prof » 
+ des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261203-e7@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261203T190000
+DTEND;TZID=Europe/Brussels:20261203T200000
+SUMMARY:Distribution : 10 p.
+DESCRIPTION:Ch. 00 Lexique — tous les mots théoriques du cours : en enti
+ er (≈ 10 p.)\nSi le chapitre a un cas pratique\, refais-le avant de lire
+  la correction.\nFin de séance (10 min) : page fermée\, réponds aux « 
+ Questions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261203-e8@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261203T203000
+DTEND;TZID=Europe/Brussels:20261203T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 02 Vocabulaire bloquant — 1.1 Consumer behaviour : en ent
+ ier (≈ 1 p.)\nCh. 03 Grammar 3 — Poser une question (auxiliaires\, WH
+ … : § « 1. Par quoi commence une question » (≈ 0\,5 p.)\nPuis 15 mi
+ n : phrases du syllabus de grammaire sur le même point (correctifs sur la
+  plateforme). Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261203-e9@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261203T213000
+DTEND;TZID=Europe/Brussels:20261203T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nExpérience client ch. 01 Sé
+ ance 2 · Influences internes — Ce que votre cerveau…\nDistribution ch
+ . 00 Lexique — tous les mots théoriques du cours\nAnglais ch. 02 Vocabu
+ laire bloquant — 1.1 Consumer behaviour\nAnglais ch. 03 Grammar 3 — Po
+ ser une question (auxiliaires\, WH…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261203-dl0@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Expérience client : demande la date de défense de ton groupe (ent
+ re le 8 et le 17 déc.). Vidéo à déposer 48 h avant.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261204-e10@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261204T173000
+DTEND;TZID=Europe/Brussels:20261204T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (03/12) :\nExpérience client ch. 01 Séance 2 · Influences internes 
+ — Ce que votre cerveau…\nDistribution ch. 00 Lexique — tous les mots
+  théoriques du cours\nAnglais ch. 02 Vocabulaire bloquant — 1.1 Consume
+ r behaviour\nAnglais ch. 03 Grammar 3 — Poser une question (auxiliaires\
+ , WH…\nPuis vérifie dans tes synthèses et note ce qui manquait dans le
+ s points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261204-e11@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261204T174500
+DTEND;TZID=Europe/Brussels:20261204T184500
+SUMMARY:Droit : 4 p.
+DESCRIPTION:Ch. 01 Notion de droit et sources du droit : de « 1. La notion
+  de droit » à « 4. Les sources européennes » (≈ 4 p.)\nFin de séan
+ ce (10 min) : page fermée\, réponds aux « Questions du prof » des chap
+ itres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261204-e12@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261204T190000
+DTEND;TZID=Europe/Brussels:20261204T200000
+SUMMARY:Actualité économique : 5 p.
+DESCRIPTION:Ch. 00 Introduction à l'économie : de « 1. Le principe gén
+ éral de l'économie… » à « 13. Les systèmes économiques (slides 11
+  et… » (≈ 5 p.)\nFin de séance (10 min) : page fermée\, réponds au
+ x « Questions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261204-e13@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261204T203000
+DTEND;TZID=Europe/Brussels:20261204T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 03 Grammar 3 — Poser une question (auxiliaires\, WH… : 
+ de « 3. Avec un auxiliaire ou un modal : on… » à « 6. Les questions 
+ en WH » (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de grammaire sur
+  le même point (correctifs sur la plateforme). Attention au -s de la 3e p
+ ersonne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261204-e14@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261204T213000
+DTEND;TZID=Europe/Brussels:20261204T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nDroit ch. 01 Notion de droit 
+ et sources du droit\nActualité économique ch. 00 Introduction à l'écon
+ omie\nAnglais ch. 03 Grammar 3 — Poser une question (auxiliaires\, WH…
+ \nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261205-e15@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261205T090000
+DTEND;TZID=Europe/Brussels:20261205T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (04/12) :\nDroit ch. 01 Notion de droit et sources du droit\nActualité
+  économique ch. 00 Introduction à l'économie\nAnglais ch. 03 Grammar 3 
+ — Poser une question (auxiliaires\, WH…\nPuis vérifie dans tes synth
+ èses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261205-e16@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261205T092000
+DTEND;TZID=Europe/Brussels:20261205T123000
+SUMMARY:Expérience client : 10 p.
+DESCRIPTION:Prépa défense : ta propre interview + les concepts (vidéo à
+  déposer 48 h avant la défense).\nCh. 01 Séance 2 · Influences interne
+ s — Ce que votre cerveau… : de « 3. Motivations et freins : les deux 
+ forces… » à « 6. Atelier — préparer les interviews (slides… » (
+ ≈ 5\,5 p.)\nCh. 02 Séance 1 · Pourquoi achetons-nous ? — Le processu
+ s de… : de « Objectifs de compétence (slide 2) » à « 7. Étape 5 
+ — Le sentiment post-achat : là où… » (≈ 4\,5 p.)\nFin de séance 
+ (10 min) : page fermée\, réponds aux « Questions du prof » des chapitr
+ es vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261205-e17@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261205T140000
+DTEND;TZID=Europe/Brussels:20261205T170000
+SUMMARY:Statistiques (1/3)
+DESCRIPTION:Ch. 01 Introduction à la statistique : de « 1. Ce qu'est la s
+ tatistique » à « 5. Statistique descriptive vs statistique… » (≈ 3
+ \,5 p.)\nCh. 02 Séries distribuées\, graphiques et début de la médiane
+  : de « 1. Rappel du cours précédent : discret ou… » à « 11. Débu
+ t du Chapitre I : la médiane » (≈ 7\,5 p.)\nRefais les exercices du ch
+ apitre sans regarder la correction\, calculatrice en main.\nFin de séance
+  (10 min) : page fermée\, réponds aux « Questions du prof » des chapit
+ res vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261205-e18@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261205T173000
+DTEND;TZID=Europe/Brussels:20261205T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 03 Grammar 3 — Poser une question (auxiliaires\, WH… : 
+ de « 7. Question sur le sujet ou sur le… » à « 10. Mise en situation
+  (fin de séance) » (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de g
+ rammaire sur le même point (correctifs sur la plateforme). Attention au -
+ s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261205-e19@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261205T183000
+DTEND;TZID=Europe/Brussels:20261205T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nExpérience client ch. 01 Sé
+ ance 2 · Influences internes — Ce que votre cerveau…\nExpérience cli
+ ent ch. 02 Séance 1 · Pourquoi achetons-nous ? — Le processus de…\nS
+ tatistiques ch. 01 Introduction à la statistique\nStatistiques ch. 02 Sé
+ ries distribuées\, graphiques et début de la médiane\nAnglais ch. 03 Gr
+ ammar 3 — Poser une question (auxiliaires\, WH…\nPuis vérifie et corr
+ ige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261206-e20@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261206T090000
+DTEND;TZID=Europe/Brussels:20261206T091500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (05/12) :\nExpérience client ch. 01 Séance 2 · Influences internes 
+ — Ce que votre cerveau…\nExpérience client ch. 02 Séance 1 · Pourqu
+ oi achetons-nous ? — Le processus de…\nStatistiques ch. 01 Introductio
+ n à la statistique\nStatistiques ch. 02 Séries distribuées\, graphiques
+  et début de la médiane\nAnglais ch. 03 Grammar 3 — Poser une question
+  (auxiliaires\, WH…\nPuis vérifie dans tes synthèses et note ce qui ma
+ nquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261206-e21@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261206T091500
+DTEND;TZID=Europe/Brussels:20261206T114500
+SUMMARY:Examen blanc de la semaine
+DESCRIPTION:Page fermée\, 2 h : mélange les « Questions du prof » et le
+ s « À retenir par cœur » de ces chapitres :\nMarketing ch. 01 Chapitre
+  1 : INTRO\nNéerlandais ch. 01 Vocabulaire — Hoofdstuk 1\, iemand begro
+ eten (pages 1 à…\nNéerlandais ch. 02 Indicatif présent et règles d'o
+ rthographe\nExpérience client ch. 01 Séance 2 · Influences internes —
+  Ce que votre cerveau…\nDistribution ch. 00 Lexique — tous les mots th
+ éoriques du cours\nDroit ch. 01 Notion de droit et sources du droit\nActu
+ alité économique ch. 00 Introduction à l'économie\nExpérience client 
+ ch. 02 Séance 1 · Pourquoi achetons-nous ? — Le processus de…\nStati
+ stiques ch. 01 Introduction à la statistique\nStatistiques ch. 02 Séries
+  distribuées\, graphiques et début de la médiane\nPuis 30 min de correc
+ tion. Les erreurs vont dans les points faibles.\nAprès-midi libre : tu so
+ uffles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261206-e22@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261206T120000
+DTEND;TZID=Europe/Brussels:20261206T130000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 04 Final task — market research (interroger\, présenter
+ … : de « 1. Vocabulaire du début de séance » à « 5. Final task sit
+ uation — mener une étude de… » (≈ 1\,5 p.)\nPuis 15 min : phrases 
+ du syllabus de grammaire sur le même point (correctifs sur la plateforme)
+ . Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261207-e23@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261207T173000
+DTEND;TZID=Europe/Brussels:20261207T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (06/12) :\nAnglais ch. 04 Final task — market research (interroger\, 
+ présenter…\nPuis vérifie dans tes synthèses et note ce qui manquait d
+ ans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261207-e24@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261207T174500
+DTEND;TZID=Europe/Brussels:20261207T184500
+SUMMARY:Expérience client : 3 p.
+DESCRIPTION:Prépa défense : ta propre interview + les concepts (vidéo à
+  déposer 48 h avant la défense).\nCh. 02 Séance 1 · Pourquoi achetons-
+ nous ? — Le processus de… : de « 9. La carte mentale du semestre (sli
+ des… » à « 10. Atelier — préparation de vos interviews… » (≈ 
+ 1 p.)\nCh. 03 Séance 3 · Influences externes — On ne consomme jamais
+ … : de « Objectifs de compétence (slide 2) » à « 1. La culture : pr
+ ogrammation collective… » (≈ 2 p.)\nFin de séance (10 min) : page fe
+ rmée\, réponds aux « Questions du prof » des chapitres vus\, puis corr
+ ige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261207-e25@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261207T190000
+DTEND;TZID=Europe/Brussels:20261207T200000
+SUMMARY:Français : 1\,5 p.
+DESCRIPTION:Ch. 01 Séance 1 : intro : de « Ordre du jour (slide 2) » à 
+ « 3. Présentation du cours (slide 6) » (≈ 1\,5 p.)\nPuis 20 min sur L
+ earn : parcours guidé (obligatoire\, 30 %) et QCM d'entraînement.\nFin d
+ e séance (10 min) : page fermée\, réponds aux « Questions du prof » d
+ es chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261207-e26@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261207T203000
+DTEND;TZID=Europe/Brussels:20261207T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 04 Final task — market research (interroger\, présenter
+ … : de « 6. Présenter les résultats » à « 8. Fin de séance : l'é
+ tiquette » (≈ 2 p.)\nPuis 15 min : phrases du syllabus de grammaire sur
+  le même point (correctifs sur la plateforme). Attention au -s de la 3e p
+ ersonne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261207-e27@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261207T213000
+DTEND;TZID=Europe/Brussels:20261207T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nExpérience client ch. 02 Sé
+ ance 1 · Pourquoi achetons-nous ? — Le processus de…\nExpérience cli
+ ent ch. 03 Séance 3 · Influences externes — On ne consomme jamais…\n
+ Français ch. 01 Séance 1 : intro\nAnglais ch. 04 Final task — market r
+ esearch (interroger\, présenter…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261208-e28@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261208T173000
+DTEND;TZID=Europe/Brussels:20261208T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (07/12) :\nExpérience client ch. 02 Séance 1 · Pourquoi achetons-nou
+ s ? — Le processus de…\nExpérience client ch. 03 Séance 3 · Influen
+ ces externes — On ne consomme jamais…\nFrançais ch. 01 Séance 1 : in
+ tro\nAnglais ch. 04 Final task — market research (interroger\, présente
+ r…\nPuis vérifie dans tes synthèses et note ce qui manquait dans les p
+ oints faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261208-e29@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261208T174500
+DTEND;TZID=Europe/Brussels:20261208T184500
+SUMMARY:Marketing : 6 p.
+DESCRIPTION:Ch. 01 Chapitre 1 : INTRO : de « C. L'expérience du consommat
+ eur » à « 3. Les champs d'étude du marketing » (≈ 4 p.)\nCh. 02 Cha
+ pitre I. Le marketing management — séance 3… : de « Plan du chapitre
+  (slide 2) » à « Comment organiser la création de valeur ?… » (≈ 
+ 2 p.)\nSi le chapitre a un exercice corrigé (schéma de l'offre\, indicat
+ eurs)\, refais-le d'abord seul.\nFin de séance (10 min) : page fermée\, 
+ réponds aux « Questions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261208-e30@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261208T190000
+DTEND;TZID=Europe/Brussels:20261208T200000
+SUMMARY:Néerlandais : 8 p.
+DESCRIPTION:Ch. 02 Indicatif présent et règles d'orthographe : de « 3. L
+ e -t : quand il tombe\, quand il reste… » à « 7. Les exercices du syl
+ labus » (≈ 2\,5 p.)\nCh. 03 Structure de la phrase : le verbe conjugué
+  en 2e… : de « 1. Correction du devoir : Oefening 4\, stap 1… » à 
+ « 3. Exercice en classe : Spreken 1 — Zinsbouw… » (≈ 5\,5 p.)\nRef
+ ais les Oefenen du syllabus cités dans le chapitre\, page fermée\, puis 
+ vérifie.\nFin de séance (10 min) : page fermée\, réponds aux « Questi
+ ons du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261208-e31@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261208T203000
+DTEND;TZID=Europe/Brussels:20261208T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 05 Upgrader ses recommandations (connecteurs… : de « 1. 
+ Deux phrases modèles et les indénombrables » à « 3. Recommander\, con
+ seiller\, proposer » (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de 
+ grammaire sur le même point (correctifs sur la plateforme). Attention au 
+ -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261208-e32@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261208T213000
+DTEND;TZID=Europe/Brussels:20261208T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nMarketing ch. 01 Chapitre 1 :
+  INTRO\nMarketing ch. 02 Chapitre I. Le marketing management — séance 3
+ …\nNéerlandais ch. 02 Indicatif présent et règles d'orthographe\nNée
+ rlandais ch. 03 Structure de la phrase : le verbe conjugué en 2e…\nAngl
+ ais ch. 05 Upgrader ses recommandations (connecteurs…\nPuis vérifie et 
+ corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261209-e33@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261209T173000
+DTEND;TZID=Europe/Brussels:20261209T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (08/12) :\nMarketing ch. 01 Chapitre 1 : INTRO\nMarketing ch. 02 Chapit
+ re I. Le marketing management — séance 3…\nNéerlandais ch. 02 Indica
+ tif présent et règles d'orthographe\nNéerlandais ch. 03 Structure de la
+  phrase : le verbe conjugué en 2e…\nAnglais ch. 05 Upgrader ses recomma
+ ndations (connecteurs…\nPuis vérifie dans tes synthèses et note ce qui
+  manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261209-e34@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261209T174500
+DTEND;TZID=Europe/Brussels:20261209T184500
+SUMMARY:Distribution : 3 p.
+DESCRIPTION:Ch. 01 Introduction à la distribution : de « 1. Ce qu'est la 
+ distribution » à « 4. Les CIRCUITS de distribution — le nombre… » 
+ (≈ 3 p.)\nSi le chapitre a un cas pratique\, refais-le avant de lire la 
+ correction.\nFin de séance (10 min) : page fermée\, réponds aux « Ques
+ tions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261209-e35@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261209T190000
+DTEND;TZID=Europe/Brussels:20261209T200000
+SUMMARY:Recherche documentaire (travail)
+DESCRIPTION:Remets ton travail « marché du déodorant » aux normes de la
+  consigne du 2 décembre.\nGarde les 5 meilleures sources sur la dizaine t
+ rouvée. Pour chacune : fiabilité\, crédibilité de l'auteur\, validité
+ \, objectivité\, exactitude\, actualité\, pertinence. Une phrase de just
+ ification par critère\, pas « ça vient de Statbel ».\nBibliographie AP
+ A 7 : ordre alphabétique (nom ou organisme)\, aucune numérotation\, inte
+ rligne identique partout\, retrait à partir de la 2e ligne\, l'IA citée.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261209-e36@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261209T203000
+DTEND;TZID=Europe/Brussels:20261209T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 05 Upgrader ses recommandations (connecteurs… : de « 4. 
+ Consigne : upgrader ses recommandations » à « 5. Le texte : des gammes 
+ de baskets » (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de grammair
+ e sur le même point (correctifs sur la plateforme). Attention au -s de la
+  3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261209-e37@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261209T213000
+DTEND;TZID=Europe/Brussels:20261209T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nDistribution ch. 01 Introduct
+ ion à la distribution\nAnglais ch. 05 Upgrader ses recommandations (conne
+ cteurs…\nRappel J+7 (vu le 02/12) :\nMarketing ch. 01 Chapitre 1 : INTRO
+ \nNéerlandais ch. 01 Vocabulaire — Hoofdstuk 1\, iemand begroeten (page
+ s 1 à…\nNéerlandais ch. 02 Indicatif présent et règles d'orthographe
+ \nAnglais ch. 01 1.1 Consumer behaviour — Listening : the ethnographer
+ …\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261210-e38@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261210T173000
+DTEND;TZID=Europe/Brussels:20261210T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (09/12) :\nDistribution ch. 01 Introduction à la distribution\nAnglais
+  ch. 05 Upgrader ses recommandations (connecteurs…\nPuis vérifie dans t
+ es synthèses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261210-e39@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261210T174500
+DTEND;TZID=Europe/Brussels:20261210T184500
+SUMMARY:Droit : 5\,5 p.
+DESCRIPTION:Ch. 01 Notion de droit et sources du droit : de « 5. Les sourc
+ es nationales — la hiérarchie… » à « 7. Méthodologie de recherche
+  de la norme… » (≈ 4 p.)\nCh. 02 Les trois codes et la recherche d'un
+  article : § « 1. Les trois volumes du code » (≈ 1\,5 p.)\nFin de sé
+ ance (10 min) : page fermée\, réponds aux « Questions du prof » des ch
+ apitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261210-e40@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261210T190000
+DTEND;TZID=Europe/Brussels:20261210T200000
+SUMMARY:Logiciel d'édition : 6\,5 p.
+DESCRIPTION:Ch. 01 I. Tendances marketing — mise en forme des caractères
+ … : de « 1. Mise en forme du texte » à « 7. Caractères spéciaux »
+  (≈ 2\,5 p.)\nCh. 02 II. Oxfam — en-tête et pied de page\, marges\, s
+ aut de… : de « 1. En-tête et pied de page » à « 6. Tabulations » (
+ ≈ 3 p.)\nCh. 03 III. Coca Cola — images\, WordArt\, formes et zones de
+ … : de « 1. Images » à « 2. Objets WordArt » (≈ 1 p.)\nFin de sé
+ ance (10 min) : page fermée\, réponds aux « Questions du prof » des ch
+ apitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261210-e41@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261210T203000
+DTEND;TZID=Europe/Brussels:20261210T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 05 Upgrader ses recommandations (connecteurs… : de « 6. 
+ Classer les comparaisons du texte » à « 8. Le piège de cheap : ne pas 
+ se laisser… » (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de gramm
+ aire sur le même point (correctifs sur la plateforme). Attention au -s de
+  la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261210-e42@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261210T213000
+DTEND;TZID=Europe/Brussels:20261210T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nDroit ch. 01 Notion de droit 
+ et sources du droit\nDroit ch. 02 Les trois codes et la recherche d'un art
+ icle\nLogiciel d'édition ch. 01 I. Tendances marketing — mise en forme 
+ des caractères…\nLogiciel d'édition ch. 02 II. Oxfam — en-tête et p
+ ied de page\, marges\, saut de…\nLogiciel d'édition ch. 03 III. Coca Co
+ la — images\, WordArt\, formes et zones de…\nAnglais ch. 05 Upgrader s
+ es recommandations (connecteurs…\nRappel J+7 (vu le 03/12) :\nExpérienc
+ e client ch. 01 Séance 2 · Influences internes — Ce que votre cerveau
+ …\nDistribution ch. 00 Lexique — tous les mots théoriques du cours\nA
+ nglais ch. 02 Vocabulaire bloquant — 1.1 Consumer behaviour\nAnglais ch.
+  03 Grammar 3 — Poser une question (auxiliaires\, WH…\nPuis vérifie e
+ t corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261211-e43@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261211T173000
+DTEND;TZID=Europe/Brussels:20261211T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (10/12) :\nDroit ch. 01 Notion de droit et sources du droit\nDroit ch. 
+ 02 Les trois codes et la recherche d'un article\nLogiciel d'édition ch. 0
+ 1 I. Tendances marketing — mise en forme des caractères…\nLogiciel d'
+ édition ch. 02 II. Oxfam — en-tête et pied de page\, marges\, saut de
+ …\nLogiciel d'édition ch. 03 III. Coca Cola — images\, WordArt\, form
+ es et zones de…\nAnglais ch. 05 Upgrader ses recommandations (connecteur
+ s…\nPuis vérifie dans tes synthèses et note ce qui manquait dans les p
+ oints faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261211-e44@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261211T174500
+DTEND;TZID=Europe/Brussels:20261211T184500
+SUMMARY:Actualité économique : 5\,5 p.
+DESCRIPTION:Ch. 00 Introduction à l'économie : de « 14. L'économie aujo
+ urd'hui : l'écologie… » à « 19. Dernier test : quelle piste ? » (
+ ≈ 4 p.)\nCh. 01 PESTEL — Le macro-environnement : de « 1. Pourquoi an
+ alyser le macro-environnement… » à « 2. Micro-environnement et… » 
+ (≈ 1\,5 p.)\nFin de séance (10 min) : page fermée\, réponds aux « Qu
+ estions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261211-e45@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261211T190000
+DTEND;TZID=Europe/Brussels:20261211T200000
+SUMMARY:Marketing : 6 p.
+DESCRIPTION:Ch. 02 Chapitre I. Le marketing management — séance 3… : d
+ e « Application en classe : la balance de la… » à « 2.4 Optique mark
+ eting » (≈ 6 p.)\nSi le chapitre a un exercice corrigé (schéma de l'o
+ ffre\, indicateurs)\, refais-le d'abord seul.\nFin de séance (10 min) : p
+ age fermée\, réponds aux « Questions du prof » des chapitres vus\, pui
+ s corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261211-e46@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261211T203000
+DTEND;TZID=Europe/Brussels:20261211T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 05 Upgrader ses recommandations (connecteurs… : de « 9. 
+ Un irrégulier : bad » à « 11. Quiz en classe » (≈ 1 p.)\nCh. 06 Le 
+ comparatif et le superlatif\, la règle complète… : § « 1. Trois phra
+ ses reprises en classe » (≈ 0\,5 p.)\nPuis 15 min : phrases du syllabus
+  de grammaire sur le même point (correctifs sur la plateforme). Attention
+  au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261211-e47@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261211T213000
+DTEND;TZID=Europe/Brussels:20261211T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nActualité économique ch. 00
+  Introduction à l'économie\nActualité économique ch. 01 PESTEL — Le 
+ macro-environnement\nMarketing ch. 02 Chapitre I. Le marketing management 
+ — séance 3…\nAnglais ch. 05 Upgrader ses recommandations (connecteurs
+ …\nAnglais ch. 06 Le comparatif et le superlatif\, la règle complète
+ …\nRappel J+7 (vu le 04/12) :\nDroit ch. 01 Notion de droit et sources d
+ u droit\nActualité économique ch. 00 Introduction à l'économie\nAnglai
+ s ch. 03 Grammar 3 — Poser une question (auxiliaires\, WH…\nPuis véri
+ fie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261212-e48@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261212T090000
+DTEND;TZID=Europe/Brussels:20261212T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (11/12) :\nActualité économique ch. 00 Introduction à l'économie\nA
+ ctualité économique ch. 01 PESTEL — Le macro-environnement\nMarketing 
+ ch. 02 Chapitre I. Le marketing management — séance 3…\nAnglais ch. 0
+ 5 Upgrader ses recommandations (connecteurs…\nAnglais ch. 06 Le comparat
+ if et le superlatif\, la règle complète…\nPuis vérifie dans tes synth
+ èses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261212-e49@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261212T092000
+DTEND;TZID=Europe/Brussels:20261212T123000
+SUMMARY:Mathématiques (1/3)
+DESCRIPTION:A. Rappels (syllabus p. 4-5) puis B. Fonctions linéaires et ex
+ ponentielles : synthèse ch. 01 (≈ 11 p.).\nExercices du syllabus p. 7-1
+ 6 SANS regarder les réponses d'abord. Tous les calculs écrits : poser X 
+ et Y\, formule\, remplacer\, calculer\, interpréter.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261212-e50@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261212T140000
+DTEND;TZID=Europe/Brussels:20261212T170000
+SUMMARY:Néerlandais : 25\,5 p.
+DESCRIPTION:Ch. 03 Structure de la phrase : le verbe conjugué en 2e… : 
+ § « 4. Vocabulaire écrit en classe » (≈ 1 p.)\nCh. 04 Synthèse de l
+ a structure de la phrase\, Zinsbouw 2 et 3… : de « 1. La synthèse de l
+ a structure de la phrase » à « 6. Vocabulaire écrit en classe » (≈ 
+ 7 p.)\nCh. 05 Spreek je Nederlands ? Les pays et les langues\, ZIJN +… :
+  de « 1. Oefenen 6 — les pays (syllabus p. 66) » à « 9. Vocabulaire 
+ du cours » (≈ 11\,5 p.)\nCh. 06 Les mots interrogatifs (structure de la
+  question… : de « 1. La structure d'une question (syllabus p.… » à 
+ « 5. Oefenen 14 — poser la question (syllabus… » (≈ 6 p.)\nRefais 
+ les Oefenen du syllabus cités dans le chapitre\, page fermée\, puis vér
+ ifie.\nFin de séance (10 min) : page fermée\, réponds aux « Questions 
+ du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261212-e51@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261212T173000
+DTEND;TZID=Europe/Brussels:20261212T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 06 Le comparatif et le superlatif\, la règle complète… 
+ : de « 2. Comparatif ou superlatif ? » à « 3. Comparatif d'égalité :
+  aussi … que… » (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de g
+ rammaire sur le même point (correctifs sur la plateforme). Attention au -
+ s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261212-e52@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261212T183000
+DTEND;TZID=Europe/Brussels:20261212T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nMathématiques : les formules
+  et la méthode de la séance\nNéerlandais ch. 03 Structure de la phrase 
+ : le verbe conjugué en 2e…\nNéerlandais ch. 04 Synthèse de la structu
+ re de la phrase\, Zinsbouw 2 et 3…\nNéerlandais ch. 05 Spreek je Nederl
+ ands ? Les pays et les langues\, ZIJN +…\nNéerlandais ch. 06 Les mots i
+ nterrogatifs (structure de la question…\nAnglais ch. 06 Le comparatif et
+  le superlatif\, la règle complète…\nRappel J+7 (vu le 05/12) :\nExpé
+ rience client ch. 01 Séance 2 · Influences internes — Ce que votre cer
+ veau…\nExpérience client ch. 02 Séance 1 · Pourquoi achetons-nous ? 
+ — Le processus de…\nStatistiques ch. 01 Introduction à la statistique
+ \nStatistiques ch. 02 Séries distribuées\, graphiques et début de la m
+ édiane\nAnglais ch. 03 Grammar 3 — Poser une question (auxiliaires\, WH
+ …\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261213-e53@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261213T090000
+DTEND;TZID=Europe/Brussels:20261213T091500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (12/12) :\nMathématiques : les formules et la méthode de la séance\n
+ Néerlandais ch. 03 Structure de la phrase : le verbe conjugué en 2e…\n
+ Néerlandais ch. 04 Synthèse de la structure de la phrase\, Zinsbouw 2 et
+  3…\nNéerlandais ch. 05 Spreek je Nederlands ? Les pays et les langues\
+ , ZIJN +…\nNéerlandais ch. 06 Les mots interrogatifs (structure de la q
+ uestion…\nAnglais ch. 06 Le comparatif et le superlatif\, la règle comp
+ lète…\nPuis vérifie dans tes synthèses et note ce qui manquait dans l
+ es points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261213-e54@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261213T091500
+DTEND;TZID=Europe/Brussels:20261213T114500
+SUMMARY:Examen blanc de la semaine
+DESCRIPTION:Page fermée\, 2 h : mélange les « Questions du prof » et le
+ s « À retenir par cœur » de ces chapitres :\nExpérience client ch. 02
+  Séance 1 · Pourquoi achetons-nous ? — Le processus de…\nExpérience
+  client ch. 03 Séance 3 · Influences externes — On ne consomme jamais
+ …\nFrançais ch. 01 Séance 1 : intro\nMarketing ch. 01 Chapitre 1 : INT
+ RO\nMarketing ch. 02 Chapitre I. Le marketing management — séance 3…\
+ nNéerlandais ch. 02 Indicatif présent et règles d'orthographe\nNéerlan
+ dais ch. 03 Structure de la phrase : le verbe conjugué en 2e…\nDistribu
+ tion ch. 01 Introduction à la distribution\nDroit ch. 01 Notion de droit 
+ et sources du droit\nDroit ch. 02 Les trois codes et la recherche d'un art
+ icle\nLogiciel d'édition ch. 01 I. Tendances marketing — mise en forme 
+ des caractères…\nLogiciel d'édition ch. 02 II. Oxfam — en-tête et p
+ ied de page\, marges\, saut de…\nLogiciel d'édition ch. 03 III. Coca Co
+ la — images\, WordArt\, formes et zones de…\nActualité économique ch
+ . 00 Introduction à l'économie\nActualité économique ch. 01 PESTEL —
+  Le macro-environnement\nMathématiques : les formules et la méthode de l
+ a séance\nNéerlandais ch. 04 Synthèse de la structure de la phrase\, Zi
+ nsbouw 2 et 3…\nNéerlandais ch. 05 Spreek je Nederlands ? Les pays et l
+ es langues\, ZIJN +…\nNéerlandais ch. 06 Les mots interrogatifs (struct
+ ure de la question…\nPuis 30 min de correction. Les erreurs vont dans le
+ s points faibles.\nAprès-midi libre : tu souffles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261213-e55@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261213T120000
+DTEND;TZID=Europe/Brussels:20261213T130000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 06 Le comparatif et le superlatif\, la règle complète… 
+ : de « 4. Comparatif d'infériorité : moins … que » à « 7. Superlat
+ if d'infériorité : le moins … » (≈ 1\,5 p.)\nPuis 15 min : phrases 
+ du syllabus de grammaire sur le même point (correctifs sur la plateforme)
+ . Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261214-e56@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261214T173000
+DTEND;TZID=Europe/Brussels:20261214T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (13/12) :\nAnglais ch. 06 Le comparatif et le superlatif\, la règle co
+ mplète…\nPuis vérifie dans tes synthèses et note ce qui manquait dans
+  les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261214-e57@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261214T174500
+DTEND;TZID=Europe/Brussels:20261214T184500
+SUMMARY:Distribution : 11 p.
+DESCRIPTION:Ch. 01 Introduction à la distribution : de « 5. Les CANAUX de
+  distribution — la méthode… » à « 7. Le distributeur transforme-t-
+ il le… » (≈ 2\,5 p.)\nCh. 02 Typologie de produit (1.2) et circuits d
+ e distribution… : § « 0. Pour rappel — les take-aways de la partie 1
+ .1 (slide 3) » (≈ 8\,5 p.)\nSi le chapitre a un cas pratique\, refais-l
+ e avant de lire la correction.\nFin de séance (10 min) : page fermée\, r
+ éponds aux « Questions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261214-e58@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261214T190000
+DTEND;TZID=Europe/Brussels:20261214T200000
+SUMMARY:Droit : 4\,5 p.
+DESCRIPTION:Ch. 02 Les trois codes et la recherche d'un article : de « 2. 
+ Relecture : la Constitution dans le… » à « 7. Exercice 3 — l'art. 3
+ 7/2 de la loi sur le… » (≈ 4\,5 p.)\nFin de séance (10 min) : page f
+ ermée\, réponds aux « Questions du prof » des chapitres vus\, puis cor
+ rige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261214-e59@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261214T203000
+DTEND;TZID=Europe/Brussels:20261214T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 06 Le comparatif et le superlatif\, la règle complète… 
+ : de « 9. Irréguliers » à « 10. Exercice : syllabus de grammaire » (
+ ≈ 1 p.)\nPuis 15 min : phrases du syllabus de grammaire sur le même poi
+ nt (correctifs sur la plateforme). Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261214-e60@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261214T213000
+DTEND;TZID=Europe/Brussels:20261214T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nDistribution ch. 01 Introduct
+ ion à la distribution\nDistribution ch. 02 Typologie de produit (1.2) et 
+ circuits de distribution…\nDroit ch. 02 Les trois codes et la recherche 
+ d'un article\nAnglais ch. 06 Le comparatif et le superlatif\, la règle co
+ mplète…\nRappel J+7 (vu le 07/12) :\nExpérience client ch. 02 Séance 
+ 1 · Pourquoi achetons-nous ? — Le processus de…\nExpérience client c
+ h. 03 Séance 3 · Influences externes — On ne consomme jamais…\nFran
+ çais ch. 01 Séance 1 : intro\nAnglais ch. 04 Final task — market resea
+ rch (interroger\, présenter…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261215-e61@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261215T173000
+DTEND;TZID=Europe/Brussels:20261215T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (14/12) :\nDistribution ch. 01 Introduction à la distribution\nDistrib
+ ution ch. 02 Typologie de produit (1.2) et circuits de distribution…\nDr
+ oit ch. 02 Les trois codes et la recherche d'un article\nAnglais ch. 06 Le
+  comparatif et le superlatif\, la règle complète…\nPuis vérifie dans 
+ tes synthèses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261215-e62@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261215T174500
+DTEND;TZID=Europe/Brussels:20261215T184500
+SUMMARY:Marketing : 5 p.
+DESCRIPTION:Ch. 02 Chapitre I. Le marketing management — séance 3… : d
+ e « 2.5 Optique du marketing sociétal » à « 7. Lecture Kotler — Pri
+ ncipes de marketing… » (≈ 5 p.)\nSi le chapitre a un exercice corrig
+ é (schéma de l'offre\, indicateurs)\, refais-le d'abord seul.\nFin de s
+ éance (10 min) : page fermée\, réponds aux « Questions du prof » des 
+ chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261215-e63@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261215T190000
+DTEND;TZID=Europe/Brussels:20261215T200000
+SUMMARY:Recherche documentaire (travail)
+DESCRIPTION:Bibliographie seule sur sa page (saut de page). Les annexes vie
+ nnent APRÈS la bibliographie.\nAnnexes : capture d'écran de la première
+  page de chaque source\, déclaration d'utilisation de l'IA\, tes prompts.
+ \nExporte en PDF et vérifie que la mise en page tient dans le fichier que
+  la prof recevra. Dépose sur la plateforme.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261215-e64@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261215T203000
+DTEND;TZID=Europe/Brussels:20261215T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 06 Le comparatif et le superlatif\, la règle complète… 
+ : de « 11. Texte : comparer des casques audio… » à « 12. Overrated /
+  underrated » (≈ 2 p.)\nPuis 15 min : phrases du syllabus de grammaire 
+ sur le même point (correctifs sur la plateforme). Attention au -s de la 3
+ e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261215-e65@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261215T213000
+DTEND;TZID=Europe/Brussels:20261215T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nMarketing ch. 02 Chapitre I. 
+ Le marketing management — séance 3…\nAnglais ch. 06 Le comparatif et 
+ le superlatif\, la règle complète…\nRappel J+7 (vu le 08/12) :\nMarket
+ ing ch. 01 Chapitre 1 : INTRO\nMarketing ch. 02 Chapitre I. Le marketing m
+ anagement — séance 3…\nNéerlandais ch. 02 Indicatif présent et règ
+ les d'orthographe\nNéerlandais ch. 03 Structure de la phrase : le verbe c
+ onjugué en 2e…\nAnglais ch. 05 Upgrader ses recommandations (connecteur
+ s…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261216-e66@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261216T173000
+DTEND;TZID=Europe/Brussels:20261216T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (15/12) :\nMarketing ch. 02 Chapitre I. Le marketing management — sé
+ ance 3…\nAnglais ch. 06 Le comparatif et le superlatif\, la règle compl
+ ète…\nPuis vérifie dans tes synthèses et note ce qui manquait dans le
+ s points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261216-e67@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261216T174500
+DTEND;TZID=Europe/Brussels:20261216T184500
+SUMMARY:Français : 1\,5 p.
+DESCRIPTION:Ch. 01 Séance 1 : intro : § « 5. Maîtriser l'orthographe (s
+ lide 9) » (≈ 1\,5 p.)\nPuis 20 min sur Learn : parcours guidé (obligat
+ oire\, 30 %) et QCM d'entraînement.\nFin de séance (10 min) : page ferm
+ ée\, réponds aux « Questions du prof » des chapitres vus\, puis corrig
+ e-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261216-e68@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261216T190000
+DTEND;TZID=Europe/Brussels:20261216T200000
+SUMMARY:Dynamique de groupe (rapport réflexif)
+DESCRIPTION:Relis le rapport réflexif « Moi dans le groupe » (06_ETUDES/
+ dynamique-de-groupe/travaux).\nVérifie la mention IA au début et à la f
+ in\, puis dépose-le sur la plateforme du cours (limite : lundi 21 décemb
+ re à minuit).
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261216-e69@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261216T203000
+DTEND;TZID=Europe/Brussels:20261216T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 07 Les temps du passé — simple past ou past continuous
+ … : de « 1. Poser une question au passé : les… » à « 3. Simple pa
+ st ou past continuous : la… » (≈ 2 p.)\nPuis 15 min : phrases du syll
+ abus de grammaire sur le même point (correctifs sur la plateforme). Atten
+ tion au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261216-e70@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261216T213000
+DTEND;TZID=Europe/Brussels:20261216T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nFrançais ch. 01 Séance 1 : 
+ intro\nAnglais ch. 07 Les temps du passé — simple past ou past continuo
+ us…\nRappel J+7 (vu le 09/12) :\nDistribution ch. 01 Introduction à la 
+ distribution\nAnglais ch. 05 Upgrader ses recommandations (connecteurs…\
+ nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261217-e71@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261217T173000
+DTEND;TZID=Europe/Brussels:20261217T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (16/12) :\nFrançais ch. 01 Séance 1 : intro\nAnglais ch. 07 Les temps
+  du passé — simple past ou past continuous…\nPuis vérifie dans tes s
+ ynthèses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261217-e72@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261217T174500
+DTEND;TZID=Europe/Brussels:20261217T184500
+SUMMARY:Logiciel d'édition : 6\,5 p.
+DESCRIPTION:Ch. 03 III. Coca Cola — images\, WordArt\, formes et zones de
+ … : de « 3. Formes automatiques et zones de texte » à « 6. Insertion
+  d'objets extérieurs » (≈ 2 p.)\nCh. 04 IV. Fondements du marketing 
+ — hiérarchisation\, styles… : de « 1. La hiérarchisation » à « 3
+ . Combiner styles et hiérarchisation » (≈ 1 p.)\nCh. 05 V. Corona — 
+ le publipostage : de « 1. Le publipostage » à « 2. Texte conditionnel 
+ » (≈ 1\,5 p.)\nCh. 06 VI. Bibliographie — Zotero : de « 1. Introduct
+ ion » à « 5. Créer une bibliographie » (≈ 2 p.)\nFin de séance (10
+  min) : page fermée\, réponds aux « Questions du prof » des chapitres 
+ vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261217-e73@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261217T190000
+DTEND;TZID=Europe/Brussels:20261217T200000
+SUMMARY:Distribution : 3\,5 p.
+DESCRIPTION:Ch. 02 Typologie de produit (1.2) et circuits de distribution
+ … : de « 2. Rappel — le schéma de la distribution » à « 5. Exerci
+ ce — « Quel circuit ? » (slide 21) » (≈ 3\,5 p.)\nSi le chapitre a 
+ un cas pratique\, refais-le avant de lire la correction.\nFin de séance (
+ 10 min) : page fermée\, réponds aux « Questions du prof » des chapitre
+ s vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261217-e74@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261217T203000
+DTEND;TZID=Europe/Brussels:20261217T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 07 Les temps du passé — simple past ou past continuous
+ … : § « 4. Exercice 5 p. 20 : simple past ou past continuous » (≈ 1
+ \,5 p.)\nPuis 15 min : phrases du syllabus de grammaire sur le même point
+  (correctifs sur la plateforme). Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261217-e75@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261217T213000
+DTEND;TZID=Europe/Brussels:20261217T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nLogiciel d'édition ch. 03 II
+ I. Coca Cola — images\, WordArt\, formes et zones de…\nLogiciel d'édi
+ tion ch. 04 IV. Fondements du marketing — hiérarchisation\, styles…\n
+ Logiciel d'édition ch. 05 V. Corona — le publipostage\nLogiciel d'édit
+ ion ch. 06 VI. Bibliographie — Zotero\nDistribution ch. 02 Typologie de 
+ produit (1.2) et circuits de distribution…\nAnglais ch. 07 Les temps du 
+ passé — simple past ou past continuous…\nRappel J+7 (vu le 10/12) :\n
+ Droit ch. 01 Notion de droit et sources du droit\nDroit ch. 02 Les trois c
+ odes et la recherche d'un article\nLogiciel d'édition ch. 01 I. Tendances
+  marketing — mise en forme des caractères…\nLogiciel d'édition ch. 0
+ 2 II. Oxfam — en-tête et pied de page\, marges\, saut de…\nLogiciel d
+ 'édition ch. 03 III. Coca Cola — images\, WordArt\, formes et zones de
+ …\nAnglais ch. 05 Upgrader ses recommandations (connecteurs…\nPuis vé
+ rifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261218-e76@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261218T173000
+DTEND;TZID=Europe/Brussels:20261218T174500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (17/12) :\nLogiciel d'édition ch. 03 III. Coca Cola — images\, WordA
+ rt\, formes et zones de…\nLogiciel d'édition ch. 04 IV. Fondements du m
+ arketing — hiérarchisation\, styles…\nLogiciel d'édition ch. 05 V. C
+ orona — le publipostage\nLogiciel d'édition ch. 06 VI. Bibliographie 
+ — Zotero\nDistribution ch. 02 Typologie de produit (1.2) et circuits de 
+ distribution…\nAnglais ch. 07 Les temps du passé — simple past ou pas
+ t continuous…\nPuis vérifie dans tes synthèses et note ce qui manquait
+  dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261218-e77@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261218T174500
+DTEND;TZID=Europe/Brussels:20261218T184500
+SUMMARY:Actualité économique : 5 p.
+DESCRIPTION:Ch. 01 PESTEL — Le macro-environnement : de « 3. Exercice en
+  classe : « L'inflation belge » » à « 7. L'environnement technologiqu
+ e (slide 8) » (≈ 5 p.)\nFin de séance (10 min) : page fermée\, répon
+ ds aux « Questions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261218-e78@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261218T190000
+DTEND;TZID=Europe/Brussels:20261218T200000
+SUMMARY:Marketing : 5\,5 p.
+DESCRIPTION:Ch. 02 Chapitre I. Le marketing management — séance 3… : d
+ e « 1. Qu'est-ce que le marketing ? » à « 8. Quiz Learn — « QUIZZ c
+ hapitre 1… » (≈ 5 p.)\nCh. 03 Chapitre 2 — L'environnement : § « 
+ Pourquoi analyser l'environnement (slide 2) » (≈ 0\,5 p.)\nSi le chapit
+ re a un exercice corrigé (schéma de l'offre\, indicateurs)\, refais-le d
+ 'abord seul.\nFin de séance (10 min) : page fermée\, réponds aux « Que
+ stions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261218-e79@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261218T203000
+DTEND;TZID=Europe/Brussels:20261218T213000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 07 Les temps du passé — simple past ou past continuous
+ … : de « 5. Exercice 2 p. 19 : le simple past avec… » à « 6. Situa
+ tion 2 : les difficultés d'un… » (≈ 1\,5 p.)\nPuis 15 min : phrases 
+ du syllabus de grammaire sur le même point (correctifs sur la plateforme)
+ . Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261218-e80@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261218T213000
+DTEND;TZID=Europe/Brussels:20261218T214500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nActualité économique ch. 01
+  PESTEL — Le macro-environnement\nMarketing ch. 02 Chapitre I. Le market
+ ing management — séance 3…\nMarketing ch. 03 Chapitre 2 — L'environ
+ nement\nAnglais ch. 07 Les temps du passé — simple past ou past continu
+ ous…\nRappel J+7 (vu le 11/12) :\nActualité économique ch. 00 Introduc
+ tion à l'économie\nActualité économique ch. 01 PESTEL — Le macro-env
+ ironnement\nMarketing ch. 02 Chapitre I. Le marketing management — séan
+ ce 3…\nAnglais ch. 05 Upgrader ses recommandations (connecteurs…\nAngl
+ ais ch. 06 Le comparatif et le superlatif\, la règle complète…\nPuis v
+ érifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261218-dl0@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:REMISE : travail de recherche documentaire (plateforme)
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261218-dl1@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Actualité économique : présentation ce jour-là ? À vérifier
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261219-e81@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261219T090000
+DTEND;TZID=Europe/Brussels:20261219T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (18/12) :\nActualité économique ch. 01 PESTEL — Le macro-environnem
+ ent\nMarketing ch. 02 Chapitre I. Le marketing management — séance 3…
+ \nMarketing ch. 03 Chapitre 2 — L'environnement\nAnglais ch. 07 Les temp
+ s du passé — simple past ou past continuous…\nPuis vérifie dans tes 
+ synthèses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261219-e82@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261219T092000
+DTEND;TZID=Europe/Brussels:20261219T123000
+SUMMARY:Droit : 14\,5 p.
+DESCRIPTION:Ch. 02 Les trois codes et la recherche d'un article : de « 8. 
+ Exercice 4 — la période d'essai dans un… » à « 10. Exercice 6 — 
+ l'assurance solde restant… » (≈ 2 p.)\nCh. 03 Se repérer dans le Cod
+ e civil · Titre I Les personnes… : de « 1. Se repérer dans le Code ci
+ vil » à « 3. Chapitre 2 : la filiation » (≈ 9\,5 p.)\nCh. 04 Noms et
+  prénoms · autorité parentale · obligations… : de « 1. Chapitre 3 :
+  le nom de famille » à « 2. Le prénom » (≈ 3 p.)\nFin de séance (1
+ 0 min) : page fermée\, réponds aux « Questions du prof » des chapitres
+  vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261219-e83@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261219T140000
+DTEND;TZID=Europe/Brussels:20261219T170000
+SUMMARY:Distribution : 20 p.
+DESCRIPTION:Ch. 02 Typologie de produit (1.2) et circuits de distribution
+ … : de « 7. Résumé — les trois circuits comparés… » à « 8. Ca
+ se studies — la méthode en trois étapes » (≈ 1\,5 p.)\nCh. 03 Les c
+ ircuits selon la longueur (2.1.1) — direct… : de « 0. Ouverture — l
+ e rappel du schéma » à « 4. Le circuit indirect long » (≈ 7\,5 p.)\
+ nCh. 04 Choisir le bon circuit (2.1.2) — les trois familles de… : de 
+ « 0. Le principe — trois dimensions mises… » à « 7. Case study 3 
+ — Verrerie du Val (corrigé… » (≈ 9\,5 p.)\nCh. 05 Les canaux de di
+ stribution (2.2) — définition\, choix… : de « 0. Rappel — les circ
+ uits » à « 2. La définition du canal » (≈ 1\,5 p.)\nSi le chapitre 
+ a un cas pratique\, refais-le avant de lire la correction.\nFin de séance
+  (10 min) : page fermée\, réponds aux « Questions du prof » des chapit
+ res vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261219-e84@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261219T173000
+DTEND;TZID=Europe/Brussels:20261219T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 07 Les temps du passé — simple past ou past continuous
+ … : § « 7. Vocabulaire de la séance » (≈ 0\,5 p.)\nCh. 08 Partager
+  un logement — les règles en quatre cases… : § « 1. Mise en route :
+  partager sa chambre » (≈ 1 p.)\nPuis 15 min : phrases du syllabus de g
+ rammaire sur le même point (correctifs sur la plateforme). Attention au -
+ s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261219-e85@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261219T183000
+DTEND;TZID=Europe/Brussels:20261219T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nDroit ch. 02 Les trois codes 
+ et la recherche d'un article\nDroit ch. 03 Se repérer dans le Code civil 
+ · Titre I Les personnes…\nDroit ch. 04 Noms et prénoms · autorité pa
+ rentale · obligations…\nDistribution ch. 02 Typologie de produit (1.2) 
+ et circuits de distribution…\nDistribution ch. 03 Les circuits selon la 
+ longueur (2.1.1) — direct…\nDistribution ch. 04 Choisir le bon circuit
+  (2.1.2) — les trois familles de…\nDistribution ch. 05 Les canaux de d
+ istribution (2.2) — définition\, choix…\nAnglais ch. 07 Les temps du 
+ passé — simple past ou past continuous…\nAnglais ch. 08 Partager un l
+ ogement — les règles en quatre cases…\nRappel J+7 (vu le 12/12) :\nMa
+ thématiques : les formules et la méthode de la séance\nNéerlandais ch.
+  03 Structure de la phrase : le verbe conjugué en 2e…\nNéerlandais ch.
+  04 Synthèse de la structure de la phrase\, Zinsbouw 2 et 3…\nNéerland
+ ais ch. 05 Spreek je Nederlands ? Les pays et les langues\, ZIJN +…\nNé
+ erlandais ch. 06 Les mots interrogatifs (structure de la question…\nAngl
+ ais ch. 06 Le comparatif et le superlatif\, la règle complète…\nPuis v
+ érifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261220-e86@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261220T090000
+DTEND;TZID=Europe/Brussels:20261220T091500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (19/12) :\nDroit ch. 02 Les trois codes et la recherche d'un article\nD
+ roit ch. 03 Se repérer dans le Code civil · Titre I Les personnes…\nDr
+ oit ch. 04 Noms et prénoms · autorité parentale · obligations…\nDist
+ ribution ch. 02 Typologie de produit (1.2) et circuits de distribution…\
+ nDistribution ch. 03 Les circuits selon la longueur (2.1.1) — direct…\
+ nDistribution ch. 04 Choisir le bon circuit (2.1.2) — les trois familles
+  de…\nDistribution ch. 05 Les canaux de distribution (2.2) — définiti
+ on\, choix…\nAnglais ch. 07 Les temps du passé — simple past ou past 
+ continuous…\nAnglais ch. 08 Partager un logement — les règles en quat
+ re cases…\nPuis vérifie dans tes synthèses et note ce qui manquait dan
+ s les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261220-e87@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261220T091500
+DTEND;TZID=Europe/Brussels:20261220T114500
+SUMMARY:Examen blanc de la semaine
+DESCRIPTION:Page fermée\, 2 h : mélange les « Questions du prof » et le
+ s « À retenir par cœur » de ces chapitres :\nDistribution ch. 01 Intro
+ duction à la distribution\nDistribution ch. 02 Typologie de produit (1.2)
+  et circuits de distribution…\nDroit ch. 02 Les trois codes et la recher
+ che d'un article\nMarketing ch. 02 Chapitre I. Le marketing management —
+  séance 3…\nFrançais ch. 01 Séance 1 : intro\nLogiciel d'édition ch.
+  03 III. Coca Cola — images\, WordArt\, formes et zones de…\nLogiciel 
+ d'édition ch. 04 IV. Fondements du marketing — hiérarchisation\, style
+ s…\nLogiciel d'édition ch. 05 V. Corona — le publipostage\nLogiciel d
+ 'édition ch. 06 VI. Bibliographie — Zotero\nActualité économique ch. 
+ 01 PESTEL — Le macro-environnement\nMarketing ch. 03 Chapitre 2 — L'en
+ vironnement\nDroit ch. 03 Se repérer dans le Code civil · Titre I Les pe
+ rsonnes…\nDroit ch. 04 Noms et prénoms · autorité parentale · obliga
+ tions…\nDistribution ch. 03 Les circuits selon la longueur (2.1.1) — d
+ irect…\nDistribution ch. 04 Choisir le bon circuit (2.1.2) — les trois
+  familles de…\nDistribution ch. 05 Les canaux de distribution (2.2) — 
+ définition\, choix…\nPuis 30 min de correction. Les erreurs vont dans l
+ es points faibles.\nAprès-midi libre : tu souffles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261220-e88@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261220T120000
+DTEND;TZID=Europe/Brussels:20261220T130000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 08 Partager un logement — les règles en quatre cases… 
+ : de « 3. Vos propres règles : le logement de ton… » à « 4. La corr
+ ection en commun » (≈ 1 p.)\nPuis 15 min : phrases du syllabus de gramm
+ aire sur le même point (correctifs sur la plateforme). Attention au -s de
+  la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261221-e89@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261221T090000
+DTEND;TZID=Europe/Brussels:20261221T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (20/12) :\nAnglais ch. 08 Partager un logement — les règles en quatr
+ e cases…\nPuis vérifie dans tes synthèses et note ce qui manquait dans
+  les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261221-e90@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261221T092000
+DTEND;TZID=Europe/Brussels:20261221T123000
+SUMMARY:Mathématiques (2/3)
+DESCRIPTION:C. Retour sur investissement : ROI\, payback\, ROMI\, point mor
+ t (slides ch. 3 ROI).\nExercices du syllabus de la partie C\, puis vérifi
+ e avec le correctif détaillé sur HELMo Learn.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261221-e91@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261221T140000
+DTEND;TZID=Europe/Brussels:20261221T170000
+SUMMARY:Marketing : 18 p.
+DESCRIPTION:Ch. 03 Chapitre 2 — L'environnement : de « 3. L'environnemen
+ t » à « Compétence clé 3 — La définition du marché… » (≈ 6\,
+ 5 p.)\nCh. 04 Chapitre 2 — L'environnement\, le cours oral : macro /… 
+ : de « 1. Pourquoi étudier l'environnement ? » à « 5. Tes notes de pr
+ éparation (notes de Raji)… » (≈ 7\,5 p.)\nCh. 05 Autoformation 3 —
+  Compétence clé 2 (offre vs demande)… : de « 1. Les 4 étapes de la c
+ ompétence (slide 1 du… » à « 4. Compétence clé 4 — Le schéma de
+  l'offre… » (≈ 4 p.)\nSi le chapitre a un exercice corrigé (schéma 
+ de l'offre\, indicateurs)\, refais-le d'abord seul.\nFin de séance (10 mi
+ n) : page fermée\, réponds aux « Questions du prof » des chapitres vus
+ \, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261221-e92@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261221T173000
+DTEND;TZID=Europe/Brussels:20261221T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 08 Partager un logement — les règles en quatre cases… 
+ : de « 5. La théorie dans le syllabus : chapitre… » à « 6. Vocabula
+ ire de la séance » (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de g
+ rammaire sur le même point (correctifs sur la plateforme). Attention au -
+ s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261221-e93@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261221T183000
+DTEND;TZID=Europe/Brussels:20261221T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nMathématiques : les formules
+  et la méthode de la séance\nMarketing ch. 03 Chapitre 2 — L'environne
+ ment\nMarketing ch. 04 Chapitre 2 — L'environnement\, le cours oral : ma
+ cro /…\nMarketing ch. 05 Autoformation 3 — Compétence clé 2 (offre v
+ s demande)…\nAnglais ch. 08 Partager un logement — les règles en quat
+ re cases…\nRappel J+7 (vu le 14/12) :\nDistribution ch. 01 Introduction 
+ à la distribution\nDistribution ch. 02 Typologie de produit (1.2) et circ
+ uits de distribution…\nDroit ch. 02 Les trois codes et la recherche d'un
+  article\nAnglais ch. 06 Le comparatif et le superlatif\, la règle compl
+ ète…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261221-dl0@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:REMISE : rapport réflexif de dynamique de groupe (minuit)
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261222-e94@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261222T090000
+DTEND;TZID=Europe/Brussels:20261222T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (21/12) :\nMathématiques : les formules et la méthode de la séance\n
+ Marketing ch. 03 Chapitre 2 — L'environnement\nMarketing ch. 04 Chapitre
+  2 — L'environnement\, le cours oral : macro /…\nMarketing ch. 05 Auto
+ formation 3 — Compétence clé 2 (offre vs demande)…\nAnglais ch. 08 P
+ artager un logement — les règles en quatre cases…\nPuis vérifie dans
+  tes synthèses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261222-e95@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261222T092000
+DTEND;TZID=Europe/Brussels:20261222T123000
+SUMMARY:Statistiques (2/3)
+DESCRIPTION:Ch. 03 La médiane — série brute\, variable discrète\, vari
+ able… : de « 1. Le schéma du cours : brute\, puis… » à « 6. La pr
+ opriété de la médiane » (≈ 5\,5 p.)\nCh. 04 La moyenne arithmétique
+  — série brute\, variable… : de « 1. Rappel : les deux premiers para
+ mètres » à « 9. Suite annoncée » (≈ 4\,5 p.)\nCh. 05 Exercice type
+  examen — tous les paramètres sur une… : § « 1. Le principe de la s
+ éance » (≈ 0\,5 p.)\nRefais les exercices du chapitre sans regarder la
+  correction\, calculatrice en main.\nFin de séance (10 min) : page fermé
+ e\, réponds aux « Questions du prof » des chapitres vus\, puis corrige-
+ toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261222-e96@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261222T140000
+DTEND;TZID=Europe/Brussels:20261222T170000
+SUMMARY:Néerlandais : 24 p.
+DESCRIPTION:Ch. 06 Les mots interrogatifs (structure de la question… : de
+  « 6. Spreken 15 — interroger son partenaire… » à « 8. Vocabulaire
+  du cours » (≈ 4 p.)\nCh. 07 Au téléphone (U spreekt met\, Mag ik)\, 
+ l'âge\, Hoeveel… : de « 1. Au téléphone : U spreekt met… (syllabus
+ … » à « 8. Vocabulaire du cours » (≈ 3\,5 p.)\nCh. 08 Hoofdstuk 4 
+ : la date (Oefenen 8 : op\, in\, thuis… : de « 1. Oefenen 8 — traduir
+ e des phrases avec un… » à « 8. Vocabulaire du cours » (≈ 9 p.)\nC
+ h. 09 Les démonstratifs (deze\, die\, dit\, dat)\, Oefenen 6 et… : de 
+ « 1. Les déterminants démonstratifs : deze… » à « 7. B — Complé
+ ment de temps : la date… » (≈ 7\,5 p.)\nRefais les Oefenen du syllabu
+ s cités dans le chapitre\, page fermée\, puis vérifie.\nFin de séance 
+ (10 min) : page fermée\, réponds aux « Questions du prof » des chapitr
+ es vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261222-e97@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261222T173000
+DTEND;TZID=Europe/Brussels:20261222T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 09 Les règles au travail (obligation\, nécessité\, absen
+ ce… : § « Partie A · séance du 18/11 » (≈ 4 p.)\nPuis 15 min : ph
+ rases du syllabus de grammaire sur le même point (correctifs sur la plate
+ forme). Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261222-e98@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261222T183000
+DTEND;TZID=Europe/Brussels:20261222T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nStatistiques ch. 03 La média
+ ne — série brute\, variable discrète\, variable…\nStatistiques ch. 0
+ 4 La moyenne arithmétique — série brute\, variable…\nStatistiques ch
+ . 05 Exercice type examen — tous les paramètres sur une…\nNéerlandai
+ s ch. 06 Les mots interrogatifs (structure de la question…\nNéerlandais
+  ch. 07 Au téléphone (U spreekt met\, Mag ik)\, l'âge\, Hoeveel…\nNé
+ erlandais ch. 08 Hoofdstuk 4 : la date (Oefenen 8 : op\, in\, thuis…\nN
+ éerlandais ch. 09 Les démonstratifs (deze\, die\, dit\, dat)\, Oefenen 6
+  et…\nAnglais ch. 09 Les règles au travail (obligation\, nécessité\, 
+ absence…\nRappel J+7 (vu le 15/12) :\nMarketing ch. 02 Chapitre I. Le ma
+ rketing management — séance 3…\nAnglais ch. 06 Le comparatif et le su
+ perlatif\, la règle complète…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261223-e99@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261223T090000
+DTEND;TZID=Europe/Brussels:20261223T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (22/12) :\nStatistiques ch. 03 La médiane — série brute\, variable 
+ discrète\, variable…\nStatistiques ch. 04 La moyenne arithmétique — 
+ série brute\, variable…\nStatistiques ch. 05 Exercice type examen — t
+ ous les paramètres sur une…\nNéerlandais ch. 06 Les mots interrogatifs
+  (structure de la question…\nNéerlandais ch. 07 Au téléphone (U spree
+ kt met\, Mag ik)\, l'âge\, Hoeveel…\nNéerlandais ch. 08 Hoofdstuk 4 : 
+ la date (Oefenen 8 : op\, in\, thuis…\nNéerlandais ch. 09 Les démonstr
+ atifs (deze\, die\, dit\, dat)\, Oefenen 6 et…\nAnglais ch. 09 Les règl
+ es au travail (obligation\, nécessité\, absence…\nPuis vérifie dans t
+ es synthèses et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261223-e100@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261223T092000
+DTEND;TZID=Europe/Brussels:20261223T123000
+SUMMARY:Actualité économique : 15 p.
+DESCRIPTION:Ch. 01 PESTEL — Le macro-environnement : de « 8. L'environne
+ ment naturel (écologique)… » à « 10. Rappel — la méthode (slide 1
+ 1) » (≈ 1 p.)\nCh. 02 Agents et circuit économiques : de « 1. Introdu
+ ction (slide 2) » à « 15. Le parcours en ligne (fin de cours) » (≈ 9
+ \,5 p.)\nCh. 03 La démographie : de « 1. Pourquoi la démographie sert a
+ u marketing » à « 14. L'outil démographique : la pyramide des… » (
+ ≈ 4\,5 p.)\nExercice type examen : dossier SHEIN (acteurs\, rôles\, cat
+ égories\, flux réels et monétaires) + calcul d'évolution d'une populat
+ ion.\nFin de séance (10 min) : page fermée\, réponds aux « Questions d
+ u prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261223-e101@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261223T140000
+DTEND;TZID=Europe/Brussels:20261223T170000
+SUMMARY:Français : 4 p.
+DESCRIPTION:Ch. 02 Natures et Fonctions : de « 1. Natures » à « 2. Fonc
+ tions » (≈ 4 p.)\nPuis 20 min sur Learn : parcours guidé (obligatoire\
+ , 30 %) et QCM d'entraînement.\nFin de séance (10 min) : page fermée\, 
+ réponds aux « Questions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261223-e102@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261223T173000
+DTEND;TZID=Europe/Brussels:20261223T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Reprends le dernier chapitre vu : questions et phrases en situa
+ tion.\nPuis 15 min : phrases du syllabus de grammaire sur le même point (
+ correctifs sur la plateforme). Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261223-e103@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261223T183000
+DTEND;TZID=Europe/Brussels:20261223T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nActualité économique ch. 01
+  PESTEL — Le macro-environnement\nActualité économique ch. 02 Agents e
+ t circuit économiques\nActualité économique ch. 03 La démographie\nFra
+ nçais ch. 02 Natures et Fonctions\nRappel J+7 (vu le 16/12) :\nFrançais 
+ ch. 01 Séance 1 : intro\nAnglais ch. 07 Les temps du passé — simple pa
+ st ou past continuous…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261224-e104@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261224T090000
+DTEND;TZID=Europe/Brussels:20261224T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (23/12) :\nActualité économique ch. 01 PESTEL — Le macro-environnem
+ ent\nActualité économique ch. 02 Agents et circuit économiques\nActuali
+ té économique ch. 03 La démographie\nFrançais ch. 02 Natures et Foncti
+ ons\nPuis vérifie dans tes synthèses et note ce qui manquait dans les po
+ ints faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261224-e105@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261224T092000
+DTEND;TZID=Europe/Brussels:20261224T123000
+SUMMARY:Marketing : 15\,5 p.
+DESCRIPTION:Ch. 05 Autoformation 3 — Compétence clé 2 (offre vs demande
+ )… : de « 5. Exercices drill café (PDF « Exe type QCM… » à « 7. 
+ Ressource de l'autoformation : l'émission… » (≈ 2\,5 p.)\nCh. 06 Cor
+ rection du fil rouge « Environnement – Exercice 1 »… : de « 1. Corr
+ ection du fil rouge « Environnement –… » à « 3. Le concurrent indi
+ rect\, plus dangereux… » (≈ 5\,5 p.)\nCh. 07 Chapitre 3 — Connaîtr
+ e les marchés : définir le marché… : de « Partie A — Définir le m
+ arché (PPT « intro… » à « Partie B — Analyser le marché : les…
+  » (≈ 4\,5 p.)\nCh. 08 Chapitre 4 — Diagnostic SWOT (analyse externe\
+ , analyse… : de « Plan du chapitre » à « 4.4 Du diagnostic à la str
+ atégie (slide 11) » (≈ 2\,5 p.)\nCh. 09 Analyse de marché — correct
+ ion de la structure de… : § « 1. Rappel : définir le marché » (≈ 
+ 0\,5 p.)\nSi le chapitre a un exercice corrigé (schéma de l'offre\, indi
+ cateurs)\, refais-le d'abord seul.\nFin de séance (10 min) : page fermée
+ \, réponds aux « Questions du prof » des chapitres vus\, puis corrige-t
+ oi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261224-e106@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261224T140000
+DTEND;TZID=Europe/Brussels:20261224T150000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 09 Les règles au travail (obligation\, nécessité\, absen
+ ce… : de « Partie B · séance du 19/11 : écrire le… » à « 7. La 
+ théorie dans le syllabus : chapitre 11… » (≈ 1 p.)\nPuis 15 min : ph
+ rases du syllabus de grammaire sur le même point (correctifs sur la plate
+ forme). Attention au -s de la 3e personne.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261224-e107@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261224T150000
+DTEND;TZID=Europe/Brussels:20261224T151500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nMarketing ch. 05 Autoformatio
+ n 3 — Compétence clé 2 (offre vs demande)…\nMarketing ch. 06 Correct
+ ion du fil rouge « Environnement – Exercice 1 »…\nMarketing ch. 07 C
+ hapitre 3 — Connaître les marchés : définir le marché…\nMarketing 
+ ch. 08 Chapitre 4 — Diagnostic SWOT (analyse externe\, analyse…\nMarke
+ ting ch. 09 Analyse de marché — correction de la structure de…\nAngla
+ is ch. 09 Les règles au travail (obligation\, nécessité\, absence…\nR
+ appel J+7 (vu le 17/12) :\nLogiciel d'édition ch. 03 III. Coca Cola — i
+ mages\, WordArt\, formes et zones de…\nLogiciel d'édition ch. 04 IV. Fo
+ ndements du marketing — hiérarchisation\, styles…\nLogiciel d'éditio
+ n ch. 05 V. Corona — le publipostage\nLogiciel d'édition ch. 06 VI. Bib
+ liographie — Zotero\nDistribution ch. 02 Typologie de produit (1.2) et c
+ ircuits de distribution…\nAnglais ch. 07 Les temps du passé — simple 
+ past ou past continuous…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261226-e108@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261226T090000
+DTEND;TZID=Europe/Brussels:20261226T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (24/12) :\nMarketing ch. 05 Autoformation 3 — Compétence clé 2 (off
+ re vs demande)…\nMarketing ch. 06 Correction du fil rouge « Environneme
+ nt – Exercice 1 »…\nMarketing ch. 07 Chapitre 3 — Connaître les ma
+ rchés : définir le marché…\nMarketing ch. 08 Chapitre 4 — Diagnosti
+ c SWOT (analyse externe\, analyse…\nMarketing ch. 09 Analyse de marché 
+ — correction de la structure de…\nAnglais ch. 09 Les règles au travai
+ l (obligation\, nécessité\, absence…\nPuis vérifie dans tes synthèse
+ s et note ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261226-e109@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261226T092000
+DTEND;TZID=Europe/Brussels:20261226T123000
+SUMMARY:Distribution : 21 p.
+DESCRIPTION:Ch. 05 Les canaux de distribution (2.2) — définition\, choix
+ … : de « 3. Choisir ses canaux » à « 6. Le commerce ambulant » (≈
+  9 p.)\nCh. 06 Le canal Internet (2.2\, suite) — site en son nom… : de
+  « 0. Rappel — on est dans les canaux » à « 11. L'influenceur : de l
+ a promotion\, pas de… » (≈ 6 p.)\nCh. 07 Les canaux selon le format (
+ 2.2\, suite) — commerce de… : de « 0. Rappel — méthode de vente et
+  format » à « 9. L'hyper spécialiste » (≈ 6 p.)\nSi le chapitre a u
+ n cas pratique\, refais-le avant de lire la correction.\nFin de séance (1
+ 0 min) : page fermée\, réponds aux « Questions du prof » des chapitres
+  vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261226-e110@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261226T140000
+DTEND;TZID=Europe/Brussels:20261226T170000
+SUMMARY:Logiciel d'édition : examen blanc BELNATURA
+DESCRIPTION:Examen blanc : refais l'exercice de synthèse BELNATURA depuis 
+ le texte brut\, chrono 2 h.\nPuis compare avec le corrigé (style classiqu
+ e) : styles\, colonnes\, tabulations\, tableau\, publipostage. Note chaque
+  écart.\nC'est le format de l'examen : reproduire le même document\, le 
+ plus vite possible.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261226-e111@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261226T173000
+DTEND;TZID=Europe/Brussels:20261226T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 09 Les règles au travail (obligation\, nécessité\, absen
+ ce… : § « 8. Vocabulaire des deux séances » (≈ 0\,5 p.)\nCh. 10 Si
+ tuation 1\, la journée chaotique de Leonardo… : § « 1. Échauffement 
+ : une semaine chaotique » (≈ 1 p.)\nPuis 15 min : phrases du syllabus d
+ e grammaire sur le même point (correctifs sur la plateforme). Attention a
+ u -s de la 3e personne.\nOral (30 %) : pose des questions sur des habitude
+ s d'achat au présent et au passé\, puis présente les réussites d'une e
+ ntreprise au present perfect\, à voix haute.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261226-e112@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261226T183000
+DTEND;TZID=Europe/Brussels:20261226T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nDistribution ch. 05 Les canau
+ x de distribution (2.2) — définition\, choix…\nDistribution ch. 06 Le
+  canal Internet (2.2\, suite) — site en son nom…\nDistribution ch. 07 
+ Les canaux selon le format (2.2\, suite) — commerce de…\nAnglais ch. 0
+ 9 Les règles au travail (obligation\, nécessité\, absence…\nAnglais c
+ h. 10 Situation 1\, la journée chaotique de Leonardo…\nRappel J+7 (vu l
+ e 19/12) :\nDroit ch. 02 Les trois codes et la recherche d'un article\nDro
+ it ch. 03 Se repérer dans le Code civil · Titre I Les personnes…\nDroi
+ t ch. 04 Noms et prénoms · autorité parentale · obligations…\nDistri
+ bution ch. 02 Typologie de produit (1.2) et circuits de distribution…\nD
+ istribution ch. 03 Les circuits selon la longueur (2.1.1) — direct…\nD
+ istribution ch. 04 Choisir le bon circuit (2.1.2) — les trois familles d
+ e…\nDistribution ch. 05 Les canaux de distribution (2.2) — définition
+ \, choix…\nAnglais ch. 07 Les temps du passé — simple past ou past co
+ ntinuous…\nAnglais ch. 08 Partager un logement — les règles en quatre
+  cases…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261227-e113@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261227T090000
+DTEND;TZID=Europe/Brussels:20261227T091500
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (26/12) :\nDistribution ch. 05 Les canaux de distribution (2.2) — dé
+ finition\, choix…\nDistribution ch. 06 Le canal Internet (2.2\, suite) 
+ — site en son nom…\nDistribution ch. 07 Les canaux selon le format (2.
+ 2\, suite) — commerce de…\nAnglais ch. 09 Les règles au travail (obli
+ gation\, nécessité\, absence…\nAnglais ch. 10 Situation 1\, la journé
+ e chaotique de Leonardo…\nPuis vérifie dans tes synthèses et note ce q
+ ui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261227-e114@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261227T091500
+DTEND;TZID=Europe/Brussels:20261227T114500
+SUMMARY:Examen blanc de la semaine
+DESCRIPTION:Page fermée\, 2 h : mélange les « Questions du prof » et le
+ s « À retenir par cœur » de ces chapitres :\nMathématiques : les form
+ ules et la méthode de la séance\nMarketing ch. 03 Chapitre 2 — L'envir
+ onnement\nMarketing ch. 04 Chapitre 2 — L'environnement\, le cours oral 
+ : macro /…\nMarketing ch. 05 Autoformation 3 — Compétence clé 2 (off
+ re vs demande)…\nStatistiques ch. 03 La médiane — série brute\, vari
+ able discrète\, variable…\nStatistiques ch. 04 La moyenne arithmétique
+  — série brute\, variable…\nStatistiques ch. 05 Exercice type examen 
+ — tous les paramètres sur une…\nNéerlandais ch. 06 Les mots interrog
+ atifs (structure de la question…\nNéerlandais ch. 07 Au téléphone (U 
+ spreekt met\, Mag ik)\, l'âge\, Hoeveel…\nNéerlandais ch. 08 Hoofdstuk
+  4 : la date (Oefenen 8 : op\, in\, thuis…\nNéerlandais ch. 09 Les dém
+ onstratifs (deze\, die\, dit\, dat)\, Oefenen 6 et…\nActualité économi
+ que ch. 01 PESTEL — Le macro-environnement\nActualité économique ch. 0
+ 2 Agents et circuit économiques\nActualité économique ch. 03 La démogr
+ aphie\nFrançais ch. 02 Natures et Fonctions\nMarketing ch. 06 Correction 
+ du fil rouge « Environnement – Exercice 1 »…\nMarketing ch. 07 Chapi
+ tre 3 — Connaître les marchés : définir le marché…\nMarketing ch. 
+ 08 Chapitre 4 — Diagnostic SWOT (analyse externe\, analyse…\nMarketing
+  ch. 09 Analyse de marché — correction de la structure de…\nDistribut
+ ion ch. 05 Les canaux de distribution (2.2) — définition\, choix…\nDi
+ stribution ch. 06 Le canal Internet (2.2\, suite) — site en son nom…\n
+ Distribution ch. 07 Les canaux selon le format (2.2\, suite) — commerce 
+ de…\nPuis 30 min de correction. Les erreurs vont dans les points faibles
+ .\nAprès-midi libre : tu souffles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261227-e115@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261227T120000
+DTEND;TZID=Europe/Brussels:20261227T130000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 10 Situation 1\, la journée chaotique de Leonardo… : de 
+ « 3. Pourquoi ces temps-là : l'explication du… » à « 5. Fin du cour
+ s » (≈ 1\,5 p.)\nPuis 15 min : phrases du syllabus de grammaire sur le 
+ même point (correctifs sur la plateforme). Attention au -s de la 3e perso
+ nne.\nOral (30 %) : pose des questions sur des habitudes d'achat au prése
+ nt et au passé\, puis présente les réussites d'une entreprise au presen
+ t perfect\, à voix haute.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261228-e116@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261228T090000
+DTEND;TZID=Europe/Brussels:20261228T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (27/12) :\nAnglais ch. 10 Situation 1\, la journée chaotique de Leonar
+ do…\nPuis vérifie dans tes synthèses et note ce qui manquait dans les 
+ points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261228-e117@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261228T092000
+DTEND;TZID=Europe/Brussels:20261228T123000
+SUMMARY:Néerlandais : 25 p.
+DESCRIPTION:Ch. 09 Les démonstratifs (deze\, die\, dit\, dat)\, Oefenen 6 
+ et… : § « 8. Vocabulaire du cours » (≈ 1 p.)\nCh. 10 Les pronoms pe
+ rsonnels compléments et les traductions… : de « 1. Les pronoms personn
+ els sujets et… » à « 6. Vocabulaire du cours » (≈ 8 p.)\nCh. 11 Ho
+ ofdstuk 5 B : Wat zijn je hobby's ? Dire « aimer »… : de « 1. À l'ex
+ amen : une phrase sur ce que tu… » à « 10. Vocabulaire du cours » (
+ ≈ 8\,5 p.)\nCh. 12 Hoofdstuk 6 : Je familie. La belle-famille et l'arbre
+ … : de « 0. Les objectifs du Hoofdstuk 6 (syllabus p.… » à « 8. Oe
+ fenen 3 : Zet in het meervoud (p. 202)… » (≈ 7\,5 p.)\nRefais les Oef
+ enen du syllabus cités dans le chapitre\, page fermée\, puis vérifie.\n
+ Fin de séance (10 min) : page fermée\, réponds aux « Questions du prof
+  » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261228-e118@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261228T140000
+DTEND;TZID=Europe/Brussels:20261228T170000
+SUMMARY:Droit : 14\,5 p.
+DESCRIPTION:Ch. 04 Noms et prénoms · autorité parentale · obligations
+ … : de « 3. Changer de nom ou de prénom » à « 6. Chapitre 5 : le co
+ uple — l'union libre et… » (≈ 8 p.)\nCh. 05 Le testament · le mari
+ age et les régimes matrimoniaux… : de « 1. Où chercher : l'ancien ou 
+ le nouveau Code… » à « 5. Le divorce » (≈ 6\,5 p.)\nFin de séance
+  (10 min) : page fermée\, réponds aux « Questions du prof » des chapit
+ res vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261228-e119@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261228T173000
+DTEND;TZID=Europe/Brussels:20261228T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 11 Les réussites d'une entreprise (company achievements)
+ … : de « 1. Les auxiliaires de mode : la méthode du… » à « 2. Les
+  auxiliaires de mode à l'oral : une… » (≈ 2 p.)\nPuis 15 min : phras
+ es du syllabus de grammaire sur le même point (correctifs sur la platefor
+ me). Attention au -s de la 3e personne.\nOral (30 %) : pose des questions 
+ sur des habitudes d'achat au présent et au passé\, puis présente les r
+ éussites d'une entreprise au present perfect\, à voix haute.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261228-e120@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261228T183000
+DTEND;TZID=Europe/Brussels:20261228T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nNéerlandais ch. 09 Les démo
+ nstratifs (deze\, die\, dit\, dat)\, Oefenen 6 et…\nNéerlandais ch. 10 
+ Les pronoms personnels compléments et les traductions…\nNéerlandais ch
+ . 11 Hoofdstuk 5 B : Wat zijn je hobby's ? Dire « aimer »…\nNéerlanda
+ is ch. 12 Hoofdstuk 6 : Je familie. La belle-famille et l'arbre…\nDroit 
+ ch. 04 Noms et prénoms · autorité parentale · obligations…\nDroit ch
+ . 05 Le testament · le mariage et les régimes matrimoniaux…\nAnglais c
+ h. 11 Les réussites d'une entreprise (company achievements)…\nRappel J+
+ 7 (vu le 21/12) :\nMathématiques : les formules et la méthode de la séa
+ nce\nMarketing ch. 03 Chapitre 2 — L'environnement\nMarketing ch. 04 Cha
+ pitre 2 — L'environnement\, le cours oral : macro /…\nMarketing ch. 05
+  Autoformation 3 — Compétence clé 2 (offre vs demande)…\nAnglais ch.
+  08 Partager un logement — les règles en quatre cases…\nPuis vérifie
+  et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261229-e121@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261229T090000
+DTEND;TZID=Europe/Brussels:20261229T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (28/12) :\nNéerlandais ch. 09 Les démonstratifs (deze\, die\, dit\, d
+ at)\, Oefenen 6 et…\nNéerlandais ch. 10 Les pronoms personnels complém
+ ents et les traductions…\nNéerlandais ch. 11 Hoofdstuk 5 B : Wat zijn j
+ e hobby's ? Dire « aimer »…\nNéerlandais ch. 12 Hoofdstuk 6 : Je fami
+ lie. La belle-famille et l'arbre…\nDroit ch. 04 Noms et prénoms · auto
+ rité parentale · obligations…\nDroit ch. 05 Le testament · le mariage
+  et les régimes matrimoniaux…\nAnglais ch. 11 Les réussites d'une entr
+ eprise (company achievements)…\nPuis vérifie dans tes synthèses et not
+ e ce qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261229-e122@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261229T092000
+DTEND;TZID=Europe/Brussels:20261229T123000
+SUMMARY:Mathématiques (3/3)
+DESCRIPTION:D. Indicateurs de marché (offre\, demande) et E. Programmation
+  linéaire\, pour ce qui a été vu en classe.\nDernière heure : interro 
+ type examen chronométrée\, toutes les formules restituées de mémoire.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261229-e123@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261229T140000
+DTEND;TZID=Europe/Brussels:20261229T170000
+SUMMARY:Expérience client : 9 p.
+DESCRIPTION:Prépa QCM : pour chaque question d'un guide d'entretien\, trou
+ ve le concept qu'elle explore.\nCh. 03 Séance 3 · Influences externes 
+ — On ne consomme jamais… : de « 2. Les groupes sociaux (slides 11-17)
+  » à « 5. Atelier — préparation des interviews… » (≈ 5 p.)\nCh.
+  04 Séance 4 · Méthodologie interview — Faire parler les… : de « O
+ bjectifs de compétence (slide 2) » à « 9. Tuyau — les concepts clés
+  (slide 13) » (≈ 4 p.)\nFin de séance (10 min) : page fermée\, répon
+ ds aux « Questions du prof » des chapitres vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261229-e124@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261229T173000
+DTEND;TZID=Europe/Brussels:20261229T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 11 Les réussites d'une entreprise (company achievements)
+ … : de « 3. "We've Done It!" : le vocabulaire des… » à « 6. Travai
+ l en groupe : les réussites d'une… » (≈ 1\,5 p.)\nPuis 15 min : phra
+ ses du syllabus de grammaire sur le même point (correctifs sur la platefo
+ rme). Attention au -s de la 3e personne.\nOral (30 %) : pose des questions
+  sur des habitudes d'achat au présent et au passé\, puis présente les r
+ éussites d'une entreprise au present perfect\, à voix haute.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261229-e125@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261229T183000
+DTEND;TZID=Europe/Brussels:20261229T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nMathématiques : les formules
+  et la méthode de la séance\nExpérience client ch. 03 Séance 3 · Infl
+ uences externes — On ne consomme jamais…\nExpérience client ch. 04 S
+ éance 4 · Méthodologie interview — Faire parler les…\nAnglais ch. 1
+ 1 Les réussites d'une entreprise (company achievements)…\nRappel J+7 (v
+ u le 22/12) :\nStatistiques ch. 03 La médiane — série brute\, variable
+  discrète\, variable…\nStatistiques ch. 04 La moyenne arithmétique —
+  série brute\, variable…\nStatistiques ch. 05 Exercice type examen — 
+ tous les paramètres sur une…\nNéerlandais ch. 06 Les mots interrogatif
+ s (structure de la question…\nNéerlandais ch. 07 Au téléphone (U spre
+ ekt met\, Mag ik)\, l'âge\, Hoeveel…\nNéerlandais ch. 08 Hoofdstuk 4 :
+  la date (Oefenen 8 : op\, in\, thuis…\nNéerlandais ch. 09 Les démonst
+ ratifs (deze\, die\, dit\, dat)\, Oefenen 6 et…\nAnglais ch. 09 Les règ
+ les au travail (obligation\, nécessité\, absence…\nPuis vérifie et co
+ rrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261230-e126@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261230T090000
+DTEND;TZID=Europe/Brussels:20261230T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (29/12) :\nMathématiques : les formules et la méthode de la séance\n
+ Expérience client ch. 03 Séance 3 · Influences externes — On ne conso
+ mme jamais…\nExpérience client ch. 04 Séance 4 · Méthodologie interv
+ iew — Faire parler les…\nAnglais ch. 11 Les réussites d'une entrepris
+ e (company achievements)…\nPuis vérifie dans tes synthèses et note ce 
+ qui manquait dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261230-e127@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261230T092000
+DTEND;TZID=Europe/Brussels:20261230T123000
+SUMMARY:Statistiques (3/3)
+DESCRIPTION:Ch. 05 Exercice type examen — tous les paramètres sur une…
+  : de « 3. Première chose à faire : identifier le cas » à « 5. Les q
+ uestions\, dans l'ordre » (≈ 2\,5 p.)\nCh. 06 Exercice sur une variable
+  continue (n = 518)… : de « 1. L'énoncé » à « 6. Suite de l'exerci
+ ce » (≈ 3\,5 p.)\nCh. 07 Moyenne en continu (n = 518) · relation mode\
+ , médiane… : de « 1. Fin de l'exercice n = 518 : la moyenne… » à 
+ « 8. L'étendue des données » (≈ 5 p.)\nRefais les exercices du chapi
+ tre sans regarder la correction\, calculatrice en main.\nFin de séance (1
+ 0 min) : page fermée\, réponds aux « Questions du prof » des chapitres
+  vus\, puis corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261230-e128@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261230T140000
+DTEND;TZID=Europe/Brussels:20261230T170000
+SUMMARY:Marketing : 18 p.
+DESCRIPTION:Ch. 09 Analyse de marché — correction de la structure de… 
+ : de « 2. Organisation annoncée » à « 5. Correction : le snacking sal
+ é 2016 » (≈ 5\,5 p.)\nCh. 10 Chapitre 3 (suite) — Fin des indicateur
+ s : prix moyen… : de « 1. Les indicateurs de prix (indicateurs de… »
+  à « 3. Quiz en classe (fin de séance) » (≈ 6\,5 p.)\nCh. 11 Marketi
+ ng Lab : correction du test (le chemin… : de « 1. Après un test : qu'e
+ st-ce que je n'ai pas… » à « 11. Où l'on vend change ce qu'on vend 
+ » (≈ 6 p.)\nSi le chapitre a un exercice corrigé (schéma de l'offre\,
+  indicateurs)\, refais-le d'abord seul.\nFin de séance (10 min) : page fe
+ rmée\, réponds aux « Questions du prof » des chapitres vus\, puis corr
+ ige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261230-e129@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261230T173000
+DTEND;TZID=Europe/Brussels:20261230T183000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 11 Les réussites d'une entreprise (company achievements)
+ … : § « 7. Le present perfect : pourquoi pour les réussites (25/11) 
+ » (≈ 1 p.)\nPuis 15 min : phrases du syllabus de grammaire sur le même
+  point (correctifs sur la plateforme). Attention au -s de la 3e personne.\
+ nOral (30 %) : pose des questions sur des habitudes d'achat au présent et
+  au passé\, puis présente les réussites d'une entreprise au present per
+ fect\, à voix haute.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261230-e130@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261230T183000
+DTEND;TZID=Europe/Brussels:20261230T184500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nStatistiques ch. 05 Exercice 
+ type examen — tous les paramètres sur une…\nStatistiques ch. 06 Exerc
+ ice sur une variable continue (n = 518)…\nStatistiques ch. 07 Moyenne en
+  continu (n = 518) · relation mode\, médiane…\nMarketing ch. 09 Analys
+ e de marché — correction de la structure de…\nMarketing ch. 10 Chapit
+ re 3 (suite) — Fin des indicateurs : prix moyen…\nMarketing ch. 11 Mar
+ keting Lab : correction du test (le chemin…\nAnglais ch. 11 Les réussit
+ es d'une entreprise (company achievements)…\nRappel J+7 (vu le 23/12) :\
+ nActualité économique ch. 01 PESTEL — Le macro-environnement\nActualit
+ é économique ch. 02 Agents et circuit économiques\nActualité économiq
+ ue ch. 03 La démographie\nFrançais ch. 02 Natures et Fonctions\nPuis vé
+ rifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261231-e131@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261231T090000
+DTEND;TZID=Europe/Brussels:20261231T092000
+SUMMARY:Autotest feuille blanche
+DESCRIPTION:Sans rien regarder\, écris tout ce que tu as retenu de la veil
+ le (30/12) :\nStatistiques ch. 05 Exercice type examen — tous les param
+ ètres sur une…\nStatistiques ch. 06 Exercice sur une variable continue 
+ (n = 518)…\nStatistiques ch. 07 Moyenne en continu (n = 518) · relation
+  mode\, médiane…\nMarketing ch. 09 Analyse de marché — correction de
+  la structure de…\nMarketing ch. 10 Chapitre 3 (suite) — Fin des indic
+ ateurs : prix moyen…\nMarketing ch. 11 Marketing Lab : correction du tes
+ t (le chemin…\nAnglais ch. 11 Les réussites d'une entreprise (company a
+ chievements)…\nPuis vérifie dans tes synthèses et note ce qui manquait
+  dans les points faibles.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261231-e132@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261231T092000
+DTEND;TZID=Europe/Brussels:20261231T123000
+SUMMARY:Rattrapage
+DESCRIPTION:Rattrape ce qui n'a pas été fait dans la semaine (cases non c
+ ochées).\nPuis tes points faibles : une feuille blanche par matière\, 10
+  minutes chacune\, et tu corriges.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261231-e133@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261231T140000
+DTEND;TZID=Europe/Brussels:20261231T150000
+SUMMARY:Anglais (1 h\, tous les jours)
+DESCRIPTION:Ch. 11 Les réussites d'une entreprise (company achievements)
+ … : de « 8. Le texte Duolingo (syllabus de cours\, p.… » à « 9. Ex
+ ercice p. 42 : simple past\, present… » (≈ 2 p.)\nPuis 15 min : phras
+ es du syllabus de grammaire sur le même point (correctifs sur la platefor
+ me). Attention au -s de la 3e personne.\nOral (30 %) : pose des questions 
+ sur des habitudes d'achat au présent et au passé\, puis présente les r
+ éussites d'une entreprise au present perfect\, à voix haute.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20261231-e134@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20261231T150000
+DTEND;TZID=Europe/Brussels:20261231T151500
+SUMMARY:Rappel libre + correction
+DESCRIPTION:À voix haute\, sans notes : raconte ce que tu as vu aujourd'hu
+ i comme si tu l'expliquais à tes parents :\nAnglais ch. 11 Les réussites
+  d'une entreprise (company achievements)…\nRappel J+7 (vu le 24/12) :\nM
+ arketing ch. 05 Autoformation 3 — Compétence clé 2 (offre vs demande)
+ …\nMarketing ch. 06 Correction du fil rouge « Environnement – Exercic
+ e 1 »…\nMarketing ch. 07 Chapitre 3 — Connaître les marchés : défi
+ nir le marché…\nMarketing ch. 08 Chapitre 4 — Diagnostic SWOT (analys
+ e externe\, analyse…\nMarketing ch. 09 Analyse de marché — correction
+  de la structure de…\nAnglais ch. 09 Les règles au travail (obligation\
+ , nécessité\, absence…\nPuis vérifie et corrige-toi.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20270102-e135@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20270102T090000
+DTEND;TZID=Europe/Brussels:20270102T123000
+SUMMARY:Examen blanc général
+DESCRIPTION:Toutes les matières mélangées\, page fermée\, 3 h : Questio
+ ns du prof et À retenir par cœur.\nCorrige-toi l'après-midi en commenç
+ ant par les erreurs.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20270102-e136@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20270102T140000
+DTEND;TZID=Europe/Brussels:20270102T170000
+SUMMARY:Rappel J+30 + points faibles
+DESCRIPTION:Rappel J+30 de ce que tu as vu du 2 au 4 décembre :\nMarketing
+  ch. 01 Chapitre 1 : INTRO\nNéerlandais ch. 01 Vocabulaire — Hoofdstuk 
+ 1\, iemand begroeten (pages 1 à…\nNéerlandais ch. 02 Indicatif présen
+ t et règles d'orthographe\nAnglais ch. 01 1.1 Consumer behaviour — List
+ ening : the ethnographer…\nExpérience client ch. 01 Séance 2 · Influe
+ nces internes — Ce que votre cerveau…\nDistribution ch. 00 Lexique —
+  tous les mots théoriques du cours\nAnglais ch. 02 Vocabulaire bloquant 
+ — 1.1 Consumer behaviour\nAnglais ch. 03 Grammar 3 — Poser une questio
+ n (auxiliaires\, WH…\nDroit ch. 01 Notion de droit et sources du droit\n
+ Actualité économique ch. 00 Introduction à l'économie\nPuis tes points
+  faibles\, matière par matière.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20270102-e137@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20270102T173000
+DTEND;TZID=Europe/Brussels:20270102T193000
+SUMMARY:Anglais (2 h\, l'examen approche)
+DESCRIPTION:Écrit (70 %) : une tâche type final task en situation (recomm
+ andations\, comparatifs\, passé\, present perfect\, modaux).\nOral (30 %)
+  : conversation à deux sur les habitudes d'achat + réussites d'une entre
+ prise\, à voix haute.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20270103-e138@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20270103T090000
+DTEND;TZID=Europe/Brussels:20270103T123000
+SUMMARY:Mémorisation intense : matière du 1er examen
+DESCRIPTION:Matière de ton premier examen (à recaler sur l'horaire HELMo)
+  : À retenir par cœur\, autotest\, exercices type examen.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20270103-e139@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20270103T140000
+DTEND;TZID=Europe/Brussels:20270103T170000
+SUMMARY:Mémorisation intense : matière du 1er examen (suite)
+DESCRIPTION:Examen blanc de cette matière\, chrono\, puis correction.
+END:VEVENT
+BEGIN:VEVENT
+UID:blocus-20270103-e140@ecom-brain
+DTSTAMP:20261202T150128Z
+DTSTART;TZID=Europe/Brussels:20270103T173000
+DTEND;TZID=Europe/Brussels:20270103T193000
+SUMMARY:Anglais (2 h\, l'examen approche)
+DESCRIPTION:Écrit (70 %) : une tâche type final task en situation (recomm
+ andations\, comparatifs\, passé\, present perfect\, modaux).\nOral (30 %)
+  : conversation à deux sur les habitudes d'achat + réussites d'une entre
+ prise\, à voix haute.
+END:VEVENT
+END:VCALENDAR
