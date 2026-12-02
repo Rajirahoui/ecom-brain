@@ -8,6 +8,13 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-12-02] — Tildane : slide 2 de la fiche ardoise passée à « 7 feutres inclus » (midi, Mac)
+
+- Demande de Raji : sur la 2ᵉ image du carrousel, remplacer « 12 FEUTRES INCLUS » par « 7 FEUTRES INCLUS ».
+- Retouche locale, sans IA : seule la ligne « 12 FEUTRES » est changée (zone de 203 × 35 px). « FEUTRES » garde ses lettres d'origine, le « 7 » est en Avenir Next Bold, même couleur, ligne recentrée. Fichier : `Niches/jouet-interactif-chien/lekverk/images/v4/produit/ardoise-lumineuse-02.jpg` (v3 gardée).
+- Remplacée sur la fiche par `fileUpdate` (même média `75186692587864`, rang 2 conservé), texte alternatif passé à « 7 feutres inclus ». Vérifié sur tildane.com : la galerie sert `ardoise-lumineuse-02.jpg?v=1796210950`.
+- Non touché, signalé à Raji : les textes alternatifs des images 1 et 7 disent encore « 12 feutres » ; la photo de la slide 2 montre une dizaine de feutres sur la table.
+
 ## [2026-12-01] — Tabouret de bar : article n° 9 du robot blog et produit du jour n° 8 (matin, PC)
 
 - **Article** : PAA n° 4, « Quelle hauteur de tabouret pour un îlot central ? », H1 reformulé en « Quelle hauteur de tabouret de bar pour un îlot central ? ». Matière : PAA voisines (îlot de 90 et 92 cm, espace autour de l'îlot, chaise haute pour îlot), pages qui tiennent la PAA (Chaisier : îlot de 90 cm → 60 à 65 cm ; 4 Pieds : circulation de 90 cm à 1 m, coin table à 75 cm ; Maison Pavane : îlot de 92 cm → 62 à 67 cm, mesurer sous le plateau), fiche collection `tabouret-de-bar-cuisine` (débord de 25 à 35 cm, 60 cm par personne), verbatims (« c pour manger midi et soir », « Nous avons dû les recouper », « l'endroit où on parle »). L'écart entre deux tabourets et le plan snack, futurs articles, n'y tiennent qu'en une ligne. Premier article à la règle des `<strong>` du 30/11 : 24 (hors « Conseil : »), répartis dans chaque section. Lint ok, voice-lint 0 signal. Image ChatGPT du premier coup (3 tabourets terracotta sous le débord d'un îlot vert sauge, mains sans visage qui mesurent au mètre ruban). Publié : https://le-tabouret-de-bar.com/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-pour-un-ilot-central, vérifié en vrai Chrome (200, titre, H1, image, 2 produits, FAQ).
