@@ -8,11 +8,13 @@ import { mkdirSync } from 'node:fs';
 const BASE = 'https://tildane.com', FICHE = BASE + '/products/ardoise-lumineuse-led';
 const sortie = process.argv[2] || 'captures';
 mkdirSync(sortie, { recursive: true });
-const browser = await chromium.launch({ channel: 'chrome', headless: true });
+// Chrome debug déjà ouvert (sans fenêtre, vrai user-agent) : Cloudflare bloque le Chrome lancé par Playwright (« HeadlessChrome »).
+// On n'y ouvre qu'un contexte à part, fermé à la fin ; jamais browser.close() (il tuerait ce Chrome).
+const browser = await chromium.connectOverCDP('http://127.0.0.1:' + (process.env.PORT || 9450));
 let ajouts = 0, ctx, page;
 async function neuf() {
   if (ctx) await ctx.close();
-  ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2, locale: 'fr-FR' });
+  ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, locale: 'fr-FR' });
   await ctx.route(/facebook\.(net|com)|google-analytics|googletagmanager|tiktok|clarity|monorail-edge|\/api\/collect|web-pixels/, async (route) => {
   const corps = route.request().postData() || '';
   ajouts += (corps.match(/product_added_to_cart/g) || []).length;
@@ -75,4 +77,5 @@ const reste = await page.evaluate(() => fetch('/cart.js').then((r) => r.json()))
 console.log(`\n== ardoise retirée : reste ${reste.item_count} article(s) ${reste.items.map((i) => i.title).join(', ')}`);
 await cas('2-ardoises-plus-7', 2, true);
 await cas('3-ardoises-plus-7', 3, true);
-await browser.close();
+if (ctx) await ctx.close();
+process.exit(0);
