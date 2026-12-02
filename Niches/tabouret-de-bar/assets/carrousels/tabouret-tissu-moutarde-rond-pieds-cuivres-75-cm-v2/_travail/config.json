@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise RONDE (Ø 34 cm) épaisse et bien rembourrée en tissu jaune MOUTARDE à poil ras, posée sur un fin cercle en métal ; quatre pieds fins en métal finition CUIVRÉE, légèrement évasés ; anneau repose-pieds cuivré ; patins caoutchouc ; assise fixe à 75 cm, vendu à l'unité (Temu 608921318186934). PC, 02-12. Le titre Temu dit « jaune citron » : la variante et les photos sont moutarde. Trois photos seulement (fond blanc de face, assise de près, scène d'îlot) ; ni hauteur totale ni cote de l'anneau : l'image 3 ne porte que « 75 cm ». Configuration reprise du N96 (rond sans dossier). Décor D15 (meubles taupe, îlot gris à plan en pierre épais, vitrine : le moutarde et le cuivre ressortent). Références : 1 = galerie/01 (face sur fond blanc), 2 = galerie/03 (deux tabourets devant un îlot), 3 = galerie/02 (assise de près), 6 = galerie/02 (macro). Pas de dos : 9 = vue plongeante, 10 = gros plan des pieds. Aucun avis : 12 = situation. Gamme de tissu du fournisseur : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them, only the stools matter. Image 1 = supplier picture of the stool from the front on white: the exact shape of the thick round mustard seat, the four thin copper legs and the copper footrest ring. Image 2 = two of them at a kitchen island: their proportions. Image 3 = the seat seen closer: the fabric and the thin copper ring under it.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS bar stool: NO backrest;\n- a ROUND, THICK, well-padded SEAT (34 cm across, a soft drum with rounded edges) upholstered in a short-pile MUSTARD-YELLOW fabric (warm ochre mustard with a soft velvety sheen and a slightly mottled texture), like images 1 to 3. Not lemon yellow, not orange, not brown;\n- the seat sits on a thin round metal ring frame;\n- FOUR thin round metal LEGS in a warm COPPER finish (satin copper-rose), slightly splayed toward the floor;\n- a ROUND copper FOOTREST RING joining the four legs in their lower third;\n- small rubber foot pads.\nSeat height 75 cm, fixed. No swivel, no gas lift, no backrest, no black metal, no chrome, no gold, no wood, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft short-pile mustard fabric with a gentle sheen, thin satin copper metal with warm reflections. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the round mustard seats and the thin copper legs face the camera",
+ "decor": "D15",
+ "h": 102,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 34,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round walnut board"
+ ],
+ "prise": "on the wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The mustard seats and the copper legs stand out clearly against the taupe-grey cabinets and the grey stone island.",
+ "vues": {
+  "02-gauche": ", the thick round mustard seat on its thin ring, the four thin copper legs and the round copper footrest ring",
+  "02-droite": ": the stool seen from the front, the round seat, the four thin copper legs and the footrest ring",
+  "06": ": the round seat edge-on as a thick padded drum, two thin copper legs in front covering the two behind, and the footrest ring seen edge-on as a straight bar",
+  "08": ": the round mustard seat centered, the four thin copper legs symmetrical and the round footrest ring"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "copper legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four thin copper legs, the round copper footrest ring joining them and the small rubber pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-assise-moutarde",
+  "refs": [
+   "refs/6-fournisseur-assise-pres.jpg",
+   "refs/1-fournisseur-face.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the round seat seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the rounded edge of the thick round seat.\n\nCOMPOSITION\n- The soft rounded edge of the padded drum seat curves across the frame, its short-pile mustard fabric with its gentle sheen and mottled texture clearly readable; below it, the thin copper ring and the top of one copper leg.\n- Macro lens, shallow depth of field: the edge is sharp, the rest melts into blur. Soft directional light from the upper left, so the pile reads.\n\nTHE MATERIAL\n- Short-pile MUSTARD-YELLOW fabric (warm ochre); satin COPPER metal. NOT lemon yellow, NOT orange, NOT brown, NOT gold.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

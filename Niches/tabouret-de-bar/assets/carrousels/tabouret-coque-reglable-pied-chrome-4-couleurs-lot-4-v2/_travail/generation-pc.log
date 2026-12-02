@@ -1,0 +1,28 @@
+01-ilot-deux-tabourets essai 1 compte 1 code 1 (8s)
+QUOTA compte 1 -> compte 2
+02-fond-blanc-deux-angles essai 1 compte 1 code 1 (8s)
+QUOTA compte 1 -> compte 2
+03-cotes-base essai 1 compte 1 code 1 (8s)
+QUOTA compte 1 -> compte 2
+01-ilot-deux-tabourets essai 2 compte 2 code 0 (89s)
+02-fond-blanc-deux-angles essai 2 compte 2 code 0 (105s)
+03-cotes-base essai 2 compte 2 code 0 (128s)
+04-macro-coque-coussin essai 1 compte 2 code 0 (63s)
+06-profil essai 1 compte 2 code 0 (78s)
+07-gros-plan-dossier-assise essai 1 compte 2 code 0 (66s)
+09-trois-quarts-droite essai 1 compte 2 code 0 (80s)
+08-face essai 1 compte 2 code 0 (128s)
+10-gros-plan-pied essai 1 compte 2 code 0 (106s)
+11-trois-quarts-avant essai 1 compte 2 code 0 (86s)
+12-situation essai 1 compte 2 code 0 (104s)
+01-ilot-deux-tabourets OK
+02-fond-blanc-deux-angles OK
+03-cotes-base OK
+04-macro-coque-coussin OK
+06-profil OK
+07-gros-plan-dossier-assise OK
+08-face OK
+09-trois-quarts-droite OK
+10-gros-plan-pied OK
+11-trois-quarts-avant OK
+12-situation OK

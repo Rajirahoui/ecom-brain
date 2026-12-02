@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en noir, dossier incurvé surpiqué (canaux verticaux qui se rejoignent en pointes au milieu, « losanges » sur la fiche), dos lisse, assise épaisse à passepoil (42 x 40 x 6 cm), quatre pieds ronds NOIRS à EMBOUTS DORÉS, cadre repose-pieds noir à 24,3 cm, assise fixe à 68,5 cm, hauteur totale 100 cm, 42 x 45 cm au sol, lot de 2 (Temu 603524675035153, même annonce : N152 marron effet daim, N153 noir). PC, 02-12. Même modèle que le blanc à pieds chromés (tabouret-simili-blanc-pieds-chromes-68-cm) : configuration reprise, matière et pieds changés. « Renfort croisé » annoncé, visible seulement sous l'assise : pas montré. Décor D10. Références : 1 = detail/30.jpg; 2 = detail/29.jpg; 3 = detail/31.jpg; 4 = detail/32.jpg; 5 = galerie/26.jpg; 6 = galerie/27.jpg. Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Avis : un seul, sans texte : 12 = situation. Marque : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool in a three-quarter view on white: the exact shape of the black faux leather backrest with its stitched pattern, the thick seat, the four black legs with gold tips and the square black footrest frame. Image 2 = the same stool from the front. Image 3 = the same stool from the side.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool upholstered in smooth BLACK faux leather (PU) with a soft satin sheen, like images 1 to 3. Not grey, not brown, not fabric;\n- a curved BACKREST about 34 cm high, slightly wider at the top with softly rounded top corners, wrapping a little around the back of the seat; a thin piping runs along its edges; on its FRONT, stitched VERTICAL CHANNELS run down from the top edge, and in the lower middle the seams meet in pointed V shapes, like a row of arrows pointing down;\n- a thick padded SEAT cushion about 42 x 40 cm and 6 cm thick, with a thin piping along its edge, smooth on top;\n- FOUR slim round MATTE BLACK metal legs, slightly tapered and slightly splayed outward, each ending in a short polished GOLD metal TIP (a gold sleeve over the lowest few centimetres of the leg);\n- a SQUARE matte BLACK FOOTREST frame joining the four legs about 24 cm from the floor;\n- small black caps under the feet.\nSeat height 68.5 cm, fixed; total height 100 cm. No armrests, no chrome, no wood, no buttons, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the backrest is PLAIN smooth black faux leather with NO stitching, only the thin piping along its edges; below, the back of the seat, the four black legs with their gold tips and the square black footrest frame.",
+ "fini": "Real photograph look: smooth black faux leather with a soft satin sheen and crisp stitched seams, matte black powder-coated legs with polished gold tips. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the stitched backrests and the thick seats face the camera",
+ "decor": "D10",
+ "h": 97,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the top of each backrest stays about level with the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the wall just above the back worktop, on the right",
+ "lumiere": "RIGHT",
+ "contraste": "The black faux leather and the gold tips stand out clearly against the pale aqua-green zellige and the travertine.",
+ "vues": {
+  "02-gauche": ", the backrest with its stitched channels and V seams, the thick seat, the four black legs with gold tips and the square black footrest frame",
+  "02-droite": ": the stitched backrest seen from the front, the thick seat, the black legs with gold tips and the footrest frame",
+  "06": ": the curved backrest rising from the back of the seat, the thick seat with its piping seen edge-on, two black legs in front covering the two behind, and the footrest bar between them",
+  "08": ": the backrest centered with its stitched channels and V seams, the thick seat, the four black legs with gold tips and the square footrest frame, symmetrical"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-simili-noir",
+  "refs": [
+   "refs/6-fournisseur-dossier.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the backrest seen close with its stitched channels and V seams. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the stitched front of the backrest.\n\nCOMPOSITION\n- The upholstery fills the whole frame: two or three stitched vertical channels come down and meet in a pointed V seam near the center, the padding softly puffed between the seams; the far part melts into blur.\n- Macro lens, shallow depth of field. Soft directional light from the upper left, soft shadows in the seams.\n\nTHE MATERIAL\n- Smooth black faux leather with a soft satin sheen and crisp stitching. NOT fabric, NOT grey, NOT glossy plastic.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look. Not a 3D render."
+ }
+}

@@ -1,0 +1,20 @@
+03-cotes-base essai 1 compte 1 code 1 (9s)
+QUOTA compte 1 -> compte 2
+02-fond-blanc-deux-angles essai 1 compte 1 code 1 (9s)
+QUOTA compte 1 -> compte 2
+01-ilot-deux-tabourets essai 1 compte 1 code 1 (11s)
+QUOTA compte 1 -> compte 2
+03-cotes-base essai 2 compte 2 code 1 (72s)
+02-fond-blanc-deux-angles essai 2 compte 2 code 1 (72s)
+01-ilot-deux-tabourets essai 2 compte 2 code 1 (75s)
+01-ilot-deux-tabourets QUOTA
+02-fond-blanc-deux-angles QUOTA
+03-cotes-base QUOTA
+04-macro-simili QUOTA
+06-profil QUOTA
+07-gros-plan-dossier-assise QUOTA
+08-face QUOTA
+09-dos QUOTA
+10-gros-plan-dos QUOTA
+11-trois-quarts-avant QUOTA
+12-situation QUOTA

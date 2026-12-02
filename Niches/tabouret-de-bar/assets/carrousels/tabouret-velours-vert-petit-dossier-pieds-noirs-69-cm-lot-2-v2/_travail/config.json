@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en velours VERT : assise ronde rembourrée (37,5 x 40 cm, coussin 32,5 x 34 cm) avec un PETIT DOSSIER enveloppant de 11,5 cm, quatre pieds fuselés en métal noir légèrement évasés, anneau repose-pieds noir à 27,3 cm, assise fixe à 69,5 cm, hauteur totale 78,5 cm, 36,5 cm au sol, lot de 2 (Temu 601099625437255, même annonce en noir, gris foncé et vert : N141 à N143). PC, 02-12. Structure de configuration reprise du N127 (rond, quatre pieds, anneau), produit réécrit. Rotation montrée par le fournisseur : jamais reprise. Décor D24. Références (1600 px ramenées à 1000) : 1 = galerie/13.jpg (trois-quarts sur fond blanc), 2 = galerie/14.jpg (deux tabourets), 3 = galerie/15.jpg recadrée (profil, version noire : forme seulement), 5 = galerie/03 (cotes : 78,5, 69,5, 37,5 x 40, 11,5, 27,3, 36,5), 6 = galerie/13.jpg recadrée (assise et dossier de près, macro). Pas de vue de dos en vert : 9 = trois-quarts droite, 10 = gros plan des pieds. Avis : carte avec l'avis n° 2 (5 étoiles, en français, coloris noir, rien sur la couleur) « Rien à dire très belle chaise , facile à monter ». L'avis n° 1 (gris foncé) parle d'une hauteur décevante : écarté. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (lines, numbers, decor), only the stools matter. Image 1 = supplier picture of the stool in DEEP GREEN velvet on white: the exact shape of the round padded seat with its small wrap-around backrest, the four tapered black legs and the round black footrest ring. Image 2 = two of them: their proportions and the true colour. Image 3 = the same model seen exactly from the side (in black: use it for the SIDE SHAPE only, never for the colour).",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool upholstered in a soft DEEP GREEN velvet (a rich bottle-forest green) with a gentle sheen. Not emerald, not teal, not olive, not black;\n- a ROUND, thick, well-padded SEAT (about 37.5 x 40 cm) with a soft round cushion top, its edge softly rounded;\n- a SMALL, LOW wrap-around BACKREST only about 11.5 cm above the seat, curving around the back half of the seat like a low rounded rim, smooth outside, in the same velvet;\n- FOUR slim round TAPERED matte BLACK metal LEGS, slightly splayed toward the floor;\n- a ROUND matte BLACK FOOTREST RING joining the four legs about 27 cm above the floor;\n- small black foot caps.\nSeat height 69.5 cm, fixed; total height 78.5 cm; footprint about 36.5 cm.\nNo swivel shown, no gas lift, no central column, no armrests, no wood, no chrome, no gold, no buttons, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft deep green velvet with a gentle sheen that changes with the light, matte black powder-coated metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the round deep green seats with their small backrests face the camera",
+ "decor": "D24",
+ "h": 97,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 38,
+ "dossier_plan": "the small backrests stay well under the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the wall just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The deep green velvet seats and the black legs stand out clearly against the raw grey stone.",
+ "vues": {
+  "02-gauche": ", the round padded seat with its small wrap-around backrest, the four tapered black legs and the round black footrest ring",
+  "02-droite": ": the stool seen from the front, the small backrest behind the round seat, the four tapered black legs and the footrest ring",
+  "06": ": the seat edge-on with the small backrest rising at the back, two black legs in front covering the two behind, and the footrest ring seen edge-on as a straight bar",
+  "08": ": the round seat and its small backrest centered, the four tapered black legs symmetrical and the round footrest ring"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four tapered black legs, the round black footrest ring joining them and the small black foot caps on the floor.",
+ "img12": "12-fond-avis",
+ "macro": {
+  "nom": "04-macro-velours",
+  "refs": [
+   "refs/6-fournisseur-assise-pres.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the round seat and its small backrest seen closer. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the place where the small backrest meets the round seat.\n\nCOMPOSITION\n- The low rounded rim of the small backrest curves across the frame and meets the soft padded top of the round seat; the deep green velvet pile and its gentle sheen clearly readable.\n- Macro lens, shallow depth of field: the seam where backrest and seat meet is sharp, the rest melts into blur. Soft directional light grazing the velvet.\n\nTHE MATERIAL\n- A soft DEEP GREEN velvet (a rich bottle-forest green) with a gentle sheen. Not emerald, not teal, not olive, not black.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural velvet pile. Not a 3D render."
+ }
+}

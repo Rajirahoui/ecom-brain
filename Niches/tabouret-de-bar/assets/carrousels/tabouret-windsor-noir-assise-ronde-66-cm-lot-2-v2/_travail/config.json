@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar à dossier WINDSOR : cadre en métal NOIR mat, dossier arrondi à barreaux verticaux (30 cm), assise ronde rembourrée en SIMILICUIR NOIR (39 cm, 7 cm d'épaisseur) sur un cercle de métal, quatre pieds écartés, repose-pieds en cadre carré, assise fixe à 66 cm, hauteur totale 96 cm, largeur 42 cm, lot de 2 (Temu 605868955427081, variante « Noir-B » à confirmer). PC, 02-12. Même modèle que le Windsor bronze (tabouret-vintage-bronze-dossier-windsor-66-cm) : configuration reprise, en noir sur noir. Rotation annoncée : jamais reprise. Décor D8 (îlot arrondi en enduit blanc, plan en noyer, zellige vert bouteille : le noir ressort). Références (2000 px ramenées à 1000) : 1 = detail/20 recadrée (deux noirs sur fond blanc), 2 = galerie/01 (deux noirs en cuisine, décor ignoré), 3 = detail/19 recadrée (de face, schéma, chiffres ignorés), 5 = detail/19 (cotes : 96, 30, 7, 59, 42, 39), 6 = detail/20 recadrée (assise noire, macro). Pas de vue de dos ni de profil : 9 = trois-quarts droite, 10 = gros plan du piètement. Avis : un seul, il parle de pivot et cite la plateforme : pas de carte, 12 = situation.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen, the island, the floor, text, lines), only the stools matter. Image 1 = supplier picture of two of these stools on white: their exact shape, the Windsor backrest with vertical rods, the round black seat, the splayed legs and the square footrest. Image 2 = two of these stools in a kitchen, in a three-quarter view. Image 3 = the stool seen from the front.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a metal bar stool whose whole frame is MATTE BLACK powder-coated steel, like images 1 to 3. Not bronze, not gold, not chrome;\n- a WINDSOR BACKREST about 30 cm high: a curved top rail bent in an arc around the back, with about seven thin VERTICAL metal RODS running down from it to the round seat frame;\n- a ROUND padded SEAT (about 39 cm across, 7 cm thick) upholstered in smooth BLACK faux leather, sitting in a round black metal ring;\n- FOUR thin round legs, clearly splayed outward toward the floor, joined about one quarter of the way up by a SQUARE black FOOTREST frame, small black floor caps.\nSeat height 66 cm, fixed; total height 96 cm; width 42 cm. No armrests, no cushion on the backrest, no wood, no swivel mechanism shown, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: matte black powder-coated steel, smooth black faux leather with soft highlights on the rounded edge. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the Windsor rod backrests and the round black seats face the camera",
+ "decor": "D8",
+ "h": 92,
+ "ecart": 26,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 43,
+ "dossier_plan": "the top of each backrest rises just above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the bottle-green zellige backsplash just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The black frames and black seats stand out clearly against the warm white plaster island and the green zellige.",
+ "vues": {
+  "02-gauche": ", the Windsor backrest with its curved top rail and vertical rods, the round black seat, the four splayed black legs and the square footrest",
+  "02-droite": ": the Windsor rod backrest seen from the front, the round black seat, the splayed legs and the square footrest",
+  "06": ": the stool seen exactly from the side: the backrest rods rising from the back of the round seat, the curved top rail edge-on, the black seat edge-on, only TWO splayed legs (the far legs hidden exactly behind them) and the footrest bar",
+  "08": ": the Windsor backrest centered above the round black seat, the rods evenly spaced, the splayed legs symmetrical and the square footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the four splayed matte black legs and the square black footrest frame joining them, with the small black floor caps.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-assise-noire",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the round black seat in its black ring. Image 2 = two stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the edge of the round black seat where it sits in the black ring, with the foot of two backrest rods.\n\nCOMPOSITION\n- The rounded black faux-leather edge of the seat curves across the frame, the matte black ring right under it, two thin black rods rising from the ring at the back.\n- Macro lens, shallow depth of field: the ring and the base of the nearest rod are sharp, the rest melts into blur. Soft directional light from the upper left, so the soft sheen of the faux leather reads.\n\nTHE MATERIAL\n- Smooth black faux leather with soft highlights, matte black powder-coated steel. NOT velvet, NOT glossy plastic, NOT bronze.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look. Not a 3D render."
+ }
+}

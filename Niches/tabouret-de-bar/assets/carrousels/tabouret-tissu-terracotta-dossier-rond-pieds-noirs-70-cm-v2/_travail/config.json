@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en tissu texturé terracotta : assise RONDE épaisse (47,5 cm de profondeur), dossier en BANDEAU arrondi (28 cm de haut) qui épouse l'arrière de l'assise, porté par les deux pieds arrière qui montent jusqu'à lui ; quatre pieds fins en métal noir mat, anneau repose-pieds rond noir ; assise fixe à 70 cm, hauteur totale 95 cm, 52,5 x 54 cm, lot de 2 à monter (Temu 609223844942966). PC, 02-12. Vendeur = enseigne française de meubles en ligne : son nom et le nom du modèle jamais cités. Pas de schéma coté : cotes du texte. Décor D1 (meubles bas vert sauge, îlot sauge à plan en chêne épais : le terracotta et le noir ressortent). Références (1500 px ramenées à 1000) : 1 = detail/01 (deux tabourets sur fond blanc), 2 = detail/04 (trois-quarts), 3 = detail/03 (face), 4 = detail/09 (trois-quarts arrière : vrai dos), 6 = detail/05 (assise et dossier de près, macro), 7 = detail/07 (tissu de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them, only the stools matter. Image 1 = supplier picture of two of these stools on white: the exact shape of the round terracotta seat, the curved band backrest, the four slim black legs and the round black footrest ring. Image 2 = the same stool in a three-quarter view. Image 3 = the same stool from the front.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from three-quarter back: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool upholstered in a TEXTURED TERRACOTTA fabric (warm rust-orange, nubby woven texture like a fine boucle, matte), like images 1 to 3. Not red, not brown, not orange-yellow, not velvet;\n- a ROUND, THICK padded SEAT (a soft cylinder with rounded edges);\n- a separate curved BAND BACKREST (28 cm high), a thick padded band that follows the round back of the seat, its top edge softly rounded, with a gap between it and the seat;\n- FOUR slim round matte BLACK metal legs, nearly straight; the two BACK legs rise above the seat to hold the backrest band;\n- a ROUND matte black FOOTREST RING joining the four legs in their lower third.\nSeat height 70 cm, fixed; total height 95 cm; footprint 52.5 x 54 cm. No armrests, no swivel, no gas lift, no wood, no gold, no chrome, no buttons, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the smooth padded back of the curved terracotta band backrest, the two back legs rising behind it, the round seat, the four slim black legs and the round black footrest ring.",
+ "fini": "Real photograph look: nubby textured terracotta fabric with a soft woven relief, matte black powder-coated metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the curved terracotta backrests, the round seats and the black footrest rings face the camera",
+ "decor": "D1",
+ "h": 97,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 48,
+ "dossier_plan": "the tops of the backrests stay just under the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a cream ceramic jug with a few olive branches",
+  "an empty round walnut board"
+ ],
+ "prise": "on the white zellige backsplash just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The terracotta fabric and the black legs stand out clearly against the sage-green island and the light oak floor.",
+ "vues": {
+  "02-gauche": ", the curved terracotta band backrest on the two back legs, the round thick seat, the four slim black legs and the round footrest ring",
+  "02-droite": ": the stool seen from the front, the curved band backrest centered above the round seat, the four black legs and the footrest ring",
+  "06": ": the stool seen exactly from the side: the band backrest edge-on on the back leg, the round seat edge-on, only TWO slim black legs (the far legs hidden exactly behind them) and the footrest ring seen edge-on as a straight bar",
+  "08": ": the curved band backrest centered above the round seat, the four slim black legs symmetrical and the round footrest ring"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-tissu-terracotta",
+  "refs": [
+   "refs/7-fournisseur-tissu.jpg",
+   "refs/6-fournisseur-assise-dossier.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the terracotta fabric seen very close. Image 2 = the seat and the backrest seen closer. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the rounded front edge of the seat.\n\nCOMPOSITION\n- The rounded edge of the thick round seat fills the frame, its nubby textured terracotta weave clearly readable where it curves over the edge; a hint of the backrest band blurred behind.\n- Macro lens, shallow depth of field: the edge is sharp, the rest melts into blur. Soft directional light from the upper left, so the woven relief reads.\n\nTHE MATERIAL\n- Textured TERRACOTTA fabric (warm rust-orange, nubby weave). NOT red, NOT brown, NOT velvet.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

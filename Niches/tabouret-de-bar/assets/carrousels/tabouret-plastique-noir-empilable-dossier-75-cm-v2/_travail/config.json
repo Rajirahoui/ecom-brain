@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar monobloc en plastique NOIR mat (polypropylène renforcé de fibre de verre, intérieur comme extérieur) : dossier plein légèrement incliné porté par les pieds arrière, fente ouverte entre l'assise et le dossier, assise plate (45 x 51 cm), quatre pieds droits de section carrée, barres repose-pieds basses, assise fixe à 75 cm, hauteur totale 105 cm, dossier 33 cm au-dessus de l'assise, 5 kg, empilable, à l'unité (Temu 603566550960274 ; le texte appelle « hauteur de siège » les 105 cm : hauteur totale). PC, 02-12. Nom de modèle de l'annonce : jamais cité. Configuration reprise de l'extérieur blanc empilable (N55), produit réécrit. Décor D2 (tasseaux de noyer, travertin, enduit beige : le noir ressort). Références (1950 px ramenées à 1000) : 1 = galerie/01 (trois-quarts avant), 2 = galerie/02 (face), 3 = galerie/03 (profil), 5 = galerie/09 (cotes : 105, 75, 45, 51, 33), 6 = galerie/04 (dossier de près, macro). Pas de vue de dos : 9 = trois-quarts droite, 10 = gros plan des pieds. Empilage jamais montré. Aucun avis : 12 = situation.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool in a three-quarter front view on white: the exact shape of the black one-piece plastic stool, the solid backrest carried by the back legs with the open slot above the seat, the flat seat, the four straight legs and the low footrest bars. Image 2 = the same stool from the front. Image 3 = the same stool exactly from the side: the slightly reclined backrest and the footrest bars.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a one-piece moulded bar stool in MATTE BLACK technical plastic with a very fine satin texture, like images 1 to 3. Not glossy, not grey, not wood, not metal;\n- the BACKREST is a SOLID panel, a rectangle with slightly rounded top corners, gently curved and slightly reclined, carried by the two BACK LEGS that rise above the seat; between the seat and the bottom edge of the backrest there is an OPEN horizontal SLOT across the whole width;\n- a flat SQUARE SEAT with a straight front edge, slightly thicker at its rim;\n- FOUR straight LEGS of square section, the same black, with crisp softly rounded edges;\n- low FOOTREST BARS of the same black plastic joining the legs about one quarter of the way up: a front bar and two side bars, like images 1 and 3;\n- small pads under the feet.\nSeat height 75 cm, fixed; total height 105 cm; seat 45 x 51 cm. No cushion, no armrests, no holes in the backrest, no metal, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: matte black technical plastic with a very fine satin texture, crisp edges and soft highlights on its rounded corners. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the solid black backrests and the seats face the camera",
+ "decor": "D2",
+ "h": 102,
+ "ecart": 26,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top of each backrest rises above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the beige limewash plaster wall just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The matte black stools stand out clearly against the walnut slats, the beige travertine and the limewash wall.",
+ "vues": {
+  "02-gauche": ", the solid black backrest carried by the back legs with the open slot above the seat, the flat seat, the four straight legs and the low footrest bars",
+  "02-droite": ": the backrest seen from the front, the open slot, the seat, the four straight legs and the front footrest bar",
+  "06": ": the back leg rising into the slightly reclined backrest seen edge-on, the flat seat edge-on, the front leg, and the side footrest bar low down",
+  "08": ": the solid backrest centered above the seat with the open slot, the four straight legs symmetrical and the front footrest bar"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-plastique-noir",
+  "refs": [
+   "refs/6-fournisseur-dossier.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the black backrest seen close. Image 2 = the stool. That is the exact material to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the top corner of the backrest.\n\nCOMPOSITION\n- The slightly rounded top corner of the solid black backrest panel fills the frame, its gently curved face and its thin straight edge, where the back leg rises into it; a soft blurred background around it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper right, a soft highlight along the rounded edge so the very fine satin texture of the plastic reads.\n\nTHE MATERIAL\n- Matte black technical plastic with a very fine satin texture. NOT glossy, NOT grey, NOT wood, NOT metal.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look. Not a 3D render."
+ },
+ "vue10": "the lower part of the four straight black legs of square section, the low black footrest bars joining them and the small pads on the floor."
+}

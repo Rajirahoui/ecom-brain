@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar à coque moulée d'une pièce en forme de BOL, jaune MOUTARDE mat, ajourée de petits trous ronds réguliers, l'arrière remontant en petit dossier arrondi ; quatre pieds fins en métal noir légèrement évasés ; barres repose-pieds noires entre les pieds ; assise fixe à 75 cm, hauteur totale 98 cm, 50 x 50 cm au sol, lot de 2 (Temu 608825218275254). PC, 02-12. Matière de la coque non précisée (plastique moulé d'après les photos) : le prompt dit « moulded shell », la fiche n'écrit rien sur la matière. Décor D11 (îlot blanc mat minimal, mur blanc, chêne clair au sol : le moutarde et le noir ressortent). Références (1600 px ramenées à 1000) : 1 = galerie/01 (trois-quarts sur fond blanc), 2 = detail/04 (face), 3 = detail/05 (profil), 4 = detail/07 (vraie vue de dos), 5 = detail/02 recadrée (cotes : 98, 75, 50 x 50 ; silhouette humaine retirée), 6 = detail/10 (ajours de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Prix fournisseur très élevé : à valider. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool in a three-quarter view on white: the exact shape of the perforated mustard bowl shell, the four thin black legs and the black footrest bars. Image 2 = the same stool from the front. Image 3 = the same stool from the side: the bowl rising at the back into a short backrest.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool with a one-piece moulded SHELL shaped like a wide round BOWL, in a matte MUSTARD-YELLOW (warm ochre), like images 1 to 3. Not lemon yellow, not orange, not brown;\n- the whole shell is PERFORATED with many small round holes in regular rows, the light showing through them; a smooth plain rim all around;\n- the back of the bowl rises higher into a short rounded backrest; the front edge is low;\n- FOUR thin round matte BLACK metal legs, slightly splayed toward the floor, fixed under the shell;\n- thin black metal FOOTREST bars joining the legs low down, like image 1;\n- small black floor caps.\nSeat height 75 cm, fixed; total height 98 cm; footprint 50 x 50 cm. No cushion, no armrests, no swivel, no gas lift, no wood, no chrome, no gold, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the rounded back of the perforated mustard bowl shell, its small holes in regular rows, the four thin black legs and the black footrest bars.",
+ "fini": "Real photograph look: matte mustard-yellow moulded shell with crisp small round perforations and soft light passing through them, thin matte black powder-coated metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the perforated mustard bowl shells and the thin black legs face the camera",
+ "decor": "D11",
+ "h": 102,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the tops of the shells stay under the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few eucalyptus branches",
+  "an empty round walnut board"
+ ],
+ "prise": "on the white wall just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The mustard shells and the thin black legs stand out clearly against the white island and the white wall.",
+ "vues": {
+  "02-gauche": ", the perforated mustard bowl shell rising at the back, the four thin black legs and the black footrest bars",
+  "02-droite": ": the stool seen from the front, the round perforated bowl, the four thin black legs and the front footrest bar",
+  "06": ": the stool seen exactly from the side: the bowl shell rising at the back into its short backrest and low at the front, only TWO thin black legs (the far legs hidden exactly behind them) and the footrest bar",
+  "08": ": the round perforated bowl centered, the four thin black legs symmetrical and the front footrest bar"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-coque-ajouree",
+  "refs": [
+   "refs/6-fournisseur-ajours.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the perforated shell seen very close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the rim of the bowl shell.\n\nCOMPOSITION\n- The smooth rounded rim of the mustard shell curves across the frame; below it, rows of small round perforations with soft light passing through them; a hint of a thin black leg blurred under the shell.\n- Macro lens, shallow depth of field: the rim and the nearest holes are sharp, the rest melts into blur. Soft directional light from the upper right.\n\nTHE MATERIAL\n- Matte MUSTARD-YELLOW moulded shell with crisp small round holes; matte black metal. NOT lemon yellow, NOT orange, NOT glossy.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

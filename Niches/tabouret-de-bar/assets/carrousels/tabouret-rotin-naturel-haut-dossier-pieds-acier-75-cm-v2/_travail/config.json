@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar à coque d'une pièce en ROTIN NATUREL à HAUT DOSSIER (barreaux verticaux, deux bandes de ligature), bord enroulé, quatre pieds fins en acier noir évasés, repose-pieds en barres fines fixées par de petites pattes, assise fixe à 75 cm, hauteur totale 109 cm, assise 44 x 42 cm, 44 x 55 cm au sol, à l'unité (Temu 608979031848023, même annonce en naturel et en noir : N147 et N148). PC, 02-12. Structure de configuration reprise du rotin naturel coque basse, produit réécrit. Décor D18. Références (1600 px ramenées à 1000) : 1 = galerie/12.jpg (trois-quarts sur fond blanc), 2 = galerie/11.jpg (deux tabourets), 3 = galerie/14.jpg (profil), 4 = galerie/15.jpg (trois-quarts arrière : vrai dos), 5 = galerie/05 (cotes : 109, 75, 44 x 42, 44 x 55), 6 = galerie/16.jpg (rotin de près, macro). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool on white: the exact shape of the natural rattan shell with its high backrest, the wrapped rim, the four thin black steel legs and the footrest bars. Image 2 = two of these stools: their proportions and true colour. Image 3 = the same stool seen exactly from the side.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from three-quarter back: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool with a one-piece SHELL in NATURAL RATTAN in a light warm honey colour, like images 1 to 3. Not dark brown, not orange, not black, not white, not synthetic-looking;\n- the shell has a HIGH BACKREST (about 34 cm above the seat), a tall rounded rectangle gently curved to hug the back, its top corners rounded, made of round rattan strands running VERTICALLY side by side with small gaps between them (you can see through it), tied by two horizontal woven binding bands across the backrest (one near the top, one at mid-height);\n- the seat: wide and slightly dished, made of tightly laid rattan strands, continuous with the backrest;\n- a THICK RIM all around the shell: a round rattan tube tightly wrapped with rattan strands;\n- FOUR very THIN round matte BLACK steel rod legs, splayed outward toward the floor, with small black foot caps;\n- thin black steel FOOTREST bars joining the four legs about one quarter of the way up, each fixed to the legs by small square black brackets.\nSeat height 75 cm, fixed; total height 109 cm; seat 44 x 42 cm. No cushion, no armrests, no swivel, no central column, no chrome, no gold, no wood legs, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the high rattan backrest with its vertical strands and its two binding bands, the thick wrapped rim, the underside edge of the seat, the four thin black legs splayed outward and the footrest bars.",
+ "fini": "Real photograph look: natural honey rattan with fine fibres, small irregularities and wrapped bindings, matte black powder-coated steel. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the high rattan backrests and the seats face the camera",
+ "decor": "D18",
+ "h": 102,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 46,
+ "dossier_plan": "the top of each high backrest rises a little above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the black marble backsplash just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The honey rattan and the thin black legs stand out clearly against the white island and the black marble.",
+ "vues": {
+  "02-gauche": ", the rattan shell with its high backrest of vertical strands, the wrapped rim, the four thin black legs splayed outward and the footrest bars",
+  "02-droite": ": the stool seen from the front, the high backrest with its two binding bands centered above the wide seat, the four thin black legs and the footrest bars",
+  "06": ": the stool seen exactly from the side: the high backrest rising at the back and leaning back slightly, the seat edge-on, only TWO thin black legs splayed front and back (the far legs hidden exactly behind them) and the footrest bars with their small brackets",
+  "08": ": the high backrest centered with its vertical strands and binding bands, the wide seat, the four thin black legs splayed symmetrically and the footrest bars"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "thin black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-rotin",
+  "refs": [
+   "refs/6-fournisseur-rotin.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the rattan of the backrest seen close. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the top corner of the high backrest.\n\nCOMPOSITION\n- Round vertical rattan strands fill the frame, crossed by one woven binding band, the thick wrapped rim curving across the top corner; a soft light out-of-focus background shows between the strands.\n- Macro lens, shallow depth of field: the binding at the center is sharp. Soft directional light from the upper right, so the fibres and the wrapping read.\n\nTHE MATERIAL\n- NATURAL RATTAN in a light warm honey colour, with fine fibres and small natural irregularities. NOT dark brown, NOT orange, NOT synthetic, NOT plastic-looking.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

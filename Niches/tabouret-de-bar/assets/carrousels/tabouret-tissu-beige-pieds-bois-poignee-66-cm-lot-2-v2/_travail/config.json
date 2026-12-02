@@ -1,0 +1,50 @@
+{
+ "_note": "Chaise de bar en tissu BEIGE sur structure en bois clair : assise épaisse (13 cm, 45 x 42 cm) surpiquée en bandes, dossier droit (39 x 32 cm) en deux bandes avec une POIGNÉE découpée en haut, encadrée de bois clair, montants arrière qui encadrent le dossier, quatre pieds en bois clair, barreaux en bois (barreau avant à 21 cm), assise fixe à 66 cm, hauteur totale 95 cm, 45 x 56 cm au sol, lot de 2 (Temu 606461392464586). PC, 02-12. Structure de configuration reprise du lin gris foncé (pieds bois), produit réécrit. La fiche technique Temu dit « rotin » : les photos montrent un tissu rembourré sur bois, matière du tissu non précisée. Décor D14 (meubles noirs mats, îlot plaqué noyer à plan noir : le beige et le bois clair ressortent). Références (1200 px ramenées à 1000) : 1 = galerie/07 (deux beiges en cuisine, décor ignoré), 2 = galerie/11 (deux beiges à un îlot), 3 = galerie/02 recadrée (profil, version moutarde : forme seulement), 5 = galerie/02 (cotes : 95, 66, 45 x 42, 13, 39 x 32, 21, 45 x 56), 6 = galerie/07 recadrée sur le dossier et la poignée (macro). Pas de vue de dos en beige : 9 = trois-quarts droite, 10 = gros plan des pieds. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar chair",
+ "objets": "bar chairs",
+ "un": "bar chair",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the chairs in them (decor, lines, numbers), only the chairs matter. Image 1 = supplier picture of two of these bar chairs in BEIGE: the exact shape of the banded beige seat and backrest, the handle slot at the top of the backrest, the light wood posts, legs and stretchers, and the true beige colour. Image 2 = the same two beige chairs at a kitchen island: their proportions. Image 3 = the same model from the side, in another colour (mustard): use it for the SIDE SHAPE only, never for the colour.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a counter-height bar CHAIR with a solid LIGHT WOOD frame (pale natural ash, matte, with a fine grain) and upholstery in a soft BEIGE woven fabric (a warm light beige, slightly textured, like a soft chenille), like images 1 and 2. Not white, not grey, not yellow, not velvet;\n- a thick padded SEAT (about 13 cm thick, 45 x 42 cm), boxy with softly rounded edges, its top divided into wide bands by stitched seams running from side to side;\n- an upholstered BACKREST, a straight upright rectangle (39 cm wide, 32 cm high), divided by one horizontal stitched seam into two bands; near its top, a horizontal HANDLE SLOT cut through the backrest and lined with light wood;\n- the two BACK LEGS rise straight up as light wood posts along the sides of the backrest, framing it;\n- FOUR square light wood LEGS, straight and slightly tapered toward the floor;\n- light wood STRETCHERS: a front footrest bar about 21 cm above the floor, and side bars and a back bar a little higher;\n- small floor caps under the feet.\nSeat height 66 cm, total height 95 cm, footprint about 45 x 56 cm.\nNo armrests, no metal, no gas lift, no central column, no dark wood, no chrome, no gold, no buttons, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft beige woven fabric with a fine texture and crisp stitched bands, pale natural ash wood with a fine grain. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the banded beige backrests with their handle slots and the seats face the camera",
+ "decor": "D14",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top of each backrest stays a little under the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the wall just above the back black worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The beige fabric and the pale wood stand out clearly against the matte black cabinets and the walnut island.",
+ "vues": {
+  "02-gauche": ", the banded backrest with its handle slot, the thick banded seat, the light wood legs and stretchers",
+  "02-droite": ": the whole banded backrest with its handle slot and the front of the thick seat, the four light wood legs and the low front stretcher",
+  "06": ": the chair seen exactly from the side, the backrest rising straight above the back legs, the thick seat edge-on, only TWO light wood legs (the far legs hidden exactly behind them) and the side stretcher",
+  "08": ": the banded backrest with its handle slot centered above the thick seat, the four light wood legs symmetrical, the low front stretcher"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "wooden legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the four square light wood legs with their grain, the low front stretcher, the side and back stretchers, the floor caps.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-tissu-poignee",
+  "refs": [
+   "refs/6-fournisseur-dossier-beige.jpg",
+   "refs/1-fournisseur-deux-beige.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the chair. Image 1 = the beige backrest with its handle slot seen close. Image 2 = two chairs. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the top of the backrest with its handle slot.\n\nCOMPOSITION\n- The horizontal handle slot cut through the beige backrest crosses the frame, lined with pale light wood; around it, the soft beige fabric with its fine texture; at one side, the edge of the light wood post.\n- Macro lens, shallow depth of field: the slot and its wooden lining are sharp, the rest melts into blur. Soft directional light grazing the fabric.\n\nTHE MATERIAL\n- Soft warm light beige woven fabric with a fine texture, matte; pale natural ash wood with a fine grain. NOT velvet, NOT white, NOT grey.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look. Not a 3D render."
+ }
+}

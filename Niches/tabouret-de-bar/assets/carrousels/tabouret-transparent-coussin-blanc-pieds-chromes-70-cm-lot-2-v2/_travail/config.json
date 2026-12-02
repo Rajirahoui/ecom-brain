@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar à coque d'une pièce en plastique TRANSPARENT à fin relief vertical (comme des coulées de glace), COUSSIN BLANC posé sur l'assise, plaque chromée sous l'assise, quatre pieds fins CHROMÉS évasés, repose-pieds carré chromé à 24,8 cm, assise fixe à 69,8 cm, hauteur totale 96,5 cm, assise 38 x 33 cm, lot de 2 (Temu 609617102918987). PC, 02-12. Autre modèle que les N124-N126 (coussin, relief, pieds évasés sur plaque) : configuration du N124 reprise et réécrite. Toutes les photos du fournisseur portent des textes allemands ou des personnes : références recadrées. Décor D26 (îlot à lattes de noyer, travertin, lumière dorée du soir : la coque claire, le blanc et le chrome ressortent). Références : 1 = galerie/02 recadrée (deux tabourets, sans la quincaillerie ni le texte), 2 = galerie/01 recadrée (trois-quarts, schéma coté, chiffres ignorés), 3 = galerie/10 recadrée (pieds et plaque sous l'assise), 5 = galerie/01 (cotes : 96,5, 69,8, 24,8), 6 = galerie/09 recadrée sans la main (coque et coussin, macro). Pas de vue de dos : 9 = trois-quarts droite, 10 = gros plan des pieds. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (text, measurement lines, numbers, decor), only the stools matter. Image 1 = supplier picture of two of these stools on grey: the clear shell with its vertical ice-like relief, the white cushion, the four splayed chrome legs and the square chrome footrest. Image 2 = the same stool from three-quarter front: its proportions. Image 3 = close-up of the chrome legs: how they are fixed under the seat on a small square chrome plate, and the square footrest frame.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool with a ONE-PIECE moulded SHELL in CLEAR TRANSPARENT plastic (colorless, glass-like) with a fine VERTICAL RELIEF moulded into the plastic, like streams of melting ice running down the backrest, catching the light, like images 1 and 2: a seat curving up into a backrest about 27 cm high, narrower at the top, with a softly rolled rim. Not frosted, not white, not tinted, not smoke grey;\n- a thin WHITE padded seat CUSHION in smooth white faux leather lying on the seat inside the shell, its rounded edge following the shell;\n- under the seat, a small square polished chrome plate from which FOUR slim round polished CHROME LEGS splay outward toward the floor, each slightly tapering, like image 3;\n- a SQUARE polished CHROME tube FOOTREST frame joining the four legs about 24.8 cm above the floor;\n- small pads under the feet.\nSeat height 69.8 cm, fixed; total height 96.5 cm; seat 38 x 33 cm. No armrests, no swivel shown, no black metal, no gold, no wood, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: crystal-clear transparent plastic whose vertical ice-like relief catches sharp highlights and refractions, the background softly visible through it, smooth white faux-leather cushion, mirror-polished chrome metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the clear shells, their white cushions and the chrome legs face the camera",
+ "decor": "D26",
+ "h": 97,
+ "ecart": 26,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top of each clear backrest stays level with the worktop edge or just under it",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the travertine backsplash just above the back worktop, on the right",
+ "lumiere": "LEFT",
+ "contraste": "The clear shells with their ice-like relief, the white cushions and the polished chrome legs stand out against the walnut island and the warm travertine.",
+ "vues": {
+  "02-gauche": ", the clear transparent shell with its vertical ice-like relief and its white cushion, the four splayed chrome legs and the square chrome footrest",
+  "02-droite": ": the clear shell and its white cushion seen from the front, the four splayed chrome legs and the front bar of the footrest",
+  "06": ": the clear shell seen from the side curving up into the backrest, the thin white cushion on the seat, two splayed chrome legs in front covering the two behind, and the side bar of the footrest",
+  "08": ": the clear shell and its white cushion centered, the four splayed chrome legs symmetrical and the square chrome footrest"
+ },
+ "img7": "07-gros-plan-coque",
+ "dessous": "chrome legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four slim splayed polished chrome legs, the square chrome footrest frame and the small pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-coque-coussin",
+  "refs": [
+   "refs/6-fournisseur-coque-pres.jpg",
+   "refs/1-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the clear shell and its white cushion seen close. Image 2 = two of these stools. That is the exact material to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the place where the white cushion meets the clear shell.\n\nCOMPOSITION\n- The rounded edge of the smooth white faux-leather cushion lies in the clear shell; behind it the clear backrest rises with its fine vertical ice-like relief catching bright highlights; the softly rolled rim of the shell crosses the frame.\n- Macro lens, shallow depth of field: the cushion edge and the rim are sharp, the background melts into a soft warm blur visible through the plastic.\n\nTHE MATERIAL\n- Crystal-clear colorless transparent plastic with a moulded vertical relief like streams of melting ice; smooth white faux leather. NOT frosted, NOT tinted, NOT fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look. Not a 3D render."
+ }
+}
