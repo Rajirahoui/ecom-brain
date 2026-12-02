@@ -2,7 +2,7 @@
 type: journal
 title: Journal de révisions
 cerveau: ETUDES
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [etudes, revisions]
 ---
 
@@ -87,7 +87,7 @@ tags: [etudes, revisions]
 | Distribution et e-commerce | session de janvier (rattrapage juin, a priori août) | tout le quadrimestre |
 | Statistiques | janvier — Q1 (rattrapage juin, puis août) | Partie 1, statistique descriptive |
 | Droit | ⚠️ date à demander | tout le cours |
-| Marketing | ⚠️ date à demander · **défense orale après la Toussaint** (date exacte à demander) | tout le cours · la défense porte surtout sur le macro-environnement (PESTELD) |
+| Marketing | ⚠️ date à demander · écrit = **QCM** (extrait du cas → niveau, case macro, case micro) **+ question(s) ouverte(s) sur un cas marketing** publié sur Learn 2 jours avant · **défense orale après la Toussaint** (date exacte à demander) | tout le cours · la défense porte surtout sur le macro-environnement (PESTELD) · état de la révision : `marketing/_index.md` § « Révision d'examen » |
 | Français | janvier — QCM sur PC (+ parcours guidé obligatoire, 30 %) | orthographe + grammaire du Q1 |
 | Néerlandais | janvier — écrit (fin Q1) · oral au Q2, inscription sur Learn (deadline stricte) | tout ce qui est pratiqué en classe |
 | Expérience client | interview individuelle à déposer le [lundi 2 novembre 2026] (non cotée, obligatoire) · vidéo 48 h avant la défense · **défense orale du 8 au 17 décembre 2026** selon les groupes · QCM écrit annoncé (⚠️ date non donnée) | tout le cours · QCM : identifier le concept derrière chaque question d'un guide d'entretien · défense : sa propre interview + les concepts |
@@ -117,3 +117,4 @@ _Une ligne par session de révision : date, matière, chapitre, résultat._
 - 2026-11-12 (nuit, suite) · Mathématiques · 01 (exponentielle guidée, exercice 12 du syllabus, PNB 1 800 € — unité corrigée en € par le prof) · « tous les 2 ans → a² = facteur » ✅ seul ; b = 1 800 ✅ ; ne savait plus d'où vient le 1 du facteur → débloqué par « 100 % gardés + 10 % ajoutés = 110 % = 1,1 » ✅ ; relation y = 1 800 · 1,1^(x/2) ✅ seul ; d) x = 2013 − 2000 = 13 ✅, voulait faire un log avant de calculer y (log seulement si x inconnu) ; c) doublé : remplace y par 2 et veut diviser 1 800 par 2 ❌ → y = 3 600, on divise les deux côtés par 1 800 ; log 2 = (x/2)·log 1,1 ✅ seul ; log 2 = 0,301 ✅ ; log 1,1 écrit 0,414 puis 0,4139 puis 0,41 (zéro après la virgule oublié 3 fois, arrondi lui-même juste) ; pour isoler x veut **soustraire** les logs puis **diviser** par 2 ❌ → diviser, puis multiplier par 2 (même règle que 30x = 3 000).
 - 2026-11-13 (soir) · Néerlandais · 08 (l'heure, APPRENDRE à sa demande : « j'ai rien compris avec son horloge ») · enseigné en 3 morceaux : *uur* pile + *over* / *voor* (0-20, 40-60) ; *half* + heure suivante ; combinaison 20-40 autour de *half*. Série de 10 (heures de Spreken 1 p. 120) : 6/10, les 5 dernières justes. ❌ 11 h 10 → *tien over tien* (elf) ; 5 h 50 → *tien voor vijf* ; 2 h 15 → *kwart twee* (*over* oublié) ; 4 h 45 → *kwart voor vier*. ✅ *acht uur* ; 11 h 45 → *kwart voor twaalf* (après le truc « *voor* = moins ») ; 6 h 30 → *halfzeven* ; dictée : *kwart voor drie* → 2 h 45, *halftwaalf* → 11 h 30, *vijf over halfdrie* → 2 h 35. Erreur centrale : oublie le +1 avec *voor* et *half* (4 fois). Pas encore testé : dire une heure entre :20 et :40 (*vijf voor halfvijf*). Prévu ce soir, non fait : Expérience client séance 1 (question 1 posée, sans réponse).
   - suite même session (23:50-00:00) : ne comprenait pas le sens de *over* / *voor* → débloqué par « *over* = « et » (neuf heures **et** quart), *voor* = « moins » ». Série 2 : 8 h 50 → *tien voor negen* ✅, 1 h 45 → *kwart voor twee* ✅ seul, 10 h 30 → *halfelf* ✅ ; zone :20-:40 : 10 h 25 → *vijfentwintig over tien* ❌, 10 h 35 → *vijf over tien* ❌ (oublie de partir de la demie). À reprendre en premier à la prochaine séance de néerlandais.
+- 2026-12-02 (soir) · Marketing · révision d'examen, format QCM (extrait → niveau, macro, micro + SWOT) sur le dossier sauces froides puis d'autres entreprises · 11 exos : 4/4 aux exos 3, 5, 6, 7, 10, 11 ; fautes : Q2 sur un macro (F puis naturel au lieu d'économique), micro oublié en Q1 pour l'entreprise, « rien » en SWOT pour une tendance jugée hors marché, piège du nom avec une association (interne au lieu d'externe, public). Détail et prochain exo : `marketing/_index.md` § « Révision d'examen ».

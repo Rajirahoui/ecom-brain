@@ -2,7 +2,7 @@
 type: methode
 title: Méthode ÉTUDES — ranger, reconstituer, enseigner
 cerveau: ETUDES
-updated: 2026-09-17
+updated: 2026-12-02
 tags: [etudes, methode, apprentissage]
 ---
 
@@ -138,6 +138,7 @@ Déclenché **uniquement** sur demande : « apprends-moi X », « fais-moi révi
 4. **Si ce n'est pas dans la page** : « le prof ne l'a pas dit ». Puis proposer d'ajouter le complément dans le chat, si Raji le veut.
 5. **Tester** : après l'explication, poser 3 à 5 questions. Question ouverte d'abord, QCM ensuite si Raji bloque.
 6. **Noter les échecs** dans `_index.md` de la matière, section « points faibles ». C'est ce qui pilote les révisions.
+7. **Noter où on en est**, après chaque explication, exo ou quiz, sans attendre la fin de la session : section « Révision d'examen : où on en est » du `_index.md` de la matière (notions vues, exos et scores, acquis, à retravailler, prochaine étape), plus une ligne datée au journal. C'est ce qui permet de reprendre dans une autre conversation. Demandé par Raji le 2026-12-02.
 
 ### Contradiction entre les notes et la connaissance de Claude
 

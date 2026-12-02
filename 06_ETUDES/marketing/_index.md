@@ -4,9 +4,9 @@ title: Marketing
 cerveau: ETUDES
 matiere: marketing
 prof: Boland – Gribomont (HELMO, catégorie Économique)
-examen: ⚠️ non daté — à demander · défense orale après la Toussaint (macro-environnement)
+examen: ⚠️ non daté · écrit = QCM + question(s) ouverte(s) sur un cas marketing (cas sur Learn 2 jours avant, papier en début d'examen) · défense orale après la Toussaint (macro-environnement)
 created: 2026-09-21
-updated: 2026-11-30
+updated: 2026-12-02
 tags: [etudes, marketing]
 ---
 
@@ -31,6 +31,55 @@ tags: [etudes, marketing]
 | 09 | [[06_ETUDES/marketing/09-correction-structure-offre-cafe-et-analyse-marche-snacking\|Analyse de marché — correction de la structure de l'offre du café (critères, marques, distribution) · méthode d'analyse d'un marché en 4 étapes · correction du snacking salé 2016 (2016 vs 2026, 4 niveaux, macro / micro)]] | 2026-11-09 | oui, indirect — transcript automatique du cours (4 parties, très bruité, ~20 passages hors-cours écartés) + notes de Raji | 14 |
 | 10 | [[06_ETUDES/marketing/10-fin-des-indicateurs-prix-et-demande\|Chapitre 3 (suite) — Fin des indicateurs : prix moyen et indice de prix (relevé de prix colas, UC et au litre) · demande : NA, quantité, fréquence et leviers · céréales 2009-2019 · taux de pénétration, d'équipement, d'occupation · indice et graphique de saisonnalité · quiz offre / demande]] | 2026-11-21 (cours a priori du 2026-11-16) | oui, indirect — transcript automatique du cours (très bruité, 13 passages hors-cours écartés) + notes de Raji · slides et tableaux non reçus | 24 |
 | 11 | [[06_ETUDES/marketing/11-marketing-lab-correction-test-chemin-analyse-poster-schema-offre\|Marketing Lab — correction du test : le chemin d'analyse (mon marché ? → micro / macro · mon entreprise ? → interne / externe · sujet de la phrase → offre / demande), analyse externe = macro + micro externe, fréquence d'achat (17 fois / an), taux de pénétration, distribution numérique · leviers Ultra Doux et coloration L'Oréal · IA et défendre ses idées · poster (questions annoncées) · SWOT croisé · schéma de l'offre déodorant (une option par ligne, le sexe d'abord)]] | 2026-11-30 | oui, indirect — transcript automatique (2 parties qui se chevauchent, très bruité, 13 passages hors-cours écartés) + notes de Raji · questions du test non reçues | 11 |
+
+## Révision d'examen : où on en est
+
+_À lire avant de reprendre. Mis à jour après chaque quiz._
+
+**Méthode (voulue par Raji le 2026-12-02)** : quiz cliquables au format QCM de l'examen (§ « L'examen ») : un extrait, Q1 niveau (2 réponses), Q2 case macro, Q3 case micro, et en plus Q4 SWOT. Varier les entreprises et les marchés, avec des phrases du type de l'examen. Sur un 4 sur 4, enchaîner directement. Sur une faute, corriger faute par faute puis attendre son « ok ».
+
+**Déjà revu en explication (2026-12-02)** : offre / demande, macro / micro (la recette en 3 questions), PESTELD et les 5 cases de l'examen, SWOT (dedans → F / f, dehors → O / M), les 3 paires possibles de la Q1.
+
+**Exos faits** :
+
+| # | Entreprise · extrait | Attendu | Score | Faute |
+|---|---|---|---|---|
+| 1 | Pauwels · « l'été 2024 n'a pas été très ensoleillé » | externe + macro · C naturel · F · T | 3/4 | Q2 = F (macro sans case) |
+| 2 | Pauwels · « en période d'inflation » | externe + macro · E économique · F · T | 3/4 | Q2 = naturel |
+| 3 | Pauwels · « les Wallons aiment la sauce brésilienne… » | externe + micro · F · B demande · O | 4/4 | |
+| 4 | Pauwels · « nouveau format de 450 ml » | interne + micro · F · E entreprise · S | 3,5/4 | Q1 : micro oublié |
+| 5 | Pauwels · « Manna, croissance de 5,1 % » | externe + micro · F · A offre · T | 4/4 | |
+| 6 | Decathlon · « taxe sur les emballages plastiques » | externe + macro · A politico-légal · F · T | 4/4 | |
+| 7 | Pampers · « le nombre de naissances baisse » | externe + macro · B démographique · F · T | 4/4 | |
+| 8 | Coca-Cola · « les Belges veulent manger moins sucré » | externe + macro · D socio-culturel · F · T | 3/4 | Q4 « rien » (jugé hors marché) |
+| 9 | McDonald's · « une association publie son classement : frites les moins salées » | externe + micro · F · D public · O | 2/4 | piège du nom : interne, force |
+| 10 | Lotus · « une enseigne réduit la place des marques en rayon » | externe + micro · F · C distributeurs · T | 4/4 | |
+| 11 | Nike · « Adidas baisse ses prix pour attirer les clients de Nike » | externe + micro · F · A offre · T | 4/4 | |
+
+**Acquis** : les chemins micro (offre, demande, distributeurs, entreprise), politico-légal, démographique, socio-culturel, le piège du nom quand c'est un concurrent qui agit.
+**À retravailler** : la Q2 (économique / naturel) · le piège du nom quand c'est le public qui agit · une info « pas pertinente » n'existe pas quand elle touche les ventes du marché.
+
+**Prochain exo prévu (exo 12)** : Lavazza, café en Belgique · « le cours du café vert a doublé sur les marchés mondiaux en deux ans » → externe + macro · E économique · F · T (piège : « café » est dans la phrase, mais c'est un prix de matière première).
+
+**Ensuite** : encore des extraits mélangés jusqu'à plusieurs 4 sur 4 de suite (dont un public et un économique) · puis les **indicateurs** (« le plus gros chapitre de l'examen ») · puis les questions ouvertes (SWOT sur le cas, une menace et la réaction de l'entreprise, valeurs, piliers du marketing sociétal, optiques) · puis le chapitre 1 (omnicanal, ATAWADAC / SOLOMO, besoin / désir, valeur perçue).
+
+## L'examen (consignes et exemples reçus le 2026-12-02)
+
+**Consigne Learn « Se préparer à l'examen »** (`raw/cours/marketing/2026-12-02-learn-se-preparer-a-l-examen.md`) :
+- l'examen comporte **une partie QCM** et **une ou plusieurs questions ouvertes liées à un cas marketing** ;
+- le cas marketing est consultable sur Learn **deux jours avant l'examen**, et distribué sur papier en début d'examen ;
+- le cas change selon la session (janvier, juin, septembre), mais il est **le même pour l'examen du Q1 et du Q2** ;
+- examen blanc : le faire **seul, en 1 h 30**, avant la dernière séance de cours théorique. ⚠️ [les questions de l'examen blanc ne sont pas reçues]
+
+**Exemple de QCM, janvier 2023 (Club Med)** (`raw/cours/marketing/2026-12-02-exemple-examen-janvier-23-club-med-qcm.md`). Contexte : « vous êtes responsable marketing chez Club Med, vous analysez l'entièreté de l'offre ». Sur chaque extrait du texte, **trois questions, toujours les mêmes** :
+1. **Niveau d'analyse, deux réponses** : analyse externe · analyse interne · macro-environnement · micro-environnement · aucune réponse possible.
+2. **Macro-environnement, une réponse** : politico-légal · démographique · naturel · socio-culturel · économique · aucune réponse possible.
+3. **Micro-environnement, une réponse** : offre du marché · demande du marché · distributeurs · groupes d'influence ou public · entreprise analysée · aucune réponse possible.
+Pour comprendre l'extrait, le retrouver dans le texte. ⚠️ [la liste macro de l'exemple ne contient pas « technologique » : à vérifier sur un autre exemple]
+
+**Ancien examen, juin 2015 (Boland – Jonet, « Marketing et pratique des affaires », /60, 2 h 30)** (`raw/cours/marketing/2026-12-02-ancien-examen-juin-2015-club-med.pdf`, donné en préparation en 2018-2019). Questions ouvertes sur le cas Club Med : fiche SWOT (extrait → marché, micro / macro, niveau → S, W, O ou T) · référence bibliographique selon la norme · une menace qui a fait réagir l'entreprise, la réaction est-elle O, M, F ou f, justifier · les valeurs de l'entreprise et leur traduction concrète · les piliers du marketing sociétal (satisfaction client, marketing interne, marketing socialement responsable) illustrés par le texte. Inventer un exemple **seulement** si l'information n'est pas dans le texte, sinon c'est compté faux.
+
+**Dossier de lecture « Le marché des sauces froides (Belgique et France) », Sauces Pauwels et Lesieur** (`raw/cours/marketing/2026-12-02-dossier-lecture-sauces-froides-2027-01.pdf`, fichier nommé « 2027 01 »). Extraits Gondola et LSA 2021-2026, « adaptés aux objectifs de l'examen ». ⚠️ [cas de l'examen de janvier 2027 ou de l'examen blanc : à confirmer]
 
 ## Ce que le prof attend
 
@@ -120,3 +169,7 @@ _Alimenté à chaque session d'apprentissage._
 | Zone choisie sur le **nom qui apparaît** au lieu de **qui agit** : « une association publie un test, Café Liégeois est le moins amer » → classé micro interne (car Café Liégeois est nommé) + environnement public. Juste : **micro externe**, environnement public (l'association agit ; le public est une des 4 cases du micro externe) | 04 | 2026-10-08 (session) | |
 | **Case prise hors de sa zone** : « Café Liégeois paie une influenceuse » → micro interne ✅ mais case « offre » ❌ (l'offre = les concurrents, case du micro externe). En micro interne, pas de case offre / demande : on dit seulement **force ou faiblesse** (les 5 éléments de la slide 10 ne sont pas encore développés par le prof, « voir suite cours ») | 03-04 | 2026-10-08 (session) | |
 | Justification du macro par « ça peut être partout » (test du socioculturel) au lieu des 3 conditions : externe au marché + influence le marché + unilatéral | 04 | 2026-10-08 (session) | |
+| Format QCM d'examen : Q1 juste (externe + macro) mais Q2 = F (« aucune »). Si Q1 dit macro, la Q2 a **toujours** une case PESTEL ; seule la Q3 vaut F. Extrait « l'été 2024 n'a pas été très ensoleillé » → C. naturel (la météo) | 04, examen | 2026-12-02 (révision, exo 1 sauces froides) | |
+| « En période d'inflation » classé **C. naturel** au lieu de **E. économique**. Inflation = les prix montent partout = l'argent = économique (règle du cours : la chaleur = naturel, le prix qui monte = économique) | 04, examen | 2026-12-02 (révision, exo 2 sauces froides) | |
+| Q1 à deux réponses : n'a coché que « analyse interne » pour un fait de Pauwels. Il faut **interne + micro** (le micro interne est dans le micro) | examen | 2026-12-02 (révision, exo 4 sauces froides) | |
+| **Rechute** du piège « nom qui apparaît » : « une association de consommateurs publie son classement : les frites de McDonald's sont les moins salées » → coché interne + micro, et Force. Juste : **externe + micro, D. groupes d'influence, Opportunité** (c'est l'association qui agit). Aussi : Q1 interne mais Q3 = D, incohérent (interne ↔ E seulement) | 04, examen | 2026-12-02 (révision, exo 9) | 2026-12-02 ✅ (exo 11 : « Adidas baisse ses prix pour attirer les clients de Nike » → externe + micro, offre, menace) |

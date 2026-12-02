@@ -5,9 +5,9 @@ cerveau: ETUDES
 matiere: neerlandais
 etablissement: HELMo Campus Guillemins — B1-MKT-NL (Q1, 2026-2027)
 prof: B. Nyssen & C. Luthers
-examen: écrit en janvier (fin Q1) + oral au Q2
+examen: écrit en janvier (fin Q1, 1 h 30, 6 parties, sans écoute d'après le modèle reçu le 2026-12-02) + oral au Q2
 created: 2026-09-24
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [etudes, neerlandais]
 ---
 
@@ -49,6 +49,28 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 | 11 | [[06_ETUDES/neerlandais/11-graag-houden-van-et-wat-zijn-je-hobbys\|Hoofdstuk 5 B : Wat zijn je hobby's ? « aimer » avec graag et houden van, (helemaal) niet, Oefenen 2-3-4, 7 et 10, Luisteren 8 (p. 174-178)]] | 2026-11-26 | oui (syllabus) + transcription + notes + audio piste 23 | 28 doutes · réponses de plusieurs Oefenen 2-3-4 par Claude · Oefenen 10 n° 1 et 13 absents · Luisteren 9 absent |
 | 12 | [[06_ETUDES/neerlandais/12-la-famille-possessifs-et-pluriel\|Hoofdstuk 6 : la belle-famille (half / stief / schoon), l'arbre généalogique (Spreken 9), le déterminant possessif (ons / onze), le pluriel des substantifs, Oefenen 3 (p. 188-202)]] | 2026-12-01 | oui (syllabus) + transcription + notes | 24 doutes · Oefenen 3 n° 11-20 par Claude · 3 pluriels de ta note corrigés (*bodems*, *dokters*, *leraars* sans apostrophe) · ⚠️ « pas d'écoute » à l'examen, contredit le chapitre 09 |
 
+## L'examen : le modèle reçu le 2026-12-02
+
+La prof l'a dit : l'examen de janvier **ressemblera à ça**. Énoncé : `raw/cours/neerlandais/2026-12-02-hoe-ziet-het-examen-eruit-januari.pdf` · corrigé de la prof : `raw/cours/neerlandais/2026-12-02-hoe-ziet-het-examen-eruit-januari-oplossingen.pdf`.
+
+**6 parties, 35 réponses, aucune écoute.** Les consignes du modèle sont en français.
+
+| # | Partie | Nombre | Ce que le corrigé attend |
+|---|---|---|---|
+| 1 | Répondre aux questions par une phrase d'**au moins 5 mots** | 5 | Reprendre le verbe et les mots de la question. *Hoe laat bezoek jij je ouders?* → *Ik bezoek ze / hen / mijn ouders om …* · *Waarom heeft hij vertraging?* → ***Want*** + verbe conjugué en 2e position · *Hoe breed is het?* → *Het is … meter breed.* · *Met wie gaat u winkelen?* → *Ik ga met … winkelen.* |
+| 2 | Réagir aux répliques (dialogue en tableau) | 5 | La case vide est ta réplique. Quand la phrase donnée est à gauche (1, 3, 4), tu réponds. Quand elle est à droite (2 *Misschien!*, 5 *Met de bus.*), tu écris la **question** qui amène cette réponse. Le n° 3 exige une phrase complète. Plusieurs réponses possibles. |
+| 3 | Compléter des débuts de phrase | 5 | Au moins 5 mots (noms propres non comptés), **recopier toute la phrase**, un **vocabulaire différent** dans chaque phrase et différent des parties précédentes. Le piège est la structure : *Nu …* et *In de tuin …* → **inversion** · *Hij is blij want …* et *Meneer de directeur, …* → **pas d'inversion** · *Er staat …* → un nom au singulier, une chose debout (position verticale). |
+| 4 | Que dis-tu pour demander à ton ami… | 5 | Une question, au tutoiement. |
+| 5 | Que dis-tu pour signaler que… | 5 | Une phrase complète qui dit le fait. |
+| 6 | Traduire | 10 | Nombres et heures **en lettres** quand c'est demandé. |
+
+**Ce que le corrigé fixe** (à apprendre tel quel) :
+- **Demander à ton ami** : *Waar ligt de hond van de buur?* (couché = *liggen*) · *Waar zal je woensdag met je collega's en je baas / chef naartoe gaan?* (*zal* + *naartoe*, infinitif à la fin) · *Waarom blijf je op 5 maart thuis?* (*op* devant la date, *thuis*) · *Hoelang woont je nichtje in Nederland?* (« depuis combien de temps » = *hoelang* + présent) · *In / Op welk kantoor / bureau ligt / is het rapport van de secretaresse?*
+- **Signaler** : *Ik kies die / deze trui want die is mooi* (*die* reprend une chose en *de*) · *Ik kan geen Duits spreken* (*geen* devant la langue) · *Mijn zus en mijn broer luisteren graag naar muziek* · *De studenten zijn met hun leraar marketing aan het spreken* · *Vrijdag zal ik paardrijden en in het weekend zal ik met mijn vrienden naar de bioscoop gaan* (inversion après chaque complément de temps).
+- **Traductions** : 20 h 15 → *om kwart over acht* · *Ik hou van voetbal* (un nom) mais *Ik rijd graag paard* (un verbe) · « déjeuner » → ***ontbijten*** (en Belgique, le déjeuner est le repas du matin) · *Hoe gaat het met je schoonfamilie? – Goed, dank je!* · *Zou je deze / die ring kopen? – Nee, die is te duur.* · *Tom is twaalf jaar oud en is geboren op vijftien maart tweeduizend elf.* · *Ga terug naar huis! Je moet schoonmaken en stofzuigen.* · « (FP) » = forme de politesse : *Wat doet u in uw vrije tijd?* · *Ik ben tweetalig. Ik spreek Frans en Nederlands.*
+
+⚠️ **Trou dans les cours déposés.** 7 réponses du corrigé utilisent les **auxiliaires de mode** (*kan*, *moet* : syllabus p. 130-135) ou le **futur et le conditionnel** (*zal*, *zou* : p. 136-139) : demander n° 2, signaler n° 2 et 5, traductions n° 2, 5, 6 et 8. Aucun cours de ces pages n'est déposé (voir le chapitre 10). À couvrir avant l'examen.
+
 ## Ce que le prof attend
 
 - **Évaluation** : une épreuve écrite en janvier (fin du premier quadrimestre), puis un oral au deuxième quadrimestre. L'examen est « le reflet exact et fidèle de ce qui aura été pratiqué en classe, tant sur la forme que sur le fond » (p. 5).
@@ -69,7 +91,7 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 - **À faire** : une petite fiche des mots interrogatifs · réécouter chez soi les tracks 9 et 10 · travailler le vocabulaire du chapitre 05 (⚠️ « une semaine et demie » avant le prochain cours).
 - **Examen (2026-11-13)** : des phrases qui commencent par un complément de temps → **pas de virgule** et **inversion**. L'heure : « vous devez pouvoir **lire les deux** » façons (⚠️ dire ou seulement comprendre : à demander).
 - **Jamais *om* devant *hoe laat*** · *uur* seulement pour l'heure pile · devant les jours, utiliser *op*, pas le *-s* · dates : lire les chiffres, pas « premier ».
-- **Anciens examens** de la prof déposés « sous peu » sur la plateforme : les **faire vraiment**, pas les survoler, sans attendre sa correction, à plusieurs.
+- **Anciens examens** de la prof déposés « sous peu » sur la plateforme : les **faire vraiment**, pas les survoler, sans attendre sa correction, à plusieurs. Modèle de janvier reçu le 2026-12-02 : voir § « L'examen ».
 - **IA** : seulement pour vérifier sa propre traduction (français + sa proposition). Jamais tout l'examen. Un mot pas vu en classe = la prof vérifie tout. **Vocabulaire du cours uniquement.**
 - Prix au meilleur résultat en néerlandais débutant (remise des diplômes). ⚠️ L'oral du Q2 serait peut-être **à deux**.
 - **Examen (chapitre 09)** : la **liste de vocabulaire de la plateforme** sert à faire l'examen · **1 h 30** au lieu de 2 h · **au moins une écoute** (⚠️ phrase coupée) · « pas de » = *geen* quelque part, y compris avec une langue (« je ne parle pas … ») · « elle coûte / il coûte » pour une chose → *die* · proposer son aide (*Kan ik u helpen?*) · *morgen* et *overmorgen* « certainement » · pas *eergisteren* ni *gisteren*, pas les ordinaux, pas de synonymes (⚠️ les contraires, oui).
@@ -85,7 +107,7 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 - ***graag* ou *houden van*** : on choisit selon qu'il y a un verbe (*graag*) ou un nom (*houden van*), « pas selon l'humeur ». *niet* et *helemaal niet* se placent devant *graag* et devant *van*. Au fluo : *aan sport doen*, *voorstellen* (proposer, présenter).
 - **Orthographe (chapitre 11)** : *kok* au lieu de *kook* coûte des points (⚠️ « −0,33 », phrase coupée). Pas d'article devant les noms de l'Oefenen 2. À l'oral : les nouveaux mots de la p. 174, jamais deux fois la même activité.
 - **Type d'examen (chapitre 12)** : *Wat zeg je in de volgende situatie?* (réagir spontanément ; à un ami, on tutoie) · **continuer des phrases** en recopiant toute la phrase, avec un vocabulaire différent à chaque fois · des traductions · un exercice pas vu cette année ne tombera pas. « Étudier le dictionnaire dans sa tête » sans s'entraîner ne suffit pas.
-- ⚠️ **Écoute à l'examen** : le 2026-12-01, la transcription dit « **pas d'écoute non plus** ». Ça contredit « au moins une écoute » (chapitre 09). Phrase coupée, peut-être au sujet de l'ancien examen de la collègue. **À demander à la prof.**
+- ⚠️ **Écoute à l'examen** : le 2026-12-01, la transcription dit « **pas d'écoute non plus** ». Ça contredit « au moins une écoute » (chapitre 09). Phrase coupée, peut-être au sujet de l'ancien examen de la collègue. Le modèle reçu le 2026-12-02 n'a **aucune écoute**, ce qui va dans le sens du « pas d'écoute ». **À confirmer auprès de la prof.**
 - **Possessifs** : la **forme atone** surtout (colonne de gauche + formes du milieu) · *ons* = nom en *het* au singulier, *onze* partout ailleurs · théorie en plus : plateforme, *Document complémentaire, grammaire*, chapitre des déterminants.
 - **Pluriel** : p. 200 (les mots en -s) à connaître, p. 201 « à retenir » · *kinderen* : « beaucoup de chances » à l'examen · *eieren* au Q2 (alimentation) · « retenez la règle » même sans la raison.
 - **Famille** : *Hoe heet je …?* (jamais *Wat is de naam van …*) · présenter avec *zijn* / *haar* et le verbe *heten*, sans répéter le prénom.
