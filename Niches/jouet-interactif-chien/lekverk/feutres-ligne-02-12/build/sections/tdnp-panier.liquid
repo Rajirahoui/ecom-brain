@@ -1,0 +1,122 @@
+{%- comment -%}
+  Panier latéral Tildane (Raji, 17/11 ; sans code de réduction ni réassurance 2 × 2 depuis le 17/11 au soir, l'image les donne déjà) : même panier que la boutique tabourets (sections/tb-panier, calqué sur
+  maisonpavane.com), aux couleurs Tildane, avec en plus :
+  - l'image de confiance de Raji tout en haut (assets/tdnp-bandeau.webp, réglable dans l'éditeur) ;
+  - « Vous économisez … » (prix barrés + réductions) au-dessus du total ;
+  - la réassurance et les moyens de paiement tout en bas.
+  Rendu par layout/theme.liquid ; #tdnp-panier-contenu est re-rendu par l'API Section Rendering (sections=tdnp-panier)
+  après chaque ajout, suppression ou changement de quantité (assets/tdnp-panier.js).
+{%- endcomment -%}
+{%- liquid
+  assign economie = 0
+  for item in cart.items
+    if item.product.tags contains 'tdn-cadeau'
+      continue
+    endif
+    if item.variant.compare_at_price > item.original_price
+      assign ecart = item.variant.compare_at_price | minus: item.original_price | times: item.quantity
+      assign economie = economie | plus: ecart
+    endif
+  endfor
+  assign economie = economie | plus: cart.total_discount
+  comment
+    Cadeaux offerts (Raji 23/11) : produits à 0 € tagués tdn-cadeau, ajoutés ou retirés par assets/tdnp-panier.js
+    selon le nombre d'ardoises (window.tdnCadeaux ci-dessous). Ils ne comptent pas dans le nombre d'articles affiché.
+  endcomment
+  assign nb_articles = 0
+  for item in cart.items
+    unless item.product.tags contains 'tdn-cadeau'
+      assign nb_articles = nb_articles | plus: item.quantity
+    endunless
+  endfor
+  comment
+    02/12 (Raji) : « +7 feutres » = produit « 7 feutres » (tag tdn-feutres) en ligne séparée. Les cadeaux se comptent sur
+    les ardoises seules (data-tdnp-ardoises). La remise de lot que Shopify répartit aussi sur la ligne des feutres est
+    affichée sur l'ardoise (remise_en_plus) : la ligne des feutres reste à 4 €, l'ardoise au prix de l'offre de la fiche.
+  endcomment
+  assign nb_ardoises = 0
+  assign remise_feutres = 0
+  for item in cart.items
+    if item.product.tags contains 'tdn-feutres'
+      for a in item.discount_allocations
+        assign remise_feutres = remise_feutres | plus: a.amount
+      endfor
+    elsif item.product.tags contains 'tdn-cadeau'
+      continue
+    else
+      assign nb_ardoises = nb_ardoises | plus: item.quantity
+    endif
+  endfor
+  assign tdn_feutres = all_products['tildane-7-feutres'].selected_or_first_available_variant.id
+  assign tdn_c1 = all_products['tildane-cadeau-pochette'].selected_or_first_available_variant.id
+  assign tdn_c2 = all_products['tildane-cadeau-pack-dessin'].selected_or_first_available_variant.id
+  assign tdn_c3 = all_products['tildane-cadeau-mystere'].selected_or_first_available_variant.id
+-%}
+<script>window.tdnCadeaux = { nb: {{ cart.item_count }}, ardoise: {{ all_products['ardoise-lumineuse-led'].id | json }}, feutres: {{ tdn_feutres | json }}, cadeaux: [{ v: {{ tdn_c1 | json }}, des: 2 }, { v: {{ tdn_c2 | json }}, des: 2 }, { v: {{ tdn_c3 | json }}, des: 3 }] };</script>
+<div class="tdn-pan">
+<div class="tdnp-panier-tiroir" id="tdnp-panier" hidden>
+  <div class="tdnp-tp-voile" data-tdnp-panier-fermer></div>
+  <div class="tdnp-tp-in" role="dialog" aria-modal="true" aria-labelledby="tdnp-tp-titre" tabindex="-1">
+    <button type="button" class="tdnp-tp-fermer" data-tdnp-panier-fermer aria-label="Fermer le panier">{% render 'tdnp-panier-icone', nom: 'croix' %}</button>
+    <div class="tdnp-tp-contenu" id="tdnp-panier-contenu" data-tdnp-nb="{{ nb_articles }}" data-tdnp-ardoises="{{ nb_ardoises }}">
+      <div class="tdnp-tp-tete">
+        <p class="tdnp-tp-titre" id="tdnp-tp-titre">Votre panier{%- if nb_articles > 0 -%}<span class="tdnp-tp-nb">{{ nb_articles }}</span>{%- endif -%}</p>
+      </div>
+      {%- comment -%} Image du haut du panier masquée le 23/11 (Raji) : « 10 000+ clients satisfaits » et « Support 24/7 » non vrais, et elle repoussait le bouton de paiement. Case « Afficher l'image » pour la remettre. {%- endcomment -%}
+      {%- if section.settings.afficher_bandeau -%}
+      {%- if section.settings.bandeau != blank -%}
+          <div class="tdnp-tp-bandeau">{{ section.settings.bandeau | image_url: width: 900 | image_tag: alt: section.settings.bandeau_alt, loading: 'lazy', widths: '450,900', sizes: '420px' }}</div>
+        {%- else -%}
+          <div class="tdnp-tp-bandeau"><img src="{{ 'tdnp-bandeau.webp' | asset_url }}" alt="{{ section.settings.bandeau_alt | escape }}" width="1100" height="361" loading="lazy"></div>
+        {%- endif -%}
+      {%- endif -%}
+
+      {%- if cart.item_count == 0 -%}
+        <div class="tdnp-tp-corps tdnp-tp-vide">
+          <p class="tdnp-tp-vide-t">Votre panier est vide.</p>
+          <a class="tdnp-btn tdnp-btn-jaune" href="{{ section.settings.lien_vide | default: routes.all_products_collection_url }}">Découvrir l'ardoise lumineuse</a>
+        </div>
+      {%- else -%}
+        <div class="tdnp-tp-corps">
+          <ul class="tdnp-tp-liste" role="list">
+            {%- assign tdn_bonus = remise_feutres -%}
+            {%- for item in cart.items -%}{%- unless item.product.tags contains 'tdn-cadeau' or item.product.tags contains 'tdn-feutres' -%}{% render 'tdnp-panier-article', item: item, remise_en_plus: tdn_bonus %}{%- assign tdn_bonus = 0 -%}{%- endunless -%}{%- endfor -%}
+            {%- comment -%} 02/12 : « 7 feutres » juste sous les ardoises, avant les cadeaux. {%- endcomment -%}
+            {%- for item in cart.items -%}{%- if item.product.tags contains 'tdn-feutres' -%}{% render 'tdnp-panier-article', item: item %}{%- endif -%}{%- endfor -%}
+            {%- comment -%} Cadeaux dans un ordre fixe (Raji 23/11) : pochette, pack de dessin, cadeau mystère toujours en dernier. {%- endcomment -%}
+            {%- assign tdn_ordre = 'tildane-cadeau-pochette,tildane-cadeau-pack-dessin,tildane-cadeau-mystere' | split: ',' -%}
+            {%- for h in tdn_ordre -%}{%- for item in cart.items -%}{%- if item.product.handle == h -%}{% render 'tdnp-panier-article', item: item %}{%- endif -%}{%- endfor -%}{%- endfor -%}
+          </ul>
+        </div>
+
+        <div class="tdnp-tp-pied">
+          <div class="tdnp-tp-recap">
+            {%- comment -%} 23/11 : remises de lot désormais incluses dans le prix de la ligne (snippets/tdnp-panier-article), plus affichées ici en double. {%- endcomment -%}
+            {%- if economie > 0 -%}
+              <p class="tdnp-tp-economie"><span>Vous économisez</span><b>{{ economie | money }}</b></p>
+            {%- endif -%}
+            <p class="tdnp-tp-totaux"><span>Total</span><b>{{ cart.total_price | money }}</b></p>
+          </div>
+          <p class="tdnp-tp-note">Livraison gratuite · expédiée sous 2 jours</p>
+          <form action="{{ routes.cart_url }}" method="post" class="tdnp-tp-boutons" novalidate>
+            <button class="tdnp-btn tdnp-btn-jaune" type="submit" name="checkout">Procéder au paiement</button>
+          </form>
+          {% render 'tdnp-panier-reassurance' %}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+</div>
+
+{% schema %}
+{
+  "name": "Panier latéral Tildane",
+  "settings": [
+    { "type": "checkbox", "id": "afficher_bandeau", "label": "Afficher l'image en haut du panier", "default": false },
+    { "type": "image_picker", "id": "bandeau", "label": "Image en haut du panier (vide = image fournie le 17/11)" },
+    { "type": "text", "id": "bandeau_alt", "label": "Texte alternatif de l'image", "default": "Tildane : garantie 30 jours, paiement sécurisé" },
+    { "type": "url", "id": "lien_vide", "label": "Lien du bouton quand le panier est vide" }
+  ]
+}
+{% endschema %}

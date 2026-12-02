@@ -1,0 +1,73 @@
+{%- comment -%}
+  Un article du panier latéral (repris de snippets/tb-panier-article de la boutique tabourets) : photo, titre, option,
+  prix de la ligne avec l'ancien prix barré, croix de suppression et sélecteur − 1 +.
+  Paramètre : item. Les boutons portent data-tdnp-cle / data-tdnp-qte, lus par assets/tdnp-panier.js.
+{%- endcomment -%}
+{%- liquid
+  comment
+    23/11 : le prix de la ligne inclut TOUTES les remises qui la touchent, y compris la remise de lot (« 2 ardoises »,
+    « 3 ardoises »), qui est une remise de commande. Avant, la ligne affichait 79,80 € pour 2 ardoises alors que l'offre
+    est à 59,90 € : la remise de lot n'apparaissait qu'en bas du panier.
+  endcomment
+  assign remise_ligne = 0
+  assign titre_remise = ''
+  for a in item.discount_allocations
+    assign remise_ligne = remise_ligne | plus: a.amount
+    if titre_remise == blank or a.discount_application.title contains '·'
+      assign titre_remise = a.discount_application.title
+    endif
+  endfor
+  comment
+    02/12 : ligne « 7 feutres » (tag tdn-feutres) toujours à son prix plein ; la part de remise de lot que Shopify lui
+    répartit est affichée sur l'ardoise (paramètre remise_en_plus, passé par sections/tdnp-panier.liquid). Total inchangé.
+  endcomment
+  if item.product.tags contains 'tdn-feutres'
+    assign remise_ligne = 0
+  else
+    assign bonus = remise_en_plus | default: 0
+    assign remise_ligne = remise_ligne | plus: bonus
+  endif
+  assign prix_ligne = item.original_line_price | minus: remise_ligne
+  assign barre = 0
+  if item.variant.compare_at_price > item.original_price
+    assign barre = item.variant.compare_at_price | times: item.quantity
+  elsif item.original_line_price > prix_ligne
+    assign barre = item.original_line_price
+  endif
+-%}
+{%- if item.product.tags contains 'tdn-cadeau' -%}
+{%- comment -%} Cadeau offert (23/11) : ni lien, ni quantité, ni suppression ; c'est assets/tdnp-panier.js qui l'ajoute et le retire. {%- endcomment -%}
+<li class="tdnp-tp-art tdnp-tp-art--cadeau" data-tdnp-ligne="{{ item.key }}" data-tdnp-cadeau="{{ item.variant_id }}" data-tdnp-cadeau-qte="{{ item.quantity }}">
+  <span class="tdnp-tp-media" aria-hidden="true">
+    {%- if item.image -%}{{ item.image | image_url: width: 240 | image_tag: alt: '', loading: 'lazy', width: 100, height: 100 }}{%- endif -%}
+  </span>
+  <div class="tdnp-tp-infos">
+    <p class="tdnp-tp-nom">{{ item.product.title | split: ' (' | first }}</p>
+    <p class="tdnp-tp-cadeau">Cadeau offert</p>
+  </div>
+  <div class="tdnp-tp-actions"><p class="tdnp-tp-prix">{%- if item.variant.compare_at_price > 0 -%}<s>{{ item.variant.compare_at_price | money }}</s> {% endif -%}Offert</p></div>
+</li>
+{%- else -%}
+<li class="tdnp-tp-art" data-tdnp-ligne="{{ item.key }}"{% if item.product.tags contains 'tdn-feutres' %} data-tdnp-feutres="{{ item.variant_id }}"{% endif %}>
+  <a class="tdnp-tp-media" href="{{ item.url }}" tabindex="-1" aria-hidden="true">
+    {%- if item.image -%}{{ item.image | image_url: width: 240 | image_tag: alt: '', loading: 'lazy', width: 100, height: 100 }}{%- endif -%}
+  </a>
+  <div class="tdnp-tp-infos">
+    <a class="tdnp-tp-nom tdnp-lien" href="{{ item.url }}">{{ item.product.title }}</a>
+    {%- unless item.product.has_only_default_variant -%}<p class="tdnp-tp-opt">{{ item.variant.title }}</p>{%- endunless -%}
+    {%- for prop in item.properties -%}{%- unless prop.last == blank or prop.first contains '_' -%}<p class="tdnp-tp-opt">{{ prop.first }} : {{ prop.last }}</p>{%- endunless -%}{%- endfor -%}
+    <p class="tdnp-tp-prix">{{ prix_ligne | money }}{%- if barre > prix_ligne -%} <s>{{ barre | money }}</s>{%- endif -%}</p>
+    {%- if remise_ligne > 0 -%}
+      <p class="tdnp-tp-remise">{{ titre_remise }} (−{{ remise_ligne | money }})</p>
+    {%- endif -%}
+  </div>
+  <div class="tdnp-tp-actions">
+    <button type="button" class="tdnp-tp-suppr" data-tdnp-cle="{{ item.key }}" data-tdnp-qte="0" aria-label="Supprimer {{ item.product.title | escape }}">{% render 'tdnp-panier-icone', nom: 'croix' %}</button>
+    <div class="tdnp-qte">
+      <button type="button" data-tdnp-cle="{{ item.key }}" data-tdnp-qte="{{ item.quantity | minus: 1 }}" aria-label="Diminuer la quantité de {{ item.product.title | escape }}">{% render 'tdnp-panier-icone', nom: 'moins' %}</button>
+      <input type="number" min="0" step="1" inputmode="numeric" value="{{ item.quantity }}" data-tdnp-cle="{{ item.key }}" aria-label="Quantité de {{ item.product.title | escape }}">
+      <button type="button" data-tdnp-cle="{{ item.key }}" data-tdnp-qte="{{ item.quantity | plus: 1 }}" aria-label="Augmenter la quantité de {{ item.product.title | escape }}">{% render 'tdnp-panier-icone', nom: 'plus' %}</button>
+    </div>
+  </div>
+</li>
+{%- endif -%}
