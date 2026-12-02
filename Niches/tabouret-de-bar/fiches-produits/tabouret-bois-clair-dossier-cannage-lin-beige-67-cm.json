@@ -4,7 +4,7 @@
  "lot": 2,
  "prix_fournisseur": 149.14,
  "prix_provisoire": 369.9,
- "carrousel": "tabouret-bois-clair-dossier-cannage-lin-beige-67-cm-v1",
+ "carrousel": "tabouret-bois-clair-dossier-cannage-lin-beige-67-cm-v2",
  "titre": "Tabouret de bar beige, bois et cannage, 67 cm",
  "handle": "tabouret-de-bar-beige-bois-cannage-67-cm-lot-de-2",
  "seo_titre": "Tabouret de bar beige, bois et cannage, 67 cm",
@@ -50,22 +50,26 @@
   "chaise-de-bar"
  ],
  "alts": [
-  "Tabouret de bar beige en bois et cannage sur fond clair",
-  "Deux tabourets de bar en bois et cannage devant un îlot",
-  "Tabouret de bar beige en bois, assise à 67 cm",
-  "Gros plan sur le dossier en cannage",
-  "Pieds en bois massif et traverses en H",
-  "Tabouret de bar en bois et cannage, vu de profil",
-  "Coussin en lin beige du tabouret de bar",
-  "Cotes du tabouret de bar beige en bois et cannage",
-  "Avis client, tabouret de bar velours marron"
+  "Deux tabourets de bar beiges en bois clair et cannage devant un îlot bleu nuit",
+  "Tabourets de bar en bois massif clair, dossier en cannage et coussin en lin beige, sur fond blanc",
+  "Dimensions du tabouret de bar beige en bois et cannage : assise à 67 cm et hauteur totale de 98 cm",
+  "Gros plan sur le cannage du dossier et son cadre en bois clair",
+  "Guide pour choisir la hauteur du tabouret de bar beige : assise fixe à 67 cm pour un plan de 90 à 95 cm",
+  "Tabouret de bar en bois clair et cannage vu de profil",
+  "Gros plan sur le dossier en cannage et le coussin en lin beige",
+  "Tabouret de bar beige en bois et cannage vu de face, traverses basses",
+  "Tabouret de bar en bois clair vu de dos, panneau de cannage",
+  "Gros plan sur le dos du dossier en cannage et bois clair",
+  "Tabouret de bar beige en bois et cannage vu de trois-quarts avant",
+  "Tabourets de bar en bois clair et cannage le long d'un îlot bleu nuit"
  ],
  "a_valider": [
   "149,14 € les 2 chez le fournisseur, 81 lots en stock, 0 vente et 0 avis le 16/11.",
   "Cotes lues sur le schéma (galerie/07, photographié sur une version grise du même modèle) : assise 67 cm, total 98, dossier 31,5, largeur 50, assise 41 × 44, repose-pieds 22.",
   "Spécification « cadre métal » contredite par le titre (« bois massif ») et toutes les photos : la fiche dit bois massif.",
   "Cannage « imitation rotin » : tags rotin posés sur un cannage.",
-  "Une marque figure sur l'annonce Temu : aucune mention sur la fiche ni dans les images."
+  "Une marque figure sur l'annonce Temu : aucune mention sur la fiche ni dans les images.",
+  "Le schéma de la fiche parle de « traverses en H » ; les photos du fournisseur (galerie/05 et 06) montrent quatre traverses en cadre : le carrousel suit les photos, la fiche (puce et caractéristiques) est à corriger par Raji."
  ],
  "carrousel_cfg": {
   "refs_produit": [
