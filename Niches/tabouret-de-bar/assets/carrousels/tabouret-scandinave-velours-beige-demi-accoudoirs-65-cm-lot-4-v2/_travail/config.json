@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar scandinave en velours beige, coque enveloppante à demi-accoudoirs, coussin d'assise, quatre pieds fuselés en métal effet bois clair, repose-pieds carré du même effet bois, assise fixe à 65 cm, hauteur totale 92 cm, 44 x 46 cm au sol, lot de 4 (Temu 608974736859047). PC, 02-12. Même coque que le N14 (tabouret-velours-beige-demi-accoudoirs-65-cm, pieds noirs) et le B8 : description de la coque reprise du N14, pieds changés. Décor D9 (îlot en chêne vieilli, plan en béton gris, crédence et meubles anthracite : le beige et le bois clair ressortent). Références : 1 = galerie/02 (quatre tabourets sur fond blanc), 2 = galerie/01 (en cuisine), 3 = galerie/03 (face), 4 = galerie/04 (vraie vue de trois-quarts arrière), 5 = galerie/05 (cotes : 92, 44, 46), 6 = galerie/06 (velours et coussin de près). Vraie vue de dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Nom de modèle et marque de l'annonce : jamais cités.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them, only the stools matter. Image 1 = supplier picture of four of these stools on white: the exact shape of the beige velvet bucket shell with its half armrests, the seat cushion, the four light wood-effect legs and the square footrest. Image 2 = supplier picture of the same stools at a kitchen island: their proportions. Image 3 = supplier picture of the same stool from the front.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from three-quarter back: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool with a padded BUCKET SHELL upholstered in soft short-pile VELVET of a warm light BEIGE (a soft cream with a warm tint), like images 1 to 3: a backrest of medium height, a little wider at the top with softly rounded corners, curving around on both sides and sloping down into low HALF ARMRESTS that end at the front of the seat; its outside is smooth, with a fine seam along the edges. Not white, not grey, not yellow;\n- a separate padded SEAT CUSHION, almost rectangular with rounded corners, in the same velvet, sitting inside the shell;\n- FOUR slim round TAPERED legs in metal with a LIGHT OAK WOOD-EFFECT finish (honey-blond, fine wood grain), splayed outward;\n- a SQUARE FOOTREST FRAME of slim tube in the same light wood-effect finish, joining the four legs about one third of the way up.\nSeat height 65 cm, total height 92 cm, footprint about 44 x 46 cm.\nNo swivel, no gas lift, no central column, no black legs, no gold, no chrome, no buttons, no tufting, no piping in another color, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the smooth rounded back of the beige velvet shell, a little wider at the top, with a fine seam along its top edge, the outer sides of the half armrests curving forward, the four light wood-effect legs and the square footrest.",
+ "fini": "Real photograph look: soft short-pile beige velvet with a gentle sheen where the light grazes it and slightly darker hollows, light oak wood-effect legs with a fine grain. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the velvet shells and their half armrests face the camera",
+ "decor": "D9",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the top of each backrest stays just under the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few dried pampas stems",
+  "an empty round light oak board"
+ ],
+ "prise": "on the anthracite mosaic backsplash just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The warm beige velvet and the light wood-effect legs stand out clearly against the anthracite cabinets and the grey concrete worktop.",
+ "vues": {
+  "02-gauche": ", the velvet shell with its half armrest, the seat cushion, the four light wood-effect tapered legs and the square footrest",
+  "02-droite": ": the whole velvet backrest, both half armrests, the seat cushion, the two front legs and the front bar of the footrest",
+  "06": ": the shell seen from the side, the backrest rising behind and the half armrest sloping down to the front of the seat, the cushion edge-on, only TWO light wood-effect legs (the far legs hidden exactly behind them) and the side bar of the footrest",
+  "08": ": the velvet backrest centered, both half armrests symmetrical, the seat cushion, the light wood-effect legs and the front bar of the footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "light wood-effect legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours",
+  "refs": [
+   "refs/6-fournisseur-velours.jpg",
+   "refs/1-fournisseur-quatre.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = close-up of the beige velvet shell and the seat cushion. Image 2 = four stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the corner where the seat cushion meets the half armrest.\n\nCOMPOSITION\n- The rounded front corner of the padded seat cushion fills the lower part of the frame; behind it, the inner curve of the velvet half armrest rises; the soft fold between them is sharp.\n- Macro lens, shallow depth of field. Soft directional light from the upper right, grazing the velvet so its short pile and gentle sheen read.\n\nTHE MATERIAL\n- Soft short-pile velvet in warm light beige; a fine tone-on-tone seam. NOT leather, NOT white, NOT grey.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural velvet pile. Not a 3D render."
+ }
+}
