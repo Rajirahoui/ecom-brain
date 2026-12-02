@@ -1,0 +1,327 @@
+{
+ "R01": {
+  "id": "R01",
+  "name": "Immersive Garden",
+  "site": "https://immersive-g.com/",
+  "city": "Paris",
+  "source": "reference",
+  "note": "Awwwards Agency of the Year 2025",
+  "cookies": null,
+  "signaux": {
+   "url": "https://immersive-g.com/",
+   "titre": "Immersive Garden",
+   "h1": "",
+   "meta": "Immersive Garden, Innovative digital experience studio.",
+   "ctaFold": [
+    "See all projects"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(3, 3, 3)",
+    "texte": "See all projects"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": false,
+   "mots": 331,
+   "fontes": {
+    "h1": "PSTimes",
+    "corps": "sans-serif"
+   },
+   "poidsKo": 21756,
+   "domMs": 1703
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [],
+   "debordement": false
+  }
+ },
+ "R02": {
+  "id": "R02",
+  "name": "Locomotive",
+  "site": "https://locomotive.ca/en",
+  "city": "Montréal",
+  "source": "reference",
+  "note": "Awwwards Agency of the Year x7",
+  "cookies": null,
+  "signaux": {
+   "url": "https://locomotive.ca/en",
+   "titre": "Locomotive | Montreal web agency",
+   "h1": "🔶 Locomotive® Digital-first Design Agency🍺🔞",
+   "meta": "Locomotive® offers a wide range of creative and strategic services for remarkable brands, companies and organizations. Over the 15 years, Locomotive® has become a go-to for meaningful, innovative, results-driven digital experiences, web design and branding. Freshness guaranteed.",
+   "ctaFold": [
+    "Let's talk"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "texte": "Let's talk"
+   },
+   "telFold": false,
+   "tel": true,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": true,
+   "mots": 338,
+   "fontes": {
+    "h1": "LocomotiveNew",
+    "corps": "HelveticaNowDisplay"
+   },
+   "poidsKo": 2457,
+   "domMs": 5925
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [],
+   "debordement": false
+  }
+ },
+ "R03": {
+  "id": "R03",
+  "name": "Dogstudio / DEPT",
+  "site": "https://dogstudio.co/",
+  "city": "Namur",
+  "source": "reference",
+  "note": "studio primé, Belgique",
+  "cookies": "Accept",
+  "signaux": {
+   "url": "https://dogstudio.co/",
+   "titre": "Dogstudio. Multidisciplinary Creative Studio.",
+   "h1": "Dogstudio",
+   "meta": "We are at the intersection of art, design and technology. Our goal is to deliver amazing experiences.",
+   "ctaFold": [
+    "Contact",
+    "Facebook"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgba(160, 168, 220, 0.8)",
+    "texte": "Contact"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": false,
+   "mots": 417,
+   "fontes": {
+    "h1": "Heebo",
+    "corps": "Heebo"
+   },
+   "poidsKo": 7404,
+   "domMs": 2165
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [
+    "Contact",
+    "Facebook"
+   ],
+   "debordement": false
+  }
+ },
+ "R04": {
+  "id": "R04",
+  "name": "Digidop",
+  "site": "https://www.digidop.com/",
+  "city": "Paris",
+  "source": "reference",
+  "note": "Webflow Enterprise, primé, formules de prix",
+  "cookies": "Accept",
+  "signaux": {
+   "url": "https://www.digidop.com/",
+   "titre": "Digidop | Web Design, Development & Search Agency",
+   "h1": "The web agency for modern marketing teams in the AI era",
+   "meta": "Award-winning Webflow Enterprise agency helping marketing teams design, build and grow high-performing websites through SEO, AI Visibility, CRO and Webflow.",
+   "ctaFold": [
+    "Contact sales"
+   ],
+   "ctaStyle": {
+    "radius": "4px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(16, 16, 16)",
+    "texte": "Contact sales"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [
+    {
+     "champs": 3,
+     "fold": false
+    }
+   ],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [
+    "trustpilot",
+    "sortlist",
+    "trustpilot"
+   ],
+   "chat": [],
+   "rdv": [
+    "calendly"
+   ],
+   "portfolio": true,
+   "mots": 785,
+   "fontes": {
+    "h1": "Aeonik",
+    "corps": "Aeonik"
+   },
+   "poidsKo": 185,
+   "domMs": 3711
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [],
+   "debordement": false
+  }
+ },
+ "R05": {
+  "id": "R05",
+  "name": "Huemor",
+  "site": "https://huemor.rocks/",
+  "city": "New York",
+  "source": "reference",
+  "note": "simulateur de devis 10 étapes",
+  "cookies": "Accept All",
+  "signaux": {
+   "url": "https://huemor.rocks/",
+   "titre": "Huemor | US Based Web Design Agency | 3X Your Leads",
+   "h1": "B2B Digital Agency",
+   "meta": "Huemor is a web design agency that helps brands like yours earn more customers, outshine competitors, and recruit top talent.",
+   "ctaFold": [
+    "Book A Strategy Session",
+    "Instant Website Estimate"
+   ],
+   "ctaStyle": {
+    "radius": "32px",
+    "bg": "rgba(224, 31, 89, 0.1)",
+    "color": "rgb(255, 255, 255)",
+    "texte": "Book A Strategy Session"
+   },
+   "telFold": false,
+   "tel": true,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": true,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": "/resources/website-cost-calculator/",
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [
+    "hs-scripts",
+    "hs-scripts"
+   ],
+   "rdv": [],
+   "portfolio": true,
+   "mots": 222,
+   "fontes": {
+    "h1": "Archivo",
+    "corps": "Archivo"
+   },
+   "poidsKo": 1159,
+   "domMs": 2137
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [
+    "Book A Strategy Session",
+    "Instant Website Estimate"
+   ],
+   "debordement": false
+  }
+ },
+ "R06": {
+  "id": "R06",
+  "name": "Malvah",
+  "site": "https://malvah.co/",
+  "city": "Londres",
+  "source": "reference",
+  "note": "Awwwards Studio of the Year 2025",
+  "cookies": null,
+  "signaux": {
+   "url": "https://www.malvah.co/",
+   "titre": "Malvah Studio",
+   "h1": "AWWWARDS Studio of the Year '25. Crafting distinctive brand experiences.",
+   "meta": "We craft distinctive brand experiences for businesses ready to step out of the ordinary.",
+   "ctaFold": [
+    "Work",
+    "Contact"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "texte": "Contact"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": true,
+   "mots": 303,
+   "fontes": {
+    "h1": "NeueHaasGroteskText Pro",
+    "corps": "ui-sans-serif"
+   },
+   "poidsKo": 3801,
+   "domMs": 2907
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [
+    "Contact"
+   ],
+   "debordement": false
+  }
+ }
+}

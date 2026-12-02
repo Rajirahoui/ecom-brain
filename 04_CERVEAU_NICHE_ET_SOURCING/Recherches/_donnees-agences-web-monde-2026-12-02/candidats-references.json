@@ -1,0 +1,234 @@
+[
+ {
+  "id": "R01",
+  "name": "Immersive Garden",
+  "site": "https://immersive-g.com/",
+  "city": "Paris",
+  "source": "reference",
+  "note": "Awwwards Agency of the Year 2025"
+ },
+ {
+  "id": "R02",
+  "name": "Locomotive",
+  "site": "https://locomotive.ca/en",
+  "city": "Montréal",
+  "source": "reference",
+  "note": "Awwwards Agency of the Year x7"
+ },
+ {
+  "id": "R03",
+  "name": "Dogstudio / DEPT",
+  "site": "https://dogstudio.co/",
+  "city": "Namur",
+  "source": "reference",
+  "note": "studio primé, Belgique"
+ },
+ {
+  "id": "R04",
+  "name": "Digidop",
+  "site": "https://www.digidop.com/",
+  "city": "Paris",
+  "source": "reference",
+  "note": "Webflow Enterprise, primé, formules de prix"
+ },
+ {
+  "id": "R05",
+  "name": "Huemor",
+  "site": "https://huemor.rocks/",
+  "city": "New York",
+  "source": "reference",
+  "note": "simulateur de devis 10 étapes"
+ },
+ {
+  "id": "R06",
+  "name": "Malvah",
+  "site": "https://malvah.co/",
+  "city": "Londres",
+  "source": "reference",
+  "note": "Awwwards Studio of the Year 2025"
+ },
+ {
+  "id": "R07",
+  "name": "Vide Infra",
+  "site": "https://videinfra.com/",
+  "city": "Pologne",
+  "source": "reference",
+  "note": "nommé Agency of the Year Awwwards"
+ },
+ {
+  "id": "R08",
+  "name": "Lusion",
+  "site": "https://lusion.co/",
+  "city": "Bristol",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R09",
+  "name": "Obys",
+  "site": "https://obys.agency/",
+  "city": "Ukraine",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R10",
+  "name": "Active Theory",
+  "site": "https://activetheory.net/",
+  "city": "Los Angeles",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R11",
+  "name": "Unseen Studio",
+  "site": "https://unseen.co/",
+  "city": "Bristol",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R12",
+  "name": "Makemepulse",
+  "site": "https://makemepulse.com/",
+  "city": "Lyon",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R13",
+  "name": "Akaru",
+  "site": "https://akaru.fr/",
+  "city": "Lyon",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R14",
+  "name": "Basement Studio",
+  "site": "https://basement.studio/",
+  "city": "Buenos Aires",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R15",
+  "name": "14islands",
+  "site": "https://www.14islands.com/",
+  "city": "Stockholm",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R16",
+  "name": "Leeroy",
+  "site": "https://leeroy.ca/",
+  "city": "Montréal",
+  "source": "reference",
+  "note": "Awwwards"
+ },
+ {
+  "id": "R17",
+  "name": "Big Drop Inc",
+  "site": "https://www.bigdropinc.com/",
+  "city": "New York",
+  "source": "reference",
+  "note": "agence primée orientée leads"
+ },
+ {
+  "id": "R18",
+  "name": "Clay",
+  "site": "https://clay.global/",
+  "city": "San Francisco",
+  "source": "reference",
+  "note": "UI/UX primée"
+ },
+ {
+  "id": "R19",
+  "name": "Instrument",
+  "site": "https://www.instrument.com/",
+  "city": "Portland",
+  "source": "reference",
+  "note": "primée"
+ },
+ {
+  "id": "R20",
+  "name": "Red Spot Design",
+  "site": "https://www.redspotdesign.com/",
+  "city": "Dallas",
+  "source": "reference",
+  "note": "400+ avis Google"
+ },
+ {
+  "id": "R21",
+  "name": "Digital Silk",
+  "site": "https://www.digitalsilk.com/",
+  "city": "New York",
+  "source": "reference",
+  "note": "formulaire dans le hero"
+ },
+ {
+  "id": "R22",
+  "name": "Freshy",
+  "site": "https://freshysites.com/",
+  "city": "Binghamton",
+  "source": "reference",
+  "note": "370+ avis Google"
+ },
+ {
+  "id": "R23",
+  "name": "WebFX",
+  "site": "https://www.webfx.com/",
+  "city": "Harrisburg",
+  "source": "reference",
+  "note": "prix publics"
+ },
+ {
+  "id": "R24",
+  "name": "Lounge Lizard",
+  "site": "https://www.loungelizard.com/",
+  "city": "New York",
+  "source": "reference",
+  "note": "primée"
+ },
+ {
+  "id": "R25",
+  "name": "Designjoy",
+  "site": "https://www.designjoy.co/",
+  "city": "USA",
+  "source": "reference",
+  "note": "abonnement à prix fixe"
+ },
+ {
+  "id": "R26",
+  "name": "Refokus",
+  "site": "https://www.refokus.com/",
+  "city": "Allemagne",
+  "source": "reference",
+  "note": "Webflow primée"
+ },
+ {
+  "id": "R27",
+  "name": "Flow Ninja",
+  "site": "https://www.flow.ninja/",
+  "city": "Serbie",
+  "source": "reference",
+  "note": "Webflow"
+ },
+ {
+  "id": "R28",
+  "name": "Edgar Allan",
+  "site": "https://edgarallan.com/",
+  "city": "USA",
+  "source": "reference",
+  "note": "Webflow"
+ },
+ {
+  "id": "R29",
+  "name": "Votre Site Pro",
+  "site": "https://votresitepro.be/",
+  "city": "Bruxelles",
+  "source": "reference",
+  "note": "n°1 Maps Bruxelles, 129 avis"
+ }
+]

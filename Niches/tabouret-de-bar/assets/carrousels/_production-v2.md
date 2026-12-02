@@ -220,6 +220,7 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N110 | `tabouret-hevea-clair-dossier-barreaux-60-cm` | 607043914143340 | D21 | brouillon créé (2026-12-02, PC), 12 médias, gid 16433690673477 ; hévéa clair, dossier à barreaux, coussin beige, 60 cm ; pas de vue de dos ; prises greffées sur 01 et 12 ; aucun avis ; pliage jamais montré |
 | N111 | `tabouret-bois-clair-dossier-cannage-lin-beige-67-cm` | 609782190720262 | D20 | en génération (02-12 ; bois massif clair, dossier cannage, coussin lin beige, 67 cm ; vrai dos ; aucun avis ; traverses en cadre, pas en H) |
 | N112 | `tabouret-exterieur-textilene-rouge-accoudoirs-70-cm` | 609862452904799 | D24 | en génération (02-12 ; fauteuil d'extérieur, textilène rouge brique, accoudoirs enroulés, anneau rond, 70 cm ; pivot du fournisseur jamais montré ; pas de vue de dos ; aucun avis) |
+| N113 | `tabouret-rotin-naturel-pieds-noirs-75-cm` | 609463557806863 | D16 | en génération (02-12 ; rotin naturel, petit dossier enveloppant, tiges d'acier noir, 75 cm ; vrai dos ; aucun avis ; vendu à l'unité) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
