@@ -275,3 +275,10 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - Par ensemble (cumul) : **B001** 42,96 € · 2 ventes · ROAS 1,95 · CPA 21,48 € · CPC 1,53 € · hook 29,7 % · **B005** 46,66 € · 0 vente réelle · coût/ATC 5,86 € · CPC 1,79 € · **B009-B011** < 2,20 € chacun.
 - Lecture 065 v2 : 100 € sur la CBO avant de décider, donc 2 jours à 50 €/j ([00:57-01:25]) : point de décision le 03/12 au soir. Les ensembles sans dépense ne se touchent pas ([01:53]). B001 : ≥ 1 vente, on attend 2× le panier moyen ([02:13]), soit environ 84 € au panier réel de 41,90 €. B005 : l'arbre ne prévoit pas une vente non encaissée (règle 6) ; les deux branches les plus proches ([02:13] et [11:39-11:52]) disent de laisser tourner.
 - Bruit : 5 sessions **Belgique, accès direct, 5 paniers** ce matin (Shopify). Les ATC Meta du jour (8) en sont gonflés ; la France réelle fait 12 sessions, 2 paniers, 2 paiements atteints, 0 vente.
+
+## [2026-12-02 ~17h40] Ardoise : relecture des KPI du jour (Mac, lecture seule)
+- Journée à 17h37 : 43,03 € dépensés (Meta ralentit après 14h, budget presque atteint), **1 vente : #1005, 39,90 €, Toulouse, pub 9.1 (B009, image « Contenu de la boîte »)**, client arrivé à 13h14, payé à 13h18. Meta l'a enregistrée.
+- Shopify, France, par ensemble : **B009** 2 visites, 2 paniers, 2 paiements atteints, 1 vente pour 2,95 € · **B001** 8 visites, 1 panier, 1 paiement abandonné · **B005** (utm_term `120252135933020737`) 12 visites, **0 panier**.
+- Les 6 ajouts au panier et le paiement initié de B005 chez Meta sont les tests de Raji depuis la Belgique (confirmé par Raji : les visites belges en accès direct, c'est lui). Meta les attribue par la fenêtre « vue ou interaction à 1 jour ». Les KPI panier de B005 sont faux.
+- Dépense de la campagne Testing depuis le lancement : 231,23 € (24/11 46,80 · 25/11 45,80 · 26/11 45,83 · 27-30/11 0 · 01/12 49,89 · 02/12 42,91 à 14h).
+- Nouveau préréglage de colonnes « Qamar KPI + valeur panier » (Qamar KPI + nombre et valeur des ajouts au panier et des paiements initiés). Qamar KPI inchangé.
