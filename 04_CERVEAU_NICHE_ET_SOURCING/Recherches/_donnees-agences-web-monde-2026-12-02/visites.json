@@ -323,5 +323,326 @@
    ],
    "debordement": false
   }
+ },
+ "R07": {
+  "id": "R07",
+  "name": "Vide Infra",
+  "site": "https://videinfra.com/",
+  "city": "Pologne",
+  "source": "reference",
+  "note": "nommé Agency of the Year Awwwards",
+  "cookies": null,
+  "signaux": {
+   "url": "https://videinfra.com/",
+   "titre": "Digital Product Design & Development Agency | Vide Infra",
+   "h1": "Websites for premium & luxury brands",
+   "meta": "Vide Infra is an award-winning design & development agency, specialising in digital product, eCommerce, and brand communication solutions for industry-leading companies globally.",
+   "ctaFold": [
+    "Contact"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(25, 27, 29)",
+    "texte": "Contact"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": true,
+   "mots": 644,
+   "fontes": {
+    "h1": "GraphikLCG",
+    "corps": "GraphikLCG"
+   },
+   "poidsKo": 11340,
+   "domMs": 2293
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [],
+   "debordement": false
+  }
+ },
+ "R08": {
+  "id": "R08",
+  "name": "Lusion",
+  "site": "https://lusion.co/",
+  "city": "Bristol",
+  "source": "reference",
+  "note": "Awwwards",
+  "cookies": null,
+  "signaux": {
+   "url": "https://lusion.co/",
+   "titre": "Lusion - Award Winning 3D and Interactive Web Studio",
+   "h1": "We create 3D visual storytelling and interactive web experiences that help brands stand out",
+   "meta": "We design and produce 3D visual storytelling, immersive websites, and interactive digital experiences that help brands stand out online.",
+   "ctaFold": [
+    "LET'S TALK",
+    "PROJECTS PROJECTS",
+    "CONTACT CONTACT"
+   ],
+   "ctaStyle": {
+    "radius": "87.5px",
+    "bg": "rgb(43, 46, 58)",
+    "color": "rgb(255, 255, 255)",
+    "texte": "LET'S TALK"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": true,
+   "mots": 960,
+   "fontes": {
+    "h1": "Aeonik",
+    "corps": "Aeonik"
+   },
+   "poidsKo": 501,
+   "domMs": 2878
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [
+    "PROJECTS\nPROJECTS",
+    "CONTACT\nCONTACT",
+    "LET'S TALK"
+   ],
+   "debordement": false
+  }
+ },
+ "R09": {
+  "id": "R09",
+  "name": "Obys",
+  "site": "https://obys.agency/",
+  "city": "Ukraine",
+  "source": "reference",
+  "note": "Awwwards",
+  "cookies": null,
+  "signaux": {
+   "url": "https://obys.agency/",
+   "titre": "Obys Agency",
+   "h1": null,
+   "meta": "Concept-driven design studio based in the EU. Crafting award-winning brand and web experiences shaped by storytelling and strong visual systems.",
+   "ctaFold": [
+    "Obys’ Design Books",
+    "Contact"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "texte": "Obys’ Design Books"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": true,
+   "mots": 951,
+   "fontes": {
+    "h1": null,
+    "corps": "Obys"
+   },
+   "poidsKo": 75,
+   "domMs": 1066
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [
+    "Contact"
+   ],
+   "debordement": false
+  }
+ },
+ "R10": {
+  "id": "R10",
+  "name": "Active Theory",
+  "site": "https://activetheory.net/",
+  "city": "Los Angeles",
+  "source": "reference",
+  "note": "Awwwards",
+  "cookies": null,
+  "signaux": {
+   "url": "https://activetheory.net/",
+   "titre": "Active Theory · Creative Digital Experiences",
+   "h1": null,
+   "meta": "Founded in 2012. We blend story, art & technology as an in-house team of passionate makers. Our industry-leading web toolset consistently delivers award-winning work through quality & performance. ",
+   "ctaFold": [
+    "Contact"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 238)",
+    "texte": "Contact"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": false,
+   "mots": 14,
+   "fontes": {
+    "h1": null,
+    "corps": "Times New Roman"
+   },
+   "poidsKo": 429,
+   "domMs": 2582
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [
+    "Contact"
+   ],
+   "debordement": false
+  }
+ },
+ "R11": {
+  "id": "R11",
+  "name": "Unseen Studio",
+  "site": "https://unseen.co/",
+  "city": "Bristol",
+  "source": "reference",
+  "note": "Awwwards",
+  "cookies": null,
+  "signaux": {
+   "url": "https://unseen.co/",
+   "titre": "Unseen Studio® – Brand, Digital & Motion",
+   "h1": "Home",
+   "meta": "We're Unseen Studio, a world-class creative production agency. We help brands transform by blending meaningful branding, compelling digital experiences and motion productions. Design Studio of the Year – Awwwards.",
+   "ctaFold": [
+    "Projects Projects",
+    "Contact Contact",
+    "02 Projects Projects",
+    "03 Contact Contact",
+    "⮡ projects@unseen.co"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 33, 33)",
+    "texte": "Projects Projects"
+   },
+   "telFold": true,
+   "tel": true,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": false,
+   "mots": 104,
+   "fontes": {
+    "h1": "Neue Montreal",
+    "corps": "Neue Montreal"
+   },
+   "poidsKo": 7138,
+   "domMs": 4493
+  },
+  "mobile": {
+   "telFold": true,
+   "ctaFold": [
+    "02\nProjects\nProjects",
+    "03\nContact\nContact",
+    "⮡ \nprojects@unseen.co"
+   ],
+   "debordement": false
+  }
+ },
+ "R12": {
+  "id": "R12",
+  "name": "Makemepulse",
+  "site": "https://makemepulse.com/",
+  "city": "Lyon",
+  "source": "reference",
+  "note": "Awwwards",
+  "cookies": null,
+  "signaux": {
+   "url": "https://www.makemepulse.com/",
+   "titre": "makemepulse — Global Creative Studio",
+   "h1": "global creative studio",
+   "meta": "Global creative studio crafting standout digital platforms and immersive experiences. We combine strategic design with technical excellence to deliver innovative solutions.",
+   "ctaFold": [
+    "contact"
+   ],
+   "ctaStyle": {
+    "radius": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(15, 15, 15)",
+    "texte": "contact"
+   },
+   "telFold": false,
+   "tel": false,
+   "whatsapp": false,
+   "forms": [],
+   "formFold": false,
+   "etapes": false,
+   "prix": [],
+   "pagePrix": null,
+   "simulateur": null,
+   "avis": [],
+   "widgetAvis": [],
+   "chat": [],
+   "rdv": [],
+   "portfolio": true,
+   "mots": 280,
+   "fontes": {
+    "h1": "Beatrice Display",
+    "corps": "Biotif"
+   },
+   "poidsKo": 341,
+   "domMs": 5947
+  },
+  "mobile": {
+   "telFold": false,
+   "ctaFold": [
+    "contact"
+   ],
+   "debordement": false
+  }
  }
 }
