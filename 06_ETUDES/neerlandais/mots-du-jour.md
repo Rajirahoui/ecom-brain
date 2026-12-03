@@ -54,6 +54,23 @@ Jour 2 refait le jour même : Raji connaissait déjà de taal, spreken, alleen, 
 
 La page a aussi un pack « Tout revoir » : tous les mots déjà donnés, mélangés, avec tous les pièges et toutes les phrases. Il se construit seul à partir des jours.
 
+## Mots que tu ne connais pas encore
+
+_Demandé par Raji le 2026-12-02 : chaque mot qu'il n'a pas su traduire dans un test est noté ici et compté comme **pas connu**. Ces mots passent **avant** la file d'attente dans les prochains jours, et reviennent dans les tests jusqu'à ce qu'il les donne seul. Un mot sort de la liste quand il est réussi seul dans un test (date dans « Su le »)._
+
+| Mot du cours | Sens | Raté le | Ce qu'il a écrit | Su le |
+|---|---|---|---|---|
+| antwoorden op | répondre à | 2026-12-02 (test 8, Q4) | « repond » | 2026-12-02 ✅ (série 2, Q4 : *antwoordt op*) |
+| de student | l'étudiant | 2026-12-02 (test 8 série 2, Q1) | ~~studeer~~ | |
+| het gesprek | la conversation | 2026-12-02 (test 8 série 2, Q1) | « conversation » | |
+| goedkoop | bon marché | 2026-12-02 (test 8, Q5) | ~~goodkopen~~ (mot approché, mal écrit) | |
+| maandag | lundi | 2026-12-02 (test 8, Q3) | ~~Mondag~~ (mal écrit) | |
+| het meisje | la fille | 2026-12-02 (test 8, Q4) | ~~miesje~~ (mal écrit, article inconnu) | |
+| met de bus | en bus | 2026-12-02 (test 8, Q3) | ~~in bus~~ | |
+| Nederland | les Pays-Bas (le pays) · *Nederlands* = la langue | 2026-12-02 (test 8 série 2, Q2) | ~~Nerderlands~~ (pays confondu avec la langue, mal écrit) | |
+| na | après | 2026-12-02 (test 8 série 2, Q3) | ~~achter~~ (= derrière) | |
+| naar huis gaan | rentrer à la maison | 2026-12-02 (test 8 série 2, Q3) | « rentre » op thuis | |
+
 ## File d'attente
 
 Dans l'ordre. Chaque ligne donne environ un jour. Le cours le plus récent passe devant.
