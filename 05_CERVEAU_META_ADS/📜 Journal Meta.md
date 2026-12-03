@@ -290,3 +290,13 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - Diffusion : 37 pubs ont diffusé le 02-12 à 22h15, 24 le 01-12. La Bibliothèque se met à jour avec retard, le chiffre du jour est partiel.
 - **Nos 5 sources sont actives** : B001 (rang 1), B009 (rang 2), B010 (rang 20) ont diffusé le 02-12 ; B005 (rang 8) et B011 (rang 42) le 01-12. À revoir le 03-12 si B005 et B011 restent au 01-12.
 - Offre inchangée sur la fiche (`/products/lystavle-led-tegnetavle-med-12-fargepenner.js`) : 7 feutres 449 kr (barré 599), 14 feutres 498 kr (barré 648). 78 pubs sur 82 mènent à la fiche, 4 à l'article « 8 grunner ».
+
+## [2026-12-03 ~08h40] Ardoise : dépense heure par heure du 02-12 et du matin du 03-12 (Mac, lecture seule)
+- Lu dans le Gestionnaire, campagne Testing, répartition « Heure de la journée (fuseau horaire du compte publicitaire) ». Vue de Raji inchangée : la répartition ne vit que dans l'URL (`&impression_breakdown=hourly_stats_aggregated_by_advertiser_time_zone`).
+- **02-12, total final : 45,74 € sur 50 €** (91 %), 1 achat (#1005, tranche 13h-14h), CPM 44,32 €, CPC 1,63 €, 19 vues de page.
+  - Par heure : 0h-6h 3,52 € · 6h-7h 4,08 · 7h-8h 5,17 · 8h-9h 5,15 · 9h-10h 4,83 · 10h-11h 5,03 · 11h-12h 4,27 · 12h-13h 3,60 · 13h-14h 2,66 · 14h-15h 1,87 · 15h-16h 1,59 · 16h-17h 1,23 · 17h-18h 1,03 · 18h-19h 1,03 · 19h-22h 0,68 · 22h-24h 0.
+  - Cumul : 32,05 € à midi (70 % de la journée), 38,31 € à 14h (84 %), 7,43 € seulement après 14h.
+  - ⚠️ Correction de l'entrée du 02-12 ~17h40 : « 42,91 à 14h » est faux. À 14h le cumul était de 38,31 € ; 42,91 € n'est atteint que vers 16h-17h.
+- **03-12 à 08h36 : 23,13 € déjà dépensés** (46 % du budget). CPM 32,08 €, CTR 4,58 %, hook rate 36,48 %, CPC 0,70 €, 23 vues de page, 2 ajouts au panier et 1 paiement initié (selon Meta, non vérifiés dans Shopify), 0 achat.
+  - Par heure : 1h-2h 0,03 · 2h-3h 0,99 · 3h-4h 1,24 · 4h-5h 1,19 · 5h-6h 2,31 · 6h-7h 4,58 · 7h-8h 8,12 · 8h-8h36 4,67.
+  - Rythme plus rapide que le 02-12 (17,92 € à 9h la veille).
