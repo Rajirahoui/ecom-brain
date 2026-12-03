@@ -7,7 +7,7 @@ etablissement: HELMo, 1ʳᵉ Marketing (BAC 1) 2026-2027
 prof: Gilles Gribomont
 examen: écrit individuel pour chaque partie (Q1 et Q2) — ⚠️ dates non données
 created: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-03
 tags: [etudes, mathematiques]
 ---
 
@@ -63,6 +63,16 @@ tags: [etudes, mathematiques]
 
 **Organisation.** Alternance cours / séances d'exercices. Après le cours 01 : séance d'exercices sur les fonctions.
 
+## Révision d'examen : où on en est
+
+_Mis à jour à chaque session (règle du 2026-12-02)._
+
+**2026-12-03 · D. Indicateurs de la demande · syllabus p. 33, exercice 3 (capsules de détergent, Statista 2014)** — expliqué en classe, à sa demande.
+- Formule : taux de pénétration = consommateurs actuels / marché potentiel × 100.
+- Réponse : 6 600 000 / 48 439 116 × 100 = **13,6 %** (marché potentiel = 20 ans et plus = 64 027 784 − 15 588 668).
+- Compris à la fin : le marché potentiel se lit dans l'énoncé (« qui a été compté ? », ici la parenthèse « 20 ans et plus ») ; sans groupe précisé, marché potentiel = marché total.
+- **Suite** : faire seul un autre exercice de taux de pénétration (consommateurs actuels, marché potentiel, « dont »).
+
 ## Points faibles
 
 _Alimenté à chaque session d'apprentissage._
@@ -95,3 +105,6 @@ _Alimenté à chaque session d'apprentissage._
 | Exponentielle, doublé : remplace y par **2** et divise b par 2. Non : y = 2 × b (3 600), puis on divise **les deux côtés** par b → 2 = facteur^(x/n) | 01 | 2026-11-12 | |
 | log 1,1 recopié 0,414 / 0,4139 / 0,41 : oublie le **0 juste après la virgule** (0,0414). Contrôle : log 1,1 < log 2 = 0,301. Taper log(2) ÷ log(1.1) d'un coup | 01 | 2026-11-12 | |
 | Isoler x dans log 2 = (x/2)·log 1,1 : veut soustraire les logs puis diviser par 2. Opération contraire : × devient ÷, ÷ 2 devient × 2 (comme 30x = 3 000) | 01 | 2026-11-12 | |
+| Taux de pénétration : prend la population totale (64 027 784) pour les **consommateurs actuels**. Consommateurs actuels = ceux qui utilisent déjà le produit (6 600 000) ; la population totale = le marché total | D | 2026-12-03 | |
+| Additionne la colonne « **dont** 75 ans ou plus » avec les 65 ans ou plus. « Dont » = parmi eux, déjà compté → ne jamais l'ajouter | D | 2026-12-03 | |
+| Croit que le marché potentiel = toujours tout le marché. Seulement si l'énoncé ne précise aucun groupe ; sinon = le groupe compté (ici 20 ans et plus) | D | 2026-12-03 | |
