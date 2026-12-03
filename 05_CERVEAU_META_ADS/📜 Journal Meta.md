@@ -300,3 +300,4 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - **03-12 à 08h36 : 23,13 € déjà dépensés** (46 % du budget). CPM 32,08 €, CTR 4,58 %, hook rate 36,48 %, CPC 0,70 €, 23 vues de page, 2 ajouts au panier et 1 paiement initié (selon Meta, non vérifiés dans Shopify), 0 achat.
   - Par heure : 1h-2h 0,03 · 2h-3h 0,99 · 3h-4h 1,24 · 4h-5h 1,19 · 5h-6h 2,31 · 6h-7h 4,58 · 7h-8h 8,12 · 8h-8h36 4,67.
   - Rythme plus rapide que le 02-12 (17,92 € à 9h la veille).
+- **03-12 à 11h55 : 42,14 € dépensés sur 50 €** (84 %), 0 commande Shopify. Par heure, suite : 8h-9h 10,88 · 9h-10h 5,39 · 10h-11h 5,97 · 11h-12h 1,26 (Meta ralentit à l'approche du plafond, comme le 02-12). CPM 36,52 €, CTR 4,94 %, hook rate 36,74 %, CPC 0,74 €.
