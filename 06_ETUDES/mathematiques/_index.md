@@ -72,7 +72,7 @@ _Mis à jour à chaque session (règle du 2026-12-02)._
 - Réponse : 6 600 000 / 48 439 116 × 100 = **13,6 %** (marché potentiel = 20 ans et plus = 64 027 784 − 15 588 668).
 - Compris à la fin : le marché potentiel se lit dans l'énoncé (« qui a été compté ? », ici la parenthèse « 20 ans et plus ») ; sans groupe précisé, marché potentiel = marché total.
 - **Suite** : faire seul un autre exercice de taux de pénétration (consommateurs actuels, marché potentiel, « dont »).
-- Puis : liste de toutes les formules du chapitre D (syllabus, indicateurs de l'offre et de la demande) donnée pour l'**exercice 4** (DN, DV, prix moyen, PDM détenteur, PDM relative), qu'il commence seul. Ne savait pas ce que veulent dire DN et DV : expliqués avec 1 hypermarché + 3 épiceries (DN = « dans combien de magasins », chaque magasin compte pareil ; DV = les gros magasins comptent plus, pondéré par leur CA).
+- Puis : liste de toutes les formules du chapitre D (syllabus, indicateurs de l'offre et de la demande) donnée pour l'**exercice 4** (DN, DV, prix moyen, PDM détenteur, PDM relative), qu'il commence seul. Ne savait pas ce que veulent dire DN et DV : expliqués avec 1 hypermarché + 3 épiceries (DN = « dans combien de magasins », chaque magasin compte pareil ; DV = les gros magasins comptent plus, pondéré par leur CA). Croyait les formules DN / DV absentes du cours → montrées dans le syllabus (titre « L'accessibilité en magasin »). Exercice 4 : DN de A = 5 / 5 × 100 = 100 % ✅ seul. Tableau de l'ex. 4 (image du syllabus) : A 150/250/400/300/100 ; B 300/100/400/NR/100 ; C 100/200/NR/500/300 ; D NR/200/300/NR/300 ; CA des magasins 550/750/1 100/800/800 = 4 000 €.
 
 ## Points faibles
 
