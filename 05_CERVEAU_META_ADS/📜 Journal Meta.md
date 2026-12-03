@@ -301,3 +301,11 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
   - Par heure : 1h-2h 0,03 · 2h-3h 0,99 · 3h-4h 1,24 · 4h-5h 1,19 · 5h-6h 2,31 · 6h-7h 4,58 · 7h-8h 8,12 · 8h-8h36 4,67.
   - Rythme plus rapide que le 02-12 (17,92 € à 9h la veille).
 - **03-12 à 11h55 : 42,14 € dépensés sur 50 €** (84 %), 0 commande Shopify. Par heure, suite : 8h-9h 10,88 · 9h-10h 5,39 · 10h-11h 5,97 · 11h-12h 1,26 (Meta ralentit à l'approche du plafond, comme le 02-12). CPM 36,52 €, CTR 4,94 %, hook rate 36,74 %, CPC 0,74 €.
+
+## [2026-12-03 ~19h10] Ardoise : quel ensemble couper (lecture seule, rien modifié)
+- **Vente #1006 à 13h16, 39,90 € (7 feutres), Shopify Payments, payée, ville « Cuts » : ensemble B011 « Cadeau sans écran »** (utm_term `120252276070500737`). Correspondances : B001 `120252135592380737`, B005 `120252135933020737`, B009 `120252274099650737`, B011 `120252276070500737`.
+- Cumul depuis le 24-11, lu à ~19h05 (Meta) et contrôlé dans Shopify. Panier moyen réel 40,90 € (4 commandes payées), 2 paniers moyens = 81,80 €, ROAS de rentabilité 1,82 (`_Ressources/Constantes compte.md`).
+  - B001 : 69,73 €, 2 ventes réelles (#1003, #1004, 83,80 €), ROAS 1,20, CPC 1,06 €. 0 vente le 02-12 et le 03-12 (40,03 €). Pubs : 1.1 33,99 € ROAS 1,17 · 1.2 24,01 € 0 vente · 1.3 11,73 € ROAS 3,74.
+  - B005 : 69,96 €, 0 vente payée (l'achat Meta = #1002, PayPal expiré), CPC cumulé 1,27 €, 0 panier réel le 02-12 et le 03-12 (les 6 ajouts Meta du 02-12 sont les tests de Raji). 5.3 a pris 65,41 €.
+  - B009 7,85 € · 1 vente (#1005) · B011 5,01 € · 1 vente (#1006) · B010 3,80 € · 0.
+- Lecture 065 v2 donnée à Raji : couper B005 (0 vente, plus d'un panier moyen dépensé, pas de panier, CPC > 1 € : [07:44-08:18], [13:39-13:55]) ; B001 attend 2 paniers moyens ([02:13]), puis dernière chance (couper 1.1 et 1.2, garder 1.3) ([04:59-07:02]) ; B009, B010, B011 sous 30 €, on n'y touche pas ([01:25], [01:53]).
