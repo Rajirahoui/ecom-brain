@@ -10,6 +10,7 @@ import { createRequire } from 'node:module';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
+import { repartirOnglets } from './chatgpt_onglet.mjs';
 const require = createRequire('C:/Users/redle/.claude/tools/chatgpt-auto/node_modules/');
 const { chromium } = require('playwright-core');
 const PORT = Number(process.env.ROBOT_BLOG_PORT || 9282);
@@ -34,8 +35,15 @@ let b;
 try { b = await chromium.connectOverCDP('http://127.0.0.1:' + PORT); }
 catch { console.error(`Chrome du robot absent sur le port ${PORT}`); process.exit(4); }
 const ctx = b.contexts()[0];
-const page = await ctx.newPage();
-const fin = async code => { await page.close().catch(() => {}); await b.close().catch(() => {}); process.exit(code); };
+// ChatGPT connecté ne sert qu'un chargement de page à la fois (2026-12-03) : un 2e onglet chatgpt.com
+// restait bloqué sur sa requête et le robot concluait « déconnecté » (code 2). On réutilise l'onglet
+// chatgpt.com ouvert au lancement de Chrome, on ferme les autres, et on le laisse ouvert à la fin.
+const onglets = ctx.pages();
+const { garder, fermer } = repartirOnglets(onglets.map(p => p.url()));
+for (const i of fermer) await onglets[i].close().catch(() => {});
+const page = garder >= 0 ? onglets[garder] : await ctx.newPage();
+await page.bringToFront().catch(() => {});
+const fin = async code => { await b.close().catch(() => {}); process.exit(code); };
 
 await delai(page.goto('https://chatgpt.com/', { waitUntil: 'domcontentloaded', timeout: 60000 }), 70000, 'goto').catch(e => log(e.message));
 // Interface de novembre 2026 : composer ProseMirror, plus de #prompt-textarea ni de data-testid d'envoi.
@@ -51,13 +59,30 @@ const etat = await delai(page.evaluate(sel => {
 if (!etat.composer || etat.connexion || !etat.historique) { log('CHATGPT DECONNECTE dans le Chrome', PORT, JSON.stringify(etat), '— Raji doit se connecter'); await fin(2); }
 
 // Images générées : dans les messages de l'assistant, assez grandes pour ne pas être la vignette envoyée.
-const generees = () => page.evaluate(() => [...document.querySelectorAll('img')]
-  .filter(i => i.closest('[data-message-author-role="assistant"]') || /^Image g/i.test(i.alt || ''))
-  .filter(i => i.naturalWidth >= 512).map(i => i.src));
+// Interface de décembre 2026 : les messages portent data-conversation-role (plus data-message-author-role).
+const ASSISTANT = '[data-message-author-role="assistant"], [data-conversation-role="assistant"]';
+const generees = () => page.evaluate(sel => [...document.querySelectorAll('img')]
+  .filter(i => i.closest(sel) || /^Image g/i.test(i.alt || ''))
+  .filter(i => i.naturalWidth >= 512).map(i => i.src), ASSISTANT);
 const avant = (await generees()).length;
 const champ = page.locator('input[type="file"][accept="image/*"][multiple]').first();
-await (await champ.count() ? champ : page.locator('input[type="file"][accept^="image"]').first()).setInputFiles(refLocal);
-await sleep(9000);
+const entree = await champ.count() ? champ : page.locator('input[type="file"][accept^="image"]').first();
+// La photo doit être JOINTE avant l'envoi (2026-12-03 : prompt parti sans elle, ChatGPT a demandé la photo).
+// Jointe = un bouton « Supprimer <fichier> » dans le formulaire du composer, sans indicateur de chargement.
+const jointe = () => page.evaluate(sel => {
+  const f = document.querySelector(sel)?.closest('form');
+  if (!f) return { n: 0, charge: 0 };
+  return { n: [...f.querySelectorAll('button[aria-label]')].filter(b => /^(Supprimer|Remove) /i.test(b.getAttribute('aria-label'))).length,
+           charge: f.querySelectorAll('[role="progressbar"], .animate-spin').length };
+}, COMPOSER).catch(() => ({ n: 0, charge: 0 }));
+let pj = { n: 0, charge: 0 };
+for (let essai = 0; essai < 3 && !pj.n; essai++) {
+  await entree.setInputFiles(refLocal);
+  for (let s = 0; s < 15 && !pj.n; s++) { await sleep(1000); pj = await jointe(); }
+}
+if (!pj.n) { log('PHOTO DE RÉFÉRENCE NON JOINTE après 3 essais : rien envoyé'); await fin(3); }
+for (let s = 0; s < 30 && pj.charge; s++) { await sleep(1000); pj = await jointe(); }
+await sleep(3000);
 await page.locator(COMPOSER).first().click();
 await page.keyboard.insertText(prompt);
 await sleep(1500);
@@ -75,13 +100,13 @@ while (Date.now() - t0 < 7 * 60000) {
 }
 if ((await generees()).length <= avant) { log('PAS D\'IMAGE après 7 min'); await fin(3); }
 for (let a = 0; a < 6; a++) {
-  const b64 = await delai(page.evaluate(async () => {
-    const im = [...document.querySelectorAll('img')].filter(i => (i.closest('[data-message-author-role="assistant"]') || /^Image g/i.test(i.alt || '')) && i.naturalWidth >= 512).pop();
+  const b64 = await delai(page.evaluate(async sel => {
+    const im = [...document.querySelectorAll('img')].filter(i => (i.closest(sel) || /^Image g/i.test(i.alt || '')) && i.naturalWidth >= 512).pop();
     if (!im) return null;
     const r = await fetch(im.src); const u = new Uint8Array(await r.arrayBuffer());
     let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
     return btoa(s);
-  }), 60000, 'fetch image').catch(() => null);
+  }, ASSISTANT), 60000, 'fetch image').catch(() => null);
   if (b64) {
     const buf = Buffer.from(b64, 'base64');
     if (isImage(buf) && buf.length > 50000) { fs.writeFileSync(out, buf); log('image écrite :', out, Math.round(buf.length / 1024), 'Ko'); await fin(0); }

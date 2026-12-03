@@ -12,6 +12,8 @@ tags: [tabouret-de-bar, blog, robot]
 > Stratégie et ordre : `Blog — Stratégie PAA (2026-11-23).md`. File : `blog/file-paa.json`. Outils : `_Scripts/tb_blog.py`, `_Scripts/chatgpt_image_blog.mjs`.
 >
 > **Puis, étape 12 (2026-11-24)** : un brouillon prêt passe en ligne, un par jour (`_Scripts/tb_produit_du_jour.py`).
+>
+> **Le rendez-vous quotidien est un cron de session** (`CronCreate`, 10 h 47, étapes 1 à 13) : il meurt avec la session Claude qui le porte, et rien ne le signale. Le 01/12 au soir, la fermeture des vieilles sessions (mémoire pleine) l'a tué : aucun article le 02/12. Depuis le 03/12, il vit dans la session `7270d7a8`. Avant de fermer des sessions Claude, garder celle-là. Après un redémarrage du PC, le recréer (prompt dans le `📜 Journal sessions` du 03/12).
 
 Toutes les commandes se lancent depuis la racine du vault, avec `PYTHONIOENCODING=utf-8`.
 
@@ -47,6 +49,8 @@ Toutes les commandes se lancent depuis la racine du vault, avec `PYTHONIOENCODIN
 7. **Contrôle** : `python _Scripts/tb_blog.py lint <dossier>` jusqu'à `ok: true`.
 8. **Pas de jeu des devinettes pour les blogs** (Raji, 23/11) : il alourdissait le texte. Il reste la règle des fiches et des collections.
 9. **Image** : `prompt-image.txt` (le vrai produit mis en avant joint en référence, scène liée à la question, mains sans visage si une personne apparaît, 16:9, ni texte ni logo), puis `node _Scripts/chatgpt_image_blog.mjs <url photo produit> <dossier>/prompt-image.txt <dossier>/image.png`. Contrôler l'image à l'œil (produit fidèle, anatomie, aucun texte), puis la convertir en `image.webp` (Pillow, qualité 82, 1600 px de large). Code 2 = ChatGPT déconnecté : prévenir Raji, ne rien publier sans image. Code 4 alors que `curl http://127.0.0.1:9282/json/version` répond (vu le 24/11) : Chrome est figé, pas fermé. Tuer le processus du profil `chrome-robot-blog` et le relancer (`chrome.exe --remote-debugging-port=9282 --user-data-dir="%USERPROFILE%\.claude\chrome-robot-blog" --no-first-run --lang=fr-FR https://chatgpt.com/`) : la session ChatGPT survit.
+   - **Un seul onglet chatgpt.com** (constaté le 03/12) : ChatGPT connecté ne charge qu'une page à la fois dans ce profil. Un 2e onglet reste bloqué sur sa requête, ce qui donnait de faux « déconnecté » (code 2) et de faux « Chrome absent » (code 4). Le script réutilise donc l'onglet ouvert au lancement et ferme les autres. Il vérifie aussi que la photo est jointe avant d'envoyer (sinon code 3, rien envoyé).
+   - Code 2 alors que l'onglet du 9282 montre l'historique, ou onglet seul qui ne charge plus : fermer les onglets chatgpt.com en trop. Si un onglet seul reste blanc, supprimer le cookie `__oailb` de chatgpt.com (affinité de serveur, la connexion est conservée) par CDP : `Network.deleteCookies {name: "__oailb", url: "https://chatgpt.com/"}`. Puis relancer le script.
 10. **Publier** : `python _Scripts/tb_blog.py publier <dossier>` (pose les espaces insécables avant « : ; ? ! », refait le lint, refuse un 2e article du jour ou un titre en double, met la file à jour).
 11. **Vérifier** l'article en ligne (HTTP 200, titre, image), puis ajouter une ligne au `📜 Journal sessions` et dans `_index.md` de la niche. Depuis le 25/11, curl reçoit 403 (« Verifying your connection ») sur les articles : lire la page avec `node _Scripts/vitrine_html.mjs <url>` (vrai Chrome).
 

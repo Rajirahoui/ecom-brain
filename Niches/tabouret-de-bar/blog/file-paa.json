@@ -134,10 +134,10 @@
   "lien": "tabouret-de-bar-avec-dossier",
   "deja_sur_la_boutique": "—",
   "priorite": "P1",
-  "statut": "a_faire",
-  "date": null,
-  "article_id": null,
-  "url": null
+  "statut": "publie",
+  "date": "2026-12-03",
+  "article_id": "gid://shopify/Article/754277679429",
+  "url": "https://le-tabouret-de-bar.com/blogs/actualites/quelles-sont-les-dimensions-standard-d-un-tabouret-de-bar"
  },
  {
   "n": 18,
