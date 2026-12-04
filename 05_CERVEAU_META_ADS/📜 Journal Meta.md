@@ -314,3 +314,9 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - [2026-12-04 ~11h45] Dépense horaire du jour (CBO Testing) : 41,72 € sur 50 € à 11h45. Rien entre 0h et 2h, puis 0,31 (2h) · 1,40 · 1,12 · 5,43 · 4,56 · 9,57 (7h) · 10,76 (8h) · 4,30 · 3,05 · 1,22 (11h, heure en cours). Cumul : 22,39 € à 8h, 32,55 € à 9h, 39,90 € à 11h. Même schéma qu'hier (42,14 € à 11h55) : la dépense se concentre sur 5h-10h.
 
 - [2026-12-04 ~11h55] Vente #1007 à 9h38, 59,90 € payée (2 ardoises 7 feutres + pack dessin et pochette offerts), Lisieux. Visite Facebook 5 min avant. utm_term 120252274099650737 = B009, utm_content 120252274099630737 = pub « 9.1 – Copie » (B009 – Image – Contenu de la boîte, seule pub de l'ensemble). Même pub que #1005 (02-12). B009 = 2 ventes payées, 99,80 €.
+
+- [2026-12-04 ~12h15] KPI par ensemble, lus sur capture (24-11 → 04-12 midi), comparés à 064 et 065.
+  - B001 Bye bye la tablette : 108,61 € dépensés, 2 ventes (83,80 €), ROAS 0,77, CPC 1,10 €, coût/ATC 21,72 €, CPA 54,31 €, 0 vente le 03-12 (23,22 €) et le 04-12 (37,14 €). Pubs : 1.1 Complète 70,67 € ROAS 0,56 (66,86 € depuis le 02-12, 0 vente) · 1.2 Hook 2 24,01 € 0 vente · 1.3 Hook 3 13,93 € ROAS 3,15.
+  - B009 Contenu de la boîte : 12,36 €, 2 ventes payées (99,80 €), ROAS 8,07, coût/ATC 2,47 €. Meta ne lui donne que ~4,50 €/jour.
+  - B011 Cadeau sans écran : 5,44 €, 1 vente, ROAS 7,33. B010 : 3,99 €, 0 clic.
+  - Lecture 065 : B001 a dépassé 2× le panier sans être rentable, ni depuis le début ni le dernier jour, donc dernière chance [05:13-07:02] : couper 1.1 et 1.2, garder 1.3 un jour, puis couper B001 si rien. B009, B011, B010 sont sous 30 € : on n'y touche pas [01:25-01:53]. Proposé à Raji, rien changé sans son GO.
