@@ -1,16 +1,16 @@
 ---
 type: niche
 niche: "Jouet interactif pour chien"
-statut: build
-etape_suivante: "Base clonée de bennyandbailey.com (accueil + fiche « Interactive Stimulation Toy ») sur Tildane, thème non publié. Raji réécrit ensuite. Avant toute mise en ligne : retirer les faux compteurs, avis et chiffres de la concurrence, redessiner le logo, réécrire les textes (voir le plan)."
+statut: abandonnée
+etape_suivante: "Ardoise lumineuse LED arrêtée le 05-12-2026, campagne Meta « CBO – Testing – Ardoise lumineuse » coupée. Prochain produit : recherche Early Market pour un lancement à partir du 2 janvier (voir Journal Meta du 05-12)."
 store_url: "6373wj-0j.myshopify.com"
 live_depuis: ""
 conv_pct: ""
 aov: ""
 dernier_feedback: ""
-raison_abandon: ""
+raison_abandon: "Ardoise lumineuse LED (produit testé sur Tildane du 24-11 au 05-12-2026) : plus d'envoi possible avant Noël, et produit trop « cadeau » selon le coach. 372 € dépensés, 5 ventes payées (223,50 €). Les statiques B009 et B011 vendaient (ROAS 3,85 sur 36 €). À revoir seulement avec une donnée nouvelle, par exemple Lekverk encore actif en janvier."
 created: 2026-11-10
-updated: 2026-12-02
+updated: 2026-12-05
 tags: [ecom, niche]
 ---
 
