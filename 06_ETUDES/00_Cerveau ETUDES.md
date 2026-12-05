@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau ÉTUDES — apprendre ce que le prof dit
 cerveau: ETUDES
-updated: 2026-12-01
+updated: 2026-12-05
 tags: [etudes, cours, apprentissage, revisions]
 aliases:
   - ETUDES
@@ -73,13 +73,13 @@ Une matière n'est **jamais** liée à une autre. Pas de wikilink croisé entre 
 <!-- MATIERES:START -->
 | Matière | Dossier | Chapitres | Examen | Dernier dépôt |
 |---|---|---|---|---|
-| Distribution et e-commerce | `distribution-et-e-commerce/` | 7 | session de janvier | 2026-11-21 |
-| Statistiques pour marketeurs | `statistiques/` | 7 | janvier (Q1) · forme du graphique à déduire de Mo / Mé / x̄ | 2026-11-26 |
-| Introduction au droit | `droit/` | 5 | ⚠️ non daté | 2026-11-13 |
-| Anglais | `anglais/` | 11 | janvier 2027 · écrit 70 % + oral 30 % (à deux + individuel sur une entreprise) · examen plus pratique (plusieurs notions en situation) · vidéo jeu de rôle à deux à rendre ⚠️ le 11/11 · test blanc de grammaire possible · 2e final task en classe (1 h) annoncée ⚠️ · séance de questions-réponses avant l'examen ⚠️ | 2026-11-21 |
+| Distribution et e-commerce | `distribution-et-e-commerce/` | 8 | session de janvier | 2026-12-05 |
+| Statistiques pour marketeurs | `statistiques/` | 8 | janvier (Q1) · forme du graphique à déduire de Mo / Mé / x̄ ou du coefficient d'asymétrie · comparer des séries : d'abord la médiane | 2026-12-05 |
+| Introduction au droit | `droit/` | 6 | ⚠️ non daté | 2026-12-05 |
+| Anglais | `anglais/` | 12 | janvier 2027 · écrit 70 % + oral 30 % (à deux + individuel sur une entreprise) · examen plus pratique (plusieurs notions en situation) · vidéo jeu de rôle à deux à rendre ⚠️ le 11/11 · test blanc de grammaire possible · 2e final task en classe (1 h) annoncée ⚠️ · séance de questions-réponses avant l'examen ⚠️ · oral individuel = type *final task* Spotify, 5 min de préparation ⚠️ · pas d'IA pour les exercices | 2026-12-05 |
 | Marketing | `marketing/` | 11 | ⚠️ non daté · écrit = QCM (extrait → niveau, macro, micro) + question(s) ouverte(s) sur un cas marketing publié 2 jours avant · défense orale après la Toussaint · « le plus gros chapitre de l'examen » = les indicateurs · poster Marketing Lab (dépôt Learn 7 déc. 9 h, présenté au dernier TP) | 2026-12-02 |
 | Techniques de communication en français | `francais/` | 2 | janvier — QCM sur PC + parcours guidé (30 %) · test 1 natures de mots | 2026-10-09 |
-| Néerlandais (Basis Nederlands) | `neerlandais/` | 12 | janvier (écrit, 1 h 30, **modèle reçu le 02-12** : 6 parties, 35 réponses, sans écoute ⚠️ à confirmer) + oral au Q2 · ⚠️ modaux et futur (p. 130-139) dans le modèle mais pas déposés · phrase pays/langues et phrase *aan het* annoncées · une question avec « est-ce que » · *geen* (« pas de ») · phrases avec complément de temps en tête (inversion, sans virgule) · consignes en néerlandais, phrases type *Wat zeg je in de volgende situatie?* · vocabulaire = liste de la plateforme | 2026-12-02 |
+| Néerlandais (Basis Nederlands) | `neerlandais/` | 13 | janvier (écrit, 1 h 30, **modèle reçu le 02-12** : 6 parties, 35 réponses, sans écoute ⚠️ à confirmer) + oral au Q2 · ⚠️ modaux et futur (p. 130-139) dans le modèle mais pas déposés · phrase pays/langues et phrase *aan het* annoncées · une question avec « est-ce que » · *geen* (« pas de ») · phrases avec complément de temps en tête (inversion, sans virgule) · consignes en néerlandais, phrases type *Wat zeg je in de volgende situatie?* · vocabulaire = les 10 pages de la plateforme + mots signalés en classe · questions à poser en classe, aucun mail pendant le blocus · ⚠️ négation « pas d'examen » ? (phrase coupée, à demander) | 2026-12-05 |
 | Expérience client | `experience-client/` | 4 | vidéo de groupe + défense orale du 8 au 17 déc. 2026 · QCM écrit annoncé (⚠️ date non donnée) · interview obligatoire à déposer le [2 nov.] | 2026-10-23 |
 | Actualité économique | `actualite-economique/` | 4 | écrit en janvier (⚠️ jour non donné) · rattrapage juin et août · dossier dette publique à rendre le mar. 03/11/2026 23:59 · calcul d'évolution d'une population sur base d'un article « très probable » | 2026-11-21 |
 | Mathématiques pour marketeurs | `mathematiques/` | 1 | écrit par partie (Q1, Q2) — ⚠️ dates non données | 2026-10-01 |

@@ -7,7 +7,7 @@ etablissement: HELMo Campus Guillemins — B1-MKT-NL (Q1, 2026-2027)
 prof: B. Nyssen & C. Luthers
 examen: écrit en janvier (fin Q1, 1 h 30, 6 parties, sans écoute d'après le modèle reçu le 2026-12-02) + oral au Q2
 created: 2026-09-24
-updated: 2026-12-02
+updated: 2026-12-05
 tags: [etudes, neerlandais]
 ---
 
@@ -29,6 +29,7 @@ Cours déposé le 2026-11-13, en second (il vient **avant** le chapitre 08 dans 
 Cours déposé le 2026-11-21 : **les pronoms personnels sujets et compléments** (p. 139-143) et 5 traductions de la prof (*met haar*, *mag ik*, *haar gsm … hem*, *ik wil die kopen*), la **partie négation passée** (p. 150-161), puis **Hoofdstuk 5 — De vrije tijd** : *Hoe ziet je dag eruit?* (Oefenen 1, Luisteren 2 et 3, Oefenen 4 et 5, p. 168-173). ⚠️ Aucun dépôt pour les p. 125-138 (auxiliaires de mode, futur).
 Cours déposé le 2026-11-26 (page écrite le 2026-12-01) : **Hoofdstuk 5 B, Wat zijn je hobby's?** Dire « aimer » avec *graag* (+ verbe) ou *houden van* (+ nom), la négation *(helemaal) niet*, *aan sport doen*, Oefenen 2-3-4, l'exercice oral (Spreken 6 ⚠️), Oefenen 7, Luisteren 8 (track 23), Oefenen 10 avec *ik stop met* (p. 174-178). ⚠️ Luisteren 9 absent.
 Cours du 2026-12-01 : **Hoofdstuk 6, Je familie**. *half- / stief- / schoon-* (Woordenschat 8, p. 189), **Spreken 9** (l'arbre généalogique du partenaire, *Hoe heet je …?*, présenter avec *zijn* / *haar*), **le déterminant possessif** (p. 191, *ons* / *onze*), Spreken 1 à l'oral (p. 191-193), le type d'examen, puis **le pluriel des substantifs** (p. 199-201) et l'**Oefenen 3** n° 1-10 (p. 202). ⚠️ Le début du Hoofdstuk 6 (p. 183-187) n'est pas dans la transcription.
+Cours déposé le 2026-12-05 : fin de l'**Oefenen 3** (*bladen*, F → V, S → Z, pluriel de *een* = rien), **le pluriel avec le déterminant** (Oefenen 4 et 5 : *het* → *de*, *ons* → *onze*, *welk* → *welke*, *dit* → *deze*, *geen* reste, trois schémas d'orthographe, p. 202-205), puis **D - Relaties** (Lezen 1, Luisteren 2 sur la track 26, Oefenen 3 : 10 traductions, p. 206-207), la règle des **virgules**. Suite en autonomie (⚠️ Oefenen 6 ?). Prochain cours : la négation et un exercice.
 Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/artifact/LY3h9ZYmLmAQ2q9VB8GcSU
 10 mots par jour (voix belge, un pack par jour) : https://claude.ai/artifact/31qmLwpJ92tpaZigmGia3y · mots donnés et file d'attente : [[06_ETUDES/neerlandais/mots-du-jour]]
 
@@ -48,6 +49,7 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 | 10 | [[06_ETUDES/neerlandais/10-pronoms-complements-et-hoe-ziet-je-dag-eruit\|Les pronoms personnels compléments, traductions de la prof (p. 139-143), Hoofdstuk 5 : Hoe ziet je dag eruit ? (p. 168-173)]] | 2026-11-21 | oui (syllabus) + transcription + notes + audio pistes 21-22 | 30 doutes · Oefenen 4 n° 5-10 par Claude · Luisteren 2-3 d'après l'audio |
 | 11 | [[06_ETUDES/neerlandais/11-graag-houden-van-et-wat-zijn-je-hobbys\|Hoofdstuk 5 B : Wat zijn je hobby's ? « aimer » avec graag et houden van, (helemaal) niet, Oefenen 2-3-4, 7 et 10, Luisteren 8 (p. 174-178)]] | 2026-11-26 | oui (syllabus) + transcription + notes + audio piste 23 | 28 doutes · réponses de plusieurs Oefenen 2-3-4 par Claude · Oefenen 10 n° 1 et 13 absents · Luisteren 9 absent |
 | 12 | [[06_ETUDES/neerlandais/12-la-famille-possessifs-et-pluriel\|Hoofdstuk 6 : la belle-famille (half / stief / schoon), l'arbre généalogique (Spreken 9), le déterminant possessif (ons / onze), le pluriel des substantifs, Oefenen 3 (p. 188-202)]] | 2026-12-01 | oui (syllabus) + transcription + notes | 24 doutes · Oefenen 3 n° 11-20 par Claude · 3 pluriels de ta note corrigés (*bodems*, *dokters*, *leraars* sans apostrophe) · ⚠️ « pas d'écoute » à l'examen, contredit le chapitre 09 |
+| 13 | [[06_ETUDES/neerlandais/13-pluriel-avec-determinants-et-relaties\|Hoofdstuk 6 : le pluriel avec le déterminant (Oefenen 3 fin, 4 et 5, p. 202-205), D - Relaties (getrouwd, verliefd, verloofd, gescheiden, uit elkaar), Luisteren 2 (track 26), Oefenen 3 traductions (p. 206-207), les virgules]] | 2026-12-05 | oui (syllabus) + transcription + notes + audio piste 26 | 26 doutes · Oefenen 4 n° 10 et Oefenen 5 n° 15, 19, 20 par Claude · 5 mots de ta note corrigés (*flessen*, *voorwaarden*, *mails*, *restaurants*, *schoonmoeder*) · *stiefzus* ou *halfzus* au n° 3 · ⚠️ « pas d'examen » sur la négation, phrase coupée |
 
 ## Révision d'examen : où on en est
 
@@ -139,6 +141,12 @@ La prof l'a dit : l'examen de janvier **ressemblera à ça**. Énoncé : `raw/co
 - **Possessifs** : la **forme atone** surtout (colonne de gauche + formes du milieu) · *ons* = nom en *het* au singulier, *onze* partout ailleurs · théorie en plus : plateforme, *Document complémentaire, grammaire*, chapitre des déterminants.
 - **Pluriel** : p. 200 (les mots en -s) à connaître, p. 201 « à retenir » · *kinderen* : « beaucoup de chances » à l'examen · *eieren* au Q2 (alimentation) · « retenez la règle » même sans la raison.
 - **Famille** : *Hoe heet je …?* (jamais *Wat is de naam van …*) · présenter avec *zijn* / *haar* et le verbe *heten*, sans répéter le prénom.
+- **Questions (chapitre 13)** : maintenant et pendant les deux semaines de cours qui restent. **Aucun mail pendant le blocus** (congés de la prof). La semaine prochaine : travail chacun pour soi, la prof répond aux questions, « il faut qu'elles viennent ». Syllabe ouverte / fermée réexpliquée si on le demande.
+- **Vocabulaire de l'examen** : les **10 pages de la plateforme** + les petits mots signalés en classe.
+- **Pluriel avec le déterminant** : « réfléchissez à ce que vous faites avec votre déterminant » · *het* au pluriel « impossible » · « des », « du », « de la » ne se traduisent pas · *ons* et *welk* seulement devant un *het*-woord singulier.
+- **Virgules** : à l'examen, seulement entre deux propositions (sujet + verbe) ; l'inversion remplace la virgule (⚠️ sanction d'un oubli pas claire). **Le temps le plus tôt possible** après le verbe quand il n'y a ni manière ni lieu.
+- **Appli d'entraînement** (genre Duolingo, faite par un étudiant à partir du cours) : la prof la transmettra « dès que possible ».
+- ⚠️ **Négation** : vue au prochain cours avec un exercice. La transcription dit « on ne leur a pas d'examen », phrase coupée : à demander avant de la laisser tomber (le modèle d'examen utilise *geen*).
 
 ## Points faibles
 

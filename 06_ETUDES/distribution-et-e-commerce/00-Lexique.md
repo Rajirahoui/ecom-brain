@@ -2,15 +2,15 @@
 type: lexique
 matiere: distribution-et-e-commerce
 title: Lexique — tous les mots théoriques du cours
-chapitres_couverts: [01, 02, 03, 04, 05, 06, 07]
-updated: 2026-11-21
+chapitres_couverts: [01, 02, 03, 04, 05, 06, 07, 08]
+updated: 2026-12-05
 tags: [etudes, distribution-et-e-commerce, lexique]
 ---
 
 # Lexique — distribution et e-commerce
 
 > Matière : [[06_ETUDES/distribution-et-e-commerce/_index]]
-> Couvre les chapitres 01 à 07. À compléter à chaque cours.
+> Couvre les chapitres 01 à 08. À compléter à chaque cours.
 
 Chaque entrée : **le mot** · sa définition utilisable telle quelle en copie · le piège associé.
 
@@ -179,7 +179,7 @@ Formule du prof : « S'il n'y a pas de Ferrari dans les supermarchés, c'est qu'
 C'est ce que veut dire la définition 2 : faire passer de l'état de production à l'état de consommation, c'est ajouter des utilités.
 
 - **utilité de temps** — le produit est disponible au moment où le client le veut
-- **utilité d'état** — le produit brut devient consommable ou prêt à l'emploi
+- **utilité d'état** — le produit brut devient consommable ou prêt à l'emploi (slide 22 de la partie 3 : le **fractionnement** en entrepôt, c'est l'utilité d'état appliquée à l'entrepôt)
 - (utilité de lieu, de quantité : annoncées, à confirmer sur les slides)
 
 ⚠️ Le passage sur les utilités est **coupé dans le transcript**. Les slides du cours 02 confirment qu'il y en a **3** (« La distribution a 3 utilités économiques »), sans les nommer. Liste à compléter avec les slides de la partie 1.
@@ -192,10 +192,10 @@ C'est ce que veut dire la définition 2 : faire passer de l'état de production 
 
 À compléter au fil des cours :
 
-- **franchise** — vue plus loin (citée au chapitre 03 : les showrooms Tesla ne sont pas des franchises ; les franchisés Carrefour ou Delhaize achètent 80 à 90 % de leur catalogue, voire plus, à l'enseigne et choisissent librement le reste)
+- **franchise** — vue en partie au chapitre 08 (Bloc 16 : franchisé, magasin adhérent, ≈ 20 % de liberté) ; le détail viendra plus loin (citée au chapitre 03 : les showrooms Tesla ne sont pas des franchises ; les franchisés Carrefour ou Delhaize achètent 80 à 90 % de leur catalogue, voire plus, à l'enseigne et choisissent librement le reste)
 - **omnicanal** — vu plus loin
 - ~~**typologie des produits**~~ — vue au chapitre 02 (Bloc 10)
-- **fonctions de la distribution**, **modes de distribution**, **zone de chalandise** — parties 3, 4 et 6 du cours (la **fonction expérientielle** est déjà citée au chapitre 05, Bloc 14)
+- ~~**fonctions de la distribution**~~ — vues au chapitre 08 (Bloc 16) · **modes de distribution**, **zone de chalandise** — parties 4 et 6 du cours
 - **multi-canal**, **cross-canal** — 2.3, avec l'omnicanal
 - **5+1 bons**, **ATAWADAC**, **Pareto** — donnés « pour rappel » sur les slides, contenu pas encore capté
 - **besoin / désir** — vu dans le cours de marketing
@@ -369,6 +369,45 @@ Piège : ne jamais fusionner « shopping good semi-banal » en une catégorie �
 
 ---
 
+## Bloc 16 — les fonctions de la distribution (chapitre 08)
+
+> **Trois fonctions :** transactionnelle (6 fonctions) · relationnelle · expérientielle. L'expérientielle ne parle **jamais** du produit.
+
+| Mot | Définition | Piège |
+|---|---|---|
+| **Fonction transactionnelle** | L'ensemble des opérations visant à mettre à la disposition d'un utilisateur intermédiaire ou final un bien, un service ou une solution, selon l'échéance, le lieu et la présentation adéquate. | 6 fonctions : achat, logistique, groupement / fractionnement, stockage, administrative et financière, service. |
+| **Centrale de référencement** | Met en relation fournisseurs et points de vente sans intervenir dans l'achat ou la gestion des produits ; négocie et crée un catalogue commandable (Galec, E.Leclerc). | **N'achète et ne stocke jamais** ; le magasin adhérent commande et paie **en direct** au fournisseur. |
+| **Centrale d'achat** | Sélectionne, négocie, commande, **achète et stocke**, puis rétrocède aux magasins du groupe (Lidl, Carrefour intégré). Propre ou commune à plusieurs enseignes. | Le distributeur joue alors aussi le rôle de grossiste. |
+| **Magasin adhérent** | Point de vente indépendant ou franchisé, avec sa propre personnalité juridique, qui adhère à une centrale de référencement (comme un abonnement). | Deux entités juridiques séparées : la centrale et le magasin. |
+| **Franchisé** | Indépendant qui exploite un magasin sous l'enseigne : contrat (services + image), autonome pour le personnel et l'assortiment ; X % du catalogue de l'enseigne obligatoire, ≈ 20 % libres. | Ce n'est pas un magasin intégré (gérant payé par l'enseigne). |
+| **Assortiment** | L'ensemble des références de produits proposées par un point de vente ; deux dimensions : largeur et profondeur. | + une 3e exigence : la **cohérence** (logique d'usage pour le client visé). |
+| **Largeur** | Nombre de familles et sous-familles de besoins couvertes : « combien de besoins différents ? ». | Les familles = besoins (manger, boire, hygiène), pas des marques. |
+| **Profondeur** | Nombre de références et variantes (marques, formats, goûts, couleurs) dans une même famille : « combien de choix pour ce besoin ? ». | Hypermarché = large + **moyennement** profond (slide) ; GSS = étroit + hyper-profond ; discount = étroit + peu profond. |
+| **Fonction logistique** | « La distribution physique » : les opérations **matérielles** pour mettre les biens physiquement à disposition des clients. | Les autres fonctions sont **immatérielles** (échange d'informations). |
+| **Démultiplication des contacts** | L'introduction d'un intermédiaire réduit les contacts : P × C sans intermédiaire, P + C avec. | Moins de contacts en direct, **plus** de consommateurs touchés. |
+| **Dernier kilomètre** | L'étape finale d'acheminement du colis, du centre de distribution urbain au domicile ; 40-50 % du coût logistique d'une commande e-commerce. | Pas « le dernier km sur 15 » : la dernière **étape**. Cause la plus coûteuse : les **échecs de livraison**. |
+| **Locker / point relais (PUDO)** | Consigne automatique (bpost, Mondial Relay, InPost) / commerce qui garde les colis (Pick-Up and Drop-Off) contre quelques centimes. | Même mécanisme : N arrêts → 1 arrêt groupé, trajet final transféré au client (comme le libre-service). |
+| **Groupage** | Réunir dans un même transport des lots d'origines diverses mais de même destination, pour un véhicule le plus plein possible. | ≠ fractionnement (l'inverse). |
+| **Fractionnement** | Diviser un lot venu d'un point donné en lots plus petits, chacun vers sa destination ; en entrepôt : déconditionner les palettes pour la commande journalière d'un magasin. | = l'utilité d'état appliquée à l'entrepôt. |
+| **Massification** | Regrouper les commandes de nombreux points de vente sur une plateforme centrale pour remplir des camions complets de 40 t. | — |
+| **Cross-docking** | Éclatement **sans stockage** : quai de déchargement → quai d'expédition en moins de 12 h. | Supprime les coûts d'immobilisation de stock ; la palette n'est pas déconditionnée. |
+| **Stock cyclique** | Satisfait la demande moyenne entre deux approvisionnements ; augmente la taille des lots, réduit les coûts unitaires de transport. | — |
+| **Stock de sécurité** | Répond à une demande supérieure à la moyenne ou à un retard du fournisseur. | Pas une caisse à part : une quantité commandée en plus ; trop grand = coût inutile. |
+| **Point de commande** | Niveau de stock qui déclenche la commande ; il correspond au délai de livraison avant rupture. | — |
+| **Coûts de stockage** | Logement du stock · financement du capital investi · risque de dépréciation. | La dépréciation ne touche pas que le périssable (iPhone 17, pull démodé). |
+| **Fonction de service** | Les services ajoutés aux objets vendus : livraison, SAV, proximité, horaires, installation, entretien, garanties, courtoisie. | Surtout le distributeur : le plus proche du consommateur. |
+| **Fonction relationnelle** | Les actions visant un partenariat durable distributeur / fournisseur (amont) et distributeur / consommateur (aval). | — |
+| **Trade marketing** | Le marketing de la distribution : actions d'un industriel **non pas** pour l'acheteur final mais pour son **partenaire distributeur** ; dépasser les relations conflictuelles ; échange de données (EDI). | Triple approche : trade marketing (P ↔ D) · marketing du fabricant (P → C) · marketing d'enseigne (D → C). |
+| **Retail media** | La monétisation, par le distributeur, de ses espaces publicitaires physiques et digitaux auprès des marques qu'il référence, avec ses **données de première partie**. | Le métier ajouté (régie publicitaire) ≠ le métier historique (marge commerciale). |
+| **CRM** | Système (et d'abord stratégie) de gestion de la relation client : fidéliser et conserver les clients **existants**. | Acquérir coûte 5 à 7 fois plus cher que fidéliser. Promotion ≠ réduction. |
+| **KPI** | Indicateur clé de performance : un chiffre qu'on suit dans le temps pour vérifier qu'une action atteint son objectif (taux de fidélité, CA, taux de conversion). | Sert à justifier un budget marketing. |
+| **Fonction expérientielle** | Se différencier par ce que le client **ressent** quand prix et assortiment ne suffisent plus. | On ne parle **pas** du produit. Positionnelle : pas chez le hard discount. |
+| **Marketing sensoriel** | Utilisation délibérée des 5 sens pour agir sur le comportement en magasin ; modifie l'interprétation du produit, pas le produit. | Sans technologie. |
+| **Phygital** | Intégration d'outils digitaux dans l'espace physique (bornes, cabines connectées, étiquettes électroniques, essayage virtuel). | Une odeur de pain n'est pas du phygital ; une borne n'est pas du sensoriel. |
+| **Les 4 expériences** | Ludique (Decathlon) · hédoniste (Nespresso, Sephora) · esthétique (librairie de Maastricht, Apple) · spirituelle (Oxfam, Harley-Davidson). | Le sensoriel est **au service** des expériences. |
+
+---
+
 ## Confusions à ne jamais faire
 
 1. circuit (**combien** d'étapes) ≠ canal (**comment** on vend à chaque étape)
@@ -398,3 +437,10 @@ Piège : ne jamais fusionner « shopping good semi-banal » en une catégorie �
 25. influenceur avec un lien = **promotion** (P de Promotion), pas distribution (P de Place)
 26. tracking = suivi de promotion, pas un canal
 27. commerce d'intention (on cherche un besoin qu'on a) ≠ commerce de découverte (l'algorithme crée le besoin)
+28. centrale de référencement (négocie un catalogue, n'achète jamais) ≠ centrale d'achat (achète, stocke, rétrocède)
+29. largeur (combien de **besoins**) ≠ profondeur (combien de **choix** pour un besoin)
+30. sensoriel (les sens, sans technologie) ≠ phygital (la technologie dans le lieu)
+31. fonction expérientielle ≠ produit — elle modifie l'interprétation du produit, jamais le produit
+32. groupage (plusieurs origines → une destination) ≠ fractionnement (une origine → plusieurs destinations)
+33. cross-docking = **zéro** stockage ; stock de sécurité ≠ stock à part
+34. CRM = clients **existants**, pas la prospection

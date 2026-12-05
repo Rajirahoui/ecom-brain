@@ -1,0 +1,66 @@
+---
+matiere: neerlandais
+date_depot: 2026-12-05
+type: notes de Raji écrites en classe (texte collé dans le chat, non modifié)
+---
+
+- Kinderen 
+- Le pl de een : donc des ect ne se traduit pas 
+- Huizen 
+- Fuiven 
+- Brieven
+- Klanten 
+- De winkels
+- Broers
+- Problemen 
+- Uw Boeken
+- De Studenten
+- Haar Vrienden 
+- Deze Producten 
+- Welke Vragen 
+- 1 klanten
+- 2 boeken 
+- 3 studenten 
+- 4 de resultaten
+- 5 stalen 
+- 6 collega’s
+- 7onze  producten 
+- 8 winkels 
+- 9 welke bedrijven
+- 10 flezen
+- 11 vroorwaarden
+- 12 mail’s 
+- 13 die restaurant’s
+- 16 de documenten 
+- 17 De kinderen 
+- 18 onderhandelen : negocié de prijzen 
+- Le vol c les 10 page qu’il y’a sur la plateforme plus ce qu’on a vu en Corus 
+- getrouwd 
+- Verliefd zijn amoureux 
+- Verloofd fiancé 
+- Gescheiden : divorcé 
+- Uit elkaar zijn separeer 
+- 1 : edaliest marier expliquée : ze is niet getrouwd. Ze is gescheiden 
+- de puis 4 ans. 
+- 2 depuis combien de tempe el est marier 3 enfant. Sincère for ik jaar 
+- 3 que dis telle sur ça situation mltn : Ze hzzft e nieuw virant 
+- Combien d’enfant a le petit amis d Dalila 2 fille et un enfant
+- Pk les enfant de Dalila son content 
+- Avec qui schoenen zu en Stoen 
+- Comment t es tea situation mtn
+- Pourquoi 
+- De situatie is beter 
+- Warom : haar schoenen broer zijn vrijdelijk 
+- 1 mijn broer is sinds een jaar getrouwd 
+- 2 Onze schoonzus en haar man zijn uit elkaar 
+- 3 jis je stied-fzus een baby ? Hoe oud is ze ? 
+- 4 Uw partner komt uit Nederland maar ze woont min Oostenrijk 
+- 5 komt je lief deze avond naar het feestje ?
+- 6 Onze schoenmoeder is schattig vriendelijk ze helpt ons vaak 
+- Le verbe via tjrs a la 2 eme parce
+- Chaque fois qu’il y’a sujet verbe tu met une virgule 
+- Inversion supprime la virgule 
+- Trots op : etre fier de 
+- Hij is trots op zijn zoon hij is drie jaar morgen
+- Waar is ligt het paspoort van opa 
+- Is uw neefje ? Nee hij is verloofd

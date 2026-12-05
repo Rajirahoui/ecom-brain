@@ -2,7 +2,7 @@
 type: journal
 title: Journal de révisions
 cerveau: ETUDES
-updated: 2026-12-02
+updated: 2026-12-05
 tags: [etudes, revisions]
 ---
 
@@ -79,6 +79,11 @@ tags: [etudes, revisions]
 | Marketing | 11 — Marketing Lab : correction du test (le chemin d'analyse, analyse externe, fréquence, pénétration, distribution numérique) · poster · schéma de l'offre déodorant | 2026-11-30 | 1 (J+1) | 2026-12-01 | à faire |
 | Néerlandais | 11 — Hoofdstuk 5 B Wat zijn je hobby's ? : « aimer » avec graag (verbe) ou houden van (nom), (helemaal) niet, aan sport doen, Oefenen 2-3-4, 7, Luisteren 8 (track 23), Oefenen 10 avec ik stop met (p. 174-178) | 2026-11-26 | 1 (J+1) | 2026-12-02 | à faire |
 | Néerlandais | 12 — Hoofdstuk 6 : half / stief / schoon, l'arbre généalogique (Hoe heet je …?, zijn / haar), le déterminant possessif (ons / onze), le pluriel des substantifs, Oefenen 3 (p. 188-202) | 2026-12-01 | 1 (J+1) | 2026-12-02 | à faire |
+| Statistiques | 08 — Mesure interquartile : écart interquartile, coefficient interquartile, coefficient d'asymétrie · étendue réduite en continu | 2026-12-05 | 1 (J+1) | 2026-12-06 | à faire |
+| Néerlandais | 13 — Hoofdstuk 6 : le pluriel avec le déterminant (Oefenen 3 fin, 4, 5 : het → de, ons → onze, welk → welke, dit → deze, geen reste), D - Relaties (getrouwd, verliefd, verloofd, gescheiden, uit elkaar), Luisteren 2 (track 26), Oefenen 3 traductions, les virgules (p. 202-207) | 2026-12-05 | 1 (J+1) | 2026-12-06 | à faire |
+| Distribution et e-commerce | 08 — Les fonctions de la distribution (partie 3) : transactionnelle (achat, logistique, groupement / fractionnement, stockage, administrative et financière, service), relationnelle (trade marketing, retail media, CRM, KPI), expérientielle (sensoriel, phygital, 4 expériences) | 2026-12-05 | 1 (J+1) | 2026-12-06 | à faire |
+| Droit | 06 — Les droits réels (servitude, usufruit, emphytéose, superficie) · les successions (testament, réserve, dévolution légale, degrés, option héréditaire) · début des contrats | 2026-12-05 | 1 (J+1) | 2026-12-06 | à faire |
+| Anglais | 12 — Vocab' check des réussites d'une entreprise (p. 51) + final task Spotify / Gymshark (p. 50) + consignes de l'oral | 2026-12-05 | 1 (J+1) | 2026-12-06 | à faire |
 
 ## Examens à venir
 
@@ -92,7 +97,7 @@ tags: [etudes, revisions]
 | Néerlandais | janvier — écrit (fin Q1) · oral au Q2, inscription sur Learn (deadline stricte) | tout ce qui est pratiqué en classe |
 | Expérience client | interview individuelle à déposer le [lundi 2 novembre 2026] (non cotée, obligatoire) · vidéo 48 h avant la défense · **défense orale du 8 au 17 décembre 2026** selon les groupes · QCM écrit annoncé (⚠️ date non donnée) | tout le cours · QCM : identifier le concept derrière chaque question d'un guide d'entretien · défense : sa propre interview + les concepts |
 | Actualité économique | écrit en janvier (⚠️ jour à demander), rattrapage juin et août — analyse de texte sans IA (type « SHEIN » : agents, rôles, flux) · dossier dette publique « Mission 10 milliards » à rendre le mardi 03/11/2026 23:59 (non coté au Q1) | tout le cours |
-| Mathématiques | ⚠️ dates à demander — écrit par partie (Q1, Q2), moyenne géométrique · interro formative après Programmation linéaire | Q1 : rappels, fonctions, ROI, indicateurs, programmation linéaire |
+| Mathématiques | ⚠️ dates à demander — écrit par partie (Q1, Q2), moyenne géométrique · interro formative après Programmation linéaire · 2026-12-05 : chapitre 4 retiré de l'examen | Q1 : chapitres 1, 2, 3 (⚠️ quel chapitre est le 4 : à confirmer) · rappels, fonctions, ROI, indicateurs, programmation linéaire |
 | Anglais | ⚠️ date à demander — type d'exercice annoncé le 2026-10-08 : upgrader un texte de recommandations avec des structures (⚠️ examen écrit, à vérifier) · 2026-11-05 : examen plus pratique, plusieurs notions en situation de communication ; un chapitre peut être retiré (décision d'ici deux semaines) · vidéo jeu de rôle à rendre ⚠️ le 11/11 | tout le cours · connecteurs, recommander/conseiller, comparatif et superlatif, simple past et past continuous, auxiliaires de mode (obligation, absence d'obligation, permission, interdiction, conseil) · rapport écrit (speed meeting sur les stages) |
 | Recherche d'information | ⚠️ date à demander | tout le cours |
 | Portfolio | ⚠️ date de remise à demander · rien avant les examens de janvier · 2e séance de travail en février 2027 · présentation en fin d'année | partie 1 (Semaine digitale ou Semaine intégrée) · partie 2 (un métier ou un secteur) · prouver la compétence travaillée |

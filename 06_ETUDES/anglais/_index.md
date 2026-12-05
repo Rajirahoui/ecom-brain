@@ -7,7 +7,7 @@ etablissement: MKT B1 UE10 (autumn term)
 prof: ⚠️ non communiqué
 examen: janvier 2027 · écrit 70 % + oral 30 % (à deux + individuel) · contenu officiel raw/cours/anglais/2026-12-01-contenu-examen-janvier-2027.md
 created: 2026-09-20
-updated: 2026-12-01
+updated: 2026-12-05
 tags: [etudes, anglais]
 ---
 
@@ -35,10 +35,12 @@ Partie **1. Selling a product** → **1.1 Consumer behaviour**.
 | 09 | [[06_ETUDES/anglais/09-regles-au-travail-speed-meeting-stage-et-rapport\|Les règles au travail (obligation, nécessité, absence d'obligation, permission, interdiction, conseil) + speed meeting sur les stages et rapport écrit]] | 2026-11-21 (cours du 2026-11-18 et du 2026-11-19 ⚠️) | en partie (syllabus de grammaire ch. 11, p. 84-87 + notes de Raji + 2 audios très bruités) | 69 |
 | 10 | [[06_ETUDES/anglais/10-leonardo-journee-chaotique-background-event-consequence|Situation 1, la journée chaotique de Leonardo : background (past continuous), événement inattendu (simple past), conséquence (had to)]] | 2026-12-01 (cours du 2026-11-04) | oui (syllabus de cours ch. 2, p. 26-28 + notes de Raji + audio très bruité) | 15 |
 | 11 | [[06_ETUDES/anglais/11-reussites-entreprise-present-perfect-et-modaux|Les réussites d'une entreprise (company achievements) : present perfect simple et continu, have you ever + fin des auxiliaires de mode]] | 2026-12-01 (cours du 2026-11-25 et du 2026-11-26 ⚠️) | oui (syllabus de cours ch. 3, p. 39-43 + syllabus de grammaire + tableau des modaux + notes de Raji + 2 audios très bruités) | 19 |
+| 12 | [[06_ETUDES/anglais/12-vocab-check-reussites-et-final-task-spotify|Vocab' check des réussites d'une entreprise (p. 51) + final task Spotify / Gymshark (p. 50) + consignes de l'oral et « pas d'IA »]] | 2026-12-05 (cours du 2026-12-03 ⚠️) | oui (syllabus de cours ch. 3, p. 50-51 + notes de Raji + audio très bruité) | 23 |
 
 Cours du 2026-11-04 déposé le 2026-12-01 → chapitre 10.
 ⚠️ Cours du 2026-09-23 et du 2026-09-30 : pas de notes (Raji ne les a pas). La matière est dans le syllabus de cours (chapitre 1) et le syllabus de grammaire (présent p. 9-14, questions p. 65-68).
 Cours du 2026-11-25 et du 2026-11-26 déposés → chapitre 11.
+Cours du 2026-12-03 ⚠️ déposé le 2026-12-05 → chapitre 12. ⚠️ Cours du 2026-12-02 : pas de notes.
 
 ## Annonces du prof
 
@@ -69,6 +71,10 @@ Cours du 2026-11-25 et du 2026-11-26 déposés → chapitre 11.
   - **Calendrier mis à jour** : 02/12 et 03/12 chapitre 3 · 09/12 et 10/12 *Extra unit : Black Friday and Christmas* · 16/12 et 17/12 **révisions**. Le devoir du 25/11 était des exercices supplémentaires sur les modaux (feuille imprimée p. 1-2, pas archivée). Le 04/11 commençait par la *final task* du chapitre 1.
   - **Seule tâche publiée** dans la section : « Chapter 1 - Final task », le dépôt de la vidéo du jeu de rôle (une vidéo par binôme, nom `Video_Nom1_AND_Nom2`, à rendre le 11/11). Statut le 01/12 : **aucun travail remis**. C'est sans doute la tâche « déjà publiée sur la plateforme » du 25/11 (chapitre 11, §5) ⚠️. Aucun exemple d'examen publié.
   - Aussi en ligne : *Useful phrases for reporting* (archivé : `raw/cours/anglais/2026-12-01-useful-phrases-for-reporting.docx`), le fichier audio *Online Shopping*, des tests en ligne sur les verbes irréguliers (1 à 124). Le document « January exam - Topics » est identique à celui reçu le 01/12.
+
+- 2026-12-03 ⚠️ · **Oral** (chapitre 12, §4) : la partie individuelle ressemble à la *final task* Spotify / Gymshark p. 50 ; fiche reçue à l'examen, **5 minutes de préparation** ⚠️. Le dialogue à deux : contenu pas encore connu des élèves. **Mercredi** ⚠️ (je lis le 2026-12-09) : chacun choisit son entreprise en classe pour la présentation, participation nécessaire pour avoir un retour.
+- 2026-12-03 ⚠️ · **Pas d'IA** pour les exercices du cours, répété dans tous les cours : le prof ne corrige pas un texte écrit par l'IA ; le but est de voir si on sait refaire l'activité à l'évaluation.
+- 2026-12-05 · **Devoir** (vu par Raji, ⚠️ source et date de remise non données) : rédiger seul le texte de présentation de son entreprise, comme la *final task* Spotify p. 50, dans les conditions de l'examen ; puis le **présenter devant la classe** ⚠️ je lis mercredi 09/12.
 
 ## Points faibles
 
@@ -101,3 +107,6 @@ _Alimenté à chaque session d'apprentissage._
 | Past continuous écrit avec *has* : *he has preparing* au lieu de *he was preparing* (confusion avec le present perfect) | 10 | 2026-11-04 | |
 | *company* (entreprise) confondu avec *campaign* (campagne) : « Campagne achèvement », « The campaign has increased its profit » dans les notes | 11 | 2026-11-25 | |
 | *this years* au lieu de *this year* (pas de -s après *this*) | 11 | 2026-11-25 | |
+| Notes de vocabulaire : *to increase* noté « diminuer » (→ augmenter), *a revenue* noté « un fournisseur » (→ chiffre d'affaires), *since then* noté « sincèrement then » (→ depuis lors), *to become sustainable* noté « devoir durable » (→ devenir durable) | 12 | 2026-12-03 | |
+| Ordre des mots français gardé : pronom entre *will* et le verbe (*I will you present* → *I will present to you*) · ordre du français pour « vêtements de sport » (*clothe sport* → *sports clothes*) ; *clothe* sans *s* = le verbe « habiller » | 12 (devoir Gymshark) | 2026-12-05 | |
+| Possessifs : *we* pour « notre » (→ *our*), *this* pour « ses » d'une entreprise (→ *its*) · *-s* mis sur l'adjectif (*principals*) · mots français gardés (*companie*, *reussites* → *company*, *achievements*) · *was* + verbe irrégulier pas mis au participe (*was build* → *was built*, *was go* → *was launched*), 2 fois de suite · *begin* (verbe) pour « le début » (→ *the beginning*) · « est devenue » traduit *is become* (→ *has become* : present perfect toujours avec *have / has*) · *better* pour « les plus » (→ *the most popular*) · « l'une des » → *of a* (→ *one of the* + pluriel) · *since so* (→ *since then*, p. 51) · chiffres : *billion* pris pour « million » (*billion* = milliard), *of pound* après un nombre (→ *646 million pounds* : *million* sans *s*, pas de *of*) · *chiffre d'affaires* laissé en français (→ *revenue*, p. 51) · « depuis plusieurs années » + présent français gardé (*Since more years … works* → *For several years … has worked* : durée = *for*, ça continue = *has* + 3e forme) · *Gymshark crea also of contenant of social media* : *-s* de 3e personne oublié (→ *creates*), *also* après le verbe (→ devant : *also creates*), « du » traduit *of* (→ rien), « sur » traduit *of* (→ *on*), *contenant* (→ *content*) · *since* bien choisi mais passé simple gardé (*Since 2022 Gymshark opened* → *has opened*) · *another* + pluriel (→ *other shops* ; *another* = *an other*, un seul) · « a eu » traduit *has been* (→ *has had* : *been* = été, *had* = eu) · *dificultys* (→ *difficulties*) · « ont augmenté » traduit *had increased* (→ *have increased* : *had* = avaient) · « coûts » traduit *revenues* (→ *costs* ; *revenue* = chiffre d'affaires, sens inversé) · « sont » traduit *its* (→ *are* ; *its* = son, sa, ses) · « encore » traduit *again* (→ *still*) · « très » traduit *too* (→ *very* ; *too* = trop) · « pour finir » traduit *Pour end* (→ *To finish*) · orthographe : *amoung joung peopol* (→ *among young people*) | 12 (devoir Gymshark) | 2026-12-05 | |

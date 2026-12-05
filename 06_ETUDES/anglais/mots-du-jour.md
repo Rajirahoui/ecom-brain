@@ -47,6 +47,26 @@ Depuis le jour 2, la page a aussi un pack « Tout revoir » : tous les mots déj
 | aren't (= are not) | ne sont pas · on n'a pas | écoute du jour 9 |
 | to afford (déjà donné au jour 9) | avoir les moyens de se payer : **à revoir en premier** | raté à l'écoute et à la dictée |
 | tonight | ce soir (≠ the night) : traduit « la nuit » deux fois | 2e série d'écoutes du jour 9 |
+| the beginning | le début (≠ *to begin*, commencer) : écrit *the begin* | devoir Gymshark, 2026-12-05 |
+| a founder · founded | un fondateur · fondée (≠ *found*, trouvé) | devoir Gymshark, 2026-12-05 |
+| clothes · sports clothes | vêtements (toujours avec *s* ; *clothe* = habiller) · vêtements de sport | devoir Gymshark, 2026-12-05 |
+| among | parmi, « chez » (*among young people* = chez les jeunes) | devoir Gymshark, 2026-12-05 |
+| young people | les jeunes | devoir Gymshark, 2026-12-05 |
+| today | aujourd'hui (écrit *todays*) | devoir Gymshark, 2026-12-05 |
+| a country · countries | un pays · des pays (écrit *land*, le mot néerlandais) | devoir Gymshark, 2026-12-05 |
+| more than · less than | plus de · moins de (devant un nombre) | devoir Gymshark, 2026-12-05 |
+| about | environ (écrit *environs*) | devoir Gymshark, 2026-12-05 |
+| a million · a billion | un million · un milliard (*billion* pris pour million) ; *646 million pounds*, sans *s* ni *of* | devoir Gymshark, 2026-12-05 |
+| a pound · pounds | une livre (£) · des livres | devoir Gymshark, 2026-12-05 |
+| several | plusieurs (≠ *more*, plus) | devoir Gymshark, 2026-12-05 |
+| still · again | encore, toujours (ça continue) · encore une fois (ça recommence) | devoir Gymshark, 2026-12-05 |
+| very · too | très · trop (*too popular* écrit pour « très populaire ») | devoir Gymshark, 2026-12-05 |
+| to finish | pour finir (*pour* + verbe = *to* + verbe) | devoir Gymshark, 2026-12-05 |
+| costs | les coûts (≠ *revenue*, chiffre d'affaires : confondus) | devoir Gymshark, 2026-12-05 |
+| another · other | un autre (un seul) · d'autres (pluriel) | devoir Gymshark, 2026-12-05 |
+| difficulties | des difficultés (écrit *dificultys*) | devoir Gymshark, 2026-12-05 |
+| content · on social media | du contenu (écrit *contenant*) · sur les réseaux sociaux (« sur » = *on*) | devoir Gymshark, 2026-12-05 |
+| since then · a revenue (p. 51, déjà au programme) | depuis lors · chiffre d'affaires : **à revoir**, laissés en français ou mal traduits (*since so*) | devoir Gymshark, 2026-12-05 |
 
 Après la dictée du jour 9, une 2e série de 10 phrases d'écoute a été faite avec les 17 mots. Bought, our, aren't et afford y ont tous été retrouvés, et *allowed* a enfin été trouvé à la phrase 8. Ces mots restent dans la file pour une seule vérification à la prochaine séance. *Can't afford* a bloqué à l'assemblage : Raji traduisait *can't* seul par « je ne peux ». Explication donnée : *afford* = se permettre, donc *can't afford* = je ne peux pas me permettre = je n'ai pas les moyens.
 

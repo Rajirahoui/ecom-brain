@@ -5,9 +5,9 @@ cerveau: ETUDES
 matiere: mathematiques
 etablissement: HELMo, 1ʳᵉ Marketing (BAC 1) 2026-2027
 prof: Gilles Gribomont
-examen: écrit individuel pour chaque partie (Q1 et Q2) — ⚠️ dates non données
+examen: écrit individuel pour chaque partie (Q1 et Q2) — ⚠️ dates non données · chapitre 4 retiré de l'examen, matière = chapitres 1, 2, 3 (annoncé le 2026-12-05, ⚠️ lequel est le 4)
 created: 2026-10-01
-updated: 2026-12-03
+updated: 2026-12-05
 tags: [etudes, mathematiques]
 ---
 
@@ -62,6 +62,18 @@ tags: [etudes, mathematiques]
 **Sa façon d'écrire une copie** (correctifs des slides) : il note d'abord « b ? » / « a ? » ou « X = …, Y = … », écrit chaque formule avant de remplacer, surligne la fonction trouvée, et **finit toujours par une phrase** (« La population aura doublé après 28,4 ans. »).
 
 **Organisation.** Alternance cours / séances d'exercices. Après le cours 01 : séance d'exercices sur les fonctions.
+
+## Annonces du prof
+
+**2026-12-05 · séance d'exercices sur les indicateurs** (brut : `raw/cours/mathematiques/2026-12-05-seance-exercices-indicateurs-transcript.md`, 90 % de bavardage)
+
+- **Matière d'examen** (note de Raji) : le prof **retire le chapitre 4** de l'examen. Matière = **chapitres 1, 2 et 3**. ⚠️ Numérotation à confirmer avec le prof : les slides ROI (2025) disent « Chapitre 3 », les slides fonctions (2022) disent « Chapitre 4 ». Or les fonctions restent au programme (voir ligne suivante) et les indicateurs se travaillent encore la semaine prochaine. Savoir quel chapitre saute avant de réviser.
+- **Semaine prochaine** : application des **fonctions d'offre et de demande** (une leçon sur Learn qu'on n'avait pas encore à savoir) + petite activité de **synthèse sur les indicateurs de marché**.
+- **5 exercices complémentaires** postés sur Learn (le 03 ou le 04-12), pour combler les trous des exercices. Le correctif suit chaque exercice.
+- ⚠️ Forme de l'examen : phrase mal transcrite (« ce sera chapitre … légèrement modifié, les fonctions vaudront … »). À redemander.
+- ⚠️ Il faut savoir faire les exercices **sur une page blanche** le jour de l'examen (locuteur pas sûr).
+- ⚠️ Piège possible à l'examen : un calcul **impossible** avec les données. Il faut alors écrire que ce calcul n'est pas possible, et pourquoi (réponse du prof à un étudiant, transcription hachée).
+- Indicateurs, vus pendant les exercices : la **PDM détenteur** s'exprime en %, sans autre unité. Pour la **tendance générale du marché**, regarder le **volume ET la valeur** : le volume seul, c'est la moitié de l'information (le marché peut baisser en volume et exploser en valeur). Commenter chaque évolution (ex. 2013→2014 et 2014→2016).
 
 ## Révision d'examen : où on en est
 
