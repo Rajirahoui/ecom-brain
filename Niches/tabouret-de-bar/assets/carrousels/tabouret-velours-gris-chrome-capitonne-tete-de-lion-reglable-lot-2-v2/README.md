@@ -31,7 +31,7 @@ Nouveau produit N180 : la fiche existait dans le vault, pas sur la boutique. Con
 - **Avis** : 16 avis sur l'annonce, 10 avec texte. Avis n° 3 (5 étoiles, en français, coloris Noir + Doré du même modèle, 23-09-2026), mot pour mot : « j'adore je suis ravie ». Carte posée sur le fond `_travail/12-fond-avis.png` par `_travail/carte_avis.py` (y = 450), étoiles et texte seulement : image `12-avis-client.png`
 - **Marque** de l'annonce : jamais citée.
 
-**Moteur :** Codex compte 1, le 06-12 (11 images du premier coup), synchro git en pause pendant la génération, bac à sable Windows « unelevated ».
+**Moteur :** Codex le 06-12 : le compte 1 a fait 3 images puis atteint son quota (trois refus), bascule automatique sur le compte 2 pour les 8 autres ; aucune image refaite pour défaut. Synchro git en pause pendant la génération, bac à sable Windows « unelevated ».
 
 **Retouches :**
 - Image 1 et fond de l'image 12 (prises allemandes) : plaques françaises greffées (`../_outils/prise_greffe.py --teinte`, plaque source 109,384,167,446 ; boîtes 1076,174,1132,233 et 1053,226,1098,272), puis un flou de 0,8. Avant : `_travail/*-avant-prise.png`.

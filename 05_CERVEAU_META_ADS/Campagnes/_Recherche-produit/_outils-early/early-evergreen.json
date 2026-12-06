@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T14:15",
+ "maj": "2026-12-06T14:50",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -404,6 +404,24 @@
    "total": 81,
    "cursor": null,
    "note": "FINI : 81 boutiques en 2 pages (51 neuves : 22 en file Meta, 29 ecartees sur le produit ; p2 = 33, 19 neuves dont 8 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 63 identifiants d'Electronics & Tech, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h15"
+  },
+  "C4-VOYAGE-20": {
+   "pages_lues": 1,
+   "total": 21,
+   "cursor": null,
+   "note": "FINI : 21 boutiques en 1 page (10 deja vues, 11 neuves : 5 en file Meta, 6 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 42 identifiants de Travel & Luggage, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h20"
+  },
+  "C4-PRO-20": {
+   "pages_lues": 3,
+   "total": 111,
+   "cursor": null,
+   "note": "FINI : 111 boutiques en 3 pages (41 neuves : 11 en file Meta, 30 ecartees sur le produit ; p3 = 15, 4 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 93 identifiants de Business & Industrial, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h40"
+  },
+  "C4-ARTS-20": {
+   "pages_lues": 1,
+   "total": 101,
+   "cursor": "v1.48.V851hd8impXbSZE9PdM2g_6Y2nvEJrLwdjzFCLz3pZ8.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkyNjIyMzk0MDAwLCI5MjJkZDljZi1iYWM4LTQ1Y2UtOTIwMy0zMjZiMDdjOTAwMTMiXX0",
+   "note": "page 1 lue (48 : 30 deja vues, 18 neuves : 5 en file Meta, 13 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 67 identifiants d'Arts & Hobbies, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h50"
   }
  },
  "boutiques": {
@@ -30202,6 +30220,426 @@
    "passe": "C4-TECH-20",
    "pubs_tt": "oui",
    "raison": "brosse chauffante coiffante « Lenora » (399 SEK) : beaute"
+  },
+  "casaviajero.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "produit": "briquet torche tout-en-un pour cigare « Ignatto » (69 USD) + etui-humidor de voyage en cuir (119 USD), VN ; ⚠️ niche (cigare), souvent offert"
+  },
+  "livomya.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "produit": "sac 3 en 1 transformable cabas / sac a dos / sac de voyage (49,90 EUR) + trousse, sacs a chaussures, pochette a bijoux offerte, CH/FR ; ⚠️ proche mode, 0 active vue par TT (48 pubs en tout)"
+  },
+  "nursespec.au": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "produit": "sac bandouliere de service pour infirmieres « Nurse Spec » (39 AUD, lots de 2 et 5), AU ; ⚠️ niche pro, proche mode"
+  },
+  "ourlittleoutings.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "produit": "sac a dos a langer avec plan a langer depliant (85 AUD, 1 fiche), AU ; ⚠️ puericulture"
+  },
+  "vexio.digital": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "produit": "glaciere portable pour medicaments (6 400 EGP) + masseurs, pressotherapie des jambes, tensiometre parlant en arabe, brosse a dents sonique (7 fiches), EG ; ⚠️ sante (appareils), catalogue"
+  },
+  "datenightclub.co.uk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "raison": "abonnement mensuel « Date Night Club » (kit de soiree en couple, 29,99 GBP par mois) : abonnement / cadeau"
+  },
+  "theviauniverse.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "raison": "parfums « New Orleans », « Grand Canyon »... (69 USD) + carte cadeau : beaute"
+  },
+  "jaydens.com.tr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "raison": "chaussettes a motif chat + mini portefeuille en jean, TR : mode"
+  },
+  "skyboundgoods.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "raison": "montre « carte du monde » (40 AUD) : mode / bijoux"
+  },
+  "lowslung.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "raison": "maroquinerie (sac banane, sac bandouliere, porte-cartes ; 29 a 149 USD) : mode"
+  },
+  "brieford.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-20",
+   "pubs_tt": "oui",
+   "raison": "maroquinerie en cuir pleine fleur (porte-documents, sacs ; 114,95 a 187,95 USD) : mode, panier eleve"
+  },
+  "nordtett.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "joint bas de porte en silicone contre les courants d'air froids « Nordtett » (5 m, 299 SEK), NO/SE/DK ; ⚠️ pic hivernal (isolation), meme fiche en 3 langues"
+  },
+  "stintinsoles.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "semelles pour longues journees debout « Stint Twelve Shift Insoles » (40 USD, 1 fiche), US ; ⚠️ 0 active vue par TT, meme famille que tryworkproof.com (valide)"
+  },
+  "zerafix.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "reparateur de carrelage, faience et marbre « CeraFix » (899 MXN) + spatule, ES/MX ; ⚠️ bricolage, consommable"
+  },
+  "lumeldz.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "« PACK LUMEL » (6 500 DZD, 1 fiche sans description), DZ ; ⚠️ fiche muette, a voir sur Meta"
+  },
+  "tyomukavuus.fi": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "coussinets en gel compatibles casques antibruit Peltor (375 SEK) + micro, bonnettes (4 fiches), SE/FI ; ⚠️ niche pro, meme famille que arbeidskomfort.no"
+  },
+  "graft-co.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de travail rembourrees « Graft & Co » (16,95 a 22,45 GBP, 3 hauteurs), AE/GB ; ⚠️ meme famille que tryworkproof.com et trynorthson.com (valides)"
+  },
+  "revendanoma.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "« Seja Consultora Noma » : recrutement de revendeuses de brumes parfumees, BR : beaute / service"
+  },
+  "theboxnow.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "« Mystery Box » (74 990 ARS) : boite mystere / cadeau"
+  },
+  "elnova-6.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "roller anti-verrues, creme, nettoyeur d'oreilles, repulsif a rats, BF : generaliste / beaute"
+  },
+  "ecuador.nuvoramx.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "gouttes de berberine, chardon-marie, « SAFEBONE », creme : complements"
+  },
+  "plivane.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "genouillere, chaussettes de travail, chiffon microfibre, collants polaires (5 produits sans lien) : generaliste"
+  },
+  "importadorashop.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "rideaux lumineux et projecteurs de Noel, CO : saison (Noel)"
+  },
+  "ellory-bloom.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "culotte « Bloom Knicker » + baume raffermissant : mode / beaute"
+  },
+  "lenayashop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "gaine, t-shirt soutien-gorge, collants thermiques, lunettes : mode"
+  },
+  "theconfidentceo.com.au": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "« The Confident CEO », 0 fiche : service / coaching"
+  },
+  "berthingsrd.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "synbiotique, magnesium, couteau thermique, papiers antiadhesifs, DO : complements / generaliste"
+  },
+  "trypuragen.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "capsules de drainage lymphatique + e-book minceur : complements"
+  },
+  "loyalbonddanmark.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "collier « Evigt Kram » (299 DKK) : bijoux"
+  },
+  "covexia.uk": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "genouillere de precision « Covexia » (34,99 GBP) + coussin de siege en gel, chaussettes de compression a zip, guide offert (9 fiches), FR/GB ; ⚠️ sante (orthopedie), catalogue"
+  },
+  "granitwear.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de travail pour bottes « Granit » (26,90 a 29,90 EUR) + lots semaine, hiver, quotidien, DE ; ⚠️ meme famille que tryworkproof.com et trynorthson.com (valides)"
+  },
+  "keradry.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "spray dentaire, lingettes et nettoyant pour oreilles de chiens et chats (1 980 a 4 980 JPY, 3 fiches), JP ; ⚠️ consommable de soin, meme famille que dr3hield.com ; curl 403, lu dans l'onglet 4"
+  },
+  "writeon.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "crayon infini « WriteOn » (17,90 EUR, 1 fiche), IT ; ⚠️ papeterie, petit prix"
+  },
+  "pikano.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "produit": "produit inconnu : site hors Shopify (products.json introuvable), accueil « Bienvenido a PIKANO », ES ; ⚠️ a voir sur Meta"
+  },
+  "zayvotn.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "pantoufles fourrees d'hiver + sabots, TN : mode / hiver"
+  },
+  "tryloyalbond.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "collier « Evig Klem » (299 NOK) + carte cadeau : bijoux"
+  },
+  "loyalbond.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "collier « Evigt Kram » (299 SEK) + carte cadeau : bijoux"
+  },
+  "calmpaxy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Calmpaxy » : modele generaliste"
+  },
+  "sw6n0j-tp.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "sex-shop, CO : adulte"
+  },
+  "svealinnet.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "debardeur-soutien-gorge « SveaLinnet » (400 SEK) : mode / lingerie"
+  },
+  "p0q1j6-g1.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "cremes raffermissantes, ecran solaire, gommage, PE : beaute"
+  },
+  "nfcash.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "cartes NFC d'avis Google et Instagram personnalisees pour commercants : personnalise / service"
+  },
+  "pancadaajoias.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "« joias », 0 fiche, BR : bijoux"
+  },
+  "crawforddesign.mx": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "ceintures en cuir sans trous « Crawford » : mode"
+  },
+  "delisnack.mx": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "mangue deshydratee et lots de snacks : alimentaire"
+  },
+  "academiacmdesdecero.online": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "academie en ligne, 0 fiche : numerique / formation"
+  },
+  "sealt-world.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "gommage du cuir chevelu au sel marin, apres-shampooing : beaute"
+  },
+  "yuemingtongs.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "pinces de crabe, crabe royal, cuisses de dinde, matcha : alimentaire"
+  },
+  "bountifulpress.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "livres catholiques en espagnol (39,99 USD) : edition / contenu religieux"
+  },
+  "tryazenia.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "gouttes de safran (44,99 USD) : complements"
+  },
+  "beskia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "chaussons chauffants au micro-ondes + capuche (34,99 EUR) : saison (hiver chauffant) / mode"
+  },
+  "nordiskfilt.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-20",
+   "pubs_tt": "oui",
+   "raison": "ponchos et chales tricotes (59,99 a 95 EUR), DE : mode"
+  },
+  "turningchainscrochet.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "kit de crochet pour debutants « Turning Chains » (99 AUD, 1 fiche), AU ; ⚠️ loisir creatif, souvent offert"
+  },
+  "mynotefall.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "boite a musique a perforer soi-meme (89 USD) + bandes de papier, partitions, SI ; ⚠️ loisir, souvent offert"
+  },
+  "gravixchile.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "stylo graveur + 30 pointes « Gravix » (34 990 CLP) + kit de 182 accessoires, CL ; ⚠️ bricolage / loisir"
+  },
+  "puszystaigielka.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "kit de punch needle (99,99 PLN, 1 fiche sans description), PL ; ⚠️ loisir creatif ; curl 403, lu dans l'onglet 4"
+  },
+  "thekinusaigaco.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "kit d'art textile japonais « Kinusaiga » (39,99 USD) + abonnement mensuel, kit mystere, US ; ⚠️ loisir creatif, 0 active vue par TT ; curl 403, lu dans l'onglet 4"
+  },
+  "sivuraofficial.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "livres sur l'anime (33,95 a 47,95 USD) + e-book offert : edition"
+  },
+  "nulvara.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "feutres 3D gonflants pour enfants, balle interactive pour chien, accessoires de doppler foetal (8 fiches) : generaliste"
+  },
+  "avreluna.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "bracelet et collier a pierres de naissance : bijoux"
+  },
+  "glowjoybox.ro": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "box mensuelle « GlowJoyBox » (129 RON) : abonnement / beaute"
+  },
+  "volksliebling.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "laser game, stylo a ongles + lampe UV, boucleur sans fil : generaliste"
+  },
+  "titanictreasure.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "colliers cadeaux « To My Soulmate », « To My Son »... (59,95 USD) : bijoux / cadeau"
+  },
+  "tcgreservehouse.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "coffrets de cartes Pokemon : jouet / revendeur de marque"
+  },
+  "bouilledestar.fr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "films d'animation personnalises au prenom de l'enfant (29,99 EUR, livres par email) : numerique / personnalise"
+  },
+  "customjoyly.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "mugs, colliers, bracelets personnalises, chaussettes fantaisie, panier a linge : personnalise / generaliste"
+  },
+  "nordliva.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "voiture-robot telecommandee, ferme en peluche, cadre a dessins, cuillere a boulettes : jouets / generaliste"
+  },
+  "talpraesett.hu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "nettoyant de radiateur auto, nettoyant de poele, engrais pour orchidees : generaliste"
+  },
+  "santaspages.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "« Santa's Pages », 0 fiche : saison (Noel)"
+  },
+  "velarotry.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "livres et guides sur Stephen King : edition"
   }
  },
  "passes_faites": [
@@ -30463,7 +30901,12 @@
   "2026-12-06T13:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p2 (12, 5 neuves, 1 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T14:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTO-20 p1 (42, 11 neuves, 5 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T14:05 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-TECH-20 p1 (48 sur 81, 32 neuves, 14 en file Meta) ; 116 valides",
-  "2026-12-06T14:15 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-TECH-20 p2 (33, 19 neuves, 8 en file Meta) -> FINI ; 116 valides"
+  "2026-12-06T14:15 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-TECH-20 p2 (33, 19 neuves, 8 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T14:20 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-VOYAGE-20 p1 (21, 11 neuves, 5 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T14:25 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p1 (48 sur 111, 18 neuves, 6 en file Meta) ; 116 valides",
+  "2026-12-06T14:35 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p2 (48, 19 neuves, 5 en file Meta) ; 116 valides",
+  "2026-12-06T14:40 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p3 (15, 4 neuves, 0 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T14:50 Meta : temoin d'apres-pause VIDE a 14h44 -> bloquee jusqu'a minuit ; C4-ARTS-20 p1 (48 sur 101, 18 neuves, 5 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {

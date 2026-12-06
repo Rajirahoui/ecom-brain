@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en bouclette moutarde (la fiche Temu dit velours, les photos montrent une bouclette) : dossier bas cintré (56 cm de large) en bandes rembourrées tressées, tenu par un fin cadre noir à rivets, vide entre dossier et assise ; dos lisse barré d'une fine bande noire ; assise ronde épaisse (44 cm) ; quatre pieds fuselés en métal noir ; repose-pieds carré à 30 cm ; assise fixe à 76 cm, hauteur totale 98 cm, lot de 2 (Temu 606239882852121). PC, 06-12. Structure du N183 (assise fixe, pieds noirs), produit réécrit. Décor D15 (taupe et cave à vin : le moutarde ressort sur le gris). Références : 1 = galerie/04 (deux tabourets de trois-quarts), 2 = galerie/01 (deux tabourets de face), 3 et 4 = galerie/02 recadrée (420,0,800,760), le tabouret de droite vu de dos à trois-quarts, 5 = galerie/08 (cotes : 98, 76, 56, 44, 30), 6 = galerie/04 recadrée (40,40,440,360) sur le tressage. Toutes les photos sont en situation (textes allemands sur 08 à 11) ; pas de vrai profil. Dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Pivot éventuel : jamais repris.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the room, the fireplace, the decor), only the stools matter. Image 1 = supplier picture of two of these stools in a three-quarter view: the true mustard color, the woven padded backrest in its thin black frame, the round seat, the black tapered legs and the square footrest. Image 2 = the same stools from the front. Image 3 = one of these stools seen from behind at three-quarters: the outside of the backrest.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from behind at three-quarters: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool upholstered in a textured MUSTARD BOUCLÉ fabric (a warm ochre mustard yellow with a fine curly nubby texture), like images 1 to 3. Not lemon yellow, not orange, not brown, not smooth velvet;\n- a LOW CURVED BACKREST band (about 56 cm wide) wrapping around the back of the seat, made of thick puffy padded bouclé STRIPS WOVEN together like a basket weave (rows of plump padded rectangles interlaced), held in a thin matte BLACK metal frame that edges its top and its two ends, with small round black rivet heads at the ends;\n- an OPEN gap between the bottom of the backrest band and the seat: the band is held only by the black frame at its two ends;\n- the outside back of the backrest band is plain smooth bouclé, crossed by one thin horizontal black metal strip;\n- a thick ROUND padded SEAT cushion (about 44 cm) in the same bouclé, on a thin black rim;\n- FOUR thin tapered BLACK matte metal legs, slightly splayed, joined low down (about 30 cm from the floor) by a SQUARE black metal FOOTREST frame; small black floor caps.\nSeat height 76 cm, fixed; total height 98 cm. No armrests, no wood, no chrome, no gold, no swivel, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the outside of the curved backrest band in plain mustard bouclé, edged by the thin black metal frame and crossed by one thin black strip, the round seat, the four black tapered legs and the square footrest.",
+ "fini": "Real photograph look: mustard bouclé with a fine curly nubby texture and plump woven strips, thin matte black metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the woven mustard backrests and the round seats face the camera",
+ "decor": "D15",
+ "h": 103,
+ "ecart": 25,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the top of each backrest stays a little below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a stoneware jug with a few dried grasses",
+  "two empty cream ceramic cups"
+ ],
+ "prise": "on the wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The mustard bouclé and the black frames stand out clearly against the warm grey island, the taupe cabinets and the light oak floor.",
+ "vues": {
+  "02-gauche": ", the woven mustard backrest in its thin black frame, the round padded seat, the four black tapered legs and the square footrest",
+  "02-droite": ": the woven backrest seen from the front with the open gap above the seat, the thin black frame, the black legs and the square footrest",
+  "06": ": the stool seen exactly from the side: the curved backrest band in its black frame rising behind the seat, the thick round seat edge-on, only TWO black tapered legs splayed a little (the far legs hidden exactly behind them) and the footrest bar",
+  "08": ": the woven backrest centered and symmetrical in its black frame, the round seat, the thin black legs and the square footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-bouclette-tressee",
+  "refs": [
+   "refs/6-fournisseur-tressage.jpg",
+   "refs/2-fournisseur-face.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the woven mustard bouclé backrest seen close. Image 2 = the stools from the front. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the woven backrest.\n\nCOMPOSITION\n- Three or four plump padded bouclé strips woven over and under each other fill the frame, the thin matte black metal frame of the backrest crossing one corner with a small round black rivet head.\n- Macro lens, shallow depth of field: the central crossing is sharp, the rest melts into blur. Soft directional light from the upper left, grazing the bouclé so its fine curly loops read.\n\nTHE MATERIAL\n- Warm ochre mustard bouclé, dense small curly loops, matte. NOT lemon yellow, NOT orange, NOT smooth velvet.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

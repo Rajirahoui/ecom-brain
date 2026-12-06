@@ -1,10 +1,10 @@
 {
  "debut": 1796554257609,
- "pages": 43,
- "derniere": 1796557408176,
+ "pages": 44,
+ "derniere": 1796564698974,
  "bloque": {
-  "raison": "temoin vide le 12h43 (cookies : rd_challenge) -> pause de 2 h puis 1 seul temoin ; prevenir Raji",
-  "jusqua": 1796564608184
+  "raison": "temoin vide le 14h44 (cookies : rd_challenge) -> temoin encore vide apres la pause -> pause jusqu a minuit puis 1 seul temoin ; prevenir Raji",
+  "jusqua": 1796598000000
  },
  "log": [
   {
@@ -501,6 +501,12 @@
   },
   {
    "t": "12h43",
+   "q": "trybullseyeblower.com",
+   "lues": 0,
+   "compteur": ""
+  },
+  {
+   "t": "14h44",
    "q": "trybullseyeblower.com",
    "lues": 0,
    "compteur": ""
