@@ -4,7 +4,7 @@
  "lot": 2,
  "prix_fournisseur": 116.93,
  "prix_provisoire": 289.9,
- "carrousel": "tabouret-metal-blanc-tissu-bleu-accoudoirs-67-cm-lot-2-v1",
+ "carrousel": "tabouret-metal-blanc-tissu-bleu-accoudoirs-67-cm-lot-2-v2",
  "titre": "Tabouret de bar bleu et blanc à accoudoirs, 67 cm",
  "handle": "tabouret-de-bar-bleu-blanc-accoudoirs-67-cm-lot-de-2",
  "seo_titre": "Tabouret de bar bleu et blanc à accoudoirs, 67 cm",
@@ -50,15 +50,18 @@
   "chaise-de-bar"
  ],
  "alts": [
-  "Tabourets de bar bleu et blanc autour d'une table haute",
-  "Lot de 2 tabourets de bar bleu et blanc à accoudoirs",
-  "Tabouret de bar bleu et blanc, assise à 67 cm",
-  "Gros plan sur l'assise en tissu bleu",
-  "Cadre en métal blanc et anneau repose-pieds",
-  "Tabouret de bar bleu et blanc, vu de profil",
-  "Accoudoirs arrondis en métal blanc",
-  "Cotes du tabouret de bar bleu et blanc",
-  "Avis client, tabouret de bar velours marron"
+  "Deux tabourets de bar en métal blanc et tissu bleu gris à accoudoirs devant un îlot en tasseaux de noyer",
+  "Tabourets de bar en métal blanc à accoudoirs et assise ronde en tissu bleu gris, sur fond blanc",
+  "Dimensions du tabouret de bar blanc et bleu : assise à 67 cm et hauteur totale de 87 cm",
+  "Gros plan sur le tissu bleu gris chiné de l'assise ronde et son cerclage blanc",
+  "Guide pour choisir un tabouret de bar à assise fixe de 67 cm : plan de 89 à 99 cm",
+  "Tabouret de bar blanc et bleu vu de profil, accoudoir arrondi et anneau repose-pieds",
+  "Gros plan sur le dossier bandeau en tissu bleu gris, les barreaux blancs et l'assise ronde",
+  "Tabouret de bar blanc et bleu vu de face, dossier bandeau et accoudoirs symétriques",
+  "Tabouret de bar blanc et bleu vu de trois-quarts, côté droit",
+  "Gros plan sur les quatre pieds arqués en métal blanc et l'anneau repose-pieds",
+  "Tabouret de bar en métal blanc et tissu bleu gris vu de trois-quarts avant",
+  "Tabourets de bar blanc et bleu le long d'un îlot en tasseaux de noyer et plan en travertin"
  ],
  "a_valider": [
   "116,93 € les 2 chez le fournisseur, 20 lots en stock, 1 vente et 0 avis le 16/11.",
