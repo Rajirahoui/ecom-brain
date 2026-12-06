@@ -129,6 +129,7 @@ Le Code de droit économique impose sur le site : le nom et prénom de Raji, sa 
 - Google Search Console : ajouter le domaine, envoyer le sitemap.
 - Fiche Google Business (Raji) : catégorie « Concepteur de sites Web », mode « zone desservie » (adresse cachée), vrai nom d'entreprise. La vérification se fait souvent par vidéo et prend de quelques jours à 2 semaines.
   - **Créée le 2026-12-02** par Claude, depuis le Chrome dédié (CDP 9310), compte Google de l'agence. Nom « Agence web », zone Liège, téléphone et site renseignés. La catégorie « Concepteur de sites Web » n'existe pas dans la liste française de Google : la bonne est **« Web design »**. Seule méthode de validation proposée : la vidéo en direct (rue + nom de l'entreprise + preuve de gestion, en une prise). Horaires (9 h–18 h, 7 j/7) et description encore à poser.
+  - **Photos des réalisations, prêtes le 2026-12-06** : `_photos-fiche-google-business-2026-12-06/`. On y trouve le meilleur moment de chaque site : montre Méridien 42, burger STACK et pizza. Six vues de plus sont rangées dans `en-plus/`. La pizza vient de `maquette-pizza.mp4` (1440 × 900), car sa source n'est pas sur le Mac. Méridien 42 est une reconstruction de thewatch.60fps.fr : sa légende ne doit jamais le présenter comme un design original.
 - Sortlist : la recherche du 2026-11-30 montre sortlist.be sur 26 des 31 pages Google de la carte. Y créer un profil.
 - Avis Google : en demander à chaque client livré. Hors Bruxelles, le top 10 de Google Maps tourne autour de 10 à 30 avis.
 
