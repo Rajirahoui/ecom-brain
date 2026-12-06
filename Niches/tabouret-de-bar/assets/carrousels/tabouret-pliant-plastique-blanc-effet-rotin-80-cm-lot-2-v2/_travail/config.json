@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar PLIANT à dossier : assise carrée et dossier rectangulaire en plastique blanc moulé effet rotin tressé, cadre en tubes d'acier blanc ; les montants du dossier descendent jusqu'aux pieds avant, les pieds arrière cintrés partent sous l'avant de l'assise, les deux se croisent en X sous l'assise ; une barre repose-pieds entre les pieds avant près du sol, une autre entre les pieds arrière ; assise fixe à 80 cm, hauteur totale 115 cm, 44 x 63 cm (plié : 130 x 44 x 13), lot de 2 (Temu 604133771848805). PC, 06-12. Configuration du N197 reprise, produit réécrit. Décor D9 (îlot en chêne vieilli, meubles et mosaïque anthracite : le blanc ressort), îlot à 108 cm. Références (2560 px portées à 1000) : 1 = galerie/01 recadrée (130,280,1325,2080), le tabouret de gauche seul, de trois-quarts (le lot n'est jamais en référence 1), 2 = galerie/02 (deux tabourets devant un îlot), 3 = galerie/09 (deux tabourets sur fond blanc, autre angle), 5 = galerie/04 (cotes : 115 cm au total, 44 x 63 cm, plié 130 x 13 cm), 6 = galerie/07 (assise effet rotin de près, macro), 7 = galerie/06 (articulations, gardée). galerie/03 (bar de plage), galerie/05 (personne) et galerie/10 (logo) écartées. Pas de vue de dos : 9 = trois-quarts droite, 10 = piètement. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them, only the stools matter. Image 1 = supplier picture of ONE of these folding bar stools on white in a three-quarter view: the white rattan-look backrest panel and seat, the white steel tube frame with its legs crossing in an X and the footrest bars. Image 2 = two of them in front of a kitchen island. Image 3 = two of them on white from another angle.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a tall FOLDING bar stool with a frame of round WHITE painted steel tubes;\n- the BACKREST is a flat rectangular WHITE moulded plastic panel with softly rounded corners, its front textured like tightly WOVEN RATTAN (a regular basket-weave relief), fixed between the tops of the two uprights, like images 1 and 3;\n- the SEAT is a flat square WHITE moulded plastic panel with the same woven-rattan relief on top and a plain rim;\n- seen from the side the legs CROSS IN AN X like a folding chair: the backrest uprights continue straight down past the seat to the floor at the FRONT; the rear legs, gently CURVED, start under the front of the seat and go down to the floor at the BACK; small rivets at the pivots;\n- one straight white FOOTREST bar between the front legs about 20 cm above the floor, and one straight bar between the rear legs about 35 cm above the floor;\n- small white caps under the feet.\nSeat height 80 cm, fixed; total height 115 cm; footprint 44 x 63 cm. No armrests, no cushion, no real wicker, no wood, no black parts, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: white moulded plastic with a crisp woven-rattan relief and a soft matte sheen, smooth white painted steel tubes. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the white rattan-look backrests and seats face the camera",
+ "decor": "D9",
+ "h": 108,
+ "ecart": 28,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 44,
+ "dossier_plan": "the top of each backrest rises above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a matte white ceramic jug with a few olive branches",
+  "an empty round oak board"
+ ],
+ "prise": "on the anthracite mosaic backsplash just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The white stools stand out clearly against the anthracite cabinets and mosaic and the pale aged-oak island.",
+ "vues": {
+  "02-gauche": ", the white rattan-look backrest panel, the square seat, the white tube legs crossing in an X and the footrest bars",
+  "02-droite": ": the rattan-look backrest and seat seen from the front, the white uprights going down to the floor and the footrest bar between them",
+  "06": ": the folding frame seen exactly from the side: the backrest upright going straight down to the front foot, the curved rear leg going from under the front of the seat to the back foot, the X they form below the seat, the seat and backrest edge-on",
+  "08": ": the rattan-look backrest panel centered above the square seat, the two white uprights symmetrical and the footrest bar"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "white frame",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the white steel frame: the straight and the curved legs crossing, the two footrest bars and the small white caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-effet-rotin",
+  "refs": [
+   "refs/6-fournisseur-rotin.jpg",
+   "refs/2-fournisseur-cuisine.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the white rattan-look seat seen very close (ignore the water drops). Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat.\n\nCOMPOSITION\n- The corner of the white moulded seat fills most of the frame, the tightly woven rattan relief of its top running in neat rows, the plain rim along the edge, the white steel tube of the frame passing under it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, grazing the surface so the woven relief casts fine shadows.\n\nTHE MATERIAL\n- White moulded plastic with a woven-rattan relief, soft matte sheen; white painted steel. NOT real wicker, NOT beige, NOT grey, NO water drops.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T16:45",
+ "maj": "2026-12-06T17:00",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -460,10 +460,22 @@
    "note": "FINI : 56 boutiques en 2 pages (25 neuves : 16 en file Meta, 9 ecartees sur le produit ; p2 = 8, 3 neuves : 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 99 identifiants d'Automotive, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h40"
   },
   "C4-TECH-10": {
-   "pages_lues": 1,
+   "pages_lues": 2,
    "total": 94,
-   "cursor": "v1.48.UxyiLJmq0F7tq28QN6Gdv3q4iRWvsGOb8HgEgsUBmfg.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkyMzE5MjE3MDAwLCJjNDVjZmUyZC0wYWU0LTQ0ZTctOGY0YS02MTY2YTI3Yzc0ZGUiXX0",
-   "note": "page 1 lue (48 : 19 deja vues, 29 neuves : 8 en file Meta, 21 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 63 identifiants d'Electronics & Tech, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h45"
+   "cursor": null,
+   "note": "FINI : 94 boutiques en 2 pages (57 neuves : 16 en file Meta, 41 ecartees sur le produit ; p2 = 46, 28 neuves : 8 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 63 identifiants d'Electronics & Tech, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h50"
+  },
+  "C4-VOYAGE-10": {
+   "pages_lues": 1,
+   "total": 35,
+   "cursor": null,
+   "note": "FINI : 35 boutiques en 1 page (17 deja vues, 18 neuves : 6 en file Meta, 12 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 42 identifiants de Travel & Luggage, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h55"
+  },
+  "C4-PRO-10": {
+   "pages_lues": 1,
+   "total": 160,
+   "cursor": "v1.48.BN3UpB1s0oP-zpiqmY6_0qX_8R5XyUrb_3qHeGVqfh8.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkzMzA2MDc0MDAwLCI2ZjZlYTE5NC1iNmY2LTQ1ZDItOTFlMy1hYTkwNjI5Y2UwZDkiXX0",
+   "note": "page 1 lue (48 : 27 deja vues, 21 neuves : 4 en file Meta, 17 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 93 identifiants de Business & Industrial, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 17h00"
   }
  },
  "boutiques": {
@@ -34252,6 +34264,408 @@
    "passe": "C4-TECH-10",
    "pubs_tt": "oui",
    "raison": "guides sur les IA : numerique"
+  },
+  "vileroshop.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "appareil de relaxation pour la nuque (139,90 EUR) + creme « AUREA » nuque et epaules, e-book, FR (siege US) ; ⚠️ sante"
+  },
+  "proffskomfort.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "coussinets en gel, mousses et micro-perche compatibles avec les casques anti-bruit Peltor, SE/NO (siege HK) ; ⚠️ niche (pieces compatibles Peltor)"
+  },
+  "recvu.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "lunettes connectees a IA (34,99 GBP) + camera de poche a stabilisateur 3 axes, GB ; ⚠️ catalogue"
+  },
+  "snugglesteroes.co.uk": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "bandeau de sommeil a ecouteurs Bluetooth « SleepBand » (24,99 GBP), GB"
+  },
+  "michipy.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "localisateur d'objets « Chipy » (1 290 UYU) + bracelet localisateur pour enfants, UY"
+  },
+  "risemade.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "tableau effacable en verre pour le bureau « RISE Board » (49,90 EUR), FR"
+  },
+  "siltcon-aurea.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "montres connectees pour femmes « Siltcon Aurea », « Serea » (54,95 a 89,95 EUR) + bracelets, NL/BE ; ⚠️ 0 active vue par TT, proche mode"
+  },
+  "canadanavo.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "amplificateur de son auditif rechargeable « Navo One » (199,99 CAD, 1 fiche), CA ; ⚠️ sante (appareil auditif)"
+  },
+  "52noci.sk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "livres de jeux erotiques pour couples « 52 noci » : adulte / numerique"
+  },
+  "52noci.cz": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "livres de jeux erotiques pour couples « 52 noci » (CZ) : adulte / numerique"
+  },
+  "combybuy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "« Combybuy Official Site », vetements, beaute, auto, cuisine, products.json en 404 : generaliste"
+  },
+  "wiseprelaunch.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "reservations de produits d'autres marques avant lancement (balance, ordinateur VPN, kit e-bike) : service de precommande"
+  },
+  "ilojabr.com.br": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "smartphones Realme, malette d'outils, lunettes connectees, montres, ecouteurs : generaliste / revendeur"
+  },
+  "norbrisa.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "aspirateur anti-acariens UV, chauffage soufflant, ecouteurs, kit de nettoyage, ES : generaliste"
+  },
+  "halftoneflow.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "logiciel de tramage pour l'impression DTF et DTG : numerique"
+  },
+  "oskybuy.online": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "« Trouvez tout ce que vous voulez », paiement a la livraison, hors Shopify : generaliste"
+  },
+  "sellixdev.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "logiciels de gestion commerciale : numerique"
+  },
+  "obrasegura.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "45 formations hygiene et securite a telecharger, hors Shopify : numerique"
+  },
+  "offground.io": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "licence logicielle « OffGround Studio » : numerique"
+  },
+  "nordicnovafinance.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "tableurs de budget Google Sheets : numerique"
+  },
+  "flipjetpros.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "avion a lancer « FlipJetPro », « the perfect gift » : jouet / cadeau"
+  },
+  "aluna08.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "boutique sans produit, products.json en 404 : boutique vide"
+  },
+  "getnogrid.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "radio « NoGrid Sentinel » + creme anti-cernes au suif (2 produits sans lien) : generaliste"
+  },
+  "acoustique-tr.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "bague zikirmatik connectee + gramophone : religieux / generaliste"
+  },
+  "pofipop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "figurines personnalisees a peindre : personnalise"
+  },
+  "svalo.no": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "gratte-langue + gel contre la mauvaise haleine : hygiene"
+  },
+  "sipelle.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "stylos de nail art, appareil photo instantane, coffret cadeau : beaute / generaliste"
+  },
+  "eronshop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "seche-cheveux ionique, masseur, tondeuse, lisseur : beaute"
+  },
+  "miatote.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "produit": "sac pliable avec etui porte-cles (19,95 EUR, 1 fiche), ES ; ⚠️ proche mode"
+  },
+  "serenesecure.be": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "produit": "portefeuille a cartes pop-up « Serene Slide » (79,95 EUR) + carte traceur « Serene Find », BE ; ⚠️ proche mode"
+  },
+  "vackly.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "produit": "sac a dos de voyage « Vackly Backpack Pro » (69,99 EUR, 1 fiche), IT ; ⚠️ bagagerie, proche mode"
+  },
+  "wachford.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "produit": "valises cabine en aluminium (347,95 USD), sac de voyage en cuir, etui a montres personnalise « Wachford », HK ; ⚠️ catalogue, bagagerie"
+  },
+  "off-ground.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "produit": "sac de sport magnetique « OFFGROUND » (34,99 EUR, 1 fiche), FR ; ⚠️ proche mode"
+  },
+  "vakpress.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "produit": "sacs a dos cabine et sous le siege « Escale », « Ciel », « Hublo » (109,99 a 129,99 EUR), FR (siege US) ; ⚠️ bagagerie, proche mode"
+  },
+  "walletbuybd.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "portefeuilles et porte-cartes pour hommes, paiement a la livraison, BD : mode / accessoires"
+  },
+  "hiddenstreets.co.uk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "enquetes a resoudre dans les rues d'une ville (kits « Mystery »), mises en avant pour Noel : jeu / cadeau"
+  },
+  "sharmscape.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "excursions et maquilleuses a Charm el-Cheikh : service local"
+  },
+  "kasumee.co.il": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "sacs de telephone en cuir + foulard en satin : mode"
+  },
+  "glamstick.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "« GLAMSTICK », pince a cheveux, trousses de maquillage, bonnet de nuit en satin : beaute / mode"
+  },
+  "v0mcyc-ek.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "culotte menstruelle, gourde pliable, vaporisateur de parfum, brume, GN : generaliste / hygiene"
+  },
+  "joinnauticalroots.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "prereservation de cabines « Nautical Roots » : service"
+  },
+  "bellatravelsco.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "ensemble de voyage 3 pieces infroissable, 0 active vue par TT : mode"
+  },
+  "familiaamistad.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "billets de prevente d'un congres 2027 : billetterie"
+  },
+  "thecasaforte.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "lames diamant, porte-chapeaux, camera d'oreille, chargeur, drone-frisbee : generaliste"
+  },
+  "cocktailpassport.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "carnet de bons « Cocktail Passport Nurnberg 2027 » : bons / edition locale"
+  },
+  "ozbekshops.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-10",
+   "pubs_tt": "oui",
+   "raison": "peluche qui respire, sacs en peluche, vache des Highlands qui court, couverture a colorier, TR : jouets"
+  },
+  "7k8uu1-z0.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "produit": "couteau-eplucheur multifonction en inox a manche en bois « ChefMaster » (129 000 PYG, 1 fiche), PY"
+  },
+  "ahorroonline.casa": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "produit": "genouillere rotulienne (79 900 COP, 1 fiche), CO ; ⚠️ sante"
+  },
+  "ergopas.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de travail « Ergopas » (19,90 EUR, 1 fiche), FR ; ⚠️ meme famille que tryworkproof.com et trynorthson.com (valides), proche mode"
+  },
+  "frescave.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "produit": "appareil de mise sous vide sans fil (54,90 EUR) + sacs reutilisables, boites en verre, pack batch cooking, FR"
+  },
+  "crbshopco.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "telephone educatif pour enfant + couverture qui brille dans le noir, CO : jouets / generaliste"
+  },
+  "gyjh00-09.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "« Editions Praxis », guides a telecharger : numerique"
+  },
+  "purorigen.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "poudre verte et cacao ceremonial : alimentaire / complements"
+  },
+  "metenal.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "pantalons en velours, cargo, salopette : mode"
+  },
+  "vioravie.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "baume au suif : beaute"
+  },
+  "nordivana.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "capsules de piment de Cayenne : complements"
+  },
+  "valler.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "portefeuille en cuir « Valler Busta » : mode / accessoire"
+  },
+  "jaiaparis.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "sacs, ceinture, pochette : mode"
+  },
+  "enslan.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "peignoirs polaires, ensemble d'interieur, doudoune chauffante : mode"
+  },
+  "dunna-store.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "soins de la peau, drainage, detox du foie, creme : beaute / complements"
+  },
+  "nerveera.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "complexe « neurotropique » : complements"
+  },
+  "ebooks.consultorazenda.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "livres numeriques sur les societes offshore et les LLC : numerique"
+  },
+  "tryhobbins.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "safran, cranberry, complexe pour les nerfs, manchon a lumiere rouge : complements"
+  },
+  "homliz.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "chauffage ceramique + coupe-legumes 4 en 1 (2 produits sans lien), ES : generaliste"
+  },
+  "humminet.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "« livraison discrete », titres de fiches masques (« Bestseller 2026 ») : adulte probable"
+  },
+  "velorastoreuy.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "tondeuse pour animaux, epilateur, complement metabolique, UY : generaliste"
+  },
+  "kenyaexpress.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-10",
+   "pubs_tt": "oui",
+   "raison": "lampe frontale, cable chargeur, « economiseur de carburant », lingettes a chaussures, KE : generaliste"
   }
  },
  "passes_faites": [
@@ -34541,7 +34955,10 @@
   "2026-12-06T16:30 Meta bloquee jusqu'a minuit ; C4-ANIMAUX-10 p2 (12, 7 neuves, 4 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T16:35 Meta bloquee jusqu'a minuit ; C4-AUTO-10 p1 (48 sur 56, 22 neuves, 15 en file Meta) ; 116 valides",
   "2026-12-06T16:40 Meta bloquee jusqu'a minuit ; C4-AUTO-10 p2 (8, 3 neuves, 1 en file Meta) -> FINI ; 116 valides",
-  "2026-12-06T16:45 Meta bloquee jusqu'a minuit ; C4-TECH-10 p1 (48 sur 94, 29 neuves, 8 en file Meta) ; 116 valides"
+  "2026-12-06T16:45 Meta bloquee jusqu'a minuit ; C4-TECH-10 p1 (48 sur 94, 29 neuves, 8 en file Meta) ; 116 valides",
+  "2026-12-06T16:50 Meta bloquee jusqu'a minuit ; C4-TECH-10 p2 (46, 28 neuves, 8 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T16:55 Meta bloquee jusqu'a minuit ; C4-VOYAGE-10 p1 (35, 18 neuves, 6 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T17:00 Meta bloquee jusqu'a minuit ; C4-PRO-10 p1 (48 sur 160, 21 neuves, 4 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {

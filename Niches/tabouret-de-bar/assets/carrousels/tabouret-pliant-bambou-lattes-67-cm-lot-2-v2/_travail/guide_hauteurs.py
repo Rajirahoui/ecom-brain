@@ -1,7 +1,7 @@
-# Guide « quelle hauteur d'assise » du tabouret pliant en teck (Temu 603574889226832), assise FIXE à 76 cm (114 cm au total).
-# PC, 25-11. Copie du guide du N43 (bois) : un panneau, îlot de bar de 100 à 105 cm (fiche). Graines dans les triangles du piètement en X.
-# Silhouette = masque de _travail/06-profil-brut.png ; près du sol, le bois (saturé) passe par le test « max - min > 40 ».
-#
+# Guide « quelle hauteur d'assise » du tabouret pliant en bambou (Temu 607593703513613), assise FIXE à 67 cm (97 cm au total).
+# PC, 06-12. Copie du guide du N57 (pliant en X, bois saturé) : un panneau, îlot de 90 à 95 cm (fiche). Lancé avec SOL = 1205 et SEAT = 452
+# (haut de l'assise mesuré : Codex a fait le dossier un peu haut, l'échelle de la fiche mettait l'assise 4 cm trop haut). Graines : sous l'assise,
+# au croisement du X, entre le plateau repose-pieds et la traverse basse, sous la traverse basse.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -86,8 +86,8 @@ def panneau(x0, x1, plan_cm, assise_cm, txt_assise, txt_plan, titre, sous_titre)
 
 # Un seul panneau, recentré : largeur des panneaux du gris (552 px) plus 60 px, comme le scandinave et l'industriel.
 LP = 612; X0 = (S - LP) // 2
-panneau(X0, X0 + LP, 102, 76, '76 cm', '100 à 105 cm', 'Îlot de bar', "plan de 100 à 105 cm")
-centre("Assise fixe à 76 cm : pour un plan de 100 à 105 cm.", 1030, D(28, 'Medium'))
+panneau(X0, X0 + LP, 93, 67, '67 cm', '90 à 95 cm', 'Îlot', "plan de 90 à 95 cm")
+centre("Assise fixe à 67 cm : pour un plan de 90 à 95 cm.", 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2
