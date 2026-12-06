@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T15:25",
+ "maj": "2026-12-06T15:30",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -430,10 +430,10 @@
    "note": "FINI : 93 boutiques en 2 pages (59 neuves, toutes ecartees sur le produit : complements et alimentaire surtout ; p2 = 45, 30 neuves) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 52 identifiants de Food & Drink, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h10"
   },
   "C4-AUTRE-20": {
-   "pages_lues": 3,
+   "pages_lues": 4,
    "total": 225,
-   "cursor": "v1.144.vWQrR8Yytxl3ByuBsKfb933cbraa9QoJINImC6V3xfQ.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkxNzY3NTg1MDAwLCJkNWIzMTZmNS04OTExLTRkYjEtOWY5MS04YzM5YmQyZTFjZTEiXX0",
-   "note": "page 3 lue (48 : 30 deja vues, 18 neuves toutes ecartees sur le produit) ; en tout 144 sur 225, 2 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h25"
+   "cursor": "v1.192.Kd4M4VFhknbI37j83aQXRTaBS2i-Jxi4VtWFCGyhvJY.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkwMDkzNDg0MDAwLCJkNTY3MGIyMy03NmI5LTRkZGEtOTdmZS01OWMxNTJlMTI1ZjMiXX0",
+   "note": "page 4 lue (48 : 28 deja vues, 20 neuves toutes ecartees sur le produit) ; en tout 192 sur 225, 2 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h30"
   }
  },
  "boutiques": {
@@ -31486,6 +31486,126 @@
    "passe": "C4-AUTRE-20",
    "pubs_tt": "oui",
    "raison": "culottes menstruelles « Maysa » : mode (sous-vetements)"
+  },
+  "xn--smls-5qac.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "soutien-gorge push-up sans armature « SomLos Lift », SE : mode (lingerie)"
+  },
+  "rayeskin.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Lovelace », « Coco Velvet », « Ruby 540 » a 35 USD (teintes) : beaute"
+  },
+  "graciousnice.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "sac de rangement « Early Christmas Sale », tablier a barbe (produits sans lien), site hors Shopify : generaliste"
+  },
+  "novapros.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "sabots, chaussures, huile de krill, robe, coussin de voyage, CM : generaliste"
+  },
+  "hebranatural.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "brosse a dents en bambou a poils naturels, ES : hygiene / beaute"
+  },
+  "arbomira.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "collier « arbre de vie » en verre, RO : bijoux"
+  },
+  "lostbooksofthebible.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« The 33 chapters of the Bible they don't want you to know » : edition"
+  },
+  "evergrowgoods.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "livre pour enfants « The No-Go Zone » (49,99 USD) : edition"
+  },
+  "1dqkwq-hn.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Tienda Nube », 0 fiche, 1 232 pubs : boutique vide"
+  },
+  "dasspielderlust.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "e-books « 100 Erotische Spiele », « Kamasutra » : adulte / numerique"
+  },
+  "laboratorioamericanocr.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "gouttes thyroide, cure foie et vesicule, CR : complements"
+  },
+  "yusrco.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "huile de nigelle, gommes de collagene, vitamine D3, e-book : complements"
+  },
+  "lepetitgate.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "ensembles et manteaux pour enfants, TN : mode"
+  },
+  "ig2ds7-1b.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "corans et recueils de hadiths, MA : edition"
+  },
+  "serenityfrekans.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "casque « de resonance », bol tibetain, palo santo, TR : pseudo-sante"
+  },
+  "strength.tuvica.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "entraineur du plancher pelvien pour hommes, gommes de betterave « T-Strength » : adulte / complements"
+  },
+  "maisonloreve.fr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "chaussons, robes, pulls, parkas femme, BE : mode"
+  },
+  "aprendejugandoencasa.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Juegos para ninos sin pantallas » en telechargement : numerique"
+  },
+  "lastendencias.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« 100kalmes », page vide, products.json en 404 : boutique vide"
+  },
+  "vitaleshop-pt.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Ritual Pink 30 », baumes collagene Medicube, PT : beaute"
   }
  },
  "passes_faites": [
@@ -31759,7 +31879,8 @@
   "2026-12-06T15:10 Meta bloquee jusqu'a minuit ; C4-ALIM-20 p2 (45, 30 neuves, 0 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T15:15 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p1 (48 sur 225, 17 neuves, 2 en file Meta) ; 116 valides",
   "2026-12-06T15:20 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p2 (48, 22 neuves, 0 en file Meta) ; 116 valides",
-  "2026-12-06T15:25 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p3 (48, 18 neuves, 0 en file Meta) ; 116 valides"
+  "2026-12-06T15:25 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p3 (48, 18 neuves, 0 en file Meta) ; 116 valides",
+  "2026-12-06T15:30 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p4 (48, 20 neuves, 0 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {
