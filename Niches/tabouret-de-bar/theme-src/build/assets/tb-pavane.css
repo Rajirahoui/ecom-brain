@@ -233,7 +233,7 @@
 
 /* ---- 11. Page panier (/cart), même dessin que la leur ---- */
 .tb .tb-pp{max-width:1440px;margin:0 auto;padding:80px 4px 72px}
-.tb .tb-pp h1{font-family:var(--titre);font-weight:400;font-size:50px;line-height:1.2;letter-spacing:1px;text-align:center;margin-bottom:64px}
+.tb .tb-pp .tb-pp-titre{font-family:var(--titre);font-weight:400;font-size:50px;line-height:1.2;letter-spacing:1px;text-align:center;margin-bottom:64px}
 .tb .tb-pp-table{width:100%;border-collapse:collapse}
 .tb .tb-pp-table th{text-align:left;font-size:15px;font-weight:500;text-transform:uppercase;padding:0 0 16px;border-bottom:1px solid var(--trait)}
 .tb .tb-pp-table td{padding:30px 0;border-bottom:1px solid var(--trait);vertical-align:middle;font-size:15px}
@@ -254,7 +254,7 @@
   .tb .tb-pp-mob-prix{display:block}
   .tb .tb-pp-bureau{display:none}
   .tb .tb-pp{padding:40px 4px 56px}
-  .tb .tb-pp h1{font-size:34px;margin-bottom:40px}
+  .tb .tb-pp .tb-pp-titre{font-size:34px;margin-bottom:40px}
   .tb .tb-pp-table thead{display:none}
   .tb .tb-pp-table tr{display:block;border-bottom:1px solid var(--trait);padding:20px 0}
   .tb .tb-pp-table td{display:block;border:0;padding:0}

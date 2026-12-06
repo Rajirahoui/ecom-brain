@@ -1,7 +1,7 @@
 {
  "debut": 1796550045588,
- "pages": 37,
- "derniere": 1796552807252,
+ "pages": 40,
+ "derniere": 1796553113492,
  "bloque": null,
  "log": [
   {
@@ -224,6 +224,24 @@
    "t": "11h26",
    "q": "customcontrolz.com",
    "lues": 13,
+   "compteur": "25 résultats"
+  },
+  {
+   "t": "11h30",
+   "q": "acta-boardsports.com",
+   "lues": 34,
+   "compteur": "40 résultats"
+  },
+  {
+   "t": "11h31",
+   "q": "schulflex.com",
+   "lues": 16,
+   "compteur": "16 résultats"
+  },
+  {
+   "t": "11h31",
+   "q": "ecrinfrancais.fr",
+   "lues": 25,
    "compteur": "25 résultats"
   }
  ]

@@ -6,6 +6,8 @@
   {"repartition": {"5": 83, ...}, "avis": [{"e": 5, "t": "texte", "n": "Mariam H."}]}.
   Note et nombre d'avis = ceux des étoiles sous le titre (tbar.note, tbar.nb_avis). Sans avis : rien.
   Pas de date, pas de pays, pas d'origine affichée, pas de JSON-LD.
+  Titre en <p>, pas en H2 (Raji, 2026-12-06 : un Hn qui ne porte pas le mot-clé est supprimé) ; même rendu
+  par les classes t-titre h32.
 {%- endcomment -%}
 {%- liquid
   assign av = product.metafields.tbar.avis.value
@@ -15,7 +17,7 @@
 {%- if av and av.avis.size > 0 -%}
 <section class="pa" id="avis-produit" aria-labelledby="pa-titre">
   <div class="pa-tete">
-    <h2 id="pa-titre" class="t-titre h32">{{ section.settings.titre | escape }}</h2>
+    <p id="pa-titre" class="t-titre h32">{{ section.settings.titre | escape }}</p>
     <a class="pa-bouton" href="#pa-form" data-pa-ecrire>Écrire un avis</a>
   </div>
   {%- if note and nb > 0 -%}
