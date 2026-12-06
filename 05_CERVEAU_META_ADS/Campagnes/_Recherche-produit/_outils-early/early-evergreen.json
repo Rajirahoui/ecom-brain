@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T11:30",
+ "maj": "2026-12-06T11:35",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -308,6 +308,12 @@
    "total": 16,
    "cursor": null,
    "note": "FINI : 16 boutiques en 1 page (3 deja vues, 13 neuves toutes ecartees) ; 06/12 11h30"
+  },
+  "C3b-NL-1": {
+   "pages_lues": 1,
+   "total": 47,
+   "cursor": null,
+   "note": "FINI : 47 boutiques en 1 page (8 deja vues, 39 neuves : 1 en file Meta, journalit.nl ; 38 ecartees) ; 06/12 11h35 ; C3b fini sur les 7 pays et les 5 tranches"
   }
  },
  "boutiques": {
@@ -14136,28 +14142,32 @@
    "meta": "META SEUL (06/12 11h26, Chrome 9340) : 25 resultats, 13 lus ; page « LeVampe » 11 : 1re pub le 07/07 (2 mois avant J-90), 10 coupees (juil. 3, aout 4, nov. 3) pour 1 active (15/11) -> ECARTEE"
   },
   "acta-boardsports.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3a-FR-1",
    "pubs_tt": "oui",
-   "produit": "surfskates 129,90 EUR, trottinette freestyle 89,90, rampe (20 fiches), FR ; ⚠️ ados, printemps-ete, souvent offert"
+   "produit": "surfskates 129,90 EUR, trottinette freestyle 89,90, rampe (20 fiches), FR ; ⚠️ ados, printemps-ete, souvent offert",
+   "meta": "META SEUL (06/12 11h30, Chrome 9340) : 40 resultats, 34 lus, page « ACTA Boardsports » seule : 1re pub le 03/07 (avant J-90), 29 coupees (juil. 2, aout 7, sept. 4, nov. 16) pour 5 actives toutes de decembre (02/12 a 04/12) ; vers la collection surfskate et la trottinette freestyle -> ECARTEE : trop ancienne, aucune active de plus d'1 mois, coupees ~6 x actives"
   },
   "schulflex.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3a-FR-1",
    "pubs_tt": "oui",
-   "produit": "masseur d'epaules « Schulflex » 79,99 EUR (1 fiche), FR ; ⚠️ bien-etre"
+   "produit": "masseur d'epaules « Schulflex » 79,99 EUR (1 fiche), FR ; ⚠️ bien-etre",
+   "meta": "META SEUL (06/12 11h31, Chrome 9340) : 16 resultats, 16 lus, page « Schulflex » seule : 1re pub le 19/06 (avant J-90), 10 coupees (juin 7, nov. 3) pour 6 actives toutes de decembre (04/12 et 05/12) ; vers le coussin de siege en gel et le masseur d'epaules -> ECARTEE : trop ancienne, aucune active de plus d'1 mois"
   },
   "ecrinfrancais.fr": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3a-FR-1",
    "pubs_tt": "oui",
-   "produit": "ecrins a bijoux de voyage 129 a 159 EUR + coussin a bijoux (3 fiches), FR ; ⚠️ souvent offert, panier haut"
+   "produit": "ecrins a bijoux de voyage 129 a 159 EUR + coussin a bijoux (3 fiches), FR ; ⚠️ souvent offert, panier haut",
+   "meta": "META SEUL (06/12 11h31, Chrome 9340) : 25 resultats, 25 lus, page « L'ecrin Francais » seule : 1re pub le 17/06 (avant J-90), 16 coupees (juin 1, aout 4, nov. 10, dec. 1) pour 9 actives toutes de decembre (04/12 et 05/12) ; vers l'ecrin de voyage, l'ecrin tube et les ecrins de montre -> ECARTEE : trop ancienne, aucune active de plus d'1 mois"
   },
   "pawfresh.be": {
    "statut": "a-valider-meta",
    "passe": "C3a-FR-1",
    "pubs_tt": "oui",
-   "produit": "gilet rafraichissant pour chien 29,90, gourde de balade, ramasse-crottes, nettoyeur de pattes (4 fiches), BE/FR ; ⚠️ boutique mixte, gilet = ete"
+   "produit": "gilet rafraichissant pour chien 29,90, gourde de balade, ramasse-crottes, nettoyeur de pattes (4 fiches), BE/FR ; ⚠️ boutique mixte, gilet = ete",
+   "meta_partiel": "lecture figee le 06/12 entre 11h31 et 11h34 (4e page de la passe ; script coupe par le timeout de 300 s, aucune donnee ecrite, page non comptee) : a relire en tete de la prochaine passe"
   },
   "ridelink.fr": {
    "statut": "a-valider-meta",
@@ -27550,6 +27560,240 @@
    "passe": "C3b-NL-5",
    "pubs_tt": "oui",
    "raison": "friandises et huile de saumon pour chiens et chats : alimentaire animaux"
+  },
+  "journalit.nl": {
+   "statut": "a-valider-meta",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "produit": "carnets et agendas de marque propre « Journalit » (carnet en cuir 69 EUR, charms et porte-stylo 15 EUR ; 27 fiches autour du carnet) ; ⚠️ papeterie, souvent offert ; pic des resolutions de janvier"
+  },
+  "kanoshop.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "materiel de canoe et kayak (119 fiches) : revendeur, saisonnier ete"
+  },
+  "ledreclamebords.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "enseignes et panneaux LED pour commerces : B2B"
+  },
+  "sjelfmusic.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "vinyles (734 fiches) : media, revendeur"
+  },
+  "sportskoen.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "chaussures Adidas et Nike : mode, revendeur de marques"
+  },
+  "kailashspirit.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "pendentifs bouddhistes tsa-tsa : bijoux, spirituel, CN"
+  },
+  "velvetsin.com.au": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "fondants parfumes (44 parfums sans produit phare) : consommable, AU"
+  },
+  "f-side.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "articles de supporters de l'Ajax : licence, mode"
+  },
+  "laadcentrum.com": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "chargeurs Apple et batteries externes (585 fiches) : revendeur, generaliste"
+  },
+  "cosyseasons.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "fondants et bougies d'automne : saisonnier"
+  },
+  "privatefun.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "articles pour adultes et medicaments (Kamagra) : adulte"
+  },
+  "roadside-groove-co.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "CD et vinyles : media, revendeur, GB"
+  },
+  "petbudget.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "animalerie de marques (Savic, Utopia ; 244 fiches) : revendeur, generaliste"
+  },
+  "sportsposters.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "posters de football et de flechettes a remplir : licences, saisonnier"
+  },
+  "denafashion.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "manteaux d'hiver femme : mode"
+  },
+  "hetech.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "onduleurs et chargeurs Victron : revendeur de marque, panier eleve"
+  },
+  "bolsius.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "bougies Bolsius : marque etablie"
+  },
+  "huntingxl.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "munitions et accessoires de chasse : armes, revendeur"
+  },
+  "meesterbrander.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "decapsuleurs et cristaux 3D a photo : personnalise"
+  },
+  "laydhome.com": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "deco interieure (62 fiches : bougeoirs, statuettes, miroirs) : generaliste deco"
+  },
+  "michitea.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "matcha : alimentaire"
+  },
+  "blueys.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "plateaux traiteur : alimentaire, service local"
+  },
+  "glass-store.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "jeans Woodbird et chaussettes : mode, revendeur"
+  },
+  "bylumie.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "bijoux aux noms Chanel et Louis Vuitton : bijoux, contrefacon"
+  },
+  "acikel.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "electronique generaliste (coques Vention, imprimante 3D Anycubic ; 254 fiches) : revendeur"
+  },
+  "lumenenlinnen.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "materiel de massage Master Massage (pierres chaudes, couverture chauffante) : revendeur de marque, B2B"
+  },
+  "extensionhouse.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "extensions capillaires : beaute"
+  },
+  "somethingpretty.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "boucles d'oreilles : bijoux"
+  },
+  "bextunio.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "jouets en bois et circuits magnetiques : jouets"
+  },
+  "vataliving.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "meubles et deco (220 fiches) : generaliste maison"
+  },
+  "rycutweewielers.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "velos et pneus de fatbike : panier eleve, magasin local"
+  },
+  "parfumswinkel.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "parfums de grandes marques : beaute, revendeur"
+  },
+  "lindashobbyhoek.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "maquettes miniatures « book nook » : loisir creatif, cadeau"
+  },
+  "marlogoods.com": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "gourdes Chilly's et Memobottle, sacs Notabag et Evergoods (fiches lues) : revendeur de marques, TR"
+  },
+  "cestceline.be": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "blouses, mules et bottes : mode"
+  },
+  "beautyvolfashion.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "pantalons et vestes femme : mode"
+  },
+  "ilexwinkel.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "houx et terreau : jardinerie, plantes"
+  },
+  "darasoma.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "generaliste enfants (masque de plongee, coussin bebe, oreiller enfant ; 90 fiches)"
+  },
+  "ravisoll.com": {
+   "statut": "ecarte-produit",
+   "passe": "C3b-NL-1",
+   "pubs_tt": "oui",
+   "raison": "petit electromenager generaliste (cadre photo numerique, mandoline, bouilloire)"
   }
  },
  "passes_faites": [
@@ -27780,7 +28024,8 @@
   "2026-12-06T11:15 Meta 9340 ulgear, dogsocky, homewardsound, lumiatlas (4 ecartees) ; C3b-NL-60 p1 (15, 10 neuves : medi-band.nl en file Meta, 9 ecartees) -> FINI ; 111 valides",
   "2026-12-06T11:20 Meta 9340 thetechmonkey, sutrahomes, feltsauna, boxyfurniture (4 a surveiller) ; C3b-NL-20 p1 (13, 10 neuves : zelesta.be en file Meta, 9 ecartees) -> FINI ; 111 valides",
   "2026-12-06T11:25 Meta 9340 onavibe (VALIDE ⚠️), solaworldwide, sinkora, myparcelbox (ecartees) ; C3b-NL-10 p1 (21, 16 neuves : compleetvoorbereid.nl en file Meta, 15 ecartees) -> FINI ; 112 valides",
-  "2026-12-06T11:30 Meta 9340 huntix360 (a surveiller), ursprungsruhe, vayleawellness, customcontrolz (ecartees) ; C3b-NL-5 p1 (16, 13 neuves toutes ecartees) -> FINI ; 112 valides"
+  "2026-12-06T11:30 Meta 9340 huntix360 (a surveiller), ursprungsruhe, vayleawellness, customcontrolz (ecartees) ; C3b-NL-5 p1 (16, 13 neuves toutes ecartees) -> FINI ; 112 valides",
+  "2026-12-06T11:35 Meta 9340 acta-boardsports, schulflex, ecrinfrancais (ecartees), pawfresh.be (lecture figee, reste en tete) ; C3b-NL-1 p1 (47, 39 neuves, 1 en file Meta) -> FINI, C3b fini ; 112 valides"
  ],
  "pause_meta_historique": [
   {
