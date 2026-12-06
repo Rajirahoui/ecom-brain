@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T13:45",
+ "maj": "2026-12-06T13:55",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -386,6 +386,12 @@
    "total": 232,
    "cursor": null,
    "note": "FINI : 236 boutiques recues en 5 pages (139 neuves : 74 en file Meta, 65 ecartees sur le produit ; p5 = 44, 26 neuves dont 16 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 55 identifiants de Home & Garden, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 13h45"
+  },
+  "C4-ANIMAUX-20": {
+   "pages_lues": 2,
+   "total": 60,
+   "cursor": null,
+   "note": "FINI : 60 boutiques en 2 pages (27 neuves : 10 en file Meta, 17 ecartees sur le produit ; p2 = 12, 5 neuves dont 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 14 identifiants de Pet Supplies, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 13h55"
   }
  },
  "boutiques": {
@@ -29650,6 +29656,168 @@
    "passe": "C4-MAISON-20",
    "pubs_tt": "oui",
    "raison": "serviette de douche exfoliante + brosse de massage du cuir chevelu, NL (meme marque que blissy.fi) : soin"
+  },
+  "trymelys.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "fontaine a eau pour chat 2,2 L « Melys » (39,99 EUR) + tapis autochauffant (34,99), FR"
+  },
+  "patidostutr.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "tondeuse de pattes silencieuse (1 299,90 TRY) + brosse a vapeur, gant ramasse-poils, lime a griffes, TR ; ⚠️ catalogue toilettage"
+  },
+  "prom.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "laisse amortissante pour chien « Prom » (199 SEK) + harnais, kit complet, SE ; ⚠️ catalogue laisses, meme famille que tamer-shop.de"
+  },
+  "dr3hield.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "nettoyant pour oreilles d'animaux « DR.3HIELD » (38,98 USD) + gants de toilette sans rincage, US ; ⚠️ consommable de soin, meme famille que gladtail.com"
+  },
+  "mywuffly.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "harnais anti-traction « Wuffly » (39,99 EUR) + laisse elastique, gilet de flottaison, PT ; ⚠️ meme famille que theparopet.com"
+  },
+  "queralia.cl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "« Queralia Calm » (39 990 CLP) + griffoir a balle tournante, coussin a herbe a chat, CL ; ⚠️ fiche non lue (curl 403)"
+  },
+  "layonecamera.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "camera de chasse 4G (169,90 EUR) + camera solaire 4G (219), panneau solaire, e-book, FR ; ⚠️ panier haut"
+  },
+  "tilovia.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "harnais pour chien « Tilovia » (34,95 EUR) + kit harnais, laisse, collier, FR ; ⚠️ 0 active vue par TT"
+  },
+  "officialtruecompanion.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "ventilateur rafraichissant, fontaine, tapis rafraichissant, desodorisant probiotique pour animaux (9 fiches), AU ; ⚠️ catalogue, ete en Australie"
+  },
+  "ellerypets.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "poudre dentaire pour chat (39,99 USD) + e-book : complements pour animaux"
+  },
+  "pawdrum.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "poudre de champignons 11 en 1 pour animaux (49,99 USD), HK : complements"
+  },
+  "amorcaninoarg.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "complement liquide quotidien pour chien (49 990 ARS), AR : complements"
+  },
+  "petwren.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "collagene liquide, gouttes antiparasitaires, tondeuse, tapis a lumiere rouge, CA : complements / generaliste"
+  },
+  "naturalvea.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "« Formule NAD+ » (44,90 EUR), HK : complements"
+  },
+  "nordpfote.at": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "collagene liquide pour chien (34,99 EUR) + tapis autochauffant, AT : complements"
+  },
+  "nuviauy.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "patchs « Kind Patches » (humeur, metabolisme, berberine, satiete) (1 190 UYU), UY : complements"
+  },
+  "7fax00-r9.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "« SAFEBONE », collier, pendentif de la Vierge de Guadalupe, CO : bijoux / generaliste"
+  },
+  "felorapets.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "bouchees et poudre pour chat immunite et reins (39,90 EUR) : complements pour animaux"
+  },
+  "gladiatoranimals.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "equipement equestre (bouchons d'oreilles, couvre-boulets, cloches) de 249 a 750 USD, US : panier eleve"
+  },
+  "zampura.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "taurine pour chat, detox antiparasitaire, collagene, tapis autochauffant, « NeuroSollievo » a 249,99 EUR : complements / generaliste"
+  },
+  "thepawshealth.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "bouchees au colostrum pour chien (56,16 USD) : complements"
+  },
+  "mhauw.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "friandises cremeuses et pates pour chat (84,90 a 1 947 TRY), TR : alimentaire animal"
+  },
+  "aristocatto.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "produit": "abri anti-stress, griffoir et lit naturel pour chat « Gattedrale » (45,95 EUR) + jouets, couverture chauffante (10 fiches, 218 pubs en tout), IT"
+  },
+  "happypawssupplyco.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "bob pour chien « The Happy Camper » (39,95 AUD, 1 fiche), AU : mode animale / ete"
+  },
+  "humidityair.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Humidityair » : modele generaliste"
+  },
+  "borethirl.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Borethirl » : modele generaliste"
+  },
+  "bagavel-oficial.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-20",
+   "pubs_tt": "oui",
+   "raison": "serum au retinal, bague, harnais anti-traction, laisse, bracelet (5 produits sans lien), ES : generaliste"
   }
  },
  "passes_faites": [
@@ -29906,7 +30074,9 @@
   "2026-12-06T13:30 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p2 (48, 21 neuves, 12 en file Meta) ; 116 valides",
   "2026-12-06T13:35 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p3 (48, 22 neuves, 10 en file Meta) ; 116 valides",
   "2026-12-06T13:40 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p4 (48, 24 neuves, 9 en file Meta) ; 116 valides",
-  "2026-12-06T13:45 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p5 (44, 26 neuves, 16 en file Meta) -> FINI ; 116 valides"
+  "2026-12-06T13:45 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p5 (44, 26 neuves, 16 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T13:50 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p1 (48 sur 60, 22 neuves, 9 en file Meta) ; 116 valides",
+  "2026-12-06T13:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p2 (12, 5 neuves, 1 en file Meta) -> FINI ; 116 valides"
  ],
  "pause_meta_historique": [
   {

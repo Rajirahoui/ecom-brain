@@ -1,6 +1,6 @@
-# Carte d'avis posée sur le fond de l'image 12. Copie de ../../tabouret-velours-tresse-rose-dore-reglable-v2/_travail/carte_avis.py (PC, 02-12).
-# Avis réel du même modèle, Temu 601099979269334 (refs/temu-601099979269334/avis.md), avis n° 7 : 5 étoiles, en français, coloris Rose (li***u4, 17-08-2026).
-# Texte entier, mots inchangés : « Très belle qualité ». Le seul avis NOIR en français (n° 4) cite le site du fournisseur : écarté (mots non modifiables).
+# Carte d'avis posée sur le fond de l'image 12. Copie de ../../tabouret-velours-tresse-noir-dore-reglable-v2/_travail/carte_avis.py (PC, 06-12).
+# Avis réel de ce modèle, Temu 606756386227711 (refs/temu-606756386227711/avis.md), avis n° 3 : 5 étoiles, en français, coloris Noir + Doré
+# (Cindy Duth, 23-09-2026). Texte entier, mots inchangés : « j'adore je suis ravie ».
 #
 # Usage : python3 carte_avis.py <dossier polices> <fond 12-fond-avis.png> <sortie 12-avis-client.png> [y du haut de la carte, 330 par défaut]
 import sys
@@ -15,7 +15,7 @@ def D(s, w):
     try: f.set_variation_by_name(w)
     except Exception: pass
     return f
-lignes = ['« Très belle qualité »']
+lignes = ["« j'adore je suis ravie »"]
 mesure = ImageDraw.Draw(img)
 cw = max(390, int(max(mesure.textlength(l, font=G) for l in lignes)) + 64)
 ch = 125 + 46 * len(lignes) + 11
