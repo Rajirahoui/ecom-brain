@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar PLIANT blanc à dossier : cadre en tubes ronds de métal blanc, montants arrière cintrés en haut, dossier = panneau blanc rectangulaire posé sur le haut des montants, assise = panneau carré blanc aux coins arrondis (32 x 32 cm), pieds croisés en X de chaise pliante, barre repose-pieds basse entre les pieds avant, embouts blancs ; assise fixe à 60 cm, hauteur totale 87 cm, 37 x 45 cm, lot de 2 (Temu 603381867317995). PC, 06-12. Même modèle que le N22 (noir veiné façon bois) ; structure de configuration du N59 (pliant métal à dossier), produit réécrit. Décor D21 (meubles vert forêt laqués, îlot à lames de chêne : le blanc ressort), îlot à 88 cm. Références (2000 px portées à 1000) : 1 = galerie/01 recadrée (190,0,1310,2000), le tabouret déplié seul (le tabouret plié est écarté), 2 = galerie/02 (deux tabourets devant un îlot), 3 = galerie/09 (dossier et assise de près), 5 = galerie/05 (cotes : 87 cm au total, 60 cm d'assise, assise 32 x 32, dossier 26 x 29, 37 x 45 cm), 6 = galerie/09 recadrée (400,1000,2000,2000), l'assise de près (macro). galerie/03, 04, 06 (textes) et 07, 08 (personnes) écartées. Pas de vue de dos : 9 = trois-quarts droite, 10 = piètement. Un avis réel en français : 12 = fond pour la carte d'avis. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them, only the stools matter. Image 1 = supplier picture of ONE of these folding white stools on white in a three-quarter view: the exact shape of the white tube frame, the flat backrest panel on top of the curved uprights, the flat square seat, the legs crossing in an X and the low footrest bar. Image 2 = two of these stools in front of a kitchen island. Image 3 = close-up of the backrest panel and the seat.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a FOLDING bar stool with a frame of round glossy WHITE metal tubes (about 2.5 cm thick);\n- the two rear uprights rise above the seat and CURVE forward at the top; the BACKREST is a flat smooth matte WHITE rectangular panel with softly rounded corners, about 26 cm wide and much wider than high (a band about one third as high as wide), fixed across the curved top of the uprights, like images 1 and 3;\n- the SEAT is a flat smooth matte WHITE square panel (32 x 32 cm) with rounded corners, about 2 cm thick, resting on the frame;\n- seen from the side the legs CROSS IN AN X like a folding chair: the rear uprights go down to the floor at the FRONT, the front legs form an arch under the seat and go down to the floor at the BACK, joined by a small pivot;\n- one thin straight white FOOTREST bar low between the two front-standing legs, about 20 cm above the floor;\n- small white plastic caps under the feet.\nSeat height 60 cm, fixed; total height 87 cm; footprint 37 x 45 cm. No armrests, no cushion, no fabric, no wood grain, no chrome, no black parts, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: smooth matte white panels, glossy white painted metal tubes with soft highlights. Pure clean white, not cream, not grey. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the white backrest panels and the square seats face the camera",
+ "decor": "D21",
+ "h": 88,
+ "ecart": 28,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 40,
+ "dossier_plan": "the top of each backrest stays just below the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a matte white ceramic jug with a few sprigs of eucalyptus",
+  "an empty round oak board"
+ ],
+ "prise": "on the light marble backsplash just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The white stools stand out clearly against the oak slats of the island and the deep forest-green cabinets.",
+ "vues": {
+  "02-gauche": ", the flat white backrest panel on the curved uprights, the flat square seat, the white tube legs crossing in an X and the low footrest bar",
+  "02-droite": ": the backrest panel and the square seat seen from the front, the white tube legs and the low footrest bar",
+  "06": ": the folding frame seen exactly from the side: the rear upright rising to the curved top with the backrest panel edge-on, the seat panel edge-on, the white legs crossing in an X under the seat at the pivot",
+  "08": ": the white backrest panel centered above the square seat, the two curved uprights, the legs symmetrical and the low footrest bar"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "white frame",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the white tube folding frame: the legs crossing, the thin footrest bar and the white caps on the floor.",
+ "img12": "12-fond-avis",
+ "macro": {
+  "nom": "04-macro-assise-blanche",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/3-fournisseur-dossier-assise.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier close-ups of the stool. Image 1 = the white seat panel on its white tube frame. Image 2 = the backrest panel and the seat. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat.\n\nCOMPOSITION\n- The rounded front corner of the flat white seat panel fills most of the frame, its smooth edge about 2 cm thick, the glossy white metal tube of the frame passing under it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, grazing the surface so its smooth matte finish and the glossy tube read.\n\nTHE MATERIAL\n- Smooth matte pure white panel; glossy white painted metal tube. NOT cream, NOT grey, NOT wood grain, NOT fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

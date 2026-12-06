@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T16:35",
+ "maj": "2026-12-06T16:45",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -454,10 +454,16 @@
    "note": "FINI : 60 boutiques en 2 pages (44 neuves : 19 en file Meta, 25 ecartees sur le produit ; p2 = 12, 7 neuves : 4 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 14 identifiants de Pet Supplies, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h30"
   },
   "C4-AUTO-10": {
-   "pages_lues": 1,
+   "pages_lues": 2,
    "total": 56,
-   "cursor": "v1.48.k05W5gdmb4bTkqMNhszTRjNIU_9ZDKdjeiuXL0kUucQ.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzg5NjE2NTY2MDAwLCI4MmQxOTg1My01YmQ5LTQyZDgtOTg3NS03YjdkM2FlMjBiN2EiXX0",
-   "note": "page 1 lue (48 : 26 deja vues, 22 neuves : 15 en file Meta, 7 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 99 identifiants d'Automotive, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h35"
+   "cursor": null,
+   "note": "FINI : 56 boutiques en 2 pages (25 neuves : 16 en file Meta, 9 ecartees sur le produit ; p2 = 8, 3 neuves : 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 99 identifiants d'Automotive, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h40"
+  },
+  "C4-TECH-10": {
+   "pages_lues": 1,
+   "total": 94,
+   "cursor": "v1.48.UxyiLJmq0F7tq28QN6Gdv3q4iRWvsGOb8HgEgsUBmfg.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkyMzE5MjE3MDAwLCJjNDVjZmUyZC0wYWU0LTQ0ZTctOGY0YS02MTY2YTI3Yzc0ZGUiXX0",
+   "note": "page 1 lue (48 : 19 deja vues, 29 neuves : 8 en file Meta, 21 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 63 identifiants d'Electronics & Tech, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h45"
   }
  },
  "boutiques": {
@@ -34054,6 +34060,198 @@
    "passe": "C4-AUTO-10",
    "pubs_tt": "oui",
    "raison": "porte-cles d'autodefense 9 en 1, « Defender », « Guard », kit de defense : autodefense (armes probables, interdites dans les pubs Meta)"
+  },
+  "vipautoseatcovers.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "housses de siege en cuir sur mesure (289 a 399 USD), coussins d'appuie-tete, couvre-volant, support de telephone, VN ; ⚠️ catalogue, sur mesure par modele"
+  },
+  "global.launchauto.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "outils de diagnostic OBD2 de la marque LAUNCH (fabricant etabli), 0 active vue par TT : marque etablie"
+  },
+  "projects.gbperformance.cl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "autocollants « BMW S1000RR » : accessoire sous marque / licence"
+  },
+  "scandicsense.dk": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "appareil numerique compact de « controle de sante au quotidien » « ScandicSense » (299,95 DKK, 1 fiche, description volontairement vague), DK (siege SE) ; ⚠️ produit inconnu, sante"
+  },
+  "survivalvault.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "radio d'urgence 7 en 1 « SurvivalVault Lifeline » (499 HKD), HK ; ⚠️ 0 active vue par TT"
+  },
+  "uykora.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "bouchons d'oreille reducteurs de bruit « Uykora » (1 290 TRY, 1 fiche), TR ; ⚠️ 0 active vue par TT"
+  },
+  "clouvey.nl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "enregistreur vocal a IA « Clouvey Note AI » (129,95 EUR, 1 fiche), NL"
+  },
+  "inodstilfelle.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "kits d'urgence pour 2 et 4 personnes, radio solaire a manivelle, trousse de secours, jerrican pliable, NO"
+  },
+  "daybydesign.co": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "agenda « Timebox Planner » (44,99 USD) + accessoires, GB ; ⚠️ papeterie, pic en janvier"
+  },
+  "steadywakes.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "bracelet reveil vibrant « SteadyBand » (39,95 EUR), bandes nasales, masque a lumiere rouge, DE"
+  },
+  "steadyline.com.au": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "produit": "radio d'urgence solaire, a manivelle, USB-C « SteadyLine » (109 AUD), AU ; ⚠️ products.json vide"
+  },
+  "k1wra4-5k.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "recepteurs satellite « Media Star » : revendeur de marque"
+  },
+  "checheria.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "SSD, hachoir, blender portable, ecouteurs, CO : generaliste"
+  },
+  "scandicsense.fi": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "« ScandicSense », FI, 0 active vue par TT : doublon de marque, jugee avec scandicsense.dk (en file Meta)"
+  },
+  "bigtony.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "outil d'analyse de boutiques en ligne : service / logiciel"
+  },
+  "theboxnow.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "« Mystery Box » a 74 990 ARS : boite mystere"
+  },
+  "vexorauy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "masseur facial sans fil : beaute"
+  },
+  "planillasdefinanzas.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "tableur de finances personnelles : numerique"
+  },
+  "nearmost.io": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "abonnement logiciel « Nearmost » : numerique"
+  },
+  "metodolumen.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "cours de montage video par IA, packs de ressources : numerique"
+  },
+  "elmundo20.com.ar": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "videos sur mesure : service"
+  },
+  "dianakids.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "appareil photo pour enfant, lampes 3D, ardoise magique, koala qui respire : jouets"
+  },
+  "shoprovara.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "jeu d'arcade de chasse + costume de Pere Noel : jouet / saison"
+  },
+  "velyn.com.tr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "mini peigne chauffant sans fil : beaute"
+  },
+  "copy-create.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "kits et tutoriels de pubs : numerique"
+  },
+  "villageapps.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "applications web a 5 USD (gestion locative, vignobles, immobilier) : numerique"
+  },
+  "axionshoop.online": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "huile capillaire, creme a la bave d'escargot, genouillere, brosse electrique, briquet, MZ : generaliste"
+  },
+  "afterpathkit.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "guides et videos pour executeur testamentaire, products.json en 404 : numerique"
+  },
+  "eingsumuasn.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "montre « OMRON » qui mesurerait la glycemie a 65 EUR : contrefacon / pseudo-sante"
+  },
+  "genimportaciones.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "jouets en combos de Noel : jouets / saison"
+  },
+  "aprende-visual.online": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "« Ingles Visual 360 », 180 cartes mentales : numerique"
+  },
+  "misguiasia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-10",
+   "pubs_tt": "oui",
+   "raison": "guides sur les IA : numerique"
   }
  },
  "passes_faites": [
@@ -34341,7 +34539,9 @@
   "2026-12-06T16:20 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p7 (6, 6 neuves, 4 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T16:25 Meta bloquee jusqu'a minuit ; C4-ANIMAUX-10 p1 (48 sur 60, 37 neuves, 15 en file Meta) ; 116 valides",
   "2026-12-06T16:30 Meta bloquee jusqu'a minuit ; C4-ANIMAUX-10 p2 (12, 7 neuves, 4 en file Meta) -> FINI ; 116 valides",
-  "2026-12-06T16:35 Meta bloquee jusqu'a minuit ; C4-AUTO-10 p1 (48 sur 56, 22 neuves, 15 en file Meta) ; 116 valides"
+  "2026-12-06T16:35 Meta bloquee jusqu'a minuit ; C4-AUTO-10 p1 (48 sur 56, 22 neuves, 15 en file Meta) ; 116 valides",
+  "2026-12-06T16:40 Meta bloquee jusqu'a minuit ; C4-AUTO-10 p2 (8, 3 neuves, 1 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T16:45 Meta bloquee jusqu'a minuit ; C4-TECH-10 p1 (48 sur 94, 29 neuves, 8 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {

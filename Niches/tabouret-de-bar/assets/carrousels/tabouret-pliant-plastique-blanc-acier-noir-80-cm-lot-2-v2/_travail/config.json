@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar PLIANT à dossier : assise et dossier en plastique blanc moulé à grain fin (dossier arrondi en haut, poignée découpée), cadre en tubes ronds d'acier noir martelé ; les montants du dossier descendent jusqu'aux pieds avant, les pieds arrière partent sous l'arrière de l'assise ; deux barreaux entre les pieds arrière, une barre cintrée et un barreau bas entre les pieds avant ; assise fixe à 80 cm, hauteur totale 118 cm, 44,5 x 82 cm, assise 38 x 39,5 cm, lot de 2 (Temu 604104562680654). PC, 06-12. Structure de configuration du N59 (pliant à dossier, cadre noir), produit réécrit. Décor D5 (presqu'île en noyer à plan blanc : le blanc et le noir ressortent), bar à 108 cm. Références (2560 px portées à 1000) : 1 = galerie/10 recadrée (780,300,1900,2080), un tabouret seul de trois-quarts, 2 = galerie/02 (deux tabourets sur une terrasse), 3 = galerie/06 (articulation sous l'assise de près), 5 = galerie/04 (cotes : 118 cm au total, assise 38 x 39,5 cm, 44,5 x 82 cm), 6 = galerie/07 (grain du plastique, macro), 7 = galerie/08 (poignée du dossier, gardée). galerie/03 (personne) et galerie/11 (logo) écartées. Pas de vue de dos : 9 = trois-quarts droite, 10 = piètement. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (garden, wall, flags), only the stools matter. Image 1 = supplier picture of ONE of these folding bar stools on white in a three-quarter view: the white moulded backrest with its grip hole, the white moulded seat, the black steel tube frame and its footrest bars. Image 2 = two of them on a terrace. Image 3 = close-up of the black frame under the seat: textured black tubes, rivets.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a tall FOLDING bar stool, like a folding event chair on long legs;\n- the BACKREST is a moulded WHITE plastic panel with a fine pebbled grain, rounded at the top, slightly curved, with a horizontal GRIP HOLE cut near its top edge, like images 1 and 3;\n- the SEAT is a moulded WHITE plastic shell with the same fine grain, about 38 x 39.5 cm, its front edge rounded down;\n- the FRAME is made of round BLACK steel tubes with a slightly textured hammered finish: the two backrest uprights continue straight down past the seat to the floor at the FRONT; the two rear legs start under the back of the seat and slant down to the floor at the BACK; seen from the side the frame is a tall narrow A that meets at the seat;\n- two straight black rungs between the rear legs, one at mid-height and one lower; between the front legs a gently curved black footrest bar and a straight rung lower down;\n- small black caps under the feet; black rivets at the pivots.\nSeat height 80 cm, fixed; total height 118 cm; footprint 44.5 x 82 cm. No armrests, no cushion, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: white moulded plastic with a fine pebbled grain and a soft satin sheen, black steel tubes with a slightly textured hammered finish. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the white backrests and the seats face the camera",
+ "decor": "D5",
+ "h": 108,
+ "ecart": 28,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 44,
+ "dossier_plan": "the top of each backrest rises above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a matte white ceramic jug with a few sprigs of eucalyptus",
+  "an empty round walnut board"
+ ],
+ "prise": "on the wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The white seats and backrests and the black frames stand out clearly against the warm walnut and the white worktop.",
+ "vues": {
+  "02-gauche": ", the white moulded backrest with its grip hole, the white seat, the black tube frame with its footrest bars",
+  "02-droite": ": the white backrest and seat seen from the front, the black backrest uprights going down to the floor and the footrest bars between them",
+  "06": ": the folding frame seen exactly from the side: the black backrest upright going straight down to the front foot, the rear leg slanting from under the seat to the back foot, the narrow A they form, the seat and backrest edge-on",
+  "08": ": the white backrest with its grip hole centered above the white seat, the two black uprights symmetrical and the footrest bars"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black frame",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the black steel frame: the four long legs, the curved footrest bar and the straight rungs, and the small black caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-plastique-blanc",
+  "refs": [
+   "refs/6-fournisseur-plastique.jpg",
+   "refs/3-fournisseur-articulation.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier close-ups of the stool. Image 1 = the white moulded plastic seen very close. Image 2 = the black frame under the seat. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat.\n\nCOMPOSITION\n- The rounded front corner of the white moulded plastic seat fills most of the frame, its fine pebbled grain clearly visible, the black textured steel tube of the frame passing under it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, grazing the surface so the grain reads.\n\nTHE MATERIAL\n- White moulded plastic with a fine pebbled grain and a soft satin sheen; black steel with a slightly textured hammered finish. NOT glossy, NOT grey, NOT wood, NOT fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

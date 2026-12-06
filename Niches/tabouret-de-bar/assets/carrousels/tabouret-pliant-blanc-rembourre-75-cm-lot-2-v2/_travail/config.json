@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar PLIANT blanc rembourré à dossier : cadre en tubes ronds de métal blanc ivoire, montants arrière cintrés en haut, coussin de dossier rectangulaire et assise carrée rembourrée en simili cuir blanc, pieds croisés en X de chaise pliante, barre repose-pieds basse, embouts blancs ; assise fixe à 75 cm, hauteur totale 105 cm, 42 x 48 cm (plié : 114 cm), lot de 2 (Temu 607034250514484). PC, 06-12. Même famille que le N195 (60 cm, panneaux) : configuration reprise, produit réécrit. Décor D19 (mur de brique, îlot bleu nuit : le blanc ressort), îlot à 103 cm. Références : 1 = galerie/03 recadrée (0,0,510,1000), le tabouret de gauche seul, de trois-quarts (le lot n'est jamais en référence 1), 2 = galerie/04 (deux tabourets vus d'un peu plus haut), 3 = galerie/07 (un de profil, un de face), 5 = galerie/02 (cotes : 105 cm au total, 75 cm d'assise, 42 x 48 cm, plié 114 cm), 6 = galerie/04 recadrée (20,240,480,460), les assises de près (macro). Pas de vue de dos : 9 = trois-quarts droite, 10 = piètement. Aucun avis : 12 = situation. Marque de l'annonce : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (lines, numbers), only the stools matter. Image 1 = supplier picture of ONE of these folding padded white stools on white in a three-quarter view: the exact shape of the white tube frame, the padded backrest cushion on top of the curved uprights, the padded square seat, the long legs crossing in an X and the low footrest bar. Image 2 = two of them seen from a little higher. Image 3 = one seen exactly from the side (the X of the legs) and one seen from the front.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a tall FOLDING bar stool with a frame of thin round matte WHITE metal tubes (a soft ivory white);\n- the two rear uprights rise above the seat and CURVE forward at the top; the BACKREST is a padded rectangular CUSHION in smooth white faux leather, much wider than high, fixed across the curved top of the uprights, like images 1 and 3;\n- the SEAT is a padded SQUARE cushion (about 4 cm thick) in smooth white faux leather with softly rounded corners and a fine piping-free edge, resting on the frame;\n- seen from the side the long legs CROSS IN AN X like a folding chair: the rear uprights go down to the floor at the FRONT, the front legs form an arch under the seat and go down to the floor at the BACK, joined by a small pivot at about one third of the height, like image 3;\n- one thin straight white FOOTREST bar low between two legs, about 25 cm above the floor;\n- small white plastic caps under the feet.\nSeat height 75 cm, fixed; total height 105 cm; footprint 42 x 48 cm. No armrests, no wood, no chrome, no black parts, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: smooth white faux leather with a fine grain and a soft sheen on the padded seat and backrest, matte ivory-white painted metal tubes. Not grey, not beige. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the padded white backrests and the square seats face the camera",
+ "decor": "D19",
+ "h": 103,
+ "ecart": 28,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 42,
+ "dossier_plan": "the top of each backrest stays just above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a matte white ceramic jug with a few sprigs of eucalyptus",
+  "an empty round oak board"
+ ],
+ "prise": "on the red brick wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The white stools stand out clearly against the deep midnight-blue island and the red brick wall.",
+ "vues": {
+  "02-gauche": ", the padded white backrest cushion on the curved uprights, the padded square seat, the long white tube legs crossing in an X and the low footrest bar",
+  "02-droite": ": the backrest cushion and the padded square seat seen from the front, the long white legs and the low footrest bar",
+  "06": ": the folding frame seen exactly from the side: the rear upright rising to the curved top with the backrest cushion edge-on, the padded seat edge-on, the long white legs crossing in an X below the seat at the pivot",
+  "08": ": the padded backrest cushion centered above the padded square seat, the two curved uprights, the long legs symmetrical and the low footrest bar"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "white frame",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pietement",
+ "vue10": "the lower part of the white tube folding frame: the long legs crossing, the thin footrest bar and the white caps on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-simili-blanc",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/2-fournisseur-deux.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the padded white seats seen close. Image 2 = the stools. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the padded seat.\n\nCOMPOSITION\n- The softly rounded front corner of the padded white faux-leather seat fills most of the frame, its plump edge about 4 cm thick, the thin ivory-white metal tube of the frame passing under it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the upper left, grazing the faux leather so its fine grain and soft sheen read.\n\nTHE MATERIAL\n- Smooth white faux leather with a fine grain and a soft sheen; matte ivory-white painted metal. NOT grey, NOT beige, NOT fabric, NOT a flat panel.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
