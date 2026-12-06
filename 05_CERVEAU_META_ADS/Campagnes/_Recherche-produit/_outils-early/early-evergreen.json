@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T14:55",
+ "maj": "2026-12-06T15:00",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -418,10 +418,10 @@
    "note": "FINI : 111 boutiques en 3 pages (41 neuves : 11 en file Meta, 30 ecartees sur le produit ; p3 = 15, 4 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 93 identifiants de Business & Industrial, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h40"
   },
   "C4-ARTS-20": {
-   "pages_lues": 2,
+   "pages_lues": 3,
    "total": 101,
-   "cursor": "v1.96.HmGNfSy1fImEEBi6WKgu5CshZ_aQaEk3Azcha9TccW0.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzg5MDI4OTA1MDAwLCJlMDY2MzhlNC1lMzQ2LTRjNTAtOWI3OC1hMjJhM2FhNTI1NDkiXX0",
-   "note": "page 2 lue (48 : 27 deja vues, 21 neuves : 4 en file Meta, 17 ecartees sur le produit) ; en tout 96 sur 101, 9 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 67 identifiants d'Arts & Hobbies, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h55"
+   "cursor": null,
+   "note": "FINI : 101 boutiques en 3 pages (41 neuves : 9 en file Meta, 32 ecartees sur le produit ; p3 = 4, 2 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 67 identifiants d'Arts & Hobbies, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h00"
   }
  },
  "boutiques": {
@@ -30766,6 +30766,18 @@
    "passe": "C4-ARTS-20",
    "pubs_tt": "oui",
    "raison": "products.json en 404 « Page Not Found - Raizmexicana » : modele generaliste"
+  },
+  "almostnakey.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "billets et bonnets pour la « Santacon 2026 » : billetterie / saison (Noel)"
+  },
+  "theourstorystudio.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "film d'animation 3D personnalise (99 USD) : personnalise / numerique"
   }
  },
  "passes_faites": [
@@ -31033,7 +31045,8 @@
   "2026-12-06T14:35 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p2 (48, 19 neuves, 5 en file Meta) ; 116 valides",
   "2026-12-06T14:40 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p3 (15, 4 neuves, 0 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T14:50 Meta : temoin d'apres-pause VIDE a 14h44 -> bloquee jusqu'a minuit ; C4-ARTS-20 p1 (48 sur 101, 18 neuves, 5 en file Meta) ; 116 valides",
-  "2026-12-06T14:55 Meta bloquee jusqu'a minuit ; C4-ARTS-20 p2 (48, 21 neuves, 4 en file Meta) ; 116 valides"
+  "2026-12-06T14:55 Meta bloquee jusqu'a minuit ; C4-ARTS-20 p2 (48, 21 neuves, 4 en file Meta) ; 116 valides",
+  "2026-12-06T15:00 Meta bloquee jusqu'a minuit ; C4-ARTS-20 p3 (4, 2 neuves, 0 en file Meta) -> FINI ; 116 valides"
  ],
  "pause_meta_historique": [
   {
