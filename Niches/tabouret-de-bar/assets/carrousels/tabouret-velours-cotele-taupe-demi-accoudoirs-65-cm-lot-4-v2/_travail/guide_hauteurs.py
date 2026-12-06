@@ -1,6 +1,6 @@
-# Guide « quelle hauteur d'assise » du tabouret en velours à demi-accoudoirs, lot mixte bleu, jaune et gris (Temu 609759910531640), assise FIXE à 65 cm
-# (92 cm au total). PC, 02-12. Copie du guide du N132 : un seul panneau, îlot de cuisine de 90 à 95 cm (fiche).
-# à 92 cm. Silhouette = masque de _travail/06-profil-brut.png ; bande « sol » de 80 px comme au B8.
+# Guide « quelle hauteur d'assise » du tabouret en velours côtelé taupe à demi-accoudoirs (Temu 609210154753587), assise FIXE à 65 cm
+# (92 cm au total). PC, 06-12. Copie du guide du N137 (même modèle) : un seul panneau, îlot de cuisine de 90 à 95 cm (fiche).
+# Silhouette = masque de _travail/06-profil-brut.png ; bande « sol » de 80 px comme au B8.
 #
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter

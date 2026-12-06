@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T13:15",
+ "maj": "2026-12-06T13:45",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -376,10 +376,16 @@
    "note": "FINI : 111 boutiques recues en 3 pages (25 neuves : 4 en file Meta, 21 ecartees sur le produit ; p3 = 15, 6 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants d'Other, minActiveAds 60, sans pays ; 06/12 13h10"
   },
   "C4-SPORT-20": {
-   "pages_lues": 1,
+   "pages_lues": 2,
    "total": 51,
-   "cursor": "v1.48.lF2Rbn_KGNgai_rfQf8rxWaUhIxH19D8od26KZebenI.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzg4OTcxNDk4MDAwLCI1YzI3NGI1NC03ODBlLTRkYzgtODI4Ni0yMzI4M2E2MWJjM2YiXX0",
-   "note": "page 1 lue (48 : 34 deja vues, 14 neuves : 7 en file Meta, 7 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 80 identifiants de Sports & Outdoors, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 13h15"
+   "cursor": null,
+   "note": "FINI : 51 boutiques en 2 pages (14 neuves : 7 en file Meta, 7 ecartees sur le produit ; p2 = 3, toutes deja vues) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 80 identifiants de Sports & Outdoors, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 13h20"
+  },
+  "C4-MAISON-20": {
+   "pages_lues": 5,
+   "total": 232,
+   "cursor": null,
+   "note": "FINI : 236 boutiques recues en 5 pages (139 neuves : 74 en file Meta, 65 ecartees sur le produit ; p5 = 44, 26 neuves dont 16 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 55 identifiants de Home & Garden, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 13h45"
   }
  },
  "boutiques": {
@@ -28810,6 +28816,840 @@
    "passe": "C4-SPORT-20",
    "pubs_tt": "oui",
    "raison": "fiches d'exercices de rugby a telecharger (4,99 a 14,99 NZD) : numerique"
+  },
+  "pelso.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "brosse anti-poils d'animaux « Djurharslosare » (449 SEK, 1 fiche), SE"
+  },
+  "virelto.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "« TryggSteg », accessoire de visibilite pour pietons sans gilet (199 SEK, 1 fiche), SE ; ⚠️ hiver nordique (nuits longues)"
+  },
+  "utenly.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "ustensiles de cuisine en acacia « qui ne fondent pas » (69 USD) + repose-cuillere, porte-ustensiles, US ; ⚠️ souvent offert, meme famille que heirwood.co"
+  },
+  "sellahomearg.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "mastic impermeabilisant invisible « Sella Home » (49 999 ARS) + spray, enduit de reparation murale, AR ; ⚠️ bricolage"
+  },
+  "pdmguk-7h.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "protege-plaque de cuisson « OcakKoru » contre les eclaboussures (699,99 TRY) + papier de cuisson lavable, TR"
+  },
+  "tryleniva.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "coussin d'assise en gel « MediGel » (109,95 AUD) + housse, NL/AU ; ⚠️ meme produit que medigel-en.com (a surveiller)"
+  },
+  "dormax-es.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "« Dormax - Despierta sin dolor » (59,95 EUR, sans doute un oreiller) + taie en soie, ES ; ⚠️ literie / sante, fiche non lue"
+  },
+  "norax.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "repulsif a rongeurs « NORAX » (129 PLN, 1 fiche), PL ; ⚠️ 0 active vue par TT (52 pubs en tout), meme famille que nellvo.com et rodentcare.se"
+  },
+  "trysoftnest.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "surmatelas rafraichissant en bambou « CloudNest » (99 USD) + oreiller cervical (69), US ; ⚠️ literie"
+  },
+  "klarfio.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "chiffon microfibre « KLARFIO » (25,90 EUR) + filets de lavage, CH/DE ; ⚠️ menage"
+  },
+  "lireto.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "sachets repulsifs anti-rongeurs « Nager-Abwehr » (38,99 EUR), DE ; ⚠️ meme famille que nellvo.com et rodentcare.se"
+  },
+  "noripaw.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "gants-lingettes pour chiens et chats (20 pieces, 999,99 TRY), TR ; ⚠️ consommable de soin animal"
+  },
+  "acanat.es": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "ustensiles, planches a decouper et saladier en acacia (16,99 a 99 EUR, 10 fiches), ES ; ⚠️ souvent offert, catalogue cuisine"
+  },
+  "try-lunor.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "sac a pain « Lunor » qui garde le pain 7 jours (24,90 GBP) + sac a baguette + e-book, GB ; ⚠️ cuisine"
+  },
+  "crumbncomb.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "sac a pain en cire d'abeille (27,95 EUR) + beurrier, IE ; ⚠️ meme famille que try-lunor.com"
+  },
+  "coverplush.com.au": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "surmatelas d'assise « Coverplush Seat Topper » (69,95 AUD, 1 fiche), AU ; ⚠️ 1 seule active vue par TT"
+  },
+  "casapractic.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "pastilles anti-souris et anti-rats (79,99 RON) + boudin bas de porte anti-courant d'air, RO ; ⚠️ meme famille que nellvo.com"
+  },
+  "jeb.bz": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "robot lave-vitres « madopika W30DR » (36 800 JPY, 1 fiche), JP ; ⚠️ panier haut (environ 220 EUR)"
+  },
+  "pohjolanhuopatalo.fi": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "support de matelas contre le mal de dos (59,95 EUR) + couettes et plaids (10 fiches), FI ; ⚠️ catalogue literie"
+  },
+  "terracuarzochile.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "planches a decouper en quartz (44 990 CLP, 6 fiches), CL ; ⚠️ souvent offert"
+  },
+  "play-shop.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "reducteur de toilettes 3 en 1, barriere de lit, barriere de securite bebe (139 900 a 199 000 COP), CO ; ⚠️ puericulture, 3 fiches"
+  },
+  "aoralight.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "veilleuse a brancher facon applique murale « Aoraglow » (29 USD) + « Aoralight » (34), US ; ⚠️ deco / eclairage"
+  },
+  "belorie.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "haut-parleur d'oreiller « Murmora » (34,90 EUR, 1 fiche du 11/11), FR ; ⚠️ sommeil"
+  },
+  "judgyjar.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "pot de rangement a visage « JudgyJar » (39 EUR, 1 fiche, 9 couleurs), FR ; ⚠️ deco, souvent offert"
+  },
+  "kocodo.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "ceinture chauffante et massante contre les regles douloureuses (54,90 EUR) + « Cocon Kocodo » (49,90), FR ; ⚠️ sante"
+  },
+  "schutzli.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "alarme de poche pour enfant a accrocher au cartable « Schutzli » (24,95 EUR) + guide de securite, DE ; ⚠️ securite enfant"
+  },
+  "woodacaia.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "coffrets d'ustensiles et planches en acacia (65,95 a 159,95 USD), US ; ⚠️ souvent offert, panier haut"
+  },
+  "7na01i-xu.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "huiles raffermissantes pour la poitrine, serum pour les ongles, film capillaire (18 000 a 20 000 HUF), HU : beaute"
+  },
+  "poradnik-dnia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "oreiller orthopedique + lunettes autofocus + anti-ronflement (3 produits sans lien), PL : generaliste"
+  },
+  "tiiendabuenazo.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "patchs GLP, appareils auditifs, cameras solaires, MX : generaliste"
+  },
+  "luna-chile.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "ampoule au collagene, brosse lissante, shampooing antichute, CL : beaute"
+  },
+  "nordbod.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "sac de couchage pour chat, brosse chauffante, tapis pour chien, projecteur de Noel, jouet de ferme (10 fiches), SE : generaliste"
+  },
+  "n10em9-0e.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "thermometre, oreiller, pommeau de douche, lunettes, economiseur d'energie, EC : generaliste"
+  },
+  "norvelara.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Norvelara » : modele generaliste"
+  },
+  "amspoolservice.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "« Chemical Test & Add Service » (90 USD) : service d'entretien de piscine"
+  },
+  "shlterdisco.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "abri de voiture pliant, squelette geant d'Halloween, cheval lumineux de Noel : generaliste / saison"
+  },
+  "venorauk-official.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "« Venora Cozy Set » en tailles S-M et L-XL (29,99 GBP) : mode"
+  },
+  "tuselecciondiaria24h.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "anti-etouffement, cahier d'ecriture pour enfant, lampe tactique, projecteur de Noel, balle volante (10 fiches) : generaliste"
+  },
+  "lunovia.no": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "chale chauffant, bonnet-cagoule, cagoule polaire (499 a 599 NOK), NO : mode / hiver"
+  },
+  "blissy.fi": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "serviette de douche exfoliante, brosse de massage du cuir chevelu, FI : soin"
+  },
+  "mychodoo.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "cape chauffante, filet de lavage, chaussettes cocon (3 produits sans lien), FR : mode / hiver"
+  },
+  "wondersprig.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "arbres et guirlandes lumineux, mini sapin de Noel (29 a 49 USD) : deco de Noel / saison"
+  },
+  "tuckandfind.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "jouet volant, chauffe-bougie, oreiller massant, tapis de bain, ponceuse a griffes, CA : generaliste"
+  },
+  "thermohood.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "sweat chauffant (119,99 EUR) + batterie, DE : mode / hiver"
+  },
+  "kosebo.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "tapis chauffant pour chat (449 NOK) + guide « le chat qui a froid » + cartes de Noel a imprimer, NO : saison (hiver)"
+  },
+  "petitculot.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "pot « mains sur les hanches » vendu comme « le cadeau de belle-maman » (34,90 EUR), FR : cadeau"
+  },
+  "woodsyco.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "ustensiles en acacia massif (67,95 USD) + porte-ustensiles, planches a decouper (179,95), US ; ⚠️ souvent offert, meme famille que utenly.com et woodacaia.com"
+  },
+  "tryonira.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "reveil silencieux a vibration « Onira Wake » (795 MXN) + masque de nuit 3D, bandes nasales, plan de 7 jours, MX ; ⚠️ sommeil"
+  },
+  "mynucalm.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "coussin 3 en 1 d'etirement, chaleur et massage de la nuque « Nucalm » (64,90 EUR) + chaussettes, e-book, FR ; ⚠️ sante"
+  },
+  "evarya.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "absorbeur d'humidite aux tablettes de lavande « Evarya » (699 TRY) + recharges, TR ; ⚠️ consommable"
+  },
+  "rova-co.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "repose-tete pour massage a domicile (130 EUR) + huile de massage + e-guide, FR ; ⚠️ panier haut, niche massage"
+  },
+  "cumfyride.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "coussin de voiture « CumfyRide » (42,99 GBP) + plaid, version enfant, lot « Passenger Princess », GB ; ⚠️ souvent offert"
+  },
+  "belomera.hu": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "poufs poires en velours cotele et peluche (59 990 a 64 990 HUF) + billes de recharge, coussins (9 fiches), HU ; ⚠️ volumineux"
+  },
+  "ortherra.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "coussin chauffant d'etirement de la nuque « Thermalign » (159,70 USD) + garanties, e-book, US ; ⚠️ meme produit que mynucalm.com, panier haut"
+  },
+  "neyuri.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "oreiller papillon « Neyuri » (9 600 JPY, 1 fiche), JP ; ⚠️ literie"
+  },
+  "auramisk.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "ustensiles et planches en acacia, bouteille en cuivre, boites en verre (179 a 689 SAR, 6 fiches, 445 pubs en tout) ; ⚠️ catalogue cuisine, souvent offert"
+  },
+  "werktools.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "metre laser numerique (74,99 USD, 1 fiche), DE ; ⚠️ bricolage"
+  },
+  "akari-cookware.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "poele en titane « AKARI » (59,90 EUR, 1 fiche), FR ; ⚠️ cuisine"
+  },
+  "entrecomprascol.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "housses de chaise de Noel, collier religieux, mini billard, tricycle, oreillers, CO : generaliste"
+  },
+  "snovik.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "pelle a neige sur batterie (1 599 SEK) + batterie, SE : saison (hiver)"
+  },
+  "shoplolostore.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "nettoyant intime pour homme + camera d'action (2 produits sans lien), US : generaliste"
+  },
+  "eternasilkchile.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "tonique visage lissant, CL : beaute"
+  },
+  "tupanashop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "ceinture chauffante, masque LED, masque de nuit Bluetooth, compresseur, train a construire, EC : generaliste"
+  },
+  "lightopath.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Lightopath », 5 080 pubs en tout : modele generaliste"
+  },
+  "cedarbells.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "guirlande de cedre lumineuse, boites cadeaux lumineuses, rubans de Noel, US : saison (Noel)"
+  },
+  "djvwbx-yq.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "tapis antiderapant + gommes d'equilibre intime, BF : generaliste"
+  },
+  "kluvana.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "e-books (recettes AirFryer, lettres de Noel), ES : numerique"
+  },
+  "nexora-qc.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "savon a plancher a la lavande « Nexora » (39,99 CAD, 1 fiche), CA (Quebec) ; ⚠️ consommable de menage"
+  },
+  "readyrelief.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "kit sanitaire d'urgence (44,99 USD) + toilettes portables et lots de 36 ou 72 kits (179,99 a 299,99), US ; ⚠️ survie"
+  },
+  "tryzefria.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "bandes vegetales anti-punaises de lit « Signal Strip » (29,99 USD, 12 bandes, 1 fiche, 228 pubs en tout) ; ⚠️ consommable anti-nuisibles"
+  },
+  "chargyil.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "protege-cable de charge « Chargy » (189 ILS) + adaptateur de coupure automatique, mini chargeur, stylo de nettoyage d'ecouteurs (8 fiches), IL ; ⚠️ catalogue tech"
+  },
+  "norrvikkitchen.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "poele en titane (1 299 NOK, 1 fiche), NO ; ⚠️ meme marque que norrvikkitchen.se (a surveiller, revue le 11/12)"
+  },
+  "solisifytr.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "lampe d'aide a la lecture de nuit « Solisify » (699 TRY, 1 fiche), TR"
+  },
+  "scandirest.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "« ScandiRest Original » mis au point par un kinesitherapeute (999 NOK) + chale chauffant (799), SE/NO ; ⚠️ sante, chauffant (hiver)"
+  },
+  "baristacam.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "imprimante photo sur la mousse du cafe « BaristaCam » (139 TND) + packs d'images et pochoir personnalise, TN ; ⚠️ gadget"
+  },
+  "huzurlusecde.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "chaise de priere avec appui pour la prosternation (5 849 TRY, 1 fiche), TR ; ⚠️ niche religieuse, panier haut"
+  },
+  "woodmera.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "ustensiles en acacia « WOODMERA » (49,95 EUR) + porte-ustensiles, DE ; ⚠️ souvent offert, meme famille que utenly.com"
+  },
+  "roveli.es": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "mallette de maquillage a miroir LED, rouleau facial, nettoyeur a ultrasons, creme, ES : beaute"
+  },
+  "nutralivs.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "patchs « Kinoki » detox + patchs thermiques aux plantes, AR : pseudo-sante (assimile aux complements)"
+  },
+  "mornella.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "miroir de maquillage (1 499 TRY), TR : beaute"
+  },
+  "inersea.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Inersea », 314 pubs en tout : modele generaliste"
+  },
+  "kordanostore.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "film reflechissant, brosse pour animaux, lame, lampe a detecteur, bande de silicone (10 fiches), RO : generaliste"
+  },
+  "xplosee.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "fouet rotatif, boutons-pression, images saintes lumineuses, corde de tension, CM : generaliste"
+  },
+  "termotr.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "radiateur colonne a effet flamme (5 299 TRY), TR : saison (hiver)"
+  },
+  "frostvita.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "gouttes pour le foie, cayenne, gommes (35 a 65 EUR) : complements"
+  },
+  "miamsocks.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "coffrets de chaussettes en forme de sushis, pizza, burger (19,99 a 29,99 EUR), FR : mode / cadeau"
+  },
+  "miqwi.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "deguisement de Noel pour chien, serum capillaire, projecteur de velo, projecteur de Noel, gommes au safran (10 fiches), MY : generaliste"
+  },
+  "smartvare.no": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "kits de broderie, mini metier a tisser, aquarelle, crochet + goutiere anti-ronflement (9 fiches), NO : generaliste"
+  },
+  "yussventasec.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "t-shirt de compression, planches inox, haute frequence, masque LED, gamelle electrique, EC : generaliste"
+  },
+  "tooliq.co.za": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "pince a denuder 12 en 1 (649 ZAR) + pince detectrice de tension, pince a cliquet (3 fiches), ZA ; ⚠️ outillage"
+  },
+  "billdaltools.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "lampe frontale, merlin reglable, rallonge coudee, nettoyeur haute pression sans fil (219 a 799 DKK), SE/DK ; ⚠️ catalogue d'outils"
+  },
+  "lukeva.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "tapis d'education a la proprete pour chien « LukevaBoard » (249,99 PLN) + recharges, tapis lavable, kit chien calme, PL ; ⚠️ 0 active vue par TT (53 pubs en tout)"
+  },
+  "myglowee.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "alarme personnelle anti-agression 130 dB « Glowee SOS » (45 EUR, 1 fiche), FR ; ⚠️ securite"
+  },
+  "brewink.co": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "camera d'impression sur la mousse du cafe « BREWINK » (1 399 TRY) + cartes de motifs, TR ; ⚠️ gadget, meme produit que baristacam.com"
+  },
+  "senvia.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "oreiller ergonomique pour enfant (149,99 PLN) et pour adulte (199,99) + taies, e-book du sommeil, PL ; ⚠️ literie"
+  },
+  "whetofficial.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "aiguiseur de couteaux a rouleau « WHET » (89,50 AUD) + cuir a affuter, support a couteaux, AU ; ⚠️ souvent offert"
+  },
+  "cosyneeds.org": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "produit inconnu : products.json en 404 « Not Found », accueil « Shopping & Retail » sans fiche visible (43 pubs en tout) ; ⚠️ a voir sur Meta"
+  },
+  "olahome.sg": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "produit inconnu : une seule fiche « sofa test » a 0, sans doute des canapes, SG ; ⚠️ a voir sur Meta, volumineux"
+  },
+  "alterslide.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Alterslide », 141 pubs en tout : modele generaliste"
+  },
+  "metlishop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "poster photo personnalise + organiseur quotidien, TR : personnalise / generaliste"
+  },
+  "jrdropmalta.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "support de sapin de Noel rotatif et musical (39,99 EUR), MT : saison (Noel)"
+  },
+  "nestless.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "pieges a cafards + appat de marque « Advion Trion », US : revendeur de marque"
+  },
+  "shopkozzi.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "sabots et chaussons (29,95 USD) : mode"
+  },
+  "vitanoia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "diffuseur d'arome, gua sha, gourde isotherme (3 produits sans lien), NL : generaliste"
+  },
+  "gethachiya.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "savon au kaki japonais, pochette a mousse, serviettes exfoliantes, porte-savon (8 fiches), US : soin"
+  },
+  "vidanovashop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "lunettes grossissantes de maquillage + pinces a drap (2 produits sans lien), ES : generaliste"
+  },
+  "unstuckzuhause.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "application et programmes de rangement « Unstuck Home » (9 a 27 USD), DE : numerique"
+  },
+  "heneberg.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "poele en titane, oreiller de nuque, repulsif a ultrasons (3 produits sans lien), SE/NO : generaliste"
+  },
+  "originalsora.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "savon au kaki « Sora » (29,99 EUR, 1 fiche), DE : soin"
+  },
+  "selectonlinechile.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "shilajit + serum collagene + baume anti-rides, CL : complements / beaute"
+  },
+  "nodu.cl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "serum PDRN, guirlandes solaires, bidet a main, brosse rotative, pastilles pour lave-linge, CL : generaliste"
+  },
+  "36gwky-4f.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "eclairages de Noel, orthese d'hallux valgus, repulsif a ultrasons (9 fiches), RO : generaliste / saison"
+  },
+  "nordivos.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "cagoule, bougies LED, crayon a sourcils, serum a cils, joint d'etancheite (8 fiches), NO : generaliste"
+  },
+  "mypicasso.pk": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "cadre magnetique pour exposer les dessins d'enfants « MyPicasso » (34 USD) + peinture, craies, papier (5 fiches), PK"
+  },
+  "poopi.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "essuie-tout en bambou non blanchi en gros rouleaux (499 a 1 398 TRY, 8 fiches), TR ; ⚠️ consommable de menage"
+  },
+  "myluxihome.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "console de style ferme moderne 160 cm (279,95 USD, 1 fiche), ES ; ⚠️ meuble volumineux, panier haut"
+  },
+  "lumoralights.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "applique murale « LUMORA Infinity » (1 799,99 TRY) + lampe « Golden Hour », TR ; ⚠️ deco / eclairage"
+  },
+  "getmuslinblanket.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "couverture en mousseline 100 % coton (289 PLN, 1 fiche, 221 pubs en tout), PL ; ⚠️ literie"
+  },
+  "anywash.co.za": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "souffleur sechant pour voiture « Anywash Turbo Dryer » (1 299 ZAR) + nettoyeur haute pression sans fil, brosses, serviettes (6 fiches), ZA ; ⚠️ catalogue lavage auto"
+  },
+  "mossfielddog.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "peignoir de sechage pour chien « Mossfield » (49 USD, 1 fiche, 240 pubs en tout), US"
+  },
+  "sajdam.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "tapis de priere orthopediques, tabouret de prosternation, coffrets (1 399 a 2 199 TRY, 6 fiches), TR ; ⚠️ niche religieuse, meme famille que huzurlusecde.com"
+  },
+  "nord-vask.no": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "nettoyant pour lave-linge « MASKINRENT » (499 SEK), SE/NO ; ⚠️ consommable, meme marque que shopnordvask.dk (a surveiller, revue le 29/12)"
+  },
+  "caremadeofficial.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "coussin en gel anti-pression (149,99 AUD) + protege-coussin, repose-pieds « ComfortLift », AU ; ⚠️ sante, 2 actives vues par TT"
+  },
+  "vileva.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "couette 2 en 1 a sechage rapide « Nordea » (799 SEK) + couverture chauffante a manches, oreiller de nuque, SE ; ⚠️ catalogue literie"
+  },
+  "endauna.com.au": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "bonnet de sauna en laine (79 AUD, 1 fiche), AU ; ⚠️ niche sauna, meme famille que feltsauna.au"
+  },
+  "kenyerke.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "boite a pain en cire d'abeille « Kenyerfeszek » (12 890 HUF, 1 fiche), HU ; ⚠️ meme famille que try-lunor.com"
+  },
+  "nightingalesafety.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "alarme personnelle « Nightingale » (34,95 USD) + alarme de porte a vibration, kits voyage, campus, famille (59 a 145), US ; ⚠️ securite"
+  },
+  "solevitaufficiale.it": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "oreiller « Solevita 3.0 » (59,90 EUR) + taie, masque de nuit 3D, e-book, IT ; ⚠️ literie"
+  },
+  "vacmer.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "produit": "aspirateur de toilettage pour animaux « Vacuum Grooming Pro » (2 500 TRY, 1 fiche), TR ; ⚠️ panier haut"
+  },
+  "vertpots.fr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Vertpots », 113 pubs en tout : modele generaliste"
+  },
+  "shakacan.co.uk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "packs de cocktails (18 a 27 GBP) + bouchon shaker pour canette, GB : alimentaire / alcool"
+  },
+  "christmastreeteam.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "sapin de Noel « Noble Fir » (299 USD) : saison (Noel)"
+  },
+  "kenashop.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "lampe frontale, convertisseur de voiture, duplicateur de telecommande, the au ginseng, KE : generaliste"
+  },
+  "averlistore.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "tapis d'evier, ciseaux de precision, oreiller orthopedique, boites a repas (7 fiches), CO : generaliste"
+  },
+  "blankspacing.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Blankspacing », 384 pubs en tout : modele generaliste"
+  },
+  "kanastagt.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "veilleuse nuage, sapin de Noel, lampe porte-cles, recourbe-cils chauffant, organiseur de voiture, GT : generaliste"
+  },
+  "tivshop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "goutiere anti-ronflement, lampe pliante, ciseaux a herbes, brosse a savon, coupe-legumes, BO : generaliste"
+  },
+  "tadlio.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "couverture a colorier, tableau de sable, housse rafraichissante, stylo 3D pour enfant, IT : generaliste"
+  },
+  "shopblissy.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-20",
+   "pubs_tt": "oui",
+   "raison": "serviette de douche exfoliante + brosse de massage du cuir chevelu, NL (meme marque que blissy.fi) : soin"
   }
  },
  "passes_faites": [
@@ -29060,7 +29900,13 @@
   "2026-12-06T13:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p1 (48 sur 112, 10 neuves, 4 en file Meta) ; 116 valides",
   "2026-12-06T13:05 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p2 (48, 9 neuves ecartees) ; 116 valides",
   "2026-12-06T13:10 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p3 (15, 6 neuves ecartees) -> FINI, tranche 60+ finie sur les 10 categories ; 116 valides",
-  "2026-12-06T13:15 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-SPORT-20 p1 (48 sur 51, 14 neuves, 7 en file Meta) ; 116 valides"
+  "2026-12-06T13:15 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-SPORT-20 p1 (48 sur 51, 14 neuves, 7 en file Meta) ; 116 valides",
+  "2026-12-06T13:20 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-SPORT-20 p2 (3, toutes deja vues) -> FINI ; 116 valides",
+  "2026-12-06T13:25 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p1 (48 sur 232, 46 neuves, 27 en file Meta) ; 116 valides",
+  "2026-12-06T13:30 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p2 (48, 21 neuves, 12 en file Meta) ; 116 valides",
+  "2026-12-06T13:35 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p3 (48, 22 neuves, 10 en file Meta) ; 116 valides",
+  "2026-12-06T13:40 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p4 (48, 24 neuves, 9 en file Meta) ; 116 valides",
+  "2026-12-06T13:45 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p5 (44, 26 neuves, 16 en file Meta) -> FINI ; 116 valides"
  ],
  "pause_meta_historique": [
   {
