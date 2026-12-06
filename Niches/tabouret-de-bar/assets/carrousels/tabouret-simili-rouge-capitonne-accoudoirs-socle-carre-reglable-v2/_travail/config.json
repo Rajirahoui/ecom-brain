@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en simili cuir rouge vif brillant : coque fauteuil (dossier 30 cm, accoudoirs 15 cm qui s'évasent vers l'avant), intérieur du dossier en trois panneaux verticaux capitonnés en carrés, assise capitonnée en carrés, sans aucun bouton, passepoil sur les bords ; extérieur lisse avec deux coutures verticales au dos ; colonne noire mate à vérin, petite manette noire, repose-pieds en boucle ovale noire qui avance, socle carré plat noir ; assise 40 x 36 cm réglable de 58 à 83 cm, hauteur totale 88 à 113 cm, 64 x 45 cm, à l'unité (Temu 604116306763815). PC, 06-12. Pivot annoncé par le fournisseur : jamais montré ni décrit. Configuration reprise du N167, produit réécrit. Décor D12 (cuisine blanche sans poignées, îlot en chêne clair à plan blanc, trois globes plissés : le rouge et le noir ressortent). Références (1200 px ramenées à 1000) : 1 = galerie/01 (trois-quarts), 2 = galerie/02 (face), 3 = galerie/03 (profil), 4 = galerie/04 (dos de trois-quarts), 5 = galerie/02 (pas de schéma chiffré : cotes du texte), 6 = galerie/05 recadrée (capitonnage vu de dessus, macro). Vraie vue de dos : 9 = dos ; 10 = gros plan du pied. Aucun avis : 12 = situation. Marque : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool on white in a three-quarter view: the exact shape of the glossy red faux leather armchair shell with its flared armrests and its quilting in squares, the matte black column, the black oval footrest loop and the square black base plate. Image 2 = the stool seen from the front. Image 3 = the stool seen from the side.",
+ "ref4": "Image 4 = the same stool seen from behind, three-quarter: the smooth outside of the red shell with its two vertical seams, the piped top edge and the flared armrests.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to images 1 to 4, do not redesign it:\n- bar stool upholstered in smooth GLOSSY BRIGHT RED FAUX LEATHER (a pure, saturated red with soft highlights on the padded curves), like images 1 to 4. Not burgundy, not orange, not pink, not fabric;\n- a wide one-piece ARMCHAIR SHELL: the backrest (about 30 cm high) has a straight piped top edge; its INSIDE is made of THREE VERTICAL PADDED PANELS, each divided by horizontal seams into PUFFY SQUARES; the two sides are ARMRESTS that FLARE OUTWARD and forward like open wings, wider at the top than at the seat, their inner faces padded in vertical channels; thin self-piping along all the edges;\n- the SEAT is a padded cushion quilted in a grid of PUFFY SQUARES, NO BUTTONS anywhere;\n- the outside of the shell is smooth, with two vertical seams at the back corners;\n- under the seat: one straight MATTE BLACK gas-lift COLUMN with a small black height-adjustment LEVER sticking out on one side, a black OVAL FOOTREST LOOP (an elongated racetrack-shaped tube) fixed to the column by a black collar and reaching forward, and a FLAT SQUARE MATTE BLACK BASE PLATE with slightly rounded corners on the floor;\n- no label, no tag on the shell.\nHeight adjustable by gas lift: seat from 58 to 83 cm; total height 88 to 113 cm. No legs, no wood, no chrome, no gold, no round base, no buttons, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (like image 4): the outside of the backrest is ONE plain smooth panel of glossy red faux leather with NO seam in its middle; the only seams are at its two back corners, where the back panel turns into the sides (a thin raised piping); the piped top edge, the flared armrests sticking out on each side, the black lever under the seat, the matte black column, the black oval footrest loop and the square black base plate.",
+ "fini": "Real photograph look: smooth glossy red faux leather with soft highlights and gentle creases on the puffy squares, neat piping, matte black powder-coated metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "base",
+ "face01": "so the red quilted shells and their flared armrests face the camera",
+ "decor": "D12",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the tops of the shells come level with the worktop edge, at most a little above it",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the white wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The glossy red faux leather and the matte black bases stand out clearly against the light oak island, the white worktop and the white kitchen.",
+ "vues": {
+  "02-gauche": ", the glossy red armchair shell with its flared armrests and its quilting in squares, the black lever, the matte black column, the black oval footrest loop and the square black base plate",
+  "02-droite": ": the stool seen from the front, the wide red shell, the three quilted panels of the backrest, the quilted seat between the two flared armrests, the black column, the footrest loop and the square black base plate",
+  "06": ": the shell seen from the side: the backrest rising at the back, the armrest running forward above the seat to its flared front end, the smooth red outside, the black lever, the straight black column, the oval footrest loop seen from the side reaching forward and the square black base plate flat on the floor",
+  "08": ": the wide red shell centered above the seat, the three quilted panels of the backrest, the quilted seat, the two flared armrests, the black column, the oval footrest loop and the square black base plate"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black column",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-pied",
+ "vue10": "the lower part of the matte black column, the black oval footrest loop on its collar and the square black base plate on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-simili",
+  "refs": [
+   "refs/6-fournisseur-capitonnage.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the glossy red faux leather of the shell seen from above, quilted in puffy squares, with its piped edges. Image 2 = the stool. That is the exact material and colour to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the quilted inside of the backrest where it meets the seat.\n\nCOMPOSITION\n- A few puffy red squares of the backrest and the seat fill the frame, the stitched seams between them and a piece of the piped edge of one armrest visible at the side.\n- Macro lens, shallow depth of field: the nearest squares and seams are sharp, the rest melts into blur. Soft directional light from the upper left, so the glossy faux leather shows gentle highlights and soft creases.\n\nTHE MATERIAL\n- Smooth glossy BRIGHT RED faux leather, puffy squares, NO buttons. Not burgundy, not orange, not fabric, not velvet.\n\nRULES\nNo text, no logo, no label, no tag, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

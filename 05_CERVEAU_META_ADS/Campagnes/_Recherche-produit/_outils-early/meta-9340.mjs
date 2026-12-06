@@ -83,9 +83,13 @@ async function lire(queries) {
     // Sur un profil neuf, Facebook recharge la page une fois tout seul (controle rd_challenge) : on attend ce rechargement,
     // on ne recharge JAMAIS nous-memes (06/12 : « Execution context was destroyed » au 1er essai).
     let r = null;
+    // 06/12 11h31 : la lecture de pawfresh.be a fige plus de 2 min (page pourtant chargee, 53 cartes) et le timeout du shell
+    // a tue le script sans rien imprimer -> delai de 120 s par lecture : la page est comptee (Meta l'a servie), on s'arrete proprement.
+    const FIGE = Symbol('fige');
     for (let essai = 0; essai < 3 && !r; essai++) {
-      try { r = await p.evaluate(`(${READER})()`); }
+      try { r = await Promise.race([p.evaluate(`(${READER})()`), sleep(120000).then(() => FIGE)]); }
       catch (err) { if (!/context was destroyed|navigation/i.test(String(err))) throw err; await p.waitForLoadState('domcontentloaded').catch(() => {}); await sleep(3000); }
+      if (r === FIGE) { e.pages += 1; e.derniere = Date.now(); e.log.push({ t: hm(e.derniere), q, fige: true }); save(); res.push({ q, fige: 'lecture > 120 s : page comptee, rien lu ; a relire a la passe suivante' }); return res; }
     }
     if (!r) throw new Error('page jamais stable apres 3 essais (aucun rechargement fait par le script)');
     e.pages += 1; e.derniere = Date.now(); e.log.push({ t: hm(e.derniere), q, lues: r.lues, compteur: r.compteur }); save();

@@ -83,7 +83,12 @@ Juste après l'article, un brouillon dont le carrousel est fait passe en ligne. 
      - aucune cote inventée : elles viennent de la fiche.
    - **Les puces et les caractéristiques ne bougent jamais** (Raji, 18/11). Le jeu des devinettes se gagne dans la description, l'accroche et la FAQ.
    - Contrôles : `python .claude/skills/copy-qa-voice/scripts/voice-lint.py <texte sans balises>` (0 signal), puis le jeu des devinettes, puis `python -I _Scripts/tb_produit_du_jour.py controler <slug>` jusqu'à `0 erreur(s)`.
-     - Pour les devinettes : `python -I _Scripts/tb_devinettes.py prep-fiches <dossier> <slug>`, puis un juge neutre par texte (une conversation neuve chacun), réponses dans `<texte>.reponse.txt`, puis `tb_devinettes.py juge <dossier>` jusqu'à « devine » partout.
+     - Pour les devinettes : `python -I _Scripts/tb_devinettes.py prep-fiches <dossier> <slug>`, puis `node _Scripts/chatgpt_devinette.mjs <dossier>`, puis `tb_devinettes.py juge <dossier>` jusqu'à « devine » partout.
+       - Le juge est **ChatGPT en chat éphémère « Non personnalisé »**, une conversation neuve par texte, sur le Chrome 9280 (Raji, 06/12 : « une conv sans data »). Ce chat n'a ni mémoire, ni instructions, ni historique.
+       - Le script vérifie ce mode avant chaque envoi. S'il ne peut pas le prouver, il n'envoie rien.
+       - Les réponses arrivent dans `<texte>.reponse.txt`.
+       - **Jamais un agent Claude comme juge.**
+       - Si le Chrome 9280 n'est pas ouvert, le lancer avec la commande en tête du script, puis le refermer à la fin.
      - Le juge oublie souvent la couleur ou la matière de la collection : la faire porter au texte par un trou (« le ███-vert des reflets du colvert » pour le bleu canard), sans empiler les indices.
 4. **Publication** : `python -I _Scripts/tb_produit_du_jour.py publier <slug>`. La commande :
    - refuse un 2e produit le même jour, un brouillon non éligible ou une fiche en erreur ;

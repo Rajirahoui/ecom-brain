@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en simili cuir marron vintage (brun cognac vieilli, nuancé, aspect daim ciré) matelassé en carrés : coque d'une pièce assise-dossier (petit dossier évasé, sans accoudoirs), dos lisse, quatre pieds fins fuselés en métal noir mat, cadre repose-pieds carré noir, assise fixe à 65 cm, hauteur totale 88 cm, assise 39 x 35 cm, 39 x 45 cm au sol, lot de 4 à monter (Temu 608866557377722). PC, 06-12. Même modèle que le N115 : configuration reprise, matière réécrite. Décor D7 (carreaux ciment noir, blanc et gris, table haute en bois massif : le marron ressort). Références : 1 = galerie/03 (face), 2 = galerie/02 (quatre tabourets), 3 = galerie/05 (profil), 4 = galerie/04 (vraie vue de trois-quarts arrière), 5 = galerie/06 (cotes : 88, 39, 45), 6 = galerie/03 recadrée (matelassage, macro). Vrai dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool from the front on white: the exact shape of the quilted vintage-brown faux leather shell, the four slim black legs and the square black footrest frame. Image 2 = supplier picture of four of these stools: their proportions and the true colour. Image 3 = supplier picture of the same stool from the side.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from three-quarter back: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool upholstered in VINTAGE BROWN FAUX LEATHER: a warm cognac brown with a distressed, slightly mottled waxed look (lighter and darker patches like aged leather or waxed suede), matte to satin, like images 1 and 2. Not red, not orange, not black, not grey;\n- a ONE-PIECE upholstered shell: the seat curves up at the back into a LOW, slightly flared and gently reclined BACKREST (about 23 cm above the seat), a soft rectangle with rounded top corners whose sides wrap forward a little; NO armrests;\n- the front of the backrest and the seat are QUILTED in SQUARES by stitched seams (three columns of soft padded squares on the backrest, the same grid continuing on the seat), with a thin welt along the edges;\n- the back of the backrest is PLAIN smooth faux leather, without quilting;\n- four slim TAPERED matte BLACK steel legs, slightly splayed, with small black floor caps;\n- a SQUARE matte BLACK steel FOOTREST FRAME joining the four legs in their lower third.\nSeat height 65 cm, total height 88 cm, seat about 39 x 35 cm.\nNo gas lift, no central column, no wood, no chrome, no gold, no buttons, no handle, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the plain smooth back of the low backrest in the same vintage brown faux leather, without quilting, the back edge of the seat, the four slim black legs and the square black footrest frame.",
+ "fini": "Real photograph look: distressed vintage-brown faux leather with a soft waxed sheen and padded quilted squares, matte black powder-coated steel. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the quilted brown backrests and the seats face the camera",
+ "decor": "D7",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the tops of the low backrests stay well under the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the patterned tile backsplash just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The vintage-brown faux leather stands out clearly against the black, white and grey cement tiles and the white walls.",
+ "vues": {
+  "02-gauche": ", the quilted backrest curving out of the seat, the quilted seat, the four slim black legs and the square black footrest frame",
+  "02-droite": ": the whole quilted backrest and the front of the seat, the four slim black legs and the front bar of the footrest",
+  "06": ": the seat curving up into the low reclined backrest, the seat edge-on, only TWO slim black legs (the far legs hidden exactly behind them) and the side bar of the footrest",
+  "08": ": the quilted backrest centered above the seat, the four slim black legs symmetrical, the front bar of the black footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-simili-vintage",
+  "refs": [
+   "refs/6-fournisseur-matelassage.jpg",
+   "refs/1-fournisseur-face.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the quilted vintage-brown faux leather backrest seen closer. Image 2 = the stool. That is the exact material and colour to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the quilted squares of the backrest.\n\nCOMPOSITION\n- Two or three padded quilted squares fill the frame, seen slightly from the side so the padding between the stitched seams reads in soft relief, the thin welt of the edge at one side.\n- Macro lens, shallow depth of field: the central seam is sharp, the edges melt into blur. Soft directional light from the upper right, grazing the surface so the distressed waxed texture reads, with lighter worn patches and darker zones.\n\nTHE MATERIAL\n- Vintage brown faux leather, a warm cognac brown with a distressed, mottled waxed finish like aged leather; tone-on-tone stitching. NOT red, NOT orange, NOT black.\n\nRULES\nNo text, no logo, no label, no tag, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

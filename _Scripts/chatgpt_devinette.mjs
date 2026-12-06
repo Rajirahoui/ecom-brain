@@ -1,11 +1,14 @@
-// Jeu des devinettes (méthode de Raji, 15/11) : envoie chaque texte masqué à ChatGPT NON CONNECTÉ (aucune mémoire, aucun historique),
-// dans une NOUVELLE conversation par texte, sur un Chrome dédié (port 9280, profil ~/.claude/chrome-chatgpt-devinettes),
-// distinct des Chrome des autres sessions. Écrit <texte>.reponse.txt à côté ; un texte déjà répondu est sauté (reprise possible).
+// Jeu des devinettes (méthode de Raji, 15/11) : envoie chaque texte masqué à ChatGPT dans un CHAT ÉPHÉMÈRE « Non personnalisé »
+// (ni mémoire, ni instructions, ni historique — Raji, 2026-12-06), une NOUVELLE conversation par texte, sur un Chrome dédié
+// (port 9280, profil ~/.claude/chrome-chatgpt-devinettes), distinct des Chrome des autres sessions.
+// Le mode est vérifié avant CHAQUE envoi (chatgpt_devinette_mode.mjs) : sans cette garantie, rien n'est envoyé.
+// Écrit <texte>.reponse.txt à côté ; un texte déjà répondu est sauté (reprise possible).
 // Lancer le Chrome : chrome.exe --remote-debugging-port=9280 --user-data-dir=%USERPROFILE%\.claude\chrome-chatgpt-devinettes https://chatgpt.com/
 // usage : node _Scripts/chatgpt_devinette.mjs <fichier.txt>...
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync, unlinkSync } from 'fs';
 import { join } from 'path';
 import { homedir } from 'os';
+import { URL_CONVERSATION, estBoutonPersonnalisation, modeGaranti, attendre } from './chatgpt_devinette_mode.mjs';
 const PORT = Number(process.env.DEVINETTE_PORT || 9280);
 
 // VERROU : un seul robot par Chrome. Le 15/11, deux passages ont piloté le même onglet en parallèle
@@ -41,10 +44,11 @@ async function connecter(neuf = false) {
   return { cmd, ev, fermer: () => ws.close() };
 }
 
-// Compte connecté : DEVINETTE_TEMPORAIRE=1 → « Chat éphémère » + « Non personnalisé » (ni mémoire, ni instructions, ni historique),
+// Compte connecté : TOUJOURS « Chat éphémère » + « Non personnalisé » (ni mémoire, ni instructions, ni historique),
 // vérifié avant CHAQUE envoi ; sans cette garantie, rien n'est envoyé.
-const TEMPORAIRE = process.env.DEVINETTE_TEMPORAIRE === '1';
-const NON_PERSO = 'Ce chat ignorera la mémoire';
+const lireMode = c => c.ev(`(() => ({
+  ephemere: [...document.querySelectorAll('button')].some(x => /Désactiver le Chat éphémère/.test((x.getAttribute('aria-label') || '') + ' ' + x.innerText)),
+  banniere: (document.querySelector('main') || document.body).innerText.replace(/\\s+/g, ' ') }))()`);
 
 async function clicSouris(c, expr) {
   const pos = await c.ev(`(() => { const e = ${expr}; if (!e) return null; const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`);
@@ -55,23 +59,34 @@ async function clicSouris(c, expr) {
   return true;
 }
 
+const ITEM_NON_PERSO = `[...document.querySelectorAll('[role=menuitemradio]')].find(x => x.innerText.trim().startsWith('Non personnalisé'))`;
+// Rang (à partir de 1) du bouton « Personnalisation » dans la page, 0 s'il n'y est pas encore.
+const rangBoutonPerso = async c => (await c.ev(`[...document.querySelectorAll('button')].map(b => b.innerText)`)).findIndex(estBoutonPersonnalisation) + 1;
+
 async function garantirNonPersonnalise(c) {
   await c.ev(`(() => { const b = [...document.querySelectorAll('button')].find(x => x.textContent.trim() === 'Continuer'); if (b) b.click(); })()`);
-  await pause(400);
-  if (await c.ev(`document.body.innerText.includes('${NON_PERSO}')`)) return;
-  await clicSouris(c, `[...document.querySelectorAll('button')].find(x => /^Personnalisé/.test(x.textContent.trim()))`);
-  await clicSouris(c, `[...document.querySelectorAll('[role=menuitemradio],[role=menuitem],[role=option],div')].filter(x => x.innerText && x.innerText.trim().startsWith('Non personnalisé')).sort((a, b) => a.innerText.length - b.innerText.length)[0]`);
-  if (!(await c.ev(`document.body.innerText.includes('${NON_PERSO}')`))) throw new Error('mode « Non personnalisé » non garanti : rien envoyé');
+  // Mesuré le 2026-12-06 : le bouton arrive ~0,5 s après le champ de saisie, et son menu jusqu'à 1 s après le clic.
+  // Un délai fixe ratait la bascule : on attend chaque étape.
+  await attendre(() => rangBoutonPerso(c), { essais: 20 });
+  for (let essai = 0; essai < 2 && !modeGaranti(await lireMode(c)); essai++) {
+    const rang = await rangBoutonPerso(c);
+    if (!rang) break;
+    await clicSouris(c, `document.querySelectorAll('button')[${rang - 1}]`);
+    if (!(await attendre(() => c.ev(`!!(${ITEM_NON_PERSO})`), { essais: 8 }))) continue;
+    await clicSouris(c, ITEM_NON_PERSO);
+    await attendre(async () => modeGaranti(await lireMode(c)), { essais: 6 });
+  }
+  if (!modeGaranti(await lireMode(c))) throw new Error('chat éphémère « Non personnalisé » non garanti : rien envoyé');
 }
 
 async function deviner(c, texte) {
-  await c.cmd('Page.navigate', { url: TEMPORAIRE ? 'https://chatgpt.com/?temporary-chat=true' : 'https://chatgpt.com/' });   // conversation neuve
+  await c.cmd('Page.navigate', { url: URL_CONVERSATION });   // conversation neuve, éphémère
   let pret = false;
   for (let i = 0; i < 40 && !pret; i++) { await pause(500); pret = await c.ev(`!!document.querySelector('${SAISIE}')`).catch(() => false); }
   if (!pret) throw new Error('champ de saisie absent');
   await pause(800);
   await c.ev(`(() => { const b = [...document.querySelectorAll('button')].find(x => /Refuser les cookies/.test(x.textContent)); if (b) b.click(); })()`);
-  if (TEMPORAIRE) await garantirNonPersonnalise(c);
+  await garantirNonPersonnalise(c);
   await c.ev(`(() => { const el = document.querySelector('${SAISIE}'); el.focus(); if ('value' in el) el.value = ''; })()`);
   await c.cmd('Input.insertText', { text: texte });
   const colle = await c.ev(`(() => { const el = document.querySelector('${SAISIE}'); return (el.value ?? el.innerText ?? '').length; })()`);

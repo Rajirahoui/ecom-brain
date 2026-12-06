@@ -5,7 +5,7 @@
 // Textes relevés sur chatgpt.com le 2026-12-06 (compte connecté, interface française).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL_CONVERSATION, estBoutonPersonnalisation, modeGaranti } from './chatgpt_devinette_mode.mjs';
+import { URL_CONVERSATION, estBoutonPersonnalisation, modeGaranti, attendre } from './chatgpt_devinette_mode.mjs';
 
 const NON_PERSO = 'Personnalisation Chat éphémère Ce chat ignorera la mémoire, les plugins et les instructions personnalisées, et il n’apparaîtra pas dans votre historique Moyen';
 const PERSO = 'Personnalisation Chat éphémère Ce chat peut faire référence à la mémoire, aux plugins et aux instructions personnalisées, mais il n’apparaîtra pas dans votre historique Moyen';
@@ -48,4 +48,26 @@ test('les anciens libellés du bouton marchent encore', () => {
 
 test('les autres boutons de la page ne sont pas pris pour lui', () => {
   for (const t of ['Personnaliser ChatGPT', 'Désactiver le Chat éphémère', 'Nouveau chat', '']) assert.equal(estBoutonPersonnalisation(t), false, t);
+});
+
+// Le bouton « Personnalisation » apparaît ~0,5 s après le champ de saisie, et son menu jusqu'à 1 s après le clic
+// (mesuré le 2026-12-06) : un délai fixe de 700 ms ratait la bascule. On attend donc chaque étape.
+test('attendre rend la première valeur vraie, sans attendre la fin', async () => {
+  let n = 0;
+  const v = await attendre(async () => (++n >= 3 ? 'menu' : null), { essais: 10, pas: 1 });
+  assert.equal(v, 'menu');
+  assert.equal(n, 3);
+});
+
+test('attendre abandonne après le nombre d’essais et rend une valeur fausse', async () => {
+  let n = 0;
+  const v = await attendre(async () => { n++; return false; }, { essais: 4, pas: 1 });
+  assert.equal(v, false);
+  assert.equal(n, 4);
+});
+
+test('attendre traite une erreur passagère de la page comme « pas encore »', async () => {
+  let n = 0;
+  const v = await attendre(async () => { if (++n < 2) throw new Error('page en chargement'); return true; }, { essais: 5, pas: 1 });
+  assert.equal(v, true);
 });

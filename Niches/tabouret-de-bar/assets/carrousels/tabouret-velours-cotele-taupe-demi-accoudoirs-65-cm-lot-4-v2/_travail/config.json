@@ -1,0 +1,49 @@
+{
+ "_note": "Tabouret de bar en velours côtelé taupe (brun grisé moyen, grosses côtes) : coque enveloppante à demi-accoudoirs (côtes verticales sur le dossier, devant et derrière, qui suivent la courbe sur les accoudoirs), coussin d'assise séparé aux côtes transversales, quatre pieds fuselés en métal noir mat, cadre repose-pieds carré noir, assise fixe à 65 cm, hauteur totale 92 cm, 44 x 46 cm au sol, lot de 4 à monter (Temu 609210154753587). PC, 06-12. Même modèle que le B8 et le N137 : configuration reprise du N137, une seule couleur. Décor D18 (îlot blanc à plan en marbre noir veiné d'or : le taupe et le noir ressortent). Références (800 px) : 1 = galerie/03 (trois-quarts), 2 = galerie/02 (les quatre), 3 = galerie/04 (face), 4 = galerie/05 (trois-quarts arrière : vrai dos), 5 = galerie/06 (cotes : 92, 44 x 46), 6 = galerie/03 recadrée (côtes, macro). Vrai dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque et nom de modèle : jamais cités.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them, only the stools matter. Image 1 = supplier picture of the stool in a three-quarter view on white: the exact shape of the taupe corduroy shell with its half armrests, the seat cushion, the four slim black legs and the square black footrest. Image 2 = four of these stools: their proportions and the true colour. Image 3 = the same stool from the front.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from three-quarter back: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool with a padded BUCKET SHELL upholstered in TAUPE CORDUROY VELVET (a medium warm greyish brown, like images 1 and 2) with WIDE, well-marked RIBS; a backrest of medium height, a little wider at the top with softly rounded corners, curving around on both sides and sloping down into low HALF ARMRESTS that end at the front of the seat;\n- the ribs run VERTICALLY on the backrest, inside and outside, and follow the curve of the shell around the half armrests;\n- a separate padded SEAT CUSHION, almost rectangular with rounded corners, in the same corduroy, its ribs running from side to side, sitting inside the shell;\n- FOUR slim round MATTE BLACK metal legs, tapering toward the floor and splayed outward;\n- a SQUARE MATTE BLACK FOOTREST FRAME of slim tube joining the four legs, about one third of the way up.\nSeat height 65 cm, total height 92 cm, footprint about 44 x 46 cm. All four stools of the set are the SAME taupe colour.\nNo swivel, no gas lift, no central column, no wood, no gold, no chrome, no buttons, no tufting, no quilting, no piping in another colour, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the smooth rounded back of the taupe corduroy shell, a little wider at the top, its ribs running vertically, the outer sides of the half armrests curving forward, the four black legs and the square black footrest.",
+ "fini": "Real photograph look: soft taupe corduroy velvet with wide ribs catching the light, slightly darker in the grooves, matte black powder-coated metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the corduroy shells, the half armrests and the seat cushions face the camera",
+ "decor": "D18",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top of each backrest stays about level with the worktop edge, just under it",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the black marble backsplash just above the back worktop, on the left",
+ "lumiere": "RIGHT",
+ "contraste": "The taupe corduroy and the black legs stand out clearly against the matte white island, the white cabinets and the pale limestone floor.",
+ "vues": {
+  "02-gauche": ", the velvet shell curving into its half armrest, the seat cushion, the four slim black legs and the square black footrest frame",
+  "02-droite": ": the whole front of the shell, both half armrests and the seat cushion, the four slim black legs and the front bar of the footrest",
+  "06": ": the shell seen from the side, the backrest rising at the back and the half armrest sloping down toward the front, the seat cushion edge-on, only TWO slim black legs (the far legs hidden exactly behind them) and the side bar of the footrest",
+  "08": ": the front of the shell, both half armrests and the seat cushion centered, the four slim black legs symmetrical, the front bar of the black footrest"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours-cotele",
+  "refs": [
+   "refs/6-fournisseur-cotele.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the taupe corduroy shell and seat cushion seen closer. Image 2 = the stool. That is the exact material and colour to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the corduroy where the half armrest meets the seat cushion.\n\nCOMPOSITION\n- The softly rounded front edge of the seat cushion crosses the lower part of the frame, its ribs running from side to side; above and on one side, the inside of the half armrest rises, its ribs following its curve.\n- Macro lens, shallow depth of field: the cushion edge is sharp, the rest melts into blur. Soft directional light from the upper right, grazing the ribs so their relief and the soft pile read, the grooves slightly darker.\n\nTHE MATERIAL\n- TAUPE corduroy velvet, a medium warm greyish brown, with wide well-marked ribs. NOT leather, NOT linen, NOT grey, NOT beige.\n\nRULES\nNo text, no logo, no label, no tag, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

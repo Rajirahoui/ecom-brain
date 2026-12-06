@@ -11,3 +11,15 @@ export function modeGaranti({ ephemere, banniere } = {}) {
   const t = String(banniere || '');
   return ephemere === true && t.includes('Ce chat ignorera la mémoire') && t.includes('apparaîtra pas dans votre historique');
 }
+
+// Réessaie fn() toutes les `pas` ms jusqu'à une valeur vraie (rendue telle quelle), au plus `essais` fois.
+// Une erreur (page en chargement) compte comme « pas encore ». Rend la dernière valeur fausse sinon.
+export async function attendre(fn, { essais = 20, pas = 500 } = {}) {
+  let v = false;
+  for (let i = 0; i < essais; i++) {
+    try { v = await fn(); } catch { v = false; }
+    if (v) return v;
+    if (i < essais - 1) await new Promise(r => setTimeout(r, pas));
+  }
+  return v;
+}

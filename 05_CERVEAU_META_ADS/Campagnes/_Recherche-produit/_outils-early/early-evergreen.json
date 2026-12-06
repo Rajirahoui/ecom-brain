@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T11:35",
+ "maj": "2026-12-06T13:00",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -314,6 +314,66 @@
    "total": 47,
    "cursor": null,
    "note": "FINI : 47 boutiques en 1 page (8 deja vues, 39 neuves : 1 en file Meta, journalit.nl ; 38 ecartees) ; 06/12 11h35 ; C3b fini sur les 7 pays et les 5 tranches"
+  },
+  "C4-SPORT-60": {
+   "pages_lues": 1,
+   "total": 31,
+   "cursor": null,
+   "note": "FINI : 31 boutiques en 1 page, toutes deja vues (C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 80 identifiants de Sports & Outdoors, minActiveAds 60, sans pays) ; 06/12 11h40"
+  },
+  "C4-MAISON-60": {
+   "pages_lues": 4,
+   "total": 175,
+   "cursor": null,
+   "note": "FINI : 175 boutiques en 4 pages (21 neuves : 11 en file Meta, 10 ecartees ; p2 1 neuve ecartee ; p3-p4 toutes deja vues) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 55 identifiants de Home & Garden, minActiveAds 60, sans pays ; 06/12 12h05"
+  },
+  "C4-ANIMAUX-60": {
+   "pages_lues": 1,
+   "total": 31,
+   "cursor": null,
+   "note": "FINI : 31 boutiques en 1 page (28 deja vues, 3 neuves : 1 en file Meta, 2 ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 14 identifiants de Pet Supplies, minActiveAds 60, sans pays ; 06/12 12h10"
+  },
+  "C4-AUTO-60": {
+   "pages_lues": 1,
+   "total": 23,
+   "cursor": null,
+   "note": "FINI : 23 boutiques en 1 page (20 deja vues, 3 neuves toutes en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 99 identifiants d'Automotive, minActiveAds 60, sans pays ; 06/12 12h15"
+  },
+  "C4-TECH-60": {
+   "pages_lues": 1,
+   "total": 38,
+   "cursor": null,
+   "note": "FINI : 38 boutiques en 1 page (19 deja vues, 19 neuves : 9 en file Meta, 10 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 63 identifiants d'Electronics & Tech, minActiveAds 60, sans pays ; 06/12 12h20"
+  },
+  "C4-VOYAGE-60": {
+   "pages_lues": 1,
+   "total": 8,
+   "cursor": null,
+   "note": "FINI : 8 boutiques en 1 page (6 deja vues, 2 neuves : 1 en file Meta, 1 ecartee sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 42 identifiants de Travel & Luggage, minActiveAds 60, sans pays ; 06/12 12h25"
+  },
+  "C4-PRO-60": {
+   "pages_lues": 2,
+   "total": 77,
+   "cursor": null,
+   "note": "FINI : 77 boutiques en 2 pages (13 neuves : 2 en file Meta, 11 ecartees sur le produit ; p2 = 29, 4 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 93 identifiants de Business & Industrial, minActiveAds 60, sans pays ; 06/12 12h35"
+  },
+  "C4-ARTS-60": {
+   "pages_lues": 2,
+   "total": 79,
+   "cursor": null,
+   "note": "FINI : 79 boutiques en 2 pages (20 neuves : 3 en file Meta, 17 ecartees ; p2 = 31, 8 neuves : 1 en file Meta, 7 ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 67 identifiants d'Arts & Hobbies, minActiveAds 60, sans pays ; 06/12 12h45"
+  },
+  "C4-ALIM-60": {
+   "pages_lues": 2,
+   "total": 56,
+   "cursor": null,
+   "note": "FINI : 56 boutiques en 2 pages (23 neuves : 1 en file Meta, 22 ecartees sur le produit ; p2 = 8, 4 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 52 identifiants de Food & Drink, minActiveAds 60, sans pays ; 06/12 12h55"
+  },
+  "C4-AUTRE-60": {
+   "pages_lues": 1,
+   "total": 112,
+   "cursor": "v1.48.mZTSNDQ6bC8JHFLlGhy5vkqck9oWaUCLiTadaVVwnPE.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkyNTk3ODgxMDAwLCI0ZGQ5Yjk3ZS1mZThmLTQyYjUtYjQ0MC02OTIzMzVkNDZkMDciXX0",
+   "note": "page 1 lue (48 : 38 deja vues, 10 neuves : 4 en file Meta, 6 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants d'Other, minActiveAds 60, sans pays ; 06/12 13h00"
   }
  },
  "boutiques": {
@@ -1094,29 +1154,44 @@
    "passe": "E4-sport"
   },
   "rotaro.fr": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "raison": "0 pub TT",
-   "passe": "E4-sport"
+   "passe": "E4-sport",
+   "pubs_tt": "non",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 pub TT), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "kriisikauppa.fi": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "raison": "0 pub TT (reseau kriskompaniet)",
-   "passe": "E4-sport"
+   "passe": "E4-sport",
+   "pubs_tt": "non",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 pub TT (reseau kriskompaniet)), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "floatfoot.com": {
-   "statut": "trop-jeune",
+   "statut": "a-surveiller",
    "raison": "boutique creee le 14/11 (soccer trainer)",
-   "passe": "E4-sport"
+   "passe": "E4-sport",
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 11h55 : classee « trop jeune » sur la seule date de creation TT, sans lecture Meta -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 12h02, Chrome 9340) : 65 resultats, 55 lus, page « Float Foot » seule : 1re pub le 23/11, 16 coupees de novembre puis 39 actives toutes du 03/12 ; vers les fiches « indoor soccer trainer » (FR/UK) -> pas encore d'active de plus d'1 mois : revoir le 03/01 ; ⚠️ verifier que ce n'est pas un jouet (ballon d'interieur)",
+   "revue": "2027-01-03"
   },
   "varmeberedd.se": {
-   "statut": "trop-jeune",
+   "statut": "ecarte-meta",
    "raison": "boutique creee le 19/11",
-   "passe": "E4-sport"
+   "passe": "E4-sport",
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 11h55 : classee « trop jeune » sur la seule date de creation TT, sans lecture Meta -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 12h02, Chrome 9340) : 44 resultats, 44 lus, page « Linneas Smarta Fynd » seule : 44 coupees depuis le 22/11, 0 active ; toutes vers la fiche « varmeberedd » -> ECARTEE : aucune active"
   },
   "soriasurvive.shop": {
-   "statut": "trop-jeune",
+   "statut": "a-surveiller",
    "raison": "boutique creee le 18/11 (kit de survie)",
-   "passe": "E4-sport"
+   "passe": "E4-sport",
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 11h55 : classee « trop jeune » sur la seule date de creation TT, sans lecture Meta -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 12h03, Chrome 9340) : 66 resultats, 66 lus, page « Trysoria » seule : 66 actives (1re le 18/11 : 57 de novembre, 9 de decembre), 0 coupee ; vers les fiches « hunting », « survival », « music » -> pas encore d'active de plus d'1 mois : revoir le 18/12 ; ⚠️ niche survie",
+   "revue": "2026-12-18"
   },
   "gripium.co": {
    "statut": "valide",
@@ -1913,9 +1988,12 @@
    "passe": "E3-maison-p3"
   },
   "tryotin.store": {
-   "statut": "ecarte-produit",
+   "statut": "valide",
    "raison": "7 pubs",
-   "passe": "E3-maison-p3"
+   "passe": "E3-maison-p3",
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (7 pubs), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 12h15, Chrome 9340) : 73 resultats, 72 lus ; page-advertorial « Richard Whitmore » 71 + « Natalie Brooks » 1 : 72 actives, 0 coupee ; 1re pub le 04/11 (fiche creee le 30/10), les autres depuis le 11/11 ; vers la landing GemPages de la boutique (70) et la fiche du parafoudre (14) -> VALIDE ⚠️ (1 seule active de plus d'1 mois ; niche camping-car ; meme produit que shopelvano.com et surgeguard.store)"
   },
   "getoakandember.com": {
    "statut": "ecarte-produit",
@@ -1928,9 +2006,11 @@
    "passe": "E3-maison-p3"
   },
   "kinvona.com": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "raison": "0 pub TT",
-   "passe": "E3-maison-p3"
+   "passe": "E3-maison-p3",
+   "pubs_tt": "non",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 pub TT), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "papfresh.com": {
    "statut": "ecarte-produit",
@@ -2199,9 +2279,11 @@
    "passe": "E3-maison-p4"
   },
   "limpiadeluxe.es": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "raison": "0 pub TT",
-   "passe": "E3-maison-p4"
+   "passe": "E3-maison-p4",
+   "pubs_tt": "non",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 pub TT), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "trylumora.us": {
    "statut": "ecarte-produit",
@@ -2406,9 +2488,11 @@
    "passe": "E3-maison-p5"
   },
   "vitrez-cz.com": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "raison": "0 pub TT",
-   "passe": "E3-maison-p5"
+   "passe": "E3-maison-p5",
+   "pubs_tt": "non",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 pub TT), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "bryn-oficial.online": {
    "statut": "ecarte-produit",
@@ -2511,9 +2595,12 @@
    "passe": "E3-maison-p5"
   },
   "belveroe.com": {
-   "statut": "ecarte-produit",
+   "statut": "ecarte-meta",
    "raison": "creee le 05/11",
-   "passe": "E3-maison-p5"
+   "passe": "E3-maison-p5",
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (creee le 05/11), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 12h17, Chrome 9340) : 41 resultats, 41 lus ; page « Belveroe » 40 actives depuis le 07/11 (1 jour apres J-30), 0 coupee (la seule coupee, 21/05, vient d'un autre annonceur, « Ok Sigma Trani ») ; vers 4 produits sans lien : jouet « Puppop », console retro, batterie de survie, kit d'huile pour cheveux -> ECARTEE : generaliste (jouet, console, beaute), aucune active de plus d'1 mois"
   },
   "solfaus.com": {
    "statut": "ecarte-produit",
@@ -2689,9 +2776,11 @@
    "meta": "META SEUL (05/12 21h30) : 9 actives, toutes depuis le 01/12, page « Pets Mas » seule, vers petsmascr.com/products/catbite-pack-de-stick ; toutes = 9 -> 0 inactive ; 1re pub 01/12 : trop jeune -> revoir le 31/12"
   },
   "shoppypaws.com": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "raison": "0 pub active dans TT",
-   "passe": "E3-animaux-p1"
+   "passe": "E3-animaux-p1",
+   "pubs_tt": "non",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 pub active dans TT), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "en.purrbite.com": {
    "statut": "ecarte-meta",
@@ -2860,10 +2949,13 @@
    "passe": "E1 p3"
   },
   "taskpixel.com": {
-   "statut": "trop-jeune",
+   "statut": "ecarte-meta",
    "raison": "boutique créée le 06/11",
    "passe": "E1 p3",
-   "revue": null
+   "revue": null,
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 11h55 : classee « trop jeune » sur la seule date de creation TT, sans lecture Meta -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 11h56, Chrome 9340) : 1 800 resultats, 80 lus, pages « Taskpixel » / « Taskpixel/el » / « Taskpixel.DD » : 1re pub le 10/11, 77 coupees (nov. 69, dec. 8) pour 3 actives (30/11) ; liens vers ~70 produits sans lien (leurre de peche, lunettes, cric, masque, recettes Jesus...) -> ECARTEE : generaliste, coupees >> 3 x actives"
   },
   "trydentora.com": {
    "statut": "ecarte-produit",
@@ -2883,10 +2975,13 @@
    "passe": "E1 p3"
   },
   "elvtrek.com": {
-   "statut": "trop-jeune",
+   "statut": "ecarte-meta",
    "raison": "boutique créée le 24/11",
    "passe": "E1 p3",
-   "revue": null
+   "revue": null,
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 11h55 : classee « trop jeune » sur la seule date de creation TT, sans lecture Meta -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 11h57, Chrome 9340) : 570 resultats, 80 lus, 6 pages « Elvtrek… » : 80 actives toutes du 01/12, 0 coupee lue ; liens vers ~50 produits sans lien en norvegien (spray anti-mousse, veste pour chien, montre enfant, pyjama...) -> ECARTEE : generaliste, aucune active de plus d'1 mois"
   },
   "fervorheart.com": {
    "statut": "ecarte-produit",
@@ -2967,16 +3062,22 @@
    "passe": "E1 p3"
   },
   "kalvrox.com": {
-   "statut": "trop-jeune",
+   "statut": "ecarte-meta",
    "raison": "boutique créée le 24/11",
    "passe": "E1 p3",
-   "revue": null
+   "revue": null,
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 11h55 : classee « trop jeune » sur la seule date de creation TT, sans lecture Meta -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 11h57, Chrome 9340) : 660 resultats, 80 lus, 6 pages « Kalvrox… » : 1re pub le 27/11, 41 coupees pour 39 actives (toutes 27/11-01/12) ; liens vers ~55 produits sans lien en suedois -> ECARTEE : generaliste, aucune active de plus d'1 mois"
   },
   "acawel.com": {
-   "statut": "trop-jeune",
+   "statut": "a-surveiller",
    "raison": "ustensiles en acacia, SG, 64,99 SGD — boutique créée le 16/11",
    "passe": "E1 p3",
-   "revue": "2026-12-20"
+   "revue": "2027-01-05",
+   "pubs_tt": "oui",
+   "remise_en_file": "06/12 11h55 : classee « trop jeune » sur la seule date de creation TT, sans lecture Meta -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 11h57, Chrome 9340) : 7 resultats, 7 lus ; seules pubs vers acawel.com = page « Singapore Wellness Circle », 5 actives du 05/12 vers un article de blog (« 7 reasons never cook with anything but [acacia] ») ; 1 coupee du 21/11 (Happy-reels) et 1 active « La Truffe Epicerie Fine » sans lien -> pas encore d'active de plus d'1 mois : revoir le 05/01 ; meme produit que auscur / curzeal / kurnat / curmaya / curpura (valides)"
   },
   "survivalyard.com": {
    "statut": "ecarte-produit",
@@ -10551,10 +10652,11 @@
    "raison": "complement pour les yeux : complements"
   },
   "zyrix.us": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "passe": "C3a-US-10",
    "pubs_tt": "non",
-   "raison": "0 produit et 0 pub dans TT"
+   "raison": "0 produit et 0 pub dans TT",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 produit et 0 pub dans TT), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "ora-organics.com": {
    "statut": "ecarte-produit",
@@ -12436,10 +12538,11 @@
    "raison": "0 produit dans TT : illisible"
   },
   "thecookwaresociety.com": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "passe": "C3a-US-1",
    "pubs_tt": "non",
-   "raison": "0 produit et 0 pub dans TT : illisible"
+   "raison": "0 produit et 0 pub dans TT : illisible",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 produit et 0 pub dans TT : illisible), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "participation-trophy-brewing.myshopify.com": {
    "statut": "ecarte-produit",
@@ -12607,10 +12710,11 @@
    "raison": "photos d'equipe, classeurs : service, papeterie"
   },
   "free.22method.net": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "passe": "C3a-US-1",
    "pubs_tt": "non",
-   "raison": "0 produit et 0 pub dans TT : illisible"
+   "raison": "0 produit et 0 pub dans TT : illisible",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 produit et 0 pub dans TT : illisible), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "pearlandco.store": {
    "statut": "ecarte-produit",
@@ -12727,10 +12831,12 @@
    "raison": "impression de cartes de visite et flyers : personnalise, service"
   },
   "onemartly.com": {
-   "statut": "ecarte-produit",
+   "statut": "ecarte-meta",
    "passe": "C3a-US-1",
    "pubs_tt": "oui",
-   "raison": "0 produit dans TT, products.json illisible (76 pubs selon TT)"
+   "raison": "0 produit dans TT, products.json illisible (76 pubs selon TT)",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 produit dans TT, products.json illisible (76 pubs selon TT)), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)",
+   "meta": "META SEUL (06/12 12h16, Chrome 9340) : 42 000 resultats, 80 lus ; ~25 pages differentes (« Joyfullygo », « Brightedup… », « Dazzleiod », « Moverelieve »…) : 79 coupees depuis le 29/07 pour 1 active (23/09) ; vers des dizaines de produits sans lien (figurine de Jesus, t-shirt de Noel, piege a insectes solaire, presse-agrumes, chariot de courses…) -> ECARTEE : generaliste, trop ancienne, coupees >> 3 x actives"
   },
   "nfdcdrops.com": {
    "statut": "ecarte-produit",
@@ -12954,10 +13060,11 @@
    "raison": "packs de reponses impulsionnelles pour guitare : numerique"
   },
   "juiceedit.com": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "passe": "C3a-US-1",
    "pubs_tt": "non",
-   "raison": "0 produit et 0 pub dans TT : illisible"
+   "raison": "0 produit et 0 pub dans TT : illisible",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 produit et 0 pub dans TT : illisible), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "getfreon.com": {
    "statut": "ecarte-produit",
@@ -13080,10 +13187,11 @@
    "raison": "spray buccal, gratte-langue, fil dentaire : hygiene"
   },
   "themedaid.com": {
-   "statut": "ecarte-produit",
+   "statut": "a-valider-meta",
    "passe": "C3a-US-1",
    "pubs_tt": "non",
-   "raison": "0 produit et 0 pub dans TT : illisible"
+   "raison": "0 produit et 0 pub dans TT : illisible",
+   "remise_en_file": "06/12 12h15 : ecartee le 05/12 sur une donnee TT seule (0 produit et 0 pub dans TT : illisible), sans raison produit -> remise en file Meta (Raji : TT ne valide ni n'ecarte rien)"
   },
   "beastvillagemealprep.com": {
    "statut": "ecarte-produit",
@@ -14163,29 +14271,33 @@
    "meta": "META SEUL (06/12 11h31, Chrome 9340) : 25 resultats, 25 lus, page « L'ecrin Francais » seule : 1re pub le 17/06 (avant J-90), 16 coupees (juin 1, aout 4, nov. 10, dec. 1) pour 9 actives toutes de decembre (04/12 et 05/12) ; vers l'ecrin de voyage, l'ecrin tube et les ecrins de montre -> ECARTEE : trop ancienne, aucune active de plus d'1 mois"
   },
   "pawfresh.be": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3a-FR-1",
    "pubs_tt": "oui",
    "produit": "gilet rafraichissant pour chien 29,90, gourde de balade, ramasse-crottes, nettoyeur de pattes (4 fiches), BE/FR ; ⚠️ boutique mixte, gilet = ete",
-   "meta_partiel": "lecture figee le 06/12 entre 11h31 et 11h34 (4e page de la passe ; script coupe par le timeout de 300 s, aucune donnee ecrite, page non comptee) : a relire en tete de la prochaine passe"
+   "meta_partiel": "lecture figee le 06/12 entre 11h31 et 11h34 (4e page de la passe ; script coupe par le timeout de 300 s, aucune donnee ecrite, page non comptee) : a relire en tete de la prochaine passe",
+   "meta": "META SEUL (06/12 11h51, Chrome 9340) : 110 resultats, 67 lus, mais « PawFresh » est un nom courant : 15 pages differentes (pawfresh.sg, pawfresh.net, paw-fresh.cz, kattlandet.se, pages de faux veterinaires...). Une seule pub vers pawfresh.be : page « Pawfresh », active depuis le 25/11, vers la fiche du gilet rafraichissant pour chien -> ECARTEE : aucune active de plus d'1 mois et produit d'ete (gilet rafraichissant), hors evergreen"
   },
   "ridelink.fr": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3a-FR-1",
    "pubs_tt": "oui",
-   "produit": "intercom Bluetooth pour casque de moto 79,90 a 99,90 EUR + coussin en gel, support de telephone (7 fiches), FR ; ⚠️ moto, printemps"
+   "produit": "intercom Bluetooth pour casque de moto 79,90 a 99,90 EUR + coussin en gel, support de telephone (7 fiches), FR ; ⚠️ moto, printemps",
+   "meta": "META SEUL (06/12 11h52, Chrome 9340) : 120 resultats, 80 lus ; pages « RideLink » 67 + « VoxRider » 13 : 1re pub le 09/05, 78 coupees (mai a nov.) pour 2 actives (17/11 et 25/11) ; vers l'intercom et le coussin moto -> ECARTEE : trop ancienne, coupees >> 3 x actives"
   },
   "getringo.fr": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3a-FR-1",
    "pubs_tt": "oui",
-   "produit": "gourde isotherme « Ringo Pro » 710 ml 49,99 EUR + housses (13 fiches), FR"
+   "produit": "gourde isotherme « Ringo Pro » 710 ml 49,99 EUR + housses (13 fiches), FR",
+   "meta": "META SEUL (06/12 11h52, Chrome 9340) : 38 resultats, 29 lus, page « Get Ringo Europe » seule : 1re pub le 04/11, 26 coupees en novembre pour 3 actives (23/11, 01/12 x2) ; vers la gourde Ringo Pro, une page Black Friday et une page cadeau de Noel -> ECARTEE : coupees ~9 x actives, aucune active d'avant le 06/11"
   },
   "thetrendmart.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3a-FR-1",
    "pubs_tt": "oui",
-   "produit": "nettoyeur vapeur a main « Steamira » 69,99 a 89,99 + accessoires offerts (13 fiches), FR"
+   "produit": "nettoyeur vapeur a main « Steamira » 69,99 a 89,99 + accessoires offerts (13 fiches), FR",
+   "meta": "META SEUL (06/12 11h53, Chrome 9340) : 10 resultats, 10 lus, page « FIRO Home & Garden » : 10 coupees de mai, 0 active ; vers le nettoyeur vapeur et un deboucheur -> ECARTEE : aucune active"
   },
   "epic-trace.fr": {
    "statut": "ecarte-produit",
@@ -14320,28 +14432,36 @@
    "raison": "bieres : alcool"
   },
   "evmat.nl": {
-   "statut": "a-valider-meta",
+   "statut": "a-surveiller",
    "passe": "C3a-NL-1",
    "pubs_tt": "oui",
-   "produit": "tapis antiderapant pour cable de recharge de voiture electrique « EVmat » (78,79 EUR) + accessoires de recharge (support mural, sangle) ; boutique creee le 03/05/2026 ; ⚠️ niche VE, marche NL"
+   "produit": "tapis antiderapant pour cable de recharge de voiture electrique « EVmat » (78,79 EUR) + accessoires de recharge (support mural, sangle) ; boutique creee le 03/05/2026 ; ⚠️ niche VE, marche NL",
+   "meta": "META SEUL (06/12 12h03, Chrome 9340) : 5 resultats, 4 lus, page « EV Mat » seule : 1re pub le 11/11, 3 coupees pour 1 active (23/11) ; vers la fiche « kabelmat » (tapis pour cable de recharge) -> pas encore d'active de plus d'1 mois : revoir le 23/12 ; ⚠️ niche VE, tres petit volume de pubs",
+   "revue": "2026-12-23"
   },
   "thechronos1907.com": {
-   "statut": "a-valider-meta",
+   "statut": "a-surveiller",
    "passe": "C3b-US-60",
    "pubs_tt": "oui",
-   "produit": "remontoirs, rouleaux et etuis pour montres 19,90 a 239,90 USD (258 produits) ; boutique creee le 25/07/2026 ; ⚠️ accessoire proche de la mode, souvent offert, catalogue large"
+   "produit": "remontoirs, rouleaux et etuis pour montres 19,90 a 239,90 USD (258 produits) ; boutique creee le 25/07/2026 ; ⚠️ accessoire proche de la mode, souvent offert, catalogue large",
+   "meta": "META SEUL (06/12 12h08, Chrome 9340) : 230 resultats, 85 lus, page « The Chronos 1907 » seule : 1re pub lue le 23/11, 25 coupees pour 60 actives (novembre et decembre) ; vers le remontoir « Cosmos Orb », les bracelets Apple Watch et les coffrets -> pas encore d'active de plus d'1 mois : revoir le 23/12 ; ⚠️ catalogue de 258 fiches, souvent offert",
+   "revue": "2026-12-23"
   },
   "harutani.com": {
-   "statut": "a-valider-meta",
+   "statut": "a-surveiller",
    "passe": "C3b-US-60",
    "pubs_tt": "oui",
-   "produit": "couteaux de chef japonais 64,95 a 114,95 USD (168 produits) ; boutique creee le 14/07/2026 ; ⚠️ souvent offert, catalogue large"
+   "produit": "couteaux de chef japonais 64,95 a 114,95 USD (168 produits) ; boutique creee le 14/07/2026 ; ⚠️ souvent offert, catalogue large",
+   "meta": "META SEUL (06/12 12h08, Chrome 9340) : 420 resultats, 79 lus ; page « Harutani » 78 actives depuis le 21/11 (+ 1 coupee du 13/10 sur une page « Haratumi ») ; vers les collections de couteaux japonais -> pas encore d'active de plus d'1 mois : revoir le 21/12 ; ⚠️ souvent offert, catalogue de 168 fiches",
+   "revue": "2026-12-21"
   },
   "claraowen.com": {
-   "statut": "a-valider-meta",
+   "statut": "a-surveiller",
    "passe": "C3b-US-60",
    "pubs_tt": "oui",
-   "produit": "paniers a linge illustres (chats, foret) 49,95 USD (330 produits) ; boutique creee le 07/07/2026 ; ⚠️ catalogue de motifs"
+   "produit": "paniers a linge illustres (chats, foret) 49,95 USD (330 produits) ; boutique creee le 07/07/2026 ; ⚠️ catalogue de motifs",
+   "meta": "META SEUL (06/12 12h09, Chrome 9340) : 580 resultats, 79 lus ; pages « Clara & Owen » 54 + « Megan Hayes » 23 + « Peggy Lawson » 2 (lettres-advertoriaux) : 77 actives depuis le 16/11, 2 coupees ; vers la collection des paniers a linge illustres -> pas encore d'active de plus d'1 mois : revoir le 16/12",
+   "revue": "2026-12-16"
   },
   "myongift.com": {
    "statut": "ecarte-produit",
@@ -14902,16 +15022,19 @@
    "raison": "generaliste"
   },
   "pounceco.com": {
-   "statut": "a-valider-meta",
+   "statut": "a-surveiller",
    "passe": "C3b-US-60",
    "pubs_tt": "oui",
-   "produit": "« NailNest » : nid tapisse de papier de verre ou le chat se lime les griffes en jouant 34,99 a 49,99 USD + recharges de papier, balles (fiches lues) ; boutique creee le 20/05/2026 ; animaux"
+   "produit": "« NailNest » : nid tapisse de papier de verre ou le chat se lime les griffes en jouant 34,99 a 49,99 USD + recharges de papier, balles (fiches lues) ; boutique creee le 20/05/2026 ; animaux",
+   "meta": "META SEUL (06/12 12h09, Chrome 9340) : 740 resultats, 85 lus, page « PounceCo » seule : 85 actives, 1re le 07/11 (1 jour apres J-30), 0 coupee ; vers l'offre « NailNest » et des pages de vente -> l'active du 07/11 aura 1 mois le 07/12 : revoir le 07/12",
+   "revue": "2026-12-07"
   },
   "pleene.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-60",
    "pubs_tt": "oui",
-   "produit": "couette sans housse lavable en machine « EasyRest » 74,99 GBP + drap-housse zippe « ZipSheet » 59,99, oreiller (fiches lues) ; boutique creee le 23/05/2026, GB ; literie"
+   "produit": "couette sans housse lavable en machine « EasyRest » 74,99 GBP + drap-housse zippe « ZipSheet » 59,99, oreiller (fiches lues) ; boutique creee le 23/05/2026, GB ; literie",
+   "meta": "META SEUL (06/12 12h11, Chrome 9340) : 1 300 resultats, 86 lus ; page « Pleene » 82 (+ « Land & Fritid » 4) : 1re pub le 02/06, 83 coupees (juin a nov.) pour 3 actives (24/10, 17/11 x2) ; vers la couette « EasyRest » -> ECARTEE : trop ancienne, coupees >> 3 x actives"
   },
   "golfyellowhammer.com": {
    "statut": "ecarte-produit",
@@ -15190,16 +15313,18 @@
    "raison": "bijoux"
   },
   "thyrakitchen.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-60",
    "pubs_tt": "oui",
-   "produit": "poeles en titane pur martele 169,95 a 189,95 USD + couvercle, e-books ; boutique creee le 24/04/2026 ; meme famille que rentitan et reinhofkitchen"
+   "produit": "poeles en titane pur martele 169,95 a 189,95 USD + couvercle, e-books ; boutique creee le 24/04/2026 ; meme famille que rentitan et reinhofkitchen",
+   "meta": "META SEUL (06/12 12h11, Chrome 9340) : 450 resultats, 87 lus ; pages « ThyraKitchen » 45 + advertoriaux « Healthy Kitchen Report » 29, « Best kitchen finds daily » 11, « David Walker » 2 : 1re pub le 23/06, 66 coupees pour 21 actives (depuis le 03/10) ; vers la poele en titane martele -> ECARTEE : trop ancienne (juin), coupees > 3 x actives"
   },
   "longwellco.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-60",
    "pubs_tt": "oui",
-   "produit": "poele en titane martelee a la main 59,95 GBP (lot de 3 a 199,95) + couvercle, e-book ; boutique creee le 09/04/2026, GB ; meme famille que rentitan"
+   "produit": "poele en titane martelee a la main 59,95 GBP (lot de 3 a 199,95) + couvercle, e-book ; boutique creee le 09/04/2026, GB ; meme famille que rentitan",
+   "meta": "META SEUL (06/12 12h12, Chrome 9340) : 4 800 resultats, 82 lus ; pages « Longwell & Co. » 42 + « Chef James Harrington » 34 + 2 autres : 1re pub le 15/06, 29 coupees pour 53 actives (depuis le 04/08) ; vers la poele en titane et des pages d'offre -> ECARTEE : trop ancienne (juin, actives depuis aout) ; gagnant installe, pas Early"
   },
   "mrorea.com": {
    "statut": "ecarte-produit",
@@ -15550,16 +15675,19 @@
    "raison": "vetements : mode"
   },
   "trivelle.store": {
-   "statut": "a-valider-meta",
+   "statut": "a-surveiller",
    "passe": "C3b-US-20",
    "pubs_tt": "oui",
-   "produit": "egouttoir a vaisselle en pierre absorbante 69,99 USD, porte-savon d'evier, tapis de robinet, dessous-de-verre, egouttoir bambou, sets cuisine et salle de bain 109,98 a 211,40 (23 fiches), US ; cuisine"
+   "produit": "egouttoir a vaisselle en pierre absorbante 69,99 USD, porte-savon d'evier, tapis de robinet, dessous-de-verre, egouttoir bambou, sets cuisine et salle de bain 109,98 a 211,40 (23 fiches), US ; cuisine",
+   "meta": "META SEUL (06/12 12h12, Chrome 9340) : 33 resultats, 32 lus ; page « Trivelle » 28 actives depuis le 25/11, 0 coupee (les 4 coupees viennent d'autres annonceurs) ; vers le « signature kitchen set » et le « stone bathroom ritual » (pierre absorbante) -> pas encore d'active de plus d'1 mois : revoir le 25/12",
+   "revue": "2026-12-25"
   },
   "shirosuki.com": {
-   "statut": "a-valider-meta",
+   "statut": "valide",
    "passe": "C3b-US-20",
    "pubs_tt": "oui",
-   "produit": "couteaux de cuisine japonais 54,95 a 109,95 USD (Kiritsuke, Gyuto, Petty, set de couteaux ; 174 fiches selon TT, products.json injoignable), US ; ⚠️ souvent offert"
+   "produit": "couteaux de cuisine japonais 54,95 a 109,95 USD (Kiritsuke, Gyuto, Petty, set de couteaux ; 174 fiches selon TT, products.json injoignable), US ; ⚠️ souvent offert",
+   "meta": "META SEUL (06/12 12h17, Chrome 9340) : 59 resultats, 59 lus ; page « Shirosuki » 58 actives lancees des le 29/10, 0 coupee ; + 1 active de la page « Harutani » (21/11) ; vers la collection « Shirosuki Master Series » -> VALIDE ⚠️ (souvent offert ; meme equipe que harutani.com, a surveiller)"
   },
   "homwarmer.com": {
    "statut": "ecarte-produit",
@@ -16414,10 +16542,11 @@
    "raison": "generaliste"
   },
   "vokshus.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-20",
    "pubs_tt": "oui",
-   "produit": "sac a pain en cire d'abeille « Bivoks » 299 NOK + emballages a la cire, sacs, lots 629 a 999 NOK (30 fiches lues), NO ; cuisine ; ⚠️ lots de Noel en ce moment"
+   "produit": "sac a pain en cire d'abeille « Bivoks » 299 NOK + emballages a la cire, sacs, lots 629 a 999 NOK (30 fiches lues), NO ; cuisine ; ⚠️ lots de Noel en ce moment",
+   "meta": "META SEUL (06/12 12h20, Chrome 9340) : 170 resultats, 82 lus, page « Vokshus » seule : 1re pub le 29/07 (avant J-90), 56 coupees (juil. a nov.) pour 26 actives (depuis le 19/11) ; vers la fiche du sac a pain « brodpose » (toutes langues) et les lots -> ECARTEE : trop ancienne (juillet), aucune active de plus d'1 mois"
   },
   "achievenz.co.nz": {
    "statut": "ecarte-produit",
@@ -17176,10 +17305,11 @@
    "raison": "montres de luxe (repliques) : contrefacon"
   },
   "luxgroveliving.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-10",
    "pubs_tt": "oui",
-   "produit": "baume renovateur bois et cuir « Luxgrove » 41,95 a 97,95 USD (une vingtaine de fiches de test depuis le 01/09) + baume pour sols et meubles, turban microfibre, applique a detecteur (30 fiches lues), US ; entretien maison"
+   "produit": "baume renovateur bois et cuir « Luxgrove » 41,95 a 97,95 USD (une vingtaine de fiches de test depuis le 01/09) + baume pour sols et meubles, turban microfibre, applique a detecteur (30 fiches lues), US ; entretien maison",
+   "meta": "META SEUL (06/12 12h21, Chrome 9340) : 2 700 resultats, 87 lus ; pages-advertoriaux « Betty Watson » 63, « Restoring With Rachel » 17, « Stable & Saddle » 4, 2 autres : 1re pub le 16/07, 82 coupees pour 5 actives (20/10, 03/11, 10/11, 27/11 x2) ; vers les pages « wood scratch » (baume bois et cuir), le turban microfibre et des pages chevaux -> ECARTEE : trop ancienne (juillet), coupees >> 3 x actives"
   },
   "shirtarchive.com": {
    "statut": "ecarte-produit",
@@ -18202,10 +18332,12 @@
    "raison": "t-shirts : mode"
   },
   "domusgoods.com": {
-   "statut": "a-valider-meta",
+   "statut": "a-surveiller",
    "passe": "C3b-US-5",
    "pubs_tt": "oui",
-   "produit": "boutique en plein changement : « Domus StillSocks » 39,90 USD et sac de rangement 14,99 (2 fiches, creees le 05/12) ; TT montrait avant un spray enzymatique, un gant anti-poils et une trousse de toilette, US ; ⚠️ boutique instable, produit a identifier sur les pubs"
+   "produit": "boutique en plein changement : « Domus StillSocks » 39,90 USD et sac de rangement 14,99 (2 fiches, creees le 05/12) ; TT montrait avant un spray enzymatique, un gant anti-poils et une trousse de toilette, US ; ⚠️ boutique instable, produit a identifier sur les pubs",
+   "meta": "META SEUL (06/12 12h22, Chrome 9340) : 5 resultats, 4 lus ; pages « Domus Goods » 2 + « Senior Wellness Blog » 2 : 4 actives toutes du 06/12, 0 coupee ; vers la fiche « Domus StillSocks » -> pas encore d'active de plus d'1 mois : revoir le 06/01 ; ⚠️ boutique en plein changement (produits remplaces le 05/12)",
+   "revue": "2027-01-06"
   },
   "tieronetransmissions.com": {
    "statut": "ecarte-produit",
@@ -18490,16 +18622,19 @@
    "raison": "epicerie pakistanaise : alimentaire"
   },
   "prgrip.com": {
-   "statut": "a-valider-meta",
+   "statut": "a-surveiller",
    "passe": "C3b-US-5",
    "pubs_tt": "oui",
-   "produit": "tapis de prehension antiderapant pour la musculation « PR Grip Power Mat » 79 USD (fiche du 17/06) + poignees, boules de prise, sangles, ceinture de dips (39 fiches, lots Black Friday), US ; ⚠️ niche musculation ; janvier = resolutions sport"
+   "produit": "tapis de prehension antiderapant pour la musculation « PR Grip Power Mat » 79 USD (fiche du 17/06) + poignees, boules de prise, sangles, ceinture de dips (39 fiches, lots Black Friday), US ; ⚠️ niche musculation ; janvier = resolutions sport",
+   "meta": "META SEUL (06/12 12h22, Chrome 9340) : 8 resultats, 8 lus, page « PR Grip » seule : 8 actives depuis le 26/11, 0 coupee ; vers le lot de poignees « Power Handle », le tapis « PR Grip Mat » et le « Power Mat » -> pas encore d'active de plus d'1 mois : revoir le 26/12 ; ⚠️ niche musculation, fiche du tapis du 17/06",
+   "revue": "2026-12-26"
   },
   "pawcify.co.uk": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-5",
    "pubs_tt": "oui",
-   "produit": "sieges et lits de voiture pour chien « Voyage » 78 a 149 GBP + housse de banquette, gourde, lits, cache-oreilles (26 fiches), GB ; ⚠️ marque animaux assez large"
+   "produit": "sieges et lits de voiture pour chien « Voyage » 78 a 149 GBP + housse de banquette, gourde, lits, cache-oreilles (26 fiches), GB ; ⚠️ marque animaux assez large",
+   "meta": "META SEUL (06/12 12h24, Chrome 9340) : 190 resultats, 73 lus ; page « Pawcify » 72 + « pawcifyuk » 1 : 73 coupees (1re le 08/07 ; aout a nov.), 0 active ; vers les lits-sieges de voiture pour chien « Voyage » -> ECARTEE : aucune active, trop ancienne (juillet)"
   },
   "jadorajade.com": {
    "statut": "ecarte-produit",
@@ -18778,16 +18913,19 @@
    "raison": "costumes de cosplay : mode, licences"
   },
   "shoplthome.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-5",
    "pubs_tt": "oui",
-   "produit": "proteges-canapes impermeables matelasses pour animaux 42 a 136 USD (fiches du 19/08 au 18/09) + housses de remplacement pour canapes IKEA 178 a 420 USD (fiches du 10/10), US ; ⚠️ boutique mixte, partie IKEA = marque tierce et panier eleve"
+   "produit": "proteges-canapes impermeables matelasses pour animaux 42 a 136 USD (fiches du 19/08 au 18/09) + housses de remplacement pour canapes IKEA 178 a 420 USD (fiches du 10/10), US ; ⚠️ boutique mixte, partie IKEA = marque tierce et panier eleve",
+   "meta": "META SEUL (06/12 12h25, Chrome 9340) : 64 resultats, 46 lus, page « L.t.home » seule : 1re pub le 21/08 (avant J-90), 41 coupees (dont 35 en nov.) pour 5 actives (21/08, 30/08, 25/09, 05/11, 04/12) ; vers les housses de fauteuil releveur et de canape impermeables -> ECARTEE : trop ancienne (aout), coupees > 3 x actives"
   },
   "getmendable.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-5",
    "pubs_tt": "oui",
-   "produit": "appareils de soin a domicile (genou « Triple Therapy » 119 AUD, nuque, hanche, nez « DualLight Pro » du 23/10, oignon EMS du 02/12) de 119 a 179 AUD avec e-books offerts, AU ; ⚠️ sante, boutique multi-appareils"
+   "produit": "appareils de soin a domicile (genou « Triple Therapy » 119 AUD, nuque, hanche, nez « DualLight Pro » du 23/10, oignon EMS du 02/12) de 119 a 179 AUD avec e-books offerts, AU ; ⚠️ sante, boutique multi-appareils",
+   "meta_partiel": "META (06/12 12h25, Chrome 9340) : 0 resultat par le domaine (les 3 autres recherches de la passe ont repondu : pas un blocage) -> a relire par le nom « mendable »",
+   "meta": "META SEUL (06/12 12h29, Chrome 9340) : 0 resultat par le domaine (12h25) ; par le nom « mendable » : 200 resultats, 61 lus, aucune pub vers getmendable.com ; la marque « Mendable » annonce depuis juin sur d'autres sites (« Mendable US » 1re pub le 22/06, « Mendable France » le 01/07 vers mendablefr.com, « Mendable Germany » le 10/07, mendableshop.com) ; le meme appareil « Triple Therapy » est aussi pousse par trywellmed.com, mymaeven.com et mendora.se -> ECARTEE : aucune pub vers la boutique, marque installee depuis juin"
   },
   "casestylepro.com": {
    "statut": "ecarte-produit",
@@ -21304,10 +21442,11 @@
    "raison": "outils de jardin Senix : marque etablie"
   },
   "okhealingwild.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-1",
    "pubs_tt": "oui",
-   "produit": "batons de randonnee et de marche nordique en carbone, pliants ou telescopiques (marque OKHEALING), 59 a 139 USD selon TT et les fiches (fiches des batons du 04/08 au 18/11), + chaises, table et bache de camping en carbone (40 fiches), US ; ⚠️ panier moyen-haut, sport outdoor (saison = info)"
+   "produit": "batons de randonnee et de marche nordique en carbone, pliants ou telescopiques (marque OKHEALING), 59 a 139 USD selon TT et les fiches (fiches des batons du 04/08 au 18/11), + chaises, table et bache de camping en carbone (40 fiches), US ; ⚠️ panier moyen-haut, sport outdoor (saison = info)",
+   "meta": "META SEUL (06/12 12h26, Chrome 9340) : 140 resultats, 76 lus ; pages « Okhealing-Wild » 59 + « Okhealingwild » 17 : 76 coupees (1re le 28/05, de mai a dec.), 0 active ; toutes renvoient vers transparency.meta.com/policies/ad-standards (pubs retirees par Meta) -> ECARTEE : aucune active, trop ancienne (mai), pubs retirees pour non-respect des regles"
   },
   "botanis.be": {
    "statut": "ecarte-produit",
@@ -21592,16 +21731,18 @@
    "raison": "soins du visage Tropic : marque etablie, beaute"
   },
   "zoepaws.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-1",
    "pubs_tt": "oui",
-   "produit": "sacs et sacs a dos de transport pour chats et petits chiens (marque ZoePaws), 40 a 149 USD, porte-chien « baguette » pour teckels, siege auto pour animaux ; 31 fiches (des 03/05, 16/07 et 02/11), US ; ⚠️ catalogue de porte-animaux, panier moyen"
+   "produit": "sacs et sacs a dos de transport pour chats et petits chiens (marque ZoePaws), 40 a 149 USD, porte-chien « baguette » pour teckels, siege auto pour animaux ; 31 fiches (des 03/05, 16/07 et 02/11), US ; ⚠️ catalogue de porte-animaux, panier moyen",
+   "meta": "META SEUL (06/12 12h30, Chrome 9340) : 23 resultats, 19 lus, page « ZoePaws » seule : 19 coupees (1re le 17/04, avril a nov.), 0 active ; vers l'echarpe de portage et les sacs de transport -> ECARTEE : aucune active, trop ancienne (avril)"
   },
   "carbonstrengthfitness.com": {
-   "statut": "a-valider-meta",
+   "statut": "valide",
    "passe": "C3b-US-1",
    "pubs_tt": "oui",
-   "produit": "accessoires de musculation pour poulie et barre (« The Sidekick » 99,99 USD, « VectorGrip » 109,99, support de barre 59,99, colliers « BarLock » 64,99), 70 fiches, US ; fiche non relue (products.json refuse) ; ⚠️ panier moyen-haut, fitness (janvier = info)"
+   "produit": "accessoires de musculation pour poulie et barre (« The Sidekick » 99,99 USD, « VectorGrip » 109,99, support de barre 59,99, colliers « BarLock » 64,99), 70 fiches, US ; fiche non relue (products.json refuse) ; ⚠️ panier moyen-haut, fitness (janvier = info)",
+   "meta": "META SEUL (06/12 12h30, Chrome 9340) : 3 resultats, 3 lus, 3 actives, 0 coupee ; 1re pub le 06/10 (pub en partenariat « Mattpendergraph avec Carbon Strength Fitness »), puis 2 de la page « Carbon Strength Fitness » (18/11, 25/11) ; vers la fiche des poignees de poulie biceps-triceps et l'accueil -> VALIDE ⚠️ (signal faible : 3 pubs, la seule de plus d'1 mois est un partenariat ; catalogue de 70 fiches ; panier moyen-haut)"
   },
   "amnou.com": {
    "statut": "ecarte-produit",
@@ -22168,10 +22309,11 @@
    "raison": "canevas a broder : loisirs creatifs, licences"
   },
   "slowmillcoffee.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-US-1",
    "pubs_tt": "oui",
-   "produit": "accessoires pour espresso et cafe filtre (marque Slow Mill Coffee) : tasse-balance de dosage 65,99 USD, outil WDT rotatif 49,99, outil 3-en-1 42,99, mini aspirateur a marc 29,99, dripper en verre ; 40+ fiches ajoutees du 08/10 au 04/12, US ; ⚠️ catalogue d'accessoires sans produit phare net"
+   "produit": "accessoires pour espresso et cafe filtre (marque Slow Mill Coffee) : tasse-balance de dosage 65,99 USD, outil WDT rotatif 49,99, outil 3-en-1 42,99, mini aspirateur a marc 29,99, dripper en verre ; 40+ fiches ajoutees du 08/10 au 04/12, US ; ⚠️ catalogue d'accessoires sans produit phare net",
+   "meta": "META SEUL (06/12 12h31, Chrome 9340) : 17 resultats, 9 lus, page « Slow Mill Coffee » seule : 9 coupees (1re le 24/08, avant J-90 ; aout 6, nov. 3), 0 active lue ; vers le moulin a cafe manuel « Pro », l'outil WDT et le kit filtre -> ECARTEE : aucune active, trop ancienne (aout)"
   },
   "qahwatalard.com": {
    "statut": "ecarte-produit",
@@ -22900,10 +23042,11 @@
    "raison": "iPhone et tablettes : revendeur, electronique"
   },
   "paropet.co.uk": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-GB-60",
    "pubs_tt": "oui",
-   "produit": "harnais anti-traction pour chien « ParoPet No Pull Dog Harness » 29,99 GBP (+ laisses offertes, patch au nom, porte-sacs), 23 fiches, GB ; 612 pubs actives selon TT (tamis seulement) ; ⚠️ grosse operation, peut-etre deja installee avant la fenetre"
+   "produit": "harnais anti-traction pour chien « ParoPet No Pull Dog Harness » 29,99 GBP (+ laisses offertes, patch au nom, porte-sacs), 23 fiches, GB ; 612 pubs actives selon TT (tamis seulement) ; ⚠️ grosse operation, peut-etre deja installee avant la fenetre",
+   "meta": "META SEUL (06/12 12h35, Chrome 9340) : 3 800 resultats, 88 lus ; page « ParoPet » 80 + « Better Dog Daily » 6 + 2 partenariats : 1re pub le 06/04, 76 coupees (avril a nov., dont 25 retirees par Meta) pour 12 actives (depuis le 09/09) ; vers le harnais anti-traction « No Pull » -> ECARTEE : trop ancienne (avril), coupees > 3 x actives"
   },
   "tyiimax.co.uk": {
    "statut": "ecarte-produit",
@@ -22972,16 +23115,18 @@
    "raison": "complements alimentaires"
   },
   "monsori.co": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-GB-20",
    "pubs_tt": "oui",
-   "produit": "oreiller ergonomique « Lunava » 54,95 a 61 GBP (offre 1 achete = 1 offert 98), + etireur cervical « Nekora » 64,95-89,95, alarme pipi au lit « Drovia », oreiller de posture enfant ; 35 fiches (nov.), GB ; ⚠️ sante/sommeil, boutique a plusieurs produits"
+   "produit": "oreiller ergonomique « Lunava » 54,95 a 61 GBP (offre 1 achete = 1 offert 98), + etireur cervical « Nekora » 64,95-89,95, alarme pipi au lit « Drovia », oreiller de posture enfant ; 35 fiches (nov.), GB ; ⚠️ sante/sommeil, boutique a plusieurs produits",
+   "meta": "META SEUL (06/12 12h35, Chrome 9340) : 570 resultats, 72 lus ; page « Monsori » 68 (+ 4 d'autres annonceurs) : 1re pub le 12/06, 58 coupees pour 14 actives (depuis le 20/09) ; vers l'oreiller ergonomique « Lunava » (monsori.co.uk) -> ECARTEE : trop ancienne (juin), coupees > 3 x actives"
   },
   "theayurvedaliving.com": {
-   "statut": "a-valider-meta",
+   "statut": "ecarte-meta",
    "passe": "C3b-GB-20",
    "pubs_tt": "oui",
-   "produit": "bouteilles et carafes en cuivre « ayurvediques » 27,99 a 44,99 GBP (+ gratte-langue 8,99, verres, bracelets en cuivre), marque Ayurveda Living, 36 fiches (des 13/07 au 25/11), GB ; ⚠️ bien-etre, catalogue cuivre"
+   "produit": "bouteilles et carafes en cuivre « ayurvediques » 27,99 a 44,99 GBP (+ gratte-langue 8,99, verres, bracelets en cuivre), marque Ayurveda Living, 36 fiches (des 13/07 au 25/11), GB ; ⚠️ bien-etre, catalogue cuivre",
+   "meta": "META SEUL (06/12 12h36, Chrome 9340) : 110 resultats, 82 lus ; page « Ayurveda Living » 81 + 1 partenariat : 1re pub le 16/06, 64 coupees (dont 6 retirees par Meta) pour 18 actives (depuis le 20/08) ; vers la bouteille en cuivre et les soldes d'ete -> ECARTEE : trop ancienne (juin), coupees > 3 x actives"
   },
   "uk.anycubic3d.com": {
    "statut": "ecarte-produit",
@@ -24040,10 +24185,11 @@
    "raison": "pieces carrosserie pour Audi : accessoire de marque tierce, panier eleve"
   },
   "verudia.com": {
-   "statut": "a-valider-meta",
+   "statut": "valide",
    "passe": "C3b-CA-60",
    "pubs_tt": "oui",
-   "produit": "bas de travail anti-fatigue « Verudia » 39,90 (lot de 6 a 29,90 la paire) + masseur de hanche 129,90 et couteau japonais 94,90, CA (Quebec, en francais) ; ⚠️ boutique mixte, fiche non relue (products.json refuse) ; meme famille que tryworkproof.com et trynorthson.com (valides) ; 604 actives selon TT"
+   "produit": "bas de travail anti-fatigue « Verudia » 39,90 (lot de 6 a 29,90 la paire) + masseur de hanche 129,90 et couteau japonais 94,90, CA (Quebec, en francais) ; ⚠️ boutique mixte, fiche non relue (products.json refuse) ; meme famille que tryworkproof.com et trynorthson.com (valides) ; 604 actives selon TT",
+   "meta": "META SEUL (06/12 12h36, Chrome 9340) : 680 resultats, 90 lus ; page « Verudia » 85 + advertorial « Bien Vieillir » 5 : 90 actives, 0 coupee lue ; 1re pub le 05/10 (36 actives d'octobre, 54 de novembre) ; vers la fiche du masseur de hanche 4-en-1 (54), la fiche des bas de travail anti-fatigue (18) et une vingtaine d'advertoriaux de la boutique (adv01 a adv29) ; versions MX (espagnol) et CH -> VALIDE ⚠️ (boutique a 2 produits phares ; sante / confort ; 590 resultats non lus)"
   },
   "row.celticandco.com": {
    "statut": "ecarte-produit",
@@ -27794,6 +27940,696 @@
    "passe": "C3b-NL-1",
    "pubs_tt": "oui",
    "raison": "petit electromenager generaliste (cadre photo numerique, mandoline, bouilloire)"
+  },
+  "chairsocks.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de chaise « Stolsockor » (protege-sol pour pieds de chaise, 139 SEK), SE"
+  },
+  "hushcasa.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de chaise « Stolsockor » (349 SEK le lot), SE, meme produit que chairsocks.se"
+  },
+  "davyn1371.nl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "perles de lessive parfumees 2-en-1 lessive + adoucissant (ecrin de 30 perles 49 EUR, 60 a 89, 90 a 119 EUR), NL ; ⚠️ consommable, panier haut"
+  },
+  "heirwood.co": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "set d'ustensiles de cuisine en acacia (69 USD), US ; ⚠️ souvent offert ; meme produit qu'acawel.com (trop jeune)"
+  },
+  "holdfastready.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "filtre a eau par gravite « Wellspring » (89,99 USD) et jerrican pliable, US ; ⚠️ niche survie"
+  },
+  "homefront-survival.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "sac de couchage de survie, kit de filtration AQUA-GS1, paille filtrante, US ; ⚠️ niche survie, meme famille qu'autarka-shop"
+  },
+  "lebunker.co": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "paille filtrante et trousse « GraviFiltre » (39 a 89 EUR), boutique en francais ; ⚠️ niche survie"
+  },
+  "livosa-trondheim.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "oreiller orthopedique « Livosa 2.0 » (599 NOK), NO ; ⚠️ sante"
+  },
+  "makokitchen.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "fouet « Whizzy Whisk » (39,99 NZD) + livre de recettes, NZ"
+  },
+  "tindrahome.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "table multifonction « Luma » (1 099 SEK), bout de canape, lampe, SE ; ⚠️ meuble, panier moyen-haut"
+  },
+  "shopsalte.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "produit": "set de shaker a cocktail et givreur de verres a margarita (23,95 a 39,95 AUD), AU ; ⚠️ souvent offert"
+  },
+  "covedesign.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "bougies de fenetre sans fil en best-seller (Noel) + ampoules et futon : saisonnier, boutique mixte"
+  },
+  "getclearpaws.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "gouttes antipuces et antitiques pour animaux : antiparasitaire reglemente, consommable sante"
+  },
+  "goodunder.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "boxer anti-fuites : sous-vetement, mode"
+  },
+  "lymoren.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "products.json 404, menu nettoyage + rangement + voyage et bandeau « Meer kopen, meer besparen » : modele generaliste (comme gavanie)"
+  },
+  "magneticlb.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "beurre corporel aux pheromones et fond de teint : beaute, LB"
+  },
+  "myduevelle.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "couverture a prenom « Nimihuopa » et set cosy : personnalise, cadeau"
+  },
+  "shanegoldys.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "boutique vide (products.json = 0 fiche)"
+  },
+  "stravaonline.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "lingettes sans rincage et pastilles de purification d'eau : consommables hygiene et chimiques"
+  },
+  "tubrasa.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "panier de grill roulant « BRASA » (649, recettes et cadeau offerts), clone de sizzo.com.au : barbecue, saisonnier"
+  },
+  "zeyorn.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "products.json 404, bandeau « Kop 3 och fa 10 % » + catalogue : modele generaliste, SE"
+  },
+  "undauntbold.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-60",
+   "pubs_tt": "oui",
+   "raison": "products.json 404, menu Home / Indoor / Garden / Pool / Portable / Seasonal / Kids (eclairage) : modele generaliste"
+  },
+  "gladtail.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-60",
+   "pubs_tt": "oui",
+   "produit": "nettoyant pour oreilles de chien et de chat « Gladtail » (29,99 USD) + lingettes et guide, US ; ⚠️ consommable de soin animal"
+  },
+  "lanamargot.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-60",
+   "pubs_tt": "oui",
+   "raison": "taurine et collagene liquide (complements), IT : complements"
+  },
+  "peludetox.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-60",
+   "pubs_tt": "oui",
+   "raison": "gouttes de detox intestinale, CL : complements"
+  },
+  "roadcase.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-60",
+   "pubs_tt": "oui",
+   "produit": "« RoadCase », dispositif de secours pour la voiture (139,99 PLN, 1 seule fiche), PL"
+  },
+  "meetironlinkse.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-60",
+   "pubs_tt": "oui",
+   "produit": "« IronLink », intercom Bluetooth de moto (999 SEK) + bouchons d'oreilles, SE ; ⚠️ printemps, meme produit que ridelink.fr (ecartee sur Meta)"
+  },
+  "surgeguard.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-60",
+   "pubs_tt": "oui",
+   "produit": "parafoudre pour camping-car « RV PowerGuard » (119,95 USD), US ; ⚠️ niche camping-car, meme produit que shopelvano.com (a surveiller)"
+  },
+  "duybeni.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "amplificateur auditif derriere l'oreille (1 899 TRY), TR ; ⚠️ sante"
+  },
+  "voraly.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "traducteur vocal IA (79,99 AUD), AU"
+  },
+  "stillhand.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "bracelet leste anti-tremblements + stylo (74,99 USD), US ; ⚠️ sante"
+  },
+  "getfotora.co": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "scanner de photos « Memory Scanner » (1 849 SEK), SE ; ⚠️ souvent offert"
+  },
+  "falloutprep.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "radio d'urgence 4-en-1 (56 GBP), GB ; ⚠️ niche survie"
+  },
+  "hvilo.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "« Hvilo Lock » + masque de massage (299 / 1 399 SEK), SE ; ⚠️ sante"
+  },
+  "hilumo.com.br": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "stimulateur de poignet a vibrations LED + bandelettes nasales (anti-ronflement), BR ; ⚠️ sante"
+  },
+  "sonarings.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "bague « Sona Ring5 », HK ; ⚠️ produit a preciser"
+  },
+  "ritmyx.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "produit": "bracelet sans ecran « Ritmyx Band » (sommeil, recuperation, VFC ; 1 499 + bracelets 199, devise du site), ES ; ⚠️ sante / tech"
+  },
+  "danskgaming.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "console retro facon Gameboy (549 DKK), DK : jouet / console"
+  },
+  "tokkey.ai": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "reservation par acompte (5), HK : pas de produit physique (precommande)"
+  },
+  "kidtabby.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "tablette pour enfant (69,99 GBP), GB : jouet / cadeau"
+  },
+  "paperpilots.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "kit d'avion en papier telecommande (64,99 AUD), AU : jouet"
+  },
+  "pikselandhry.eu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "console retro + projecteur, PL : jouet / cadeau"
+  },
+  "roboford.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "cours de robotique de 28 semaines avec kit, HK : education / jouet"
+  },
+  "iletaitunefoisnous.fr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "film d'animation personnalise, FR : personnalise / numerique"
+  },
+  "kitpsicologia-app-completa.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "0 fiche sur products.json, domaine « kit psicologia app completa » : numerique"
+  },
+  "goldenletters.blog": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "0 fiche sur products.json, domaine .blog, GB : aucun produit physique"
+  },
+  "shopunboxjoy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-60",
+   "pubs_tt": "oui",
+   "raison": "console portable retro R36S, US : jouet / console"
+  },
+  "guardty.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-VOYAGE-60",
+   "pubs_tt": "oui",
+   "produit": "anti-pickpocket pour le voyage « Guardty » : carte anti-RFID 29,90 EUR, sac a bandouliere antivol 39,90, portefeuille de ceinture cache 34,90, carte GPS 39,90, alarme personnelle 39,90 + 2 guides numeriques (7 fiches), IT ; ⚠️ guides numeriques en plus"
+  },
+  "cherishpop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-VOYAGE-60",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Cherishpop », menu Wallets / Bags / Eyewear / Headwear / Sleeves, bandeau « Better deals when you buy more » : modele generaliste, accessoires de mode"
+  },
+  "tryovershift.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de travail « The 12-Hour Work Socks » (16,60 USD, 1 fiche), US ; ⚠️ meme produit que tryworkproof.com et trynorthson.com (valides)"
+  },
+  "renklidefter.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "produit": "carnets A5 a spirale a couverture rigide (489,90 TRY) + stylos gel offerts (6 fiches), TR ; ⚠️ papeterie"
+  },
+  "imperiumgoldesp.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "chaines cubaines, pendentifs et bracelets (39,99 a 49,99 EUR), ES : bijoux"
+  },
+  "olcinara.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "huile d'olive vierge extra d'Espagne (19 EUR), ES : alimentaire"
+  },
+  "buenamira.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "cure de 100 jours NAC 600 + NAD+ (49,95 EUR) : complements"
+  },
+  "belmorly.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "visiere anti-eblouissement + coussinets lavables + kit de graines de survie (3 produits sans lien), AU : generaliste"
+  },
+  "gethalvor.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "« reset — 30-day balancing gel » (39 USD), US : soin"
+  },
+  "anovaloria.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "croix lumineuse « Life of Jesus » + « FirmFit 2 » + guide PDF (produits sans lien), NZ : generaliste / numerique"
+  },
+  "vesnia.cz": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "huile corporelle botanique + capsules de drainage lymphatique, CZ : beaute / complements"
+  },
+  "splendorglow.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Splendorglow », menu « Gifts & Keepsakes », « Squishy Toys & Desk Gadgets », « Writing & Stationery » : modele generaliste, cadeaux et jouets"
+  },
+  "misteryboxbg.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "boites mystere de 1 a 5 kg (25 a 100 EUR), BG : boite mystere / cadeau"
+  },
+  "aurencure.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "bracelet « Auren Link » + outil de taille + lot couple (59,95 USD), AU : bijoux"
+  },
+  "wemfit.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-PRO-60",
+   "pubs_tt": "oui",
+   "raison": "culotte « brule-graisse » thermogenique a la moringa (49 990 ARS), AR : mode / allegation minceur"
+  },
+  "colourflowofficial.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "produit": "mini aerographe sans fil « Colourflow » (59 AUD, 1 fiche), AU ; ⚠️ loisir creatif"
+  },
+  "getprimemen.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "produit": "« Prime Men » : products.json en 404 « Page not found / Return to PRIME MEN » (pas Shopify ?), produit inconnu : a voir sur Meta"
+  },
+  "naszbohater.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "film et chanson de Noel personnalises, livre PDF (30 a 149 PLN), PL : personnalise / numerique / saison"
+  },
+  "mykarmi.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "bracelet porte-bonheur « Karmi » (39,90 EUR), DE : bijoux"
+  },
+  "familiart.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "portraits de famille, de couple et de bebe personnalises (37,43 EUR), FR : personnalise"
+  },
+  "blackrootrituals.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "herbes de noix noire (49,99 USD), US : complements"
+  },
+  "kidtoonz.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "episode de dessin anime personnalise + chanson au prenom (9,99 a 29,99 USD), SG : personnalise / numerique"
+  },
+  "arcagameuk.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "« Arca Games TCG » (jeux de cartes a collectionner), 0 fiche dans TT : jeux / jouets"
+  },
+  "quiz.toroformen.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "sous-domaine de quiz (constructeur de tunnels) : « Nothing published here yet », aucune boutique"
+  },
+  "sentiro.dk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "bracelets « MIN SØN » / « MIN DATTER » (249 DKK) : bijoux / cadeau"
+  },
+  "nenatarot.esencialdigital.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "tarot, boutique « esencialdigital » : numerique"
+  },
+  "aka-kuro.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "bracelets « AKA-KURO » (44 USD), US : bijoux"
+  },
+  "nutoterapia.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "produit": "tambour a langue « Harmonia - bebenek spokoju » (169,99 a 249,99 PLN, version MINI et PLUS ; 5 fiches), PL ; ⚠️ souvent offert"
+  },
+  "eljefedelcorrido.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "chanson « corrido » personnalisee a son nom (questionnaire en ligne, pas de fiche) : personnalise / numerique"
+  },
+  "goodieb.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "gouttes « TONUS », cafe a la berberine, balle pour chien (produits sans lien), US/BG : generaliste / complements"
+  },
+  "getpersonaltune.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "chanson personnalisee « PersonalTune » (29 a 49 GBP) : personnalise / numerique"
+  },
+  "withlovesongs.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "chanson personnalisee (39 EUR), HK : personnalise / numerique / cadeau"
+  },
+  "squishme.cz": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "kit pour fabriquer des squishy (699 CZK) + calendrier de l'Avent squishy, CZ : jouet / saison"
+  },
+  "ourbricks.eu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "« ta maison en briques » de construction + numero de facade + bon cadeau (19 a 99 EUR), BE : personnalise / jouet"
+  },
+  "myodeto.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-60",
+   "pubs_tt": "oui",
+   "raison": "chanson personnalisee « ODE TO » (49 USD) : personnalise / numerique"
+  },
+  "bitenibs.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "produit": "« nibs - Bite Pops », objet a machouiller en silicone medical contre le rongement d'ongles et le machouillement des joues (23,95 USD, fiche du 26/09) + vernis anti-rongement (18,95), US ; ⚠️ habitude / sante"
+  },
+  "trymyora.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "gomme de mastic (complement, 27 USD) + livre de recettes numerique, GB : complements"
+  },
+  "timeless-recipes.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "fiches et guides de recettes « Hidden Pantry » (9 a 24 USD), US : numerique"
+  },
+  "eltercerojo.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "haritaki + boucliers et cristaux « anti-EMF », US : complements / esoterique"
+  },
+  "ceyvarastudio.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "cannelle de Ceylan + huile MCT (29,90 EUR) + e-book, GR : complements"
+  },
+  "himmara.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli « HIMARA » (29,99 USD) : complements"
+  },
+  "falkenegger.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "complexe d'ail noir + spray pour les bronches (39,95 EUR), DE : complements"
+  },
+  "ceylarae.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "gelules de cannelle de Ceylan (39,99 USD) + guides du diabete : complements"
+  },
+  "maskhal2u.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "vinaigre de dattes (39 a 89 MYR), MY : alimentaire"
+  },
+  "walterlui-ebooks.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "e-books : numerique"
+  },
+  "capsalia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "gelules de piment de Cayenne (39,99 USD) : complements"
+  },
+  "trytrueorchard.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "extrait de cerise acide (39,99 USD) + e-books : complements"
+  },
+  "kcknizouproduct.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "« BODY BOOST », « BODY COLON » (199 MAD), MA : complements"
+  },
+  "de.ceylonae.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "cannelle de Ceylan + huile MCT (29,99 EUR, fiche du 03/10) + guide de recettes, DE : complements"
+  },
+  "mealsbyadeels.ca": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "plans de repas + cartes cadeaux (64,95 CAD), CA : alimentaire / service"
+  },
+  "ntrl1health.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli sans odeur (39,99 USD) : complements"
+  },
+  "limfi.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "huile de pepins de courge en gelules + drainage lymphatique (119,90 PLN), PL : complements"
+  },
+  "creafort.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "creatine HCL en gelules (49 990 ARS) + guide, AR : complements"
+  },
+  "alsonutrition.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "fibres quotidiennes « Also Daily Fiber » (55 USD) : complements"
+  },
+  "pherelle.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "beurre corporel aux pheromones (37,50 USD) + « Mystery Gift » et avoir (3 fiches), US : beaute"
+  },
+  "ceyvaralab.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "cannelle de Ceylan + huile MCT (29,90 EUR) + e-book, IT (meme marque que ceyvarastudio.com) : complements"
+  },
+  "getnutrivelle.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "melange « Liver Support » + extrait de cerise acide (34,95 a 44,99 USD) : complements"
+  },
+  "cartelza.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-60",
+   "pubs_tt": "oui",
+   "raison": "abricots secs et tartelettes aux noix (43 a 49 USD) : alimentaire"
+  },
+  "hearthhistory.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "produit": "« The Adams Chart » (frise chronologique illustree de l'histoire, 29,90 GBP) + loupe et guide (4 fiches), GB ; ⚠️ souvent offert, niche histoire / Bible"
+  },
+  "suseti.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "produit": "appareil de reeducation du perinee « Pelvitone » (149,95 EUR, 1 fiche), ES ; ⚠️ sante, panier haut"
+  },
+  "tinydiscover.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "produit": "microscope de poche « Pocket Miniscope » (29,99 USD) + etui, US ; ⚠️ peut-etre un jouet educatif"
+  },
+  "beredskapsmester.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "produit": "radio d'urgence DAB+ « Nodradio Pro » (899 NOK) + paille filtrante (299) + e-book, NO ; ⚠️ niche survie / preparation"
+  },
+  "secretmoan.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "produits pour adultes : adulte"
+  },
+  "avely.ca": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "collier « noeud de sorciere » a pierre de naissance (57,99 CAD) : bijoux"
+  },
+  "wearunfading.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "bracelets, colliers et crucifix « Crown of Thorns » (49 a 59 USD) : bijoux"
+  },
+  "odhalenivelikanu.cz": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "livre en prevente + livre audio (490 a 590 CZK), CZ : livre / numerique"
+  },
+  "join.byfaithkind.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "bracelets et pendentifs religieux (19,95 USD) : bijoux"
+  },
+  "kr1cud-u0.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "gouttes de molene, « Vitaldrops », drainage lymphatique (69 900 COP), CO : complements"
   }
  },
  "passes_faites": [
@@ -28025,7 +28861,23 @@
   "2026-12-06T11:20 Meta 9340 thetechmonkey, sutrahomes, feltsauna, boxyfurniture (4 a surveiller) ; C3b-NL-20 p1 (13, 10 neuves : zelesta.be en file Meta, 9 ecartees) -> FINI ; 111 valides",
   "2026-12-06T11:25 Meta 9340 onavibe (VALIDE ⚠️), solaworldwide, sinkora, myparcelbox (ecartees) ; C3b-NL-10 p1 (21, 16 neuves : compleetvoorbereid.nl en file Meta, 15 ecartees) -> FINI ; 112 valides",
   "2026-12-06T11:30 Meta 9340 huntix360 (a surveiller), ursprungsruhe, vayleawellness, customcontrolz (ecartees) ; C3b-NL-5 p1 (16, 13 neuves toutes ecartees) -> FINI ; 112 valides",
-  "2026-12-06T11:35 Meta 9340 acta-boardsports, schulflex, ecrinfrancais (ecartees), pawfresh.be (lecture figee, reste en tete) ; C3b-NL-1 p1 (47, 39 neuves, 1 en file Meta) -> FINI, C3b fini ; 112 valides"
+  "2026-12-06T11:35 Meta 9340 acta-boardsports, schulflex, ecrinfrancais (ecartees), pawfresh.be (lecture figee, reste en tete) ; C3b-NL-1 p1 (47, 39 neuves, 1 en file Meta) -> FINI, C3b fini ; 112 valides",
+  "2026-12-06T11:40 Meta : rien (pause 11h40-11h50) ; C4-SPORT-60 p1 (31, toutes deja vues) -> FINI ; 112 valides",
+  "2026-12-06T11:45 Meta : rien (pause 11h40-11h50) ; C4-MAISON-60 p1 (48/175, 21 neuves, 11 en file Meta) ; 112 valides",
+  "2026-12-06T11:55 Meta 9340 pawfresh.be, ridelink.fr, getringo.fr, thetrendmart.com (ecartees) ; 7 trop-jeune remises en file Meta ; C4-MAISON-60 p2 (48, 1 neuve ecartee) ; 112 valides",
+  "2026-12-06T12:00 Meta 9340 taskpixel, elvtrek, kalvrox (ecartees), acawel (a surveiller 05/01) ; C4-MAISON-60 p3 (48, toutes deja vues) ; 112 valides",
+  "2026-12-06T12:05 Meta 9340 floatfoot, soriasurvive, evmat (a surveiller), varmeberedd (ecartee) ; C4-MAISON-60 p4 (31, toutes deja vues) -> FINI ; 112 valides",
+  "2026-12-06T12:10 Meta 9340 thechronos1907, harutani, claraowen, pounceco (a surveiller) ; C4-ANIMAUX-60 p1 (31, 3 neuves, 1 en file Meta) -> FINI ; 112 valides",
+  "2026-12-06T12:15 Meta 9340 pleene, thyrakitchen, longwellco (ecartees), trivelle (a surveiller 25/12) ; 14 ecartees sur donnee TT seule remises en file Meta ; C4-AUTO-60 p1 (23, 3 neuves en file Meta) -> FINI ; 112 valides",
+  "2026-12-06T12:20 Meta 9340 tryotin, shirosuki (VALIDES), onemartly, belveroe (ecartees) ; C4-TECH-60 p1 (38, 19 neuves, 9 en file Meta) -> FINI ; 114 valides",
+  "2026-12-06T12:25 Meta 9340 vokshus, luxgroveliving (ecartees), domusgoods, prgrip (a surveiller) ; C4-VOYAGE-60 p1 (8, 2 neuves, 1 en file Meta) -> FINI ; 114 valides",
+  "2026-12-06T12:30 Meta 9340 pawcify, shoplthome, okhealingwild (ecartees), getmendable (0 resultat par le domaine, a relire par le nom) ; C4-PRO-60 p1 (48 sur 77, 9 neuves, 2 en file Meta) ; 114 valides",
+  "2026-12-06T12:35 Meta 9340 carbonstrengthfitness (VALIDE), getmendable (lu par « mendable »), zoepaws, slowmillcoffee (ecartees) ; C4-PRO-60 p2 (29, 4 neuves ecartees) -> FINI ; 115 valides",
+  "2026-12-06T12:40 Meta 9340 verudia (VALIDE), paropet.co.uk, monsori, theayurvedaliving (ecartees) ; C4-ARTS-60 p1 (48 sur 79, 12 neuves, 2 en file Meta) ; 116 valides",
+  "2026-12-06T12:45 Meta 9340 BLOQUEE (kintex.store, theparopet.com vides avec rd_challenge, temoin vide a 12h43 -> pause jusqu'a 14h43) ; C4-ARTS-60 p2 (31, 8 neuves, 1 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T12:50 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ALIM-60 p1 (48 sur 56, 19 neuves, 1 en file Meta) ; 116 valides",
+  "2026-12-06T12:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ALIM-60 p2 (8, 4 neuves ecartees) -> FINI ; 116 valides",
+  "2026-12-06T13:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p1 (48 sur 112, 10 neuves, 4 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {

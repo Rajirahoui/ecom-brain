@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en velours beige clair (champagne pâle) : dossier à oreilles (33 cm) légèrement incliné, capitonné à boutons en losanges, bordé d'une rangée de clous argentés ; dos lisse ; assise épaisse dont la bande de côté porte deux rangées de clous ; piètement luge en tube carré chromé : cadre carré sous l'assise, deux pieds avant droits reliés par une barre repose-pieds à environ 20 cm, deux pieds arrière rapprochés, tous posés sur un patin au sol en U qui fait le tour de l'arrière ; assise fixe à 64 cm, hauteur totale 97 cm, largeur 54 cm, lot de 2 (Temu 609090700937857). PC, 06-12. Configuration reprise du N116, produit réécrit. Décor D20 (îlot bleu nuit à plan en marbre blanc, parquet en chevrons : le beige et le chrome ressortent). Références : 1 = galerie/19 (trois-quarts sur blanc), 2 = galerie/18 (face sur blanc), 3 = galerie/23 recadrée (tabouret de droite, trois-quarts en situation), 4 = galerie/23 recadrée (tabouret de gauche, vrai dos), 5 = galerie/05 (cotes, en pouces, coloris gris), 6 = galerie/20 (capitonnage, macro). Vrai dos : 9 = dos, 10 = gros plan du dos. Aucun avis : 12 = situation. Marque : jamais citée.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them (room, island, objects), only the stool matters. Image 1 = supplier picture of the stool on white in a three-quarter view: the exact shape of the light beige velvet wingback backrest with its button tufting and silver nailhead trim, the thick seat with its two rows of nailheads and the polished chrome square-tube sled base with its U-shaped floor runner. Image 2 = the same stool from the front. Image 3 = the same stool in a three-quarter view in a kitchen.",
+ "ref4": "Image 4 = supplier picture of the SAME stool seen from three-quarter back: the plain smooth back of the wingback backrest with the nailhead trim along its side edges, and the chrome base from behind. Use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a bar stool upholstered in soft LIGHT BEIGE VELVET (a pale warm champagne beige with a soft sheen), like images 1 to 3. Not white, not grey, not yellow, not pink;\n- a tall WINGBACK BACKREST (about 33 cm above the seat), slightly reclined, wider at the top, whose top corners flare out into small rounded 'ears'; its front is deeply BUTTON-TUFTED in a diamond pattern with velvet-covered buttons;\n- ONE row of small round SILVER NAILHEADS runs along the whole front outline of the backrest;\n- a thick padded SEAT, almost square, its upholstered side band trimmed with TWO rows of small round silver nailheads, one along its top edge and one along its bottom edge;\n- the back of the backrest is PLAIN smooth velvet, without tufting;\n- a polished CHROME SLED BASE in square-section tube: a square frame right under the seat; two straight FRONT legs going down at the front corners, joined by one straight chrome FOOTREST bar about 20 cm above the floor; two straight REAR legs set closer together toward the middle of the back; all four legs stand on ONE U-shaped chrome RUNNER lying on the floor, its straight ends under the front legs and its curve going round behind the rear legs;\n- no label, no tag.\nSeat height 64 cm, fixed; total height 97 cm; width 54 cm. No gas lift, no column, no round base, no swivel, no wood, no gold, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the plain smooth back of the light beige velvet wingback backrest with its small ears, the row of silver nailheads along its side edges, the back of the seat with its nailhead trim, the chrome rear legs and the curve of the U-shaped chrome floor runner.",
+ "fini": "Real photograph look: light beige velvet with a soft sheen and deep button tufting, small polished silver nailheads, mirror-polished chrome square tubes with crisp reflections. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "base",
+ "face01": "so the tufted beige backrests and the seats with their nailhead trim face the camera",
+ "decor": "D20",
+ "h": 92,
+ "ecart": 28,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the tops of the backrests rise a little above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "an empty round light oak board"
+ ],
+ "prise": "on the white marble backsplash just above the back worktop, on the right",
+ "lumiere": "RIGHT",
+ "contraste": "The light beige velvet and the polished chrome stand out clearly against the deep navy-blue island front, the white marble and the walnut herringbone floor.",
+ "vues": {
+  "02-gauche": ", the button-tufted wingback backrest with its silver nailhead trim, the thick seat with its two rows of nailheads, the chrome square-tube legs, the front footrest bar and the U-shaped floor runner",
+  "02-droite": ": the stool seen from the front, the whole tufted backrest with its small ears, the seat with its nailhead trim, the two front legs joined by the footrest bar, the rear legs behind and the curve of the floor runner",
+  "06": ": the stool seen exactly from the side: the wingback backrest seen edge-on, slightly reclined, the thick seat edge-on with its nailhead trim, the square frame under it, the straight front leg at the front, the rear leg further back, both standing on the floor runner seen from the side as a straight bar on the floor",
+  "08": ": the tufted backrest centered with its small ears above the seat, the two front chrome legs symmetrical with the footrest bar between them, the rear legs behind and the floor runner"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "chrome legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours-capitonne",
+  "refs": [
+   "refs/6-fournisseur-capitonnage.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the button-tufted light beige velvet backrest seen closer, with its silver nailhead trim. Image 2 = the stool. That is the exact material and colour to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the button tufting of the backrest near its edge.\n\nCOMPOSITION\n- A few velvet-covered buttons of the diamond tufting fill the frame, the velvet folding softly between them, the row of small polished silver nailheads running along the edge of the backrest at one side.\n- Macro lens, shallow depth of field: the nearest buttons, folds and nailheads are sharp, the rest melts into blur. Soft directional light from the upper right, so the velvet pile and its sheen read.\n\nTHE MATERIAL\n- Soft LIGHT BEIGE velvet, a pale warm champagne beige. Not white, not grey, not yellow.\n\nRULES\nNo text, no logo, no label, no tag, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ },
+ "vue10": null
+}

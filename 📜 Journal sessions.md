@@ -8,6 +8,31 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-12-06] — Tabouret de bar : audit des Hn de tout le site, juges des devinettes en chat éphémère (PC)
+
+- **Robot blog** : la tâche Windows tourne. Maillage et collections du robot vérifiés à part : 0 problème.
+- **Juges des devinettes** (Raji : « utilise à chaque fois chat éphémère, c'est vraiment une conv sans data ») :
+  - `_Scripts/chatgpt_devinette.mjs` ouvre toujours un chat éphémère et choisit « Non personnalisé ». Il n'y a plus de variable à passer.
+  - Si la page ne prouve pas ce mode, le script n'envoie rien. La logique vit dans `_Scripts/chatgpt_devinette_mode.mjs`, couverte par 12 tests.
+  - Cause de la panne : le bouton s'appelle « Personnalisation » depuis décembre, et son menu met jusqu'à 1 s à s'ouvrir.
+  - Essai réel : la bascule s'est faite seule, la réponse est arrivée et l'historique du compte est resté inchangé.
+  - Recette robot blog, étape 3 (contrôles de la fiche) : les juges passent par ce script, jamais par un agent Claude.
+- **Hn de tout le site** (Raji : « aucun Hn non optimisé SEO, même celui du cookie ») :
+  - Crawl réel des 237 pages en ligne. Hn sans mot-clé trouvés :
+    - la bannière cookies de Shopify (sur toutes les pages) ;
+    - « Avis clients sur ce modèle » (103 fiches) ;
+    - le H1 du panier ;
+    - les pages légales et les politiques ;
+    - l'en-tête et le pied Horizon de `/collections`, `/search`, la 404 et le contact ;
+    - le H1 de `/collections/frontpage`.
+  - Corrections d'abord faites et contrôlées sur la copie 213246247237 : préversion de 14 pages, 0 Hn sans mot-clé. Les Hn deviennent des `<p>` au même rendu, contrôlé par styles calculés et captures.
+  - Raji : « ne publie rien, modifie sur le thème déjà en ligne ». Les mêmes remplacements ciblés ont été appliqués sur le **thème en ligne 212812333381**.
+    - 23 fichiers, 23 MD5 OK.
+    - Les 22 fichiers d'avant ont été sauvegardés dans le scratchpad de session.
+    - Contrôle sur le site réel en vrai Chrome : 18 pages, 0 Hn sans mot-clé, bannière cookies comprise.
+  - Sources : `theme-src/manuel/`, avec 4 tests dans `_Scripts/test_tb_theme_build.py`.
+  - Non traité, faute de réponse : le H1 « Page d'accueil » de la collection `frontpage`. La copie 213246247237 reste dans la liste des thèmes ; elle ne sert plus.
+
 ## [2026-12-06] — Tabouret de bar : robot blog, article n° 13 et produit du jour n° 12 (tâche planifiée, PC)
 
 - **Article n° 13** : « Comment nettoyer des tabourets de bar ? » (PAA n° 29), `/blogs/actualites/comment-nettoyer-des-tabourets-de-bar`, lien vers `tabouret-de-bar-tissu`. 2 produits jamais montrés sur le blog : chenille terracotta 65 cm (pieds en métal noir, lot de 4) et effet lin gris clair réglable 62-84 cm (socle chromé, lot de 2). Ce sont 2 des 3 actifs de la collection.

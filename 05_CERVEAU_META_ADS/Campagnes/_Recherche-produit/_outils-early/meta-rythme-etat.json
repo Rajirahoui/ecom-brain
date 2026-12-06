@@ -1,8 +1,11 @@
 {
- "debut": 1796550045588,
- "pages": 40,
- "derniere": 1796553113492,
- "bloque": null,
+ "debut": 1796554257609,
+ "pages": 43,
+ "derniere": 1796557408176,
+ "bloque": {
+  "raison": "temoin vide le 12h43 (cookies : rd_challenge) -> pause de 2 h puis 1 seul temoin ; prevenir Raji",
+  "jusqua": 1796564608184
+ },
  "log": [
   {
    "t": "10h42",
@@ -243,6 +246,264 @@
    "q": "ecrinfrancais.fr",
    "lues": 25,
    "compteur": "25 résultats"
+  },
+  {
+   "t": "11h52",
+   "q": "pawfresh.be",
+   "lues": 67,
+   "compteur": "110 résultats"
+  },
+  {
+   "t": "11h52",
+   "q": "ridelink.fr",
+   "lues": 80,
+   "compteur": "120 résultats"
+  },
+  {
+   "t": "11h53",
+   "q": "getringo.fr",
+   "lues": 29,
+   "compteur": "38 résultats"
+  },
+  {
+   "t": "11h53",
+   "q": "thetrendmart.com",
+   "lues": 10,
+   "compteur": "10 résultats"
+  },
+  {
+   "t": "11h56",
+   "q": "taskpixel.com",
+   "lues": 80,
+   "compteur": "1 800 résultats"
+  },
+  {
+   "t": "11h56",
+   "q": "elvtrek.com",
+   "lues": 80,
+   "compteur": "570 résultats"
+  },
+  {
+   "t": "11h57",
+   "q": "kalvrox.com",
+   "lues": 80,
+   "compteur": "660 résultats"
+  },
+  {
+   "t": "11h57",
+   "q": "acawel.com",
+   "lues": 7,
+   "compteur": "7 résultats"
+  },
+  {
+   "t": "12h01",
+   "q": "floatfoot.com",
+   "lues": 55,
+   "compteur": "65 résultats"
+  },
+  {
+   "t": "12h02",
+   "q": "varmeberedd.se",
+   "lues": 44,
+   "compteur": "44 résultats"
+  },
+  {
+   "t": "12h02",
+   "q": "soriasurvive.shop",
+   "lues": 66,
+   "compteur": "66 résultats"
+  },
+  {
+   "t": "12h03",
+   "q": "evmat.nl",
+   "lues": 4,
+   "compteur": "5 résultats"
+  },
+  {
+   "t": "12h05",
+   "q": "thechronos1907.com",
+   "lues": 85,
+   "compteur": "230 résultats"
+  },
+  {
+   "t": "12h07",
+   "q": "harutani.com",
+   "lues": 79,
+   "compteur": "420 résultats"
+  },
+  {
+   "t": "12h08",
+   "q": "claraowen.com",
+   "lues": 79,
+   "compteur": "580 résultats"
+  },
+  {
+   "t": "12h09",
+   "q": "pounceco.com",
+   "lues": 85,
+   "compteur": "740 résultats"
+  },
+  {
+   "t": "12h11",
+   "q": "pleene.com",
+   "lues": 86,
+   "compteur": "1 300 résultats"
+  },
+  {
+   "t": "12h11",
+   "q": "thyrakitchen.com",
+   "lues": 87,
+   "compteur": "450 résultats"
+  },
+  {
+   "t": "12h12",
+   "q": "longwellco.com",
+   "lues": 82,
+   "compteur": "4 800 résultats"
+  },
+  {
+   "t": "12h12",
+   "q": "trivelle.store",
+   "lues": 32,
+   "compteur": "33 résultats"
+  },
+  {
+   "t": "12h15",
+   "q": "tryotin.store",
+   "lues": 72,
+   "compteur": "73 résultats"
+  },
+  {
+   "t": "12h16",
+   "q": "onemartly.com",
+   "lues": 80,
+   "compteur": "42 000 résultats"
+  },
+  {
+   "t": "12h17",
+   "q": "belveroe.com",
+   "lues": 41,
+   "compteur": "41 résultats"
+  },
+  {
+   "t": "12h17",
+   "q": "shirosuki.com",
+   "lues": 59,
+   "compteur": "59 résultats"
+  },
+  {
+   "t": "12h21",
+   "q": "vokshus.com",
+   "lues": 82,
+   "compteur": "170 résultats"
+  },
+  {
+   "t": "12h21",
+   "q": "luxgroveliving.com",
+   "lues": 87,
+   "compteur": "2 700 résultats"
+  },
+  {
+   "t": "12h22",
+   "q": "domusgoods.com",
+   "lues": 4,
+   "compteur": "5 résultats"
+  },
+  {
+   "t": "12h22",
+   "q": "prgrip.com",
+   "lues": 8,
+   "compteur": "8 résultats"
+  },
+  {
+   "t": "12h25",
+   "q": "pawcify.co.uk",
+   "lues": 73,
+   "compteur": "190 résultats"
+  },
+  {
+   "t": "12h25",
+   "q": "shoplthome.com",
+   "lues": 46,
+   "compteur": "64 résultats"
+  },
+  {
+   "t": "12h26",
+   "q": "getmendable.com",
+   "lues": 0,
+   "compteur": ""
+  },
+  {
+   "t": "12h26",
+   "q": "okhealingwild.com",
+   "lues": 76,
+   "compteur": "140 résultats"
+  },
+  {
+   "t": "12h29",
+   "q": "mendable",
+   "lues": 61,
+   "compteur": "200 résultats"
+  },
+  {
+   "t": "12h30",
+   "q": "zoepaws.com",
+   "lues": 19,
+   "compteur": "23 résultats"
+  },
+  {
+   "t": "12h31",
+   "q": "carbonstrengthfitness.com",
+   "lues": 3,
+   "compteur": "3 résultats"
+  },
+  {
+   "t": "12h31",
+   "q": "slowmillcoffee.com",
+   "lues": 9,
+   "compteur": "17 résultats"
+  },
+  {
+   "t": "12h35",
+   "q": "paropet.co.uk",
+   "lues": 88,
+   "compteur": "3 800 résultats"
+  },
+  {
+   "t": "12h35",
+   "q": "monsori.co",
+   "lues": 72,
+   "compteur": "570 résultats"
+  },
+  {
+   "t": "12h36",
+   "q": "theayurvedaliving.com",
+   "lues": 82,
+   "compteur": "110 résultats"
+  },
+  {
+   "t": "12h36",
+   "q": "verudia.com",
+   "lues": 90,
+   "compteur": "680 résultats"
+  },
+  {
+   "t": "12h41",
+   "q": "kintex.store",
+   "lues": 0,
+   "compteur": ""
+  },
+  {
+   "t": "12h41",
+   "q": "theparopet.com",
+   "lues": 0,
+   "compteur": ""
+  },
+  {
+   "t": "12h43",
+   "q": "trybullseyeblower.com",
+   "lues": 0,
+   "compteur": ""
   }
  ]
 }
