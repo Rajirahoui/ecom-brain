@@ -5,12 +5,13 @@
 //   - 4 pages au plus par passe (plafond de la consigne evergreen).
 //   - Blocage = ARRET : 2 recherches vides de suite -> le script s'arrete et demande le temoin ; temoin vide -> PAUSE DE 2 H
 //     (Raji, 06/12 vers 10h50 : « s'il se bloque tu fais juste une pause de 1 h ou 2, tu ne reessaies pas comme un fou »),
-//     puis UN SEUL temoin ; s'il est encore vide -> nouvelle pause de 2 h. Aucune autre page Meta pendant ce temps.
+//     puis UN SEUL temoin ; s'il est encore vide -> plus rien avant MINUIT (Raji, 06/12 vers 14h05 : « essaye une fois apres
+//     les 2 h ; si ca bloque toujours, tu reessaieras a minuit »), puis 1 seul temoin. Aucune autre page Meta pendant ce temps.
 // Usage :
 //   node meta-9340.mjs etat                      -> affiche l'heure en cours, les pages restantes, la pause
 //   node meta-9340.mjs lire <q1> [q2 q3 q4]      -> lit chaque recherche (statut « toutes », country=ALL ; « domaine::active » = page des actives ;
 //                                                   « domaine::exact » = phrase exacte, pour une recherche noyee ; combinable : « domaine::active::exact »)
-//   node meta-9340.mjs temoin                    -> lit trybullseyeblower.com ; si vide -> pause « bloque » de 2 h ; si plein -> leve le blocage
+//   node meta-9340.mjs temoin                    -> lit trybullseyeblower.com ; si vide -> pause « bloque » de 2 h (jusqu'a minuit si c'etait deja le temoin d'apres-pause) ; si plein -> leve le blocage
 //   node meta-9340.mjs debloque                  -> leve la pause « bloque » a la main (changement de connexion annonce par Raji)
 // Jamais browser.close() : le Chrome doit rester ouvert. Jamais d'identifiants. Jamais d'agent.
 import { chromium } from 'file:///C:/Users/redle/AppData/Local/npm-cache/_npx/9833c18b2d85bc59/node_modules/playwright/index.mjs';
@@ -110,7 +111,14 @@ else if (cmd === 'debloque') { e.bloque = null; save(); out = status(); }
 else if (cmd === 'temoin') {
   const r = await lire(['trybullseyeblower.com']);
   const t = r[0];
-  if (t && !t.refus && t.lues === 0) { e.bloque = { raison: `temoin vide le ${hm(Date.now())} (cookies : ${(t.cookies || []).join(',')}) -> pause de 2 h puis 1 seul temoin ; prevenir Raji`, jusqua: Date.now() + CFG.blocageMs }; save(); }
+  if (t && !t.refus && t.lues === 0) {
+    // Regle de Raji (06/12 vers 14h05) : 1er temoin vide -> pause de 2 h ; temoin vide APRES cette pause -> plus rien avant minuit.
+    const minuit = new Date(); minuit.setHours(24, 0, 0, 0);
+    const suite = e.bloque
+      ? { txt: 'temoin encore vide apres la pause -> pause jusqu a minuit puis 1 seul temoin', jusqua: minuit.getTime() }
+      : { txt: 'pause de 2 h puis 1 seul temoin', jusqua: Date.now() + CFG.blocageMs };
+    e.bloque = { raison: `temoin vide le ${hm(Date.now())} (cookies : ${(t.cookies || []).join(',')}) -> ${suite.txt} ; prevenir Raji`, jusqua: suite.jusqua }; save();
+  }
   else if (t && !t.refus && t.lues > 0 && e.bloque) { e.bloque = null; save(); }
   out = { temoin: t, etat: status() };
 } else if (cmd === 'lire') out = { resultats: await lire(args), etat: status() };
