@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T16:30",
+ "maj": "2026-12-06T16:35",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -452,6 +452,12 @@
    "total": 60,
    "cursor": null,
    "note": "FINI : 60 boutiques en 2 pages (44 neuves : 19 en file Meta, 25 ecartees sur le produit ; p2 = 12, 7 neuves : 4 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 14 identifiants de Pet Supplies, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h30"
+  },
+  "C4-AUTO-10": {
+   "pages_lues": 1,
+   "total": 56,
+   "cursor": "v1.48.k05W5gdmb4bTkqMNhszTRjNIU_9ZDKdjeiuXL0kUucQ.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzg5NjE2NTY2MDAwLCI4MmQxOTg1My01YmQ5LTQyZDgtOTg3NS03YjdkM2FlMjBiN2EiXX0",
+   "note": "page 1 lue (48 : 26 deja vues, 22 neuves : 15 en file Meta, 7 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 99 identifiants d'Automotive, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h35"
   }
  },
  "boutiques": {
@@ -33916,6 +33922,138 @@
    "passe": "C4-ANIMAUX-10",
    "pubs_tt": "oui",
    "raison": "batons a macher de yak et au collagene, friandises fonctionnelles : alimentaire pour animaux"
+  },
+  "pontopeca.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "pare-soleil anti-eblouissement 2 en 1 « VisionPro » (149 BRL, 1 fiche), BR"
+  },
+  "optivanorden.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "lunettes de conduite de nuit « Optiva » (299 SEK, 1 fiche), SE"
+  },
+  "kraftoto.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "bouchons de valve LED « KraftOto » (lot de 4, 899 TRY, 1 fiche), TR"
+  },
+  "isfri.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "protection antigivre de pare-brise « Isfri Vinterskydd » (649 SEK, 1 fiche), SE ; ⚠️ hiver"
+  },
+  "vexelo.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "eclairages de velo a projection laser « LaserGuard », « LaserTurn » (68,45 EUR) + « Neo 3D », FR (siege US)"
+  },
+  "flankenwerk.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "stylo marqueur pour pneus (11,99 EUR, 1 fiche), DE/FR"
+  },
+  "meetironlink.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "intercom pour casque de moto « IRONLINK » (999 SEK) + bouchons d'oreille, SE ; ⚠️ 2 actives vues par TT"
+  },
+  "nordmyk.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "baches magnetiques de pare-brise + grattoir electrique (399 et 649 SEK), SE/NO ; ⚠️ hiver, 0 active vue par TT"
+  },
+  "copplix.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "connecteurs de fils sans soudure « Copplix » (28 GBP) + lampe frontale, denudeur de cables, SE/GB"
+  },
+  "otokalkan.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "bache de pare-brise contre la neige et le givre (999 TRY) + parfum de voiture, TR ; ⚠️ hiver"
+  },
+  "impolutocar.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "restaurateur de peinture auto « Impoluto » (54 990 ARS) + pad, e-book, AR ; ⚠️ consommable"
+  },
+  "roadback.es": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "ceinture lombaire pour conducteurs « ROADBACK » (59,99 EUR, 1 fiche), ES ; ⚠️ sante"
+  },
+  "drydrive.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "absorbeur d'humidite pour voiture « DryDrive » (39,90 PLN), bache antigivre, gant grattoir, brosse a neige, PL ; ⚠️ hiver"
+  },
+  "vendelto.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "kit de renovation des phares + protection UV (20 900 CRC, 1 fiche), CR (siege NL) ; ⚠️ consommable"
+  },
+  "ajoruutu.fi": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "produit": "ecran CarPlay et Android Auto 10,26\" a poser « Ajoruutu PRO » (129,90 EUR), FI ; ⚠️ genouillere sans lien a cote"
+  },
+  "kontrapad.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "mini volant de jeu et set « GTA 6 » : accessoire de jeu video / licence"
+  },
+  "ijq61i-1f.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "enceintes en forme de voiture, sauteur LED pour enfant, bande de fitness, organiseur auto, CO : generaliste"
+  },
+  "cdlplaybook.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "guides de revision du permis poids lourd (CDL) : numerique"
+  },
+  "tegdstore.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "booster de batterie, station d'energie, chargeur sans fil, diffuseur, lampes solaires, KW : generaliste"
+  },
+  "afritanamall.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "ruban antiderapant, lampe solaire anti-vol, adaptateur de sonde lambda, bande reflechissante, verre lumineux, DZ : generaliste"
+  },
+  "nycmotors.cl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "pieces detachees Mazda (pare-chocs, optiques, radiateurs) : revendeur de pieces auto"
+  },
+  "safe-her.co.za": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-10",
+   "pubs_tt": "oui",
+   "raison": "porte-cles d'autodefense 9 en 1, « Defender », « Guard », kit de defense : autodefense (armes probables, interdites dans les pubs Meta)"
   }
  },
  "passes_faites": [
@@ -34202,7 +34340,8 @@
   "2026-12-06T16:15 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p6 (48, 43 neuves, 21 en file Meta) ; 116 valides",
   "2026-12-06T16:20 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p7 (6, 6 neuves, 4 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T16:25 Meta bloquee jusqu'a minuit ; C4-ANIMAUX-10 p1 (48 sur 60, 37 neuves, 15 en file Meta) ; 116 valides",
-  "2026-12-06T16:30 Meta bloquee jusqu'a minuit ; C4-ANIMAUX-10 p2 (12, 7 neuves, 4 en file Meta) -> FINI ; 116 valides"
+  "2026-12-06T16:30 Meta bloquee jusqu'a minuit ; C4-ANIMAUX-10 p2 (12, 7 neuves, 4 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T16:35 Meta bloquee jusqu'a minuit ; C4-AUTO-10 p1 (48 sur 56, 22 neuves, 15 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {

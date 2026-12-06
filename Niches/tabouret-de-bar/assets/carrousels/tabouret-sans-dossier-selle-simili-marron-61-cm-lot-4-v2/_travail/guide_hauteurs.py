@@ -1,7 +1,7 @@
-# Guide « quelle hauteur d'assise » du tabouret en métal noir à dossier croisé et assise en simili terracotta (Temu 609381953444709), assise FIXE à 66 cm (104,5 cm au total).
-# PC, 06-12. Copie du guide du N186 : un panneau, îlot de cuisine, plan de 91 à 96 cm (règle des 25 à 30 cm ; la fiche reprend le fabricant, 89 à 109 cm, trop large pour un guide).
-# Silhouette = masque de _travail/06-profil-brut.png. Lancé avec SOL = 1176 (bas des pieds) et SEAT = 456 (échelle de la fiche :
-# 104,5 cm du sol au haut du dossier = 1140 px, soit 10,9 px/cm ; 66 cm d'assise = y 456). Graines 640,750 (entre les pieds, sous l'assise) ; 640,1100 (sous la traverse).
+# Guide « quelle hauteur d'assise » du tabouret sans dossier en simili marron à pieds noirs (Temu 606632536852378), assise FIXE à 61 cm.
+# PC, 06-12. Copie du guide du N189 (pieds noirs, seuil 150) : un panneau, îlot, plan de 85 à 90 cm (fiche).
+# Silhouette = masque de _travail/06-profil-brut.png. Lancé avec SOL = 1137 (bas des pieds) et SEAT = 165 (assise en selle :
+# bouts à y 148, creux à y 174). Graines 640,600 (entre les pieds, sous l'assise) ; 640,1000 (sous la traverse).
 #
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -87,8 +87,8 @@ def panneau(x0, x1, plan_cm, assise_cm, txt_assise, txt_plan, titre, sous_titre)
 
 # Un seul panneau, recentré : largeur des panneaux du gris (552 px) plus 60 px, comme le scandinave et l'industriel.
 LP = 612; X0 = (S - LP) // 2
-panneau(X0, X0 + LP, 94, 66, '66 cm', '91 à 96 cm', 'Îlot de cuisine', "plan de 91 à 96 cm")
-centre("Assise fixe à 66 cm : pour un plan de 91 à 96 cm.", 1030, D(28, 'Medium'))
+panneau(X0, X0 + LP, 88, 61, '61 cm', '85 à 90 cm', 'Îlot', "plan de 85 à 90 cm")
+centre("Assise fixe à 61 cm : pour un plan de 85 à 90 cm.", 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2
