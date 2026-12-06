@@ -85,7 +85,7 @@ Contrairement au nom de famille, le prénom est choisi **librement par les paren
 
 #### 2.2 Les limites : la confusion et le préjudice à l'enfant
 
-> « L'officier de l'état civil ne peut recevoir dans l'acte de naissance des prénoms prêtant à confusion ou pouvant nuire à l'enfant ou à des tiers. » ⚠️ [doute : le transcript dit « la 372 » ; les slides citent l'**art. 370/2** pour ce chapitre — numéro à vérifier dans le code]
+> « L'officier de l'état civil ne peut recevoir dans l'acte de naissance des prénoms prêtant à confusion ou pouvant nuire à l'enfant ou à des tiers. » → **art. 370/2** de l'ancien Code civil (titre VIII/1 « Des noms et prénoms », chapitre II « Prénoms autorisés »). Vérifié mot pour mot dans le code Larcier de Raji le 2026-12-05 (le transcript disait « la 372 »).
 
 Deux limites :
 - **Pas de confusion avec quelqu'un d'autre.** Exemple : quelqu'un de la famille porte déjà le même nom et le même prénom. Il risque d'y avoir confusion, à l'hôpital par exemple. Mieux vaut choisir autre chose.

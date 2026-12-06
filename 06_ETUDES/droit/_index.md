@@ -79,4 +79,7 @@ _Alimenté à chaque session d'apprentissage._
 
 | Notion | Chapitre | Raté le | Revu le |
 |---|---|---|---|
-| | | | |
+| Recherche : *usufruit* rangé dans l'héritage (livre 4) au lieu des biens (livre 3, titre 6, art. 3.138 et s.). Test : y a-t-il un mort dans la question ? | 06 | 2026-12-05 | |
+| Usufruit (slide 60) : répondu b « vendre seul » → c « habiter et louer ». L'usufruitier ne peut pas vendre seul, le bien appartient au nu-propriétaire (art. 3.138) | 06 | 2026-12-05 | |
+| Recherche : personne / famille rangée dans le **nouveau** code, 2 fois (prénom slide 56, maison de repos slide 58 b) → **ancien** Code civil. Piège : le livre 2 du nouveau s'appelle « Les personnes, la famille… » mais ne contient que l'argent du couple | 04 | 2026-12-05 | |
+| Mot juridique pas trouvé quand il n'est pas écrit dans la question : « payer la maison de repos de ses parents » → **obligation alimentaire** (ancien CC, titre V du mariage, chapitre V, art. 205) | 04 | 2026-12-05 | |
