@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T13:10",
+ "maj": "2026-12-06T13:15",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -374,6 +374,12 @@
    "total": 112,
    "cursor": null,
    "note": "FINI : 111 boutiques recues en 3 pages (25 neuves : 4 en file Meta, 21 ecartees sur le produit ; p3 = 15, 6 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants d'Other, minActiveAds 60, sans pays ; 06/12 13h10"
+  },
+  "C4-SPORT-20": {
+   "pages_lues": 1,
+   "total": 51,
+   "cursor": "v1.48.lF2Rbn_KGNgai_rfQf8rxWaUhIxH19D8od26KZebenI.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzg4OTcxNDk4MDAwLCI1YzI3NGI1NC03ODBlLTRkYzgtODI4Ni0yMzI4M2E2MWJjM2YiXX0",
+   "note": "page 1 lue (48 : 34 deja vues, 14 neuves : 7 en file Meta, 7 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 80 identifiants de Sports & Outdoors, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 13h15"
   }
  },
  "boutiques": {
@@ -28720,6 +28726,90 @@
    "passe": "C4-AUTRE-60",
    "pubs_tt": "oui",
    "raison": "leggings gainants, nuisette, filtre de douche, tete de massage (10 fiches), NL : generaliste beaute / mode"
+  },
+  "nordrak-survie.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "produit": "paille filtrante d'urgence « Nordrak » (39 EUR) + test d'eau 17 parametres (29) + guides PDF (plan familial 72 h, listes d'urgence), FR ; ⚠️ survie, fiches du 26/11 (risque trop jeune)"
+  },
+  "kickshield.cz": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "produit": "protege-tibias de football « KICKSHIELD » (899 CZK) + ceinture d'entrainement solo (599) + tapis d'entrainement (1 199), CZ ; ⚠️ sport, peut-etre pour enfants"
+  },
+  "nordberedd.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "produit": "filtre a eau portable « Nordberedd AquaFilter » (299 SEK, 1 fiche), SE ; ⚠️ survie"
+  },
+  "avishade.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "produit": "pare-soleil reutilisable de cockpit pour pilotes « AviShade » (49,90 USD) + kit de nettoyage, fiches du 02/12, HK ; ⚠️ niche tres etroite (pilotes)"
+  },
+  "trailbrook.online": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "produit": "douche de camping « Trailbrook » (90 AUD, 1 fiche), AU ; ⚠️ ete, 0 active vue par TT (153 pubs en tout)"
+  },
+  "tideglasss.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "produit": "etui de telephone etanche pour photos sous l'eau « Tideglass » (150 AUD, 1 fiche), AU ; ⚠️ ete, panier haut"
+  },
+  "norwik.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "produit": "sac de couchage de survie « Norwik Nodsovepose » (249 SEK, 1 fiche), SE ; ⚠️ survie"
+  },
+  "saleoffers.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "raison": "chaussures On et Asics (489 a 499 QAR), OM : revendeur de marques / mode"
+  },
+  "futvane.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "raison": "maillots de clubs de football (37,95 USD), chaussures et mugs personnalises aux couleurs des clubs : mode / licence / personnalise"
+  },
+  "drywalk.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "raison": "bottes d'hiver fourrees (109,99 CAD), crampons a glace, chaussettes impermeables, semelles polaires, CA : mode / saison (hiver)"
+  },
+  "flutuaekids.com.br": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "raison": "maillot flottant pour enfant, kit petit nageur, lunettes de natation (89,90 a 179,90 BRL), BR : ete (natation enfant)"
+  },
+  "warmsteadco.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "raison": "vestes, sweats, chaussettes et gants chauffants (142,99 a 199,99 USD) : mode / saison (hiver)"
+  },
+  "3dmaskecim.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "raison": "masques 3D de visage a l'effigie de personnages + coffret cadeau (349,99 a 3 989,99 TRY), TR : deguisement / cadeau"
+  },
+  "therugbyplaybook.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-20",
+   "pubs_tt": "oui",
+   "raison": "fiches d'exercices de rugby a telecharger (4,99 a 14,99 NZD) : numerique"
   }
  },
  "passes_faites": [
@@ -28969,7 +29059,8 @@
   "2026-12-06T12:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ALIM-60 p2 (8, 4 neuves ecartees) -> FINI ; 116 valides",
   "2026-12-06T13:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p1 (48 sur 112, 10 neuves, 4 en file Meta) ; 116 valides",
   "2026-12-06T13:05 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p2 (48, 9 neuves ecartees) ; 116 valides",
-  "2026-12-06T13:10 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p3 (15, 6 neuves ecartees) -> FINI, tranche 60+ finie sur les 10 categories ; 116 valides"
+  "2026-12-06T13:10 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p3 (15, 6 neuves ecartees) -> FINI, tranche 60+ finie sur les 10 categories ; 116 valides",
+  "2026-12-06T13:15 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-SPORT-20 p1 (48 sur 51, 14 neuves, 7 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {

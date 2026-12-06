@@ -1,8 +1,8 @@
-# Guide « quelle hauteur d'assise » du tabouret en simili cuir rouge brique, dossier sur barre noire, vérin et socle noirs, réglable de 64 à 85 cm (Temu 608845082547525).
-# PC, 06-12. Copie du guide du N150 : deux panneaux, îlot et table haute. Constantes reprises sur _travail/06-profil-brut.png :
-# échelle prise sur le socle rond, 47 cm (fiche) : x 441 à 855, soit 8,81 px/cm (contrôle : dossier 34 cm au-dessus de l'assise, y = 74).
-# Mesures : dessus de l'assise y = 380 (assise de la photo ~90 cm : colonne générée un peu longue, raccourcie par le guide), levier jusqu'à
-# y = 600, colonne nue 605-770, repose-pieds 776-832, colonne nue 840-1010, cône 1015-1055, socle vu de haut 1055-1169. Repose-pieds supposé fixe.
+# Guide « quelle hauteur d'assise » du tabouret en velours beige grège, coque enveloppante à petits accoudoirs, vérin, boucle repose-pieds et socle rond noirs,
+# réglable de 64 à 84 cm (Temu 604337245917797). PC, 06-12. Copie du guide du N172 : deux panneaux, îlot et table haute. Constantes reprises sur
+# _travail/06-profil-brut.png : échelle prise sur le socle rond, 45 cm (fiche) : x 369 à 883, soit 11,42 px/cm (contrôle : dossier 28 cm au-dessus
+# de l'assise, y = 47). Mesures : dessus de l'assise y = 368, levier jusqu'à y = 595, colonne nue 600-778, repose-pieds 782-846, colonne nue
+# 850-1032, cône 1036-1078, socle vu de haut 1078-1215. Repose-pieds supposé fixe.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -24,29 +24,28 @@ fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
-# Vides fermés que le remplissage depuis les coins laisse pleins : sous le dossier (entre la barre en L et l'assise) et l'intérieur
-# de la boucle du repose-pieds. On y remet le blanc de la photo.
-for (x0, y0, x1, y1) in [(395, 380, 472, 505), (676, 778, 852, 830)]:
+# Vide fermé que le remplissage depuis les coins laisse plein : l'intérieur de la boucle du repose-pieds. On y remet le blanc de la photo.
+for (x0, y0, x1, y1) in [(664, 794, 836, 840)]:
     for y in range(y0, y1):
         for x in range(x0, x1):
             if min(px[x, y]) > 200: mp[x, y] = 0
-# Socle rond vu un peu de haut (y 1055 à 1169) : sur un profil, cône puis plaque plate de 2 cm.
-SOL = 1169                                          # sol = bas de la plaque redessinée
-for y in range(1012, H):
+# Socle rond vu un peu de haut (y 1078 à 1215) : sur un profil, cône puis plaque plate de 2 cm.
+SOL = 1217                                          # sol = bas de la plaque redessinée
+for y in range(1032, H):
     for x in range(W): mp[x, y] = 0
 dm = ImageDraw.Draw(m)
-dm.rectangle([619, 1012, 673, 1110], fill=255)
-dm.polygon([(619, 1110), (673, 1110), (712, 1151), (580, 1151)], fill=255)   # cône court, comme sur la photo du fournisseur
-dm.rectangle([441, 1151, 855, SOL], fill=255)
+dm.rectangle([598, 1032, 658, 1150], fill=255)
+dm.polygon([(598, 1150), (658, 1150), (705, 1198), (551, 1198)], fill=255)   # cône court, comme sur la photo du fournisseur
+dm.rectangle([369, 1198, 883, SOL], fill=255)
 m = m.filter(ImageFilter.MedianFilter(5))
 bb = m.getbbox(); TOP = bb[1]
-SEAT = 380                                         # dessus de l'assise
-K = (855 - 441) / 47.0                             # px par cm : le socle mesure 47 cm (fiche)
-PHOTO_CM = (SOL - SEAT) / K                        # hauteur d'assise de la photo (~64 cm)
+SEAT = 368                                         # dessus de l'assise
+K = (883 - 369) / 45.0                             # px par cm : le socle mesure 45 cm (fiche)
+PHOTO_CM = (SOL - SEAT) / K                        # hauteur d'assise de la photo (~74 cm)
 
-# Colonne seule, sans levier ni repose-pieds : 575-840 (sous le levier) puis 885-1075 (sous le repose-pieds).
-ZONES = [(605, 770), (840, 1008)]   # d'abord AU-DESSUS du repose-pieds (supposé fixe sur le fourreau)
-TRANCHE = (610, 765)                               # tranche de colonne nue, répétée pour rallonger
+# Colonne seule, sans levier ni repose-pieds : 602-776 (sous le levier) puis 850-1030 (sous le repose-pieds).
+ZONES = [(602, 776), (850, 1030)]   # d'abord AU-DESSUS du repose-pieds (supposé fixe sur le fourreau)
+TRANCHE = (605, 772)                               # tranche de colonne nue, répétée pour rallonger
 def silhouette(assise_cm):
     delta = int(round((assise_cm - PHOTO_CM) * K))
     if delta >= 0:                                   # rallonger : la tranche est insérée sous le repose-pieds
@@ -111,7 +110,7 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
 
 panneau(50, 602, 90, 64, '64 à 65 cm', 'Îlot', "plan d'environ 90 cm")
 panneau(652, 1204, 105, 78, '75 à 80 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 64 à 85 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+centre('Ce tabouret se règle de 64 à 84 cm : il convient aux deux.', 1030, D(28, 'Medium'))
 import os
 if os.environ.get('MASQUE'): m.save(OUT.replace('.png', '-masque.png'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
