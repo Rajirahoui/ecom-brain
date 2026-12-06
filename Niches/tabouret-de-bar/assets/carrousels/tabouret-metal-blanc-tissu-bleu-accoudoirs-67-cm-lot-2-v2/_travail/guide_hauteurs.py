@@ -1,7 +1,7 @@
-# Guide « quelle hauteur d'assise » du tabouret en métal noir à dossier en U et assise en simili noir (Temu 609707834068767), assise FIXE à 64 cm (95 cm au total).
-# PC, 06-12. Copie du guide du N185 (pieds noirs, assise fixe) : un panneau, îlot de cuisine, plan de 90 à 95 cm (fiche).
-# Silhouette = masque de _travail/06-profil-brut.png. Lancé avec SOL = 1207 (bas des pieds) et SEAT = 429 (échelle de la fiche :
-# 95 cm du sol au haut de la barre du dossier = 1155 px, soit 12,2 px/cm ; 64 cm d'assise = y 429). Graines 640,700 ; 640,940 (entre les deux traverses, à 890-906 et 978-998) ; 640,1050.
+# Guide « quelle hauteur d'assise » du tabouret en métal blanc et tissu bleu gris à accoudoirs (Temu 609316455209557), assise FIXE à 67 cm (87 cm au total).
+# PC, 06-12. Copie du guide du N186 : un panneau, îlot de cuisine, plan de 89 à 99 cm (fiche, donnée du fabricant). Cadre BLANC sur fond blanc :
+# seuil de remplissage 5 (pas 14) et, dans la bande du sol, tout pixel non blanc compte (pieds blancs). Lancé avec SOL = 1213 (bas des patins) et SEAT = 308 (échelle
+# de la fiche : 87 cm du sol au haut du dossier = 1175 px, soit 13,5 px/cm ; 67 cm d'assise = y 308). Graines : voir l'entrée du N188.
 #
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -9,6 +9,7 @@ FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
 SOL = int(sys.argv[4]); SEAT = int(sys.argv[5])
 GRAINES = [tuple(int(v) for v in p.split(',')) for p in sys.argv[6].split(';') if p] if len(sys.argv) > 6 else []
 SEUIL = int(sys.argv[7]) if len(sys.argv) > 7 else 14
+import os as _os; BLANC = bool(_os.environ.get('BLANC'))   # N188 : cadre blanc
 # Code couleur demandé par Raji le 16/11 : celui du guide de Maison Pavane (fond #FBF9F7, brun #554433).
 CREME = (251, 249, 247); NOIR = (85, 68, 51); GRIS = (112, 108, 104); TIRET = (176, 170, 163)
 G = lambda s: ImageFont.truetype(f'{FONTS}/Gloock-Regular.ttf', s)
@@ -28,9 +29,19 @@ for y in range(H):
     for x in range(W):
         p = px[x, y]
         if y > SOL - 140:   # N43 : ombre de sol plus haute entre les pieds, 140 px (avant : 80 px : ombre de sol en dégradé sous le terracotta) : le bois seul (saturé), pas l'ombre grise portée sous les pieds
-            if max(p) - min(p) > 40 or max(p) < 150: mp[x, y] = 255   # bois saturé, ou pieds et patins noirs (N183 : 150 au lieu de 90, reflet gris sur le pied gauche)
+            if max(p) - min(p) > 40 or max(p) < 150 or (BLANC and fp[x, y] != (255, 0, 255)): mp[x, y] = 255   # N188 : pieds blancs sur fond blanc   # bois saturé, ou pieds et patins noirs (N183 : 150 au lieu de 90, reflet gris sur le pied gauche)
         elif fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
+if BLANC:   # N188 : cadre blanc sur fond blanc bruité ; objet = tout pixel un peu gris ou teinté, puis fond rempli depuis les coins et les graines
+    import numpy as np
+    _a = np.asarray(src).astype(int)
+    _l = _a.mean(2); _o = (_l < 244) | ((_a.max(2) - _a.min(2)) > 14)
+    _o[SOL - 120:] = (_l[SOL - 120:] < 236) | ((_a.max(2) - _a.min(2))[SOL - 120:] > 14)   # ombre portée au sol 238-245, pieds blancs ombrés 224-233
+    _o = _o.astype('uint8') * 255
+    _b = Image.fromarray(_o).filter(ImageFilter.MedianFilter(5)).convert('RGB')
+    for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)] + GRAINES:
+        ImageDraw.floodfill(_b, c, (255, 0, 255), thresh=0)
+    m = Image.fromarray(((np.asarray(_b) != [255, 0, 255]).any(2) * 255).astype('uint8'))
 # Rotin ajouré (24-11) : on referme les jours du tressage au-dessus des pieds (dilatation puis érosion), la coque devient pleine.
 _haut = m.crop((0, 0, W, SEAT + 60)).filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.MinFilter(15)); m.paste(_haut, (0, 0))
 # Bande du sol : ouverture (érosion puis dilatation) pour retirer les fines pointes laissées par les patins des pieds
@@ -87,8 +98,8 @@ def panneau(x0, x1, plan_cm, assise_cm, txt_assise, txt_plan, titre, sous_titre)
 
 # Un seul panneau, recentré : largeur des panneaux du gris (552 px) plus 60 px, comme le scandinave et l'industriel.
 LP = 612; X0 = (S - LP) // 2
-panneau(X0, X0 + LP, 92, 64, '64 cm', '90 à 95 cm', 'Îlot de cuisine', "plan de 90 à 95 cm")
-centre("Assise fixe à 64 cm : pour un plan de 90 à 95 cm.", 1030, D(28, 'Medium'))
+panneau(X0, X0 + LP, 94, 67, '67 cm', '89 à 99 cm', 'Îlot de cuisine', "plan de 89 à 99 cm")
+centre("Assise fixe à 67 cm : pour un plan de 89 à 99 cm.", 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2

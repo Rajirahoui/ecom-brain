@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T15:40",
+ "maj": "2026-12-06T15:50",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -436,10 +436,16 @@
    "note": "FINI : 225 boutiques en 5 pages (92 neuves : 3 en file Meta, 89 ecartees sur le produit ; p5 = 33, 15 neuves, 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h35"
   },
   "C4-SPORT-10": {
-   "pages_lues": 1,
+   "pages_lues": 2,
    "total": 53,
-   "cursor": "v1.48.XFnW9Jk-R4Gf9POu-dL49RH-9rC7UnqRm-sVWyR9fdY.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzg5NjAyODgwMDAwLCJhYWNlMWVkNy00NDY2LTRmNjgtODE0ZC01Mjk1MjE1NzAwZDEiXX0",
-   "note": "page 1 lue (48 : 13 deja vues, 35 neuves : 12 en file Meta, 23 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 80 identifiants de Sports & Outdoors, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 15h40"
+   "cursor": null,
+   "note": "FINI : 53 boutiques en 2 pages (39 neuves : 13 en file Meta, 26 ecartees sur le produit ; p2 = 5, 4 neuves, 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 80 identifiants de Sports & Outdoors, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 15h45"
+  },
+  "C4-MAISON-10": {
+   "pages_lues": 1,
+   "total": 294,
+   "cursor": "v1.48.Zbmwp_-lWKTIBuSLO84x8WYMlu-dgvCX-4GJx-bBQus.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzk0MzUwNDg3MDAwLCI0ODJlYjMxMS0zNzViLTQ3ODItOTE4NC05NTkyYTczODBjNTYiXX0",
+   "note": "page 1 lue (48 : 0 deja vue, 48 neuves : 24 en file Meta, 24 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 55 identifiants de Home & Garden, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 15h50"
   }
  },
  "boutiques": {
@@ -31912,6 +31918,318 @@
    "passe": "C4-SPORT-10",
    "pubs_tt": "oui",
    "raison": "piscines gonflables et toboggans aquatiques, AR : saison (ete) / jouet"
+  },
+  "nordstig.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "sangle de fusil a sangle stabilisatrice « Nordstig Faste » (469 SEK) + rangement suspendu pour la voiture (chasse, chien, camping), SE ; ⚠️ niche (chasse), accessoire d'arme"
+  },
+  "myaussiestyle.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "collection « Football », site hors Shopify, 0 fiche selon TT : mode / merchandising"
+  },
+  "slydekarts.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "karts electriques de drift « Scout », « Drifter », « Apex » (199 a 499 USD) + pieces : jouet a enfourcher, souvent offert"
+  },
+  "floty.ar": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "maillot flottant « Floty » pour enfants, AR : saison (ete, piscine)"
+  },
+  "vetauruguay.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "renovateur pour le bois « Revive Madera » (1 490 UYU, 1 fiche), UY ; ⚠️ consommable"
+  },
+  "icgaix-wc.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "degraissant de cuisine « Limvive » 500 ml (1 050 UYU, 1 fiche), UY ; ⚠️ consommable"
+  },
+  "store.koca-lab.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "appareils « KOCA » : « Cloudy 1 » (99,99 USD), « Shiny 1 », « Dusty MINI 1 », « Joy Lite 1 », fiches sans description, HK/US ; ⚠️ produit inconnu a voir sur Meta"
+  },
+  "maywell.co.uk": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "poele en titane « Maywell Titanium Pro Pan » (49,95 GBP) + panier de gril roulant, GB"
+  },
+  "abranuvbrasil.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller « ABRANUV PRO 2.0 » (89,90 BRL, lots de 2 et 3), BR"
+  },
+  "vortiq.co.uk": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "aiguiseur de couteaux a rouleau « Vortiq » (54,99 GBP), GB ; ⚠️ 0 active vue par TT"
+  },
+  "alivianchile.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller cervical, chaussettes de compression, canne reglable, coussin en gel « Alivian », CL ; ⚠️ sante, catalogue, 0 active vue par TT"
+  },
+  "coussiclean.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "nettoyant pour urine de chat et bac a litiere « Coussiclean » (34,99 EUR) + lampe UV, recharge, FR ; ⚠️ consommable"
+  },
+  "1776survivalco.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "kit de survie a filtre a eau « HYDRA-76 » (79,99 USD) + filtres de rechange, US"
+  },
+  "noraspetshop.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "tapis auto-chauffant pour chat « The Warm Spot » (49,99 CAD), versions nid et grotte ; ⚠️ hiver"
+  },
+  "cleanax.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "brosse WC a eponges jetables « Cleanax » + recharges de 10 et 20, TR ; ⚠️ consommable"
+  },
+  "ophesa.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "dossier de lit « Ophesa Bed Backrest » (149,95 AUD), AU"
+  },
+  "bienenbeutel.ch": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "sac a pain en coton et cire d'abeille (39,90 CHF), CH"
+  },
+  "violora.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "therapie par lumiere rouge : tapis XL, lampe, coussin de nuque, sangle menton, panneau (8 fiches), CH/DE ; ⚠️ sante (appareils), proche beaute, catalogue"
+  },
+  "minibags.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "organiseurs de sac a main (2 achetes, 4 recus), CO/MX ; ⚠️ proche mode"
+  },
+  "printbudy.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "etiqueteuse « Printbudy » pour le congelateur et le garde-manger (399 SEK), SE"
+  },
+  "kittair.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "purificateur d'odeurs rechargeable pour bac a litiere « Kittair » (79,95 NZD) + pelle, NZ"
+  },
+  "bokhemhome.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "chausse-pied long aimante en hetre avec support mural (29 EUR), FR"
+  },
+  "stugansplad.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "plaids en mousseline « Stugans » (1 149 DKK), poncho, chale, couette 2-en-1, SE/DK ; ⚠️ proche mode"
+  },
+  "cheztitifrance.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "serviettes microfibre, chiffons d'ecran, gant attrape-poils, brosse coins et recoins « Chez Titi », FR ; ⚠️ catalogue"
+  },
+  "vandorlis.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "deboucheur de canalisations « JetFix » (29 GBP), GB"
+  },
+  "fleelabstools.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "kit d'urgence de 14 jours, marteau de secours, radio, sac de couchage d'urgence « FLEE LAB », CL ; ⚠️ catalogue"
+  },
+  "fascialoft.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller cervical chauffant 3-en-1 « FasciaLoft » (129,99 USD), US ; ⚠️ sante (appareil)"
+  },
+  "konseptkapi.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "housse elastique de porte (999 TRY, 1 fiche), TR"
+  },
+  "0gniez-kp.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "shampooing colorant anti-cheveux blancs : beaute"
+  },
+  "k1kfvv-pk.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "pistolet de fixation, pistolet a peinture, cric electrique, GN : generaliste"
+  },
+  "loopi-france.fr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« Loopi », lanceur de fil lumineux : jouet"
+  },
+  "vadia.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "sapin de Noel enneige a LED : saison (Noel)"
+  },
+  "spinplay.es": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "sapin de Noel en feutre + « SpinAIR » : saison (Noel) / jouet"
+  },
+  "lomiagift.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "bouteille-sapin a message vocal, carte de voeux de Noel : saison (Noel) / cadeau"
+  },
+  "snugstarhu.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "kit d'empreintes 3D de mains et pieds de bebe : souvenir / cadeau"
+  },
+  "goldenkitchenchile.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "couverts dores en coffret cadeau + e-books de table de Noel : saison (Noel) / cadeau"
+  },
+  "hellozenvora.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "boules de Noel en velours, imprimante a etiquettes, sacs sous vide, coupe-papier cadeau : saison (Noel) / generaliste"
+  },
+  "fivestarcityy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« StickDrifter », lampe « Five Eras », calendrier compte a rebours (produits sans lien) : generaliste"
+  },
+  "f9z270-rn.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« Nitida » : desodorisant pour animaux, housse de canape, helicoptere, train magnetique, CO : generaliste"
+  },
+  "yft90f-th.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "repulsifs ultrasoniques + raquette electrique + spirales anti-insectes, PE : saison (ete, moustiques)"
+  },
+  "getcraftworld.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "lanterne et torche « Mine » facon Minecraft : licence / jouet"
+  },
+  "dualite.cl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "parfums « El Tridente », « Erba Fruitte », « Imperial Horse » : beaute"
+  },
+  "polskachoinka.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "sapin artificiel enneige : saison (Noel)"
+  },
+  "domely-es.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "brosse lissante et bouclante 2 en 1 : beaute"
+  },
+  "prylhornan.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "gaine, casque de protection bebe, tablette a dessin LED, ceinture chauffante pour les regles : generaliste"
+  },
+  "fyndkistan.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« Fyndkistan », trouvailles maison et cuisine, site hors Shopify : generaliste"
+  },
+  "melocompro.online": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "couverture polaire + robot aspirateur, CO : generaliste"
+  },
+  "xcvuke-kk.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« COLOMBIA DROP » : lanterne solaire, deboucheur en poudre, anti-verrues : generaliste"
+  },
+  "getgrisch.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "aspirateur Shark, surmatelas, oreiller cervical, appareil fascia : revendeur de marque / generaliste"
+  },
+  "povestea-casei.ro": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "banniere 3D de porte pour Noel : saison (Noel)"
+  },
+  "aurivooyy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "fraises lyophilisees : alimentaire"
+  },
+  "tiendapudu.cl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "chargeur de batterie, multimetre, guirlandes solaires, coupe-toles : generaliste"
   }
  },
  "passes_faites": [
@@ -32188,7 +32506,9 @@
   "2026-12-06T15:25 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p3 (48, 18 neuves, 0 en file Meta) ; 116 valides",
   "2026-12-06T15:30 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p4 (48, 20 neuves, 0 en file Meta) ; 116 valides",
   "2026-12-06T15:35 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p5 (33, 15 neuves, 1 en file Meta) -> FINI, tranche 20-59 finie ; 116 valides",
-  "2026-12-06T15:40 Meta bloquee jusqu'a minuit ; C4-SPORT-10 p1 (48 sur 53, 35 neuves, 12 en file Meta) ; 116 valides"
+  "2026-12-06T15:40 Meta bloquee jusqu'a minuit ; C4-SPORT-10 p1 (48 sur 53, 35 neuves, 12 en file Meta) ; 116 valides",
+  "2026-12-06T15:45 Meta bloquee jusqu'a minuit ; C4-SPORT-10 p2 (5, 4 neuves, 1 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T15:50 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p1 (48 sur 294, 48 neuves, 24 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {
