@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T15:30",
+ "maj": "2026-12-06T15:35",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -430,10 +430,10 @@
    "note": "FINI : 93 boutiques en 2 pages (59 neuves, toutes ecartees sur le produit : complements et alimentaire surtout ; p2 = 45, 30 neuves) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 52 identifiants de Food & Drink, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h10"
   },
   "C4-AUTRE-20": {
-   "pages_lues": 4,
+   "pages_lues": 5,
    "total": 225,
-   "cursor": "v1.192.Kd4M4VFhknbI37j83aQXRTaBS2i-Jxi4VtWFCGyhvJY.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkwMDkzNDg0MDAwLCJkNTY3MGIyMy03NmI5LTRkZGEtOTdmZS01OWMxNTJlMTI1ZjMiXX0",
-   "note": "page 4 lue (48 : 28 deja vues, 20 neuves toutes ecartees sur le produit) ; en tout 192 sur 225, 2 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h30"
+   "cursor": null,
+   "note": "FINI : 225 boutiques en 5 pages (92 neuves : 3 en file Meta, 89 ecartees sur le produit ; p5 = 33, 15 neuves, 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h35"
   }
  },
  "boutiques": {
@@ -31606,6 +31606,96 @@
    "passe": "C4-AUTRE-20",
    "pubs_tt": "oui",
    "raison": "« Ritual Pink 30 », baumes collagene Medicube, PT : beaute"
+  },
+  "milennix.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "produit": "appareils contre les douleurs : ceinture lombaire a compression et chaleur (106,81 USD), gant chaud-froid, semelles, masseurs de poignet et de cheville EMS, appareil cervical (9 fiches), DE/US ; ⚠️ sante (appareils), catalogue ; TT montrait une ceinture passager de moto « HoldOn Pro » ; curl 403, lu dans l'onglet 4"
+  },
+  "fervista.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "moniteur glycemie et oxygene, paille filtrante d'urgence, fiches « Limited-time savings » : generaliste"
+  },
+  "litiviashop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "creatine monohydratee + collagene : complements"
+  },
+  "br.responsibleparents.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "kit de bandes dessinees « lecons de vie » pour enfants de 6 a 12 ans + livres, BR : edition / numerique"
+  },
+  "it.responsibleparents.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "meme kit de bandes dessinees pour enfants que br.responsibleparents.store, IT : edition / numerique"
+  },
+  "ro.responsibleparents.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "meme kit de bandes dessinees pour enfants que br.responsibleparents.store, RO : edition / numerique"
+  },
+  "hushflex.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Store not found » : boutique fermee"
+  },
+  "adamstimeline.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "frise chronologique biblique « Adam's Timeline » + guide PDF, loupe, support : edition"
+  },
+  "canelastoree.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "coupe-ongles electrique, drone, ceinture orthopedique, raquette anti-moustiques, PE : generaliste"
+  },
+  "intentionselfcare.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "gel douche aux huiles essentielles « Peace of Mind » (49,99 USD) : beaute ; curl 403, lu dans l'onglet 4"
+  },
+  "eyastoreecuador.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "appareil haute frequence visage, brosse WC, capsules detox, gouttes pour les yeux, etagere de salle de bain, EC : generaliste ; curl 403, lu dans l'onglet 4"
+  },
+  "avanticy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "traceur GPS + jouet pour femmes (fiches « Promotion », « Nr. 1 bei den Verkaufen ») : generaliste / adulte"
+  },
+  "topbeauty-dz.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "Tommy Hilfiger, vestes, joggings, pack Sheglam, DZ : mode / revendeur de marque"
+  },
+  "crecermejor.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "guides pour parents « Cria un hijo que sabe mas » + 6 bonus, AR : numerique"
+  },
+  "viviennelaneco.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "bottines et babies en cuir femme : mode ; curl 403, lu dans l'onglet 4"
   }
  },
  "passes_faites": [
@@ -31880,7 +31970,8 @@
   "2026-12-06T15:15 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p1 (48 sur 225, 17 neuves, 2 en file Meta) ; 116 valides",
   "2026-12-06T15:20 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p2 (48, 22 neuves, 0 en file Meta) ; 116 valides",
   "2026-12-06T15:25 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p3 (48, 18 neuves, 0 en file Meta) ; 116 valides",
-  "2026-12-06T15:30 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p4 (48, 20 neuves, 0 en file Meta) ; 116 valides"
+  "2026-12-06T15:30 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p4 (48, 20 neuves, 0 en file Meta) ; 116 valides",
+  "2026-12-06T15:35 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p5 (33, 15 neuves, 1 en file Meta) -> FINI, tranche 20-59 finie ; 116 valides"
  ],
  "pause_meta_historique": [
   {
