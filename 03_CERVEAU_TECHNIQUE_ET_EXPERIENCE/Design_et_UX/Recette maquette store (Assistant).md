@@ -85,6 +85,6 @@ Tâche `variantes` de Cortex : trois partis pris d'une seule section, pour que R
 - Dossier : `Niches/<niche>/maquette/v<N>/variantes/<id>/`.
 - Fin de tâche, depuis la racine du vault :
   1. `python3 _Scripts/maquette_store.py verifier <dossier> --variantes <id>` jusqu'à zéro faute ;
-  2. `python3 _Scripts/maquette_store.py capturer <dossier> --sortie "$CORTEX_RELAIS_SORTIE" --variantes <id>` ;
-  3. copier `A.dc.html`, `B.dc.html` et `C.dc.html` dans `$CORTEX_RELAIS_SORTIE` ;
+  2. `python3 _Scripts/maquette_store.py capturer <dossier> --sortie "$CORTEX_RELAIS_SORTIE/toile" --variantes <id>` ;
+  3. copier `A.dc.html`, `B.dc.html` et `C.dc.html` dans `$CORTEX_RELAIS_SORTIE/toile/` (le relais ne remonte à Cortex que ce dossier) ;
   4. compter les 3 captures `A.webp`, `B.webp`, `C.webp` avant de finir.
