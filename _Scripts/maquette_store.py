@@ -102,6 +102,99 @@ class _Texte(HTMLParser):
             self.morceaux.append((self.getpos()[0], data))
 
 
+SECTION_ID = re.compile(r"^[a-z0-9-]{1,40}$")
+VARIABLES = ("fond", "texte", "bouton", "accent", "police-titre", "police-texte", "rayon")
+VARIANTES = ("A.dc.html", "B.dc.html", "C.dc.html")
+VIDES = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+
+
+class _Sections(HTMLParser):
+    """Sections data-section dans l'ordre du document (id, nom, dans une autre section ?) et texte des <style>."""
+
+    def __init__(self):
+        super().__init__()
+        self.sections, self.styles, self._pile, self._style = [], [], [], 0
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "style":
+            self._style += 1
+        sec = "data-section" in a
+        if sec:
+            self.sections.append((a["data-section"] or "", a.get("data-section-nom"), any(s for _, s in self._pile)))
+        if tag not in VIDES:
+            self._pile.append((tag, sec))
+
+    def handle_endtag(self, tag):
+        if tag == "style" and self._style:
+            self._style -= 1
+        if any(t == tag for t, _ in self._pile):  # balise non fermée dedans : on dépile jusqu'à elle
+            while self._pile and self._pile.pop()[0] != tag:
+                pass
+
+    def handle_data(self, data):
+        if self._style:
+            self.styles.append(data)
+
+
+def _sections_et_styles(html: str) -> _Sections:
+    p = _Sections()
+    p.feed(html)
+    return p
+
+
+def fautes_contrat(nom: str, html: str, exiger_sections: bool) -> list[str]:
+    """Contrats de planche (spec Sites v2, lot 2) : sections repérées, et les 7 variables de marque déclarées sur :root et utilisées."""
+    if nom.endswith("Mobile.dc.html"):  # la page téléphone importe sa page ordinateur
+        return []
+    p = _sections_et_styles(html)
+    f = ["aucune section repérée (data-section)"] if exiger_sections and not p.sections else []
+    vus = set()
+    for ident, libelle, dedans in p.sections:
+        if not SECTION_ID.match(ident):
+            f.append(f"data-section « {ident} » refusé")
+            continue
+        if ident in vus:
+            f.append(f"data-section « {ident} » en double")
+        vus.add(ident)
+        if not (libelle or "").strip():
+            f.append(f"section « {ident} » sans data-section-nom")
+        if dedans:
+            f.append(f"section « {ident} » dans une autre section")
+    racine = " ".join(re.findall(r":root\s*\{([^}]*)\}", " ".join(p.styles)))
+    for v in VARIABLES:
+        if not re.search(rf"--cx-{v}\s*:", racine):
+            f.append(f"variable --cx-{v} absente de :root")
+        elif not re.search(rf"var\(\s*--cx-{v}\s*[,)]", html):
+            f.append(f"variable --cx-{v} déclarée mais jamais utilisée")
+    return [f"{nom}: {x}" for x in f]
+
+
+def _verifier_variantes(dossier: Path, ident: str) -> list[str]:
+    """Toile des variantes d'une section : A, B et C seulement, chacune portant cette seule section, au contrat."""
+    if not SECTION_ID.match(ident):
+        return [f"--variantes: id « {ident} » refusé"]
+    try:
+        lire_canvas(dossier)
+    except ValueError:
+        return ["canvas.json: illisible"]
+    noms = [f for f, _ in planches(dossier)]
+    sorties = [f"{v}: variante absente du canvas" for v in VARIANTES if v not in noms]
+    sorties += [f"{f}: seules A, B et C sont permises" for f in noms if f not in VARIANTES]
+    for f in VARIANTES:
+        chemin = Path(dossier) / f
+        if f not in noms:
+            continue
+        if not chemin.is_file():
+            sorties.append(f"{f}: planche absente")
+            continue
+        html = chemin.read_text(encoding="utf-8")
+        sorties += _fautes_planche(chemin, f) + fautes_contrat(f, html, True)
+        if [s for s, _, dedans in _sections_et_styles(html).sections if not dedans] != [ident]:
+            sorties.append(f"{f}: une seule section « {ident} » attendue")
+    return sorties
+
+
 def _fautes_planche(chemin: Path, nom: str) -> list[str]:
     p = _Texte()
     p.feed(chemin.read_text(encoding="utf-8"))
@@ -127,7 +220,7 @@ def _verifier_toile(dossier: Path) -> list[str]:
         if not chemin.is_file():
             sorties.append(f"{f}: planche absente")
             continue
-        sorties += _fautes_planche(chemin, f)
+        sorties += _fautes_planche(chemin, f) + fautes_contrat(f, chemin.read_text(encoding="utf-8"), f in REQUISES_ORDINATEUR)
     return sorties
 
 
@@ -210,7 +303,9 @@ def _fautes_calque(chemin: Path, nom: str, suites: set, interdits: list[str]) ->
     return sorties
 
 
-def verifier(dossier: Path, calque: Path | None = None) -> list[str]:
+def verifier(dossier: Path, calque: Path | None = None, variantes: str | None = None) -> list[str]:
+    if variantes is not None:
+        return _verifier_variantes(Path(dossier), variantes)
     if (Path(dossier) / "canvas.json").exists():
         sorties = _verifier_toile(dossier)
         if calque is None:
@@ -298,10 +393,10 @@ def _webp(chrome, largeur: int, h: int, qualite: int) -> bytes:
     return base64.b64decode(r["data"])
 
 
-def capturer(dossier: Path, sortie: Path) -> tuple[list[str], list[str]]:
+def capturer(dossier: Path, sortie: Path, variantes: str | None = None) -> tuple[list[str], list[str]]:
     from cdp_headless import Chrome
 
-    statiques = [l for l in verifier(dossier) if not l.endswith(("page absente", "planche absente"))]
+    statiques = [l for l in verifier(dossier, variantes=variantes) if not l.endswith(("page absente", "planche absente"))]
     if statiques:  # aucune capture tant que les sources ont des fautes
         return [], statiques
     support = Path(dossier) / "support.js"
@@ -376,20 +471,22 @@ def main(argv=None) -> int:
     v = sub.add_parser("verifier")
     v.add_argument("dossier", type=Path)
     v.add_argument("--calque", type=Path, help="dossier du relevé teardown/<domaine>/<date>/ : contrôles de copie du calque")
+    v.add_argument("--variantes", help="id de la section : toile des variantes A, B et C de cette section")
     t = sub.add_parser("verifier-theme")
     t.add_argument("theme", type=Path)
     t.add_argument("--calque", type=Path, help="dossier du relevé teardown/<domaine>/<date>/")
     c = sub.add_parser("capturer")
     c.add_argument("dossier", type=Path)
     c.add_argument("--sortie", type=Path, required=True)
+    c.add_argument("--variantes", help="id de la section : toile des variantes A, B et C de cette section")
     a = ap.parse_args(argv)
     if a.cmd == "verifier":
-        lignes = verifier(a.dossier, a.calque)
+        lignes = verifier(a.dossier, a.calque, a.variantes)
     elif a.cmd == "verifier-theme":
         lignes = verifier_theme(a.theme, a.calque)
     else:
         try:
-            manques, rendues = capturer(a.dossier, a.sortie)
+            manques, rendues = capturer(a.dossier, a.sortie, a.variantes)
             lignes = rendues + [f"manque: {n}" for n in manques]
         except FileNotFoundError as e:
             print(e)

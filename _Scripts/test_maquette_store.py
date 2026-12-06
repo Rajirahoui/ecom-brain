@@ -97,7 +97,15 @@ def test_verifier_page_absente_et_ligne():
 # ---------- mode toile : canvas.json v3 (spec maquette vivante § 5.1) ----------
 import json  # noqa: E402
 
-PROPRE = '<!doctype html><html><body><x-dc><h1>Le plaid qui reste sur le canapé</h1></x-dc></body></html>'
+VARS = "".join(f"--cx-{v}:{x};" for v, x in [("fond", "#fafafa"), ("texte", "#1d1d1f"), ("bouton", "#1d1d1f"), ("accent", "#128042"), ("police-titre", '"Lora", serif'), ("police-texte", '"DM Sans", sans-serif'), ("rayon", "8px")])
+UTILISE = "body{background:var(--cx-fond);color:var(--cx-texte);font-family:var(--cx-police-texte)}h1{font-family:var(--cx-police-titre)}a{background:var(--cx-bouton);border-radius:var(--cx-rayon)}i{color:var(--cx-accent)}"
+ENTETE = f'<helmet><style>:root{{{VARS}}}{UTILISE}</style></helmet>'
+PROPRE = f'<!doctype html><html><body><x-dc>{ENTETE}<section data-section="hero" data-section-nom="Hero"><h1>Le plaid qui reste sur le canapé</h1></section></x-dc></body></html>'
+
+
+def _page(html: str) -> str:
+    """Une planche au contrat (variables, une section) autour du corps donné, sauf si elle le porte déjà."""
+    return html if "data-section" in html else html.replace("<x-dc>", f'<x-dc>{ENTETE}<section data-section="hero" data-section-nom="Hero">').replace("</x-dc>", "</section></x-dc>")
 
 
 def _toile(planches: dict[str, int], ecrire: set[str] | None = None) -> Path:
@@ -177,7 +185,7 @@ def _releve(textes: list[str], marque: str | None = "Zoluxia") -> Path:
 
 def _calque(planche: str, html: str, releve: Path) -> list[str]:
     d = _toile(_completes())
-    (d / planche).write_text(html, encoding="utf-8")
+    (d / planche).write_text(_page(html), encoding="utf-8")
     return m.verifier(d, calque=releve)
 
 
@@ -282,6 +290,61 @@ def test_theme_en_ligne_de_commande():
     (t / "assets" / "teardown.webp").write_bytes(b"x")
     p = subprocess.run([sys.executable, str(SCRIPT), "verifier-theme", str(t), "--calque", str(_releve([]))], capture_output=True, text=True)
     assert p.returncode == 1 and "fichier de teardown dans le thème" in p.stdout
+
+
+SANS_SECTION = PROPRE.replace(' data-section="hero" data-section-nom="Hero"', "")
+
+
+def test_contrat_sections_absentes_sur_une_page_requise():
+    assert m.fautes_contrat("Accueil.dc.html", SANS_SECTION, True) == ["Accueil.dc.html: aucune section repérée (data-section)"]
+
+
+def test_contrat_sections_non_exigees_ailleurs():
+    assert m.fautes_contrat("Cgv.dc.html", SANS_SECTION, False) == []
+
+
+def test_contrat_id_refuse_double_sans_nom_imbrique():
+    html = PROPRE.replace('<section data-section="hero" data-section-nom="Hero">', '<section data-section="Hé ro" data-section-nom="X"></section><section data-section="a" data-section-nom="A"></section><section data-section="a"><div data-section="b" data-section-nom="B"></div></section><section>')
+    f = m.fautes_contrat("Accueil.dc.html", html, True)
+    assert "Accueil.dc.html: data-section « Hé ro » refusé" in f
+    assert "Accueil.dc.html: data-section « a » en double" in f
+    assert "Accueil.dc.html: section « a » sans data-section-nom" in f
+    assert "Accueil.dc.html: section « b » dans une autre section" in f
+
+
+def test_contrat_variables():
+    html = PROPRE.replace("--cx-accent:#128042;", "").replace("i{color:var(--cx-accent)}", "").replace("border-radius:var(--cx-rayon)", "")
+    assert m.fautes_contrat("Accueil.dc.html", html, True) == ["Accueil.dc.html: variable --cx-accent absente de :root", "Accueil.dc.html: variable --cx-rayon déclarée mais jamais utilisée"]
+
+
+def test_contrat_mobile_exempte():
+    assert m.fautes_contrat("AccueilMobile.dc.html", '<x-dc><dc-import name="Accueil"></dc-import></x-dc>', False) == []
+
+
+def test_toile_page_requise_sans_contrat():
+    p = _completes()
+    d = _toile(p)
+    (d / "Produit.dc.html").write_text(SANS_SECTION, encoding="utf-8")
+    assert m.verifier(d) == ["Produit.dc.html: aucune section repérée (data-section)"]
+
+
+def test_variantes_toile_de_trois():
+    d = _toile({"A.dc.html": 1440, "B.dc.html": 1440, "C.dc.html": 1440})
+    assert m.verifier(d, variantes="hero") == []
+    assert "B.dc.html: une seule section « coffrets » attendue" in m.verifier(d, variantes="coffrets")
+
+
+def test_variantes_planche_en_trop_ou_manquante():
+    d = _toile({"A.dc.html": 1440, "B.dc.html": 1440, "D.dc.html": 1440})
+    f = m.verifier(d, variantes="hero")
+    assert "C.dc.html: variante absente du canvas" in f
+    assert "D.dc.html: seules A, B et C sont permises" in f
+
+
+def test_variantes_en_ligne_de_commande():
+    d = _toile({"A.dc.html": 1440, "B.dc.html": 1440, "C.dc.html": 1440})
+    p = subprocess.run([sys.executable, str(SCRIPT), "verifier", str(d), "--variantes", "hero"], capture_output=True, text=True)
+    assert p.returncode == 0, p.stdout
 
 
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
