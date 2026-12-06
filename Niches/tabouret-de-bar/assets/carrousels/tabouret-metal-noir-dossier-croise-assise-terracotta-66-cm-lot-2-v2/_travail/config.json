@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en métal noir : dossier haut (38 x 39 cm) à bandeau plat cintré en haut et deux plats croisés en X dessous, entre deux montants qui prolongent les pieds arrière ; assise carrée en simili cuir terracotta effet vieilli (41 x 41 cm) sur un cadre noir ; quatre pieds droits ; traverses repose-pieds à 19 cm ; assise fixe à 66 cm, hauteur totale 104,5 cm, lot de 2 (Temu 609381953444709). PC, 06-12. Structure de configuration du N186, produit réécrit. Décor D17 (terrazzo à éclats terracotta, murs blancs : le noir et le terracotta ressortent). Références (800 px portées à 1000) : 1 = galerie/08 nettoyée (étiquettes 15.5, 26, 7.5 et 16.14 effacées, `ref1_n189.py`) puis recadrée (62,50,505,790), lignes de cote pointillées blanchies, un seul tabouret de face, 2 = galerie/06 (trois tabourets devant un plan, de face), 3 = galerie/03 recadrée (0,0,800,740) sans le texte, assise et croix de près, 4 = galerie/01 (deux tabourets vus de dos à trois-quarts), 5 = galerie/08 (cotes en pouces : 41,2 = 104,5 cm, 26 = 66 cm, 7,5 = 19 cm), 6 = galerie/03 recadrée (80,80,780,560), l'assise (macro), 7 = galerie/07 (quatre tabourets, gardée). galerie/04 écartée (collage avec les jambes d'une personne). 09 = vrai dos, 10 = pieds et traverses. Aucun avis : 12 = situation. Textes italiens et anglais des photos ignorés.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (kitchen, table, lines, numbers, words), only the stools matter. Image 1 = supplier picture of ONE of these stools seen from the front: the exact shape of the tall backrest with its curved black top band and the black X straps, the two uprights, the square terracotta faux-leather seat, the four black legs and the low stretchers. Image 2 = three of these stools at a counter: their true color and proportions. Image 3 = the seat and the backrest closer, in a three-quarter view.",
+ "ref4": "Image 4 = supplier picture of two of these stools seen from behind at three-quarters: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool with a slim frame of round MATTE BLACK metal tube: four straight legs, small black caps under the feet;\n- thin black metal STRETCHERS joining the legs low down (about 19 cm from the floor), serving as footrests, like image 1;\n- a SQUARE padded SEAT (about 41 x 41 cm) upholstered in TERRACOTTA faux leather (a warm burnt-orange rust color with a soft vintage mottled finish and a low sheen), with softly rounded edges, sitting on a thin black metal frame;\n- the two rear legs continue up above the seat as two black UPRIGHTS, very slightly leaning back;\n- a TALL BACKREST between the uprights: at the top a wide flat black metal BAND, gently curved to follow the back; below it two flat black metal STRAPS crossing in a big X, open gaps around them.\nSeat height 66 cm, fixed; total height 104.5 cm. No armrests, no wood, no chrome, no gold, no fabric, no swivel, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the curved black top band and of the black X straps, the two uprights running straight down into the rear legs, the back edge of the terracotta seat on its thin black frame, the four black legs and the low stretchers.",
+ "fini": "Real photograph look: terracotta faux leather with a soft vintage mottled finish and gentle creases, matte black powder-coated metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the black X backrests and the terracotta seats face the camera",
+ "decor": "D17",
+ "h": 94,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 45,
+ "dossier_plan": "the top band of each backrest rises above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a white ceramic jug with a few dried grasses",
+  "two empty white ceramic cups"
+ ],
+ "prise": "on the white wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The black frames and the terracotta seats stand out clearly against the light terrazzo island and the white walls.",
+ "vues": {
+  "02-gauche": ", the curved black top band and the black X straps between the two uprights, the square terracotta faux-leather seat, the four black legs and the low stretchers",
+  "02-droite": ": the black top band and the X straps seen from the front, the front of the square terracotta seat, the four black legs and the stretchers",
+  "06": ": the rear leg rising above the seat as the upright, very slightly leaning back, with the top band and the X straps seen edge-on, the terracotta seat edge-on on its thin black frame, the front leg, and the low stretcher",
+  "08": ": the black top band and the X straps centered above the square terracotta seat, the four black legs symmetrical and the stretchers"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-pieds",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-simili-terracotta",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/2-fournisseur-situation.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the terracotta faux-leather seat seen close. Image 2 = three of these stools at a counter. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat.\n\nCOMPOSITION\n- The softly rounded front corner of the padded terracotta faux-leather seat fills most of the frame, the thin matte black metal frame showing under its edge and the top of one black leg below it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the left, grazing the faux leather so its vintage mottled finish and soft creases read.\n\nTHE MATERIAL\n- Warm burnt-orange terracotta faux leather with a soft vintage mottled finish and a low sheen; matte black powder-coated metal. NOT red, NOT brown, NOT tan, NOT glossy.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ },
+ "vue10": "the lower part of the four black metal legs, the thin black stretchers joining them low down, and the small black caps on the floor."
+}

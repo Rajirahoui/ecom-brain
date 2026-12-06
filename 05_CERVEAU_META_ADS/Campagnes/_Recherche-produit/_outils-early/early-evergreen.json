@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T15:35",
+ "maj": "2026-12-06T15:40",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -434,6 +434,12 @@
    "total": 225,
    "cursor": null,
    "note": "FINI : 225 boutiques en 5 pages (92 neuves : 3 en file Meta, 89 ecartees sur le produit ; p5 = 33, 15 neuves, 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h35"
+  },
+  "C4-SPORT-10": {
+   "pages_lues": 1,
+   "total": 53,
+   "cursor": "v1.48.XFnW9Jk-R4Gf9POu-dL49RH-9rC7UnqRm-sVWyR9fdY.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzg5NjAyODgwMDAwLCJhYWNlMWVkNy00NDY2LTRmNjgtODE0ZC01Mjk1MjE1NzAwZDEiXX0",
+   "note": "page 1 lue (48 : 13 deja vues, 35 neuves : 12 en file Meta, 23 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 80 identifiants de Sports & Outdoors, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 15h40"
   }
  },
  "boutiques": {
@@ -31696,6 +31702,216 @@
    "passe": "C4-AUTRE-20",
    "pubs_tt": "oui",
    "raison": "bottines et babies en cuir femme : mode ; curl 403, lu dans l'onglet 4"
+  },
+  "getzeyro.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "monoculaire de vision nocturne numerique 3X « Zeyro » (147,77 USD) + rail de fixation, US ; ⚠️ 0 active vue par TT ; fiche en 403, lue d'apres TT"
+  },
+  "vedimilaser.it": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "lumiere laser pour velo « Vedimi » (30 EUR) + manuel « Ore Buie », IT"
+  },
+  "atlasshopar.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "poignets de musculation + straps a anneau en D (2 fiches), AR"
+  },
+  "ruggedup.com.au": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "poncho-couverture impermeable a capuche « Rugged Up Original » (129 AUD, surf, bord de terrain, camping), AU ; ⚠️ proche mode, 0 active vue par TT ; curl 403, lu dans l'onglet 4"
+  },
+  "doomsdaykit.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "kits de survie : radio d'urgence, couvertures de survie, lampe frontale, hache, paille filtrante (6 fiches), HK/US ; ⚠️ catalogue"
+  },
+  "nubolife.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "accessoires de padel : semelles, chaussettes antiderapantes, grip antivibration, coudiere, anneaux de lest (7 fiches), ES ; ⚠️ niche, catalogue"
+  },
+  "gripium.es": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "surgrips de padel et de tennis « Dry Pro », « Tacky Pro » (9,90 EUR) + poignet antisueur, ES ; ⚠️ niche, consommable"
+  },
+  "headlumen.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "lampe frontale LED « HeadLumen » (349 NOK, etui offert), NO ; fiche en 403, lue d'apres TT"
+  },
+  "thesmartmini.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "mini camera d'action « SmartMiniPro » (99,99 USD) + kit de fixation, US ; fiche en 403, lue d'apres TT"
+  },
+  "courtwise.us": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "sangle de coude pour le pickleball (43 GBP, 1 fiche), GB/US ; ⚠️ sante, niche, 0 active vue par TT ; fiche en 403, lue d'apres TT"
+  },
+  "cortanpickleball.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "pickleball : filet sur roues (219 USD), raquettes carbone, balles silencieuses et lumineuses, sac (8 fiches), US ; ⚠️ niche, catalogue ; curl 403, lu dans l'onglet 4"
+  },
+  "teamvq.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "produit": "ballons de volley « VQ » (29,99 USD) en lots de 2 et 3, US ; ⚠️ niche"
+  },
+  "riverbenchflies.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "guides numeriques de montage de mouches pour la peche (PDF, 9 a 27 EUR) : numerique ; curl 403, lu dans l'onglet 4"
+  },
+  "loomzo.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "kits de laser game, sacs de boxe interactifs, MX : jouet"
+  },
+  "endzonefits.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "t-shirt « Grinchmas », pull de Noel, porte-billets de Noel : saison (Noel)"
+  },
+  "besidethehorse.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "e-books et cours video sur le comportement du cheval : numerique"
+  },
+  "xn--formaledtrkiye-osb.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "maillots de football LED a cadre personnalise (Fenerbahce, Galatasaray), TR : personnalise / licence"
+  },
+  "qclowdi.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "bottes d'hiver doublees polaire : mode / saison (hiver)"
+  },
+  "vrk23.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "baskets, claquettes, streetwear, BR : mode"
+  },
+  "kominiara.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "cagoules a motifs (animaux, grands-parents, Lego), PL : mode / saison (hiver)"
+  },
+  "nor-sport.no": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "maillot de l'equipe de Norvege 2026/27 : revendeur de marque / mode"
+  },
+  "lavallesports.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "maillots de Boca et River, Adidas Adizero en 2x1, AR : revendeur de marque"
+  },
+  "taraftarbebek.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "grenouilleres de supporters (Galatasaray, Fenerbahce), TR : mode bebe / licence"
+  },
+  "solmeaa.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "gants d'hiver « PolarTherm » (39,90 EUR), RE : saison (hiver) / mode"
+  },
+  "terrazasneakers.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "Adidas Adizero, Galaxy 7 en 2x1 et 3x1, AR : revendeur de marque"
+  },
+  "optimawellnessnic.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "glucosamine, magnesium, prostate, turkesterone, gommage, NI : complements"
+  },
+  "shopthemine.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "surmatelas, pastilles pour broyeur, drap-housse, gobelet bebe, organiseur de maquillage : generaliste"
+  },
+  "pistenkopf.ch": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "masques de ski a tetes droles + « Latte Art Kamera » : saison (ski) / mode"
+  },
+  "outvera.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "gilet de chasse multipoches pour homme, TR : mode"
+  },
+  "hoehenspur.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "affiches de voyage et de randonnee personnalisees + bons cadeaux : personnalise"
+  },
+  "aerocap.dk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "casquette de course respirante « AeroCap » (329 SEK) : mode ; curl 403, lu dans l'onglet 4"
+  },
+  "ringato.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "bagues de champion NFL, NBA, NHL, MLB a 49 USD : bijoux / licence ; curl 403, lu dans l'onglet 4"
+  },
+  "clomora.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "lanterne solaire, salopette d'Halloween, badge, guides gratuits (produits sans lien) : generaliste"
+  },
+  "gamedayframes.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "« Gameday Frame » en telechargement : numerique"
+  },
+  "mareaarg.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-SPORT-10",
+   "pubs_tt": "oui",
+   "raison": "piscines gonflables et toboggans aquatiques, AR : saison (ete) / jouet"
   }
  },
  "passes_faites": [
@@ -31971,7 +32187,8 @@
   "2026-12-06T15:20 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p2 (48, 22 neuves, 0 en file Meta) ; 116 valides",
   "2026-12-06T15:25 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p3 (48, 18 neuves, 0 en file Meta) ; 116 valides",
   "2026-12-06T15:30 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p4 (48, 20 neuves, 0 en file Meta) ; 116 valides",
-  "2026-12-06T15:35 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p5 (33, 15 neuves, 1 en file Meta) -> FINI, tranche 20-59 finie ; 116 valides"
+  "2026-12-06T15:35 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p5 (33, 15 neuves, 1 en file Meta) -> FINI, tranche 20-59 finie ; 116 valides",
+  "2026-12-06T15:40 Meta bloquee jusqu'a minuit ; C4-SPORT-10 p1 (48 sur 53, 35 neuves, 12 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {
