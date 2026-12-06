@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T14:00",
+ "maj": "2026-12-06T14:05",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -398,6 +398,12 @@
    "total": 42,
    "cursor": null,
    "note": "FINI : 42 boutiques en 1 page (31 deja vues, 11 neuves : 5 en file Meta, 6 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 99 identifiants d'Automotive, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h00"
+  },
+  "C4-TECH-20": {
+   "pages_lues": 1,
+   "total": 81,
+   "cursor": "v1.48.N5dgq4ajxHDRWHLlAyBuYRH7_ER6PYURMPZcPd40ybI.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkxOTQ4NDk3MDAwLCJjNDFmOTk1OC04Mjg3LTRmODYtYmNhNy1lN2M2ZGU1Y2NlNWIiXX0",
+   "note": "page 1 lue (48 : 16 deja vues, 32 neuves : 14 en file Meta, 18 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 63 identifiants d'Electronics & Tech, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h05"
   }
  },
  "boutiques": {
@@ -29890,6 +29896,198 @@
    "passe": "C4-AUTO-20",
    "pubs_tt": "oui",
    "raison": "draisiennes electriques Kayo pour enfant (849 GBP), GB : revendeur de marque, panier eleve"
+  },
+  "melyos.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "radios d'urgence DAB+ « Sentinelle » (119,99 a 129,99 EUR) + batterie de secours, lampe frontale, radio solaire a manivelle (5 fiches, creee le 01/12), CH/DE ; ⚠️ survie, boutique tres jeune"
+  },
+  "auorakey.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "« Smart Card 3.0 » (499 SEK, 1 fiche sans description, sans doute une carte traceur), SE ; ⚠️ fiche muette"
+  },
+  "pockettoprint.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "produit inconnu : site hors Shopify (products.json introuvable), nom evoquant une imprimante de poche (96 pubs en tout) ; ⚠️ a voir sur Meta"
+  },
+  "nurla.co": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "agenda pour jeunes filles musulmanes « NURLA » (795 TRY) + autocollants et feutres offerts, TR ; ⚠️ papeterie, niche, souvent offert"
+  },
+  "trybioniktech.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "bracelet de sante sans ecran « BIONIK 4.0 » (tension, pouls, sommeil, stress ; 89 990 CLP, 1 fiche), CL ; ⚠️ sante, meme famille que ritmyx.com"
+  },
+  "thediabete.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "« DIABETE Bracelet » (69 USD, 1 fiche sans description), SI ; ⚠️ sante, fiche muette"
+  },
+  "vyboband.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "bracelet sans ecran « VYBO 4.0 » (sommeil, activite, recuperation ; 1 599,99 MXN) + bracelets, e-book, ES/MX ; ⚠️ meme famille que trybioniktech.shop"
+  },
+  "officialryvoraco.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "lunettes connectees a IA « RYVORA » (149 AUD, 1 fiche), GB/AU ; ⚠️ tech, panier haut"
+  },
+  "arbeidskomfort.no": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "coussinets en gel compatibles casques antibruit Peltor (375 SEK) + micro, bonnettes (4 fiches), SE/NO ; ⚠️ niche pro (accessoires compatibles)"
+  },
+  "frameview.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "lunettes connectees a IA (39,99 a 52,95 GBP) + casque a camera, camera d'action (7 fiches), GB ; ⚠️ catalogue tech"
+  },
+  "neckera.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "masseur de nuque chauffant « Neckera » (54,99 GBP, 1 fiche), GB ; ⚠️ sante"
+  },
+  "thisisnovex.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "accessoires de bureau pour ordinateur portable (nettoyant 7 en 1, support, organiseur de cables ; 6 a 24 USD, 8 fiches), LB ; ⚠️ catalogue petits prix"
+  },
+  "mysafetrack.ch": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "carte traceur « Carte Safe » (39 CHF) + chargeur sans fil, portefeuille RFID, CH (francophone) ; ⚠️ meme famille que auorakey.se"
+  },
+  "mykiara.co": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "imprimante portable sans encre (149 USD) + papier thermique, « Pest Pods » (9 fiches, 511 pubs en tout), US ; ⚠️ panier haut"
+  },
+  "newbeardmedia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "banques de sons musicaux a telecharger (19,99 USD) : numerique"
+  },
+  "lumieredenoel.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "projecteur de Noel, sacs cadeaux, couverture de Noel a colorier, FR : saison (Noel) / cadeau"
+  },
+  "papeljet.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "avion en papier telecommande « PapelJet » (799 MXN) + batterie, helices : jouet"
+  },
+  "retrorealm.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "console retro « RetroRealm GameStiX » (99,99 USD) : jeu video / souvent offert"
+  },
+  "tiendacaracas.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "bague, correcteur de posture, semelles, VE : generaliste"
+  },
+  "sinewell.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "generateur de frequences de resonance + ecouteurs « anti-radiation » + e-guides : pseudo-sante"
+  },
+  "lavitia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "gommes pour le sommeil, lingettes pour CPAP, outil de relachement fascial, HK : generaliste"
+  },
+  "puretoucheg.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "epilateurs et tondeuses de marque VGR (649 a 1 199 EGP), EG : beaute / revendeur de marque"
+  },
+  "goldstarlessons.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "fiches pedagogiques a telecharger (19 a 59 USD) : numerique"
+  },
+  "lurevomalta.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "chale chauffant, masseur des yeux, masseur LED, chauffe-biberon, chauffe-mains (5 produits sans lien), MT : generaliste"
+  },
+  "crewedits.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "« Crew », equipe d'IA de montage video (97 USD) : numerique / service"
+  },
+  "rouvierconsultoria.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "« Rouvier Consultoria », 0 fiche, AR : service de conseil"
+  },
+  "geleceginmuhendisi.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "kit d'apprentissage et de construction de 23 semaines pour enfants « Gelecegin Muhendisleri » (1 990 TRY) : jouet educatif"
+  },
+  "mindoraschweiz.ch": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "gestionnaire de budget, guide « bien gerer son argent », analyse financiere personnelle (34,90 a 89,90 CHF) : numerique / service"
+  },
+  "52ejszaka.eu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "jeux erotiques pour couples, Kamasutra (1 499 a 3 299 HUF) : adulte"
+  },
+  "gcalptielil.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "smartphones durcis DOOGEE (120 a 130 EUR) : revendeur de marque"
+  },
+  "yourtherapyally.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "« The EMDR Protocol ToolKit » (37 USD) : numerique"
+  },
+  "tedarway.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "emetteurs et recepteurs audio sans fil de marque MEASY (89,90 a 399,90 USD), MY : revendeur de marque"
   }
  },
  "passes_faites": [
@@ -30149,7 +30347,8 @@
   "2026-12-06T13:45 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p5 (44, 26 neuves, 16 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T13:50 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p1 (48 sur 60, 22 neuves, 9 en file Meta) ; 116 valides",
   "2026-12-06T13:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p2 (12, 5 neuves, 1 en file Meta) -> FINI ; 116 valides",
-  "2026-12-06T14:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTO-20 p1 (42, 11 neuves, 5 en file Meta) -> FINI ; 116 valides"
+  "2026-12-06T14:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTO-20 p1 (42, 11 neuves, 5 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T14:05 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-TECH-20 p1 (48 sur 81, 32 neuves, 14 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {
