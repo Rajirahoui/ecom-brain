@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T15:00",
+ "maj": "2026-12-06T15:20",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -422,6 +422,18 @@
    "total": 101,
    "cursor": null,
    "note": "FINI : 101 boutiques en 3 pages (41 neuves : 9 en file Meta, 32 ecartees sur le produit ; p3 = 4, 2 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 67 identifiants d'Arts & Hobbies, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h00"
+  },
+  "C4-ALIM-20": {
+   "pages_lues": 2,
+   "total": 93,
+   "cursor": null,
+   "note": "FINI : 93 boutiques en 2 pages (59 neuves, toutes ecartees sur le produit : complements et alimentaire surtout ; p2 = 45, 30 neuves) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 52 identifiants de Food & Drink, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h10"
+  },
+  "C4-AUTRE-20": {
+   "pages_lues": 2,
+   "total": 225,
+   "cursor": "v1.96.FkO_elFIgc_foAlvGnoMDHSZPeFC0SQHHv1sVeIP5Yc.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkyNjkzNTQ3MDAwLCI3NTE4ZDM1Zi0yOGEwLTRiOTMtYjNiYS1mNWU3MDczZWVhYzEiXX0",
+   "note": "page 2 lue (48 : 26 deja vues, 22 neuves toutes ecartees sur le produit) ; en tout 96 sur 225, 2 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h20"
   }
  },
  "boutiques": {
@@ -30778,6 +30790,594 @@
    "passe": "C4-ARTS-20",
    "pubs_tt": "oui",
    "raison": "film d'animation 3D personnalise (99 USD) : personnalise / numerique"
+  },
+  "rivitae.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli + coenzyme Q10 : complements"
+  },
+  "bellenzia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "nitrates de betterave + « Fascia Libera » : complements"
+  },
+  "northefwood.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "poitrine de boeuf fumee, porchetta : alimentaire"
+  },
+  "auvirello.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "glucosamine, chondroitine, curcuma : complements"
+  },
+  "nitrivita.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "complement « oxyde nitrique » + guides numeriques : complements"
+  },
+  "tryzarevo.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "complement de drainage lymphatique + masseur de nuque (2 produits sans lien) : complements / generaliste"
+  },
+  "trybasalcor.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "cannelle de Ceylan + acide alpha-lipoique « Gluco Balance » : complements"
+  },
+  "szkliva.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "chewing-gum remineralisant (79,99 PLN) : alimentaire / soin dentaire"
+  },
+  "getnovira.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "huile d'origan, softgels articulations, fer, bracelet d'hematite « menopause » : complements / pseudo-sante"
+  },
+  "kiwimovement.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "boisson au kiwi pour le transit : complements"
+  },
+  "beet-flow.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "comprimes de betterave, shot gingembre, soutien du foie : complements"
+  },
+  "klickshoppe-col.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "gouttes et capsules « Aguaje », cannelle de Ceylan : complements"
+  },
+  "atervita.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "« Atervita Natto 12.000 » (69,90 EUR) : complements ; curl 403, lu dans l'onglet 4"
+  },
+  "naturiolabs.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "curcuma, e-book, pilulier : complements"
+  },
+  "tryrubi.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli + CoQ10 : complements"
+  },
+  "alpinegrin.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "cagoules de ski fantaisie + leash de telephone pour les pistes : saison (hiver) / mode"
+  },
+  "purelia-arg.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "« Purelia » + plan de 30 jours « rendimiento » : complements"
+  },
+  "nickdieseldisp.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "0 fiche, 0 active vue par TT : boutique vide"
+  },
+  "vivalyne.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli, cannelle de Ceylan, carnet de tension : complements"
+  },
+  "daybeet.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "extrait de betterave « DayBeet » : complements"
+  },
+  "heathandroot.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "capsules de curcuma : complements"
+  },
+  "hatmanlabs.net": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "huile d'origan sauvage + huile de nigelle : complements"
+  },
+  "cherienaturals.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "capsules de betterave et de moringa : complements"
+  },
+  "rdrtzi-nw.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "corans et livres religieux, MA : edition"
+  },
+  "useaxen.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "chocolat « Axen » : alimentaire"
+  },
+  "boomeshop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "« formules d'origine naturelle, vegan » (Paris), products.json en 404 : complements"
+  },
+  "velyah.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "creme au magnesium « Scioglie » : complements / soin"
+  },
+  "lepiejjem.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "plans de regime a telecharger : numerique"
+  },
+  "ozvita.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "tahin, melasse, sirop de grenade : alimentaire"
+  },
+  "purivexia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "huile de nigelle : complements"
+  },
+  "nonnasweets.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "e-book de recettes, programme « Artery Reset », abonnement VIP : numerique"
+  },
+  "nutracleanse.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "gouttes « Adaptodrive » et « VascuFlow », gourde pilulier : complements"
+  },
+  "botanicmolecules.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "matcha + theanine « Wake » : complements"
+  },
+  "dovalee.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "pare-soleil anti-eblouissement jour et nuit + « Your Cycle, Made Simple » (produits sans lien) : generaliste"
+  },
+  "moochi.asia": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "granolas minceur, digestion, collagene : alimentaire"
+  },
+  "wqm40a-0f.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "eaux de parfum Lattafa, Arabiyat, CM : beaute / revendeur de marque"
+  },
+  "anneeskitchen.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "plans de repas : alimentaire / numerique"
+  },
+  "cz.florapharma.eu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "teintures antiparasitaires, gelules : complements / pseudo-sante"
+  },
+  "getnordian.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "gommes au safran : complements"
+  },
+  "vardanordic.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "tisane nordique + gourde isotherme a the : alimentaire"
+  },
+  "luvatox.uy": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "huile d'origan + creme de massage au camphre : complements"
+  },
+  "bvx88v-4w.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "pastilles anti-souris, gouttes « Amua », mastic a bois : generaliste"
+  },
+  "myrationfit.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "480 recettes en livres numeriques, site hors Shopify : numerique"
+  },
+  "i4myzx-mi.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "the au ginseng, GN : alimentaire"
+  },
+  "zenoshealth.ae": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "packs de complements « Longevity Core », « Focus » : complements"
+  },
+  "densiaplus.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "peptides de collagene + calcium : complements"
+  },
+  "tryelyrashop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "huile de pepins de courge, soutien du foie, compresse a l'huile de ricin, IS : complements"
+  },
+  "tiendaexpress.net": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "curcuma, minoxidil, CO : complements"
+  },
+  "crushit.com.au": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "shakes proteines : alimentaire"
+  },
+  "equaliv.com.br": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "barres et poudres proteinees, kit « GLP-1 » : complements"
+  },
+  "natyparches.com.ar": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "patchs « GLP-1 », energie, sommeil : complements / pseudo-sante"
+  },
+  "munli.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "cafe proteine, concentre de cafe : alimentaire"
+  },
+  "tryredwell.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "L-carnitine liquide, capsaicine : complements"
+  },
+  "ajolena.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli + CoQ10 + K2 : complements"
+  },
+  "wellveil.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli + bocal, etui a softgels : complements"
+  },
+  "shopatsableandsage.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "aspirateur a points noirs, robe, softgels : generaliste"
+  },
+  "nati-plus.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli, boisson anti-stress, gummies hormonales : complements"
+  },
+  "mamaglow.bg": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "proteine pour femmes enceintes et allaitantes : complements"
+  },
+  "hustlegummies.co.uk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ALIM-20",
+   "pubs_tt": "oui",
+   "raison": "« Hustle Gummies » : complements"
+  },
+  "skrubio.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "produit": "eponge vaisselle sans plastique en cellulose et sisal « Skrubio » (299 SEK, 1 fiche), SE ; ⚠️ consommable maison"
+  },
+  "weardayin.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de travail coussinees « DAYIN » (25,90 EUR) + chaussettes mi-hautes en bambou (39,90 EUR), FR ; ⚠️ meme famille que tryworkproof.com et trynorthson.com (valides)"
+  },
+  "geokids.hu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "kit d'exploration de mineraux pour enfants + e-book : jouet educatif"
+  },
+  "nord-vig.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "anneau penien + lubrifiant « NordVig » : adulte"
+  },
+  "nord-vig.eu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "anneau penien + lubrifiant « NordVig » (NO) : adulte"
+  },
+  "nordvig.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "anneau penien + lubrifiant « NordVig » (FI) : adulte"
+  },
+  "nord-vig.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "anneau penien + lubrifiant « NordVig » (SE) : adulte"
+  },
+  "tryardora.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Ardora Spicy Cubes » (622 MXN, jeu coquin probable) : adulte / jeu"
+  },
+  "juvio.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "microscope pour enfants : jouet educatif"
+  },
+  "auk1am-kb.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "creme stimulante « Veloria » + guide du desir : adulte"
+  },
+  "joonica.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "jeans doubles, ensembles, pulls : mode"
+  },
+  "emaraise.ae": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "coques d'iPhone metalliques + montres au faucon emirati : mode / generaliste"
+  },
+  "thehighshopp.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "camera espion, gouttes pulmonaires, collier tournesol : generaliste"
+  },
+  "shopping.neurotrocity.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "rideau LED pixel + guides d'entretien pour la police : generaliste"
+  },
+  "shop.choosetomorrow.us": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "sweats et t-shirts a message « Dear Person Behind Me » : mode"
+  },
+  "sixthshelf.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "livre et cartes flash parlants pour enfants + histoires de Noel : jouet"
+  },
+  "fr.thegroovd.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "cahiers magiques, tableau Montessori, tablette a dessin : jouets"
+  },
+  "bookowlstore.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "livres (anime, theologie), SG : edition"
+  },
+  "detailture.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "lave-riz, presse-citron, vaisselle d'exterieur pliable (produits sans lien), site hors Shopify : generaliste"
+  },
+  "nord-vig.dk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "anneau penien + lubrifiant « NordVig » (DK) : adulte"
+  },
+  "getshizen.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "complexe bore articulations et os : complements"
+  },
+  "fallbackbook.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "plan d'urgence du foyer en PDF (4,99 GBP) ou imprime, fait pour l'adresse du client : numerique / personnalise"
+  },
+  "almaparis.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "ensemble polaire torsade + « AMPE Posture & Maintien », FR : mode"
+  },
+  "vestjyskborydning.dk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "bagues d'occasion (vidage de succession), 0 fiche selon TT : bijoux"
+  },
+  "fireprints.co.uk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "briquet imprime a la photo du client : personnalise"
+  },
+  "kouzelnerty.cz": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "cours de seduction en ligne pour femmes : numerique / adulte"
+  },
+  "quiescalm.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "canne-tabouret pliante, casque tactique a oreilles de loup, deneigeuse electrique (produits sans lien), 3 883 pubs, site hors Shopify : generaliste"
+  },
+  "snugglow.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "bonnet renne, chaussettes renne, sac du Pere Noel : saison (Noel)"
+  },
+  "nordvig.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "anneau penien « NordVig » (SE, FI, FR, PL) : adulte"
+  },
+  "aurellecl.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "masque LED, masseur de vacuotherapie, bonnet sechoir, CL : beaute"
+  },
+  "lucie-praha.cz": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "vestes femme boheme : mode"
+  },
+  "viesle.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "microscope et jumelles pour enfants, TR : jouet educatif"
+  },
+  "eldora.cl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "creme antitaches, serum lifting, masque LED, CL : beaute"
+  },
+  "zookido.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "jeux de construction (carriere motorisee, cottage) : jouet"
+  },
+  "1bh1eb-c9.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "enceintes Bose et JBL « importees », sacs en cuir, baskets, CO : revendeur de marque / generaliste"
+  },
+  "alfreza.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "capsules antioxydantes + collier initiale : complements / bijoux, generaliste"
+  },
+  "ojogododesejo.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "e-books « 100 Jogos Sexuais », « Kamasutra » : adulte / numerique"
+  },
+  "megaofertashn.lat": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Mega ofertas HN », products.json en 404 : generaliste"
+  },
+  "starsandember.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "collier « Birth Chart » : bijoux / personnalise"
   }
  },
  "passes_faites": [
@@ -31046,7 +31646,11 @@
   "2026-12-06T14:40 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p3 (15, 4 neuves, 0 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T14:50 Meta : temoin d'apres-pause VIDE a 14h44 -> bloquee jusqu'a minuit ; C4-ARTS-20 p1 (48 sur 101, 18 neuves, 5 en file Meta) ; 116 valides",
   "2026-12-06T14:55 Meta bloquee jusqu'a minuit ; C4-ARTS-20 p2 (48, 21 neuves, 4 en file Meta) ; 116 valides",
-  "2026-12-06T15:00 Meta bloquee jusqu'a minuit ; C4-ARTS-20 p3 (4, 2 neuves, 0 en file Meta) -> FINI ; 116 valides"
+  "2026-12-06T15:00 Meta bloquee jusqu'a minuit ; C4-ARTS-20 p3 (4, 2 neuves, 0 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T15:05 Meta bloquee jusqu'a minuit ; C4-ALIM-20 p1 (48 sur 93, 29 neuves, 0 en file Meta) ; 116 valides",
+  "2026-12-06T15:10 Meta bloquee jusqu'a minuit ; C4-ALIM-20 p2 (45, 30 neuves, 0 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T15:15 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p1 (48 sur 225, 17 neuves, 2 en file Meta) ; 116 valides",
+  "2026-12-06T15:20 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p2 (48, 22 neuves, 0 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {

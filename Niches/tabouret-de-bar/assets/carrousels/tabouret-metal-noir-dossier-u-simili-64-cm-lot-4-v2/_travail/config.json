@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar en métal noir : dossier en U (barre haute ronde et épaisse de 50 cm, légèrement cintrée, sur deux montants qui prolongent les pieds arrière) avec deux tiges fines en V au milieu ; assise carrée en simili cuir noir rembourré (39 cm de profondeur) sur un fin cadre noir ; quatre pieds fins légèrement fuselés ; traverses repose-pieds à 23 cm ; assise fixe à 64 cm, hauteur totale 95 cm, 50 x 43 cm, lot de 4 (Temu 609707834068767). PC, 06-12. Structure de configuration du N146 (métal noir, assise fixe), produit réécrit. Décor D3 (îlot cannelé miel, quartz blanc, enduit beige : le noir ressort). Références (800 px portées à 1000) : 1 = galerie/02 recadrée (42,112,386,760), la face du schéma (un seul tabouret : le lot de 4 n'est PAS en référence 1, sinon l'image des cotes montre le groupe), 2 = galerie/04 recadrée (310,95,800,800), trois-quarts rapproché sans les pictos, 3 = galerie/02 recadrée (448,110,770,752), le profil du schéma, 4 = galerie/06 recadrée (5,340,430,760), deux tabourets vus de dos à trois-quarts, 5 = galerie/02 (cotes : 50, 95, 64, 23, 39, 43 cm), 6 = galerie/04 recadrée (310,420,800,800), l'assise (macro), 7 = galerie/01 (lot de 4 en cuisine, gardée). galerie/05 écartée (contour turquoise ajouté sur la barre du dossier). 09 = vrai dos, 10 = gros plan des pieds et traverses. Aucun avis : 12 = situation. Textes anglais des photos ignorés.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them (decor, worktop, fruit, icons, lines, numbers, words), only the stool matters. Image 1 = supplier picture of ONE of these stools seen straight from the front: the exact shape of the thick round black top rail on its two uprights, the two thin rods in a V, the square black faux-leather seat, the four slim black legs and the low footrest bar. Image 2 = the same stool closer, in a three-quarter view: the real look of the rail, the rods and the padded seat. Image 3 = the same stool seen exactly from the side.",
+ "ref4": "Image 4 = supplier picture of two of these stools seen from behind at three-quarters: use it for the back only.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool with a slim frame of round MATTE BLACK metal tube: four straight slim legs, very slightly tapered toward the floor and barely splayed, small black caps under the feet;\n- thin black metal FOOTREST crossbars joining the legs low down, about one quarter of the way up (23 cm from the floor), like images 1 and 3;\n- a SQUARE padded SEAT (about 43 x 39 cm) upholstered in smooth matte BLACK FAUX LEATHER with softly rounded edges, sitting on a thin black metal frame that shows as a narrow strip under the cushion;\n- the two rear legs continue straight up above the seat as two black UPRIGHTS;\n- on top of the uprights, a THICK ROUND black TOP RAIL (about 50 cm wide, clearly thicker than the legs, matte, with rounded capped ends that overhang the uprights a little), gently curved backward like a shallow U seen from above;\n- between the uprights, TWO THIN black metal RODS that start close together at the middle of the back of the seat and spread upward in a narrow V, each curving gently outward, up to the top rail.\nSeat height 64 cm, fixed; total height 95 cm. No armrests, no wood, no chrome, no gold, no fabric, no swivel, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": "SEEN FROM BEHIND (image 4): the back of the thick round black top rail, the two black uprights running straight down into the rear legs, the two thin rods in a V between them, the back edge of the square black seat on its thin black frame, the four slim black legs and the low footrest bars.",
+ "fini": "Real photograph look: smooth matte black faux leather with a fine grain and soft creases, matte black powder-coated metal. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the round top rails, the V rods and the black seats face the camera",
+ "decor": "D3",
+ "h": 92,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "the top rail of each backrest rises just above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a small stoneware bowl with three lemons",
+  "two empty white ceramic cups"
+ ],
+ "prise": "on the warm beige plaster wall just above the back worktop, on the right",
+ "lumiere": "RIGHT",
+ "contraste": "The matte black frames and the black faux-leather seats stand out clearly against the fluted honey-oak island and the white quartz.",
+ "vues": {
+  "02-gauche": ", the thick round black top rail on its two uprights with the two thin rods in a V, the square black faux-leather seat, the four slim black legs and the low footrest bars",
+  "02-droite": ": the round top rail and the V rods seen from the front, the front of the square black seat, the four black legs and the footrest bars",
+  "06": ": the rear leg rising straight above the seat as the upright that holds the end of the thick round top rail, the black seat edge-on on its thin frame, the front leg, and the low footrest bar",
+  "08": ": the thick round top rail centered above the square black seat, the two thin rods in a V between the uprights, the four black legs symmetrical and the footrest bars"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-pieds",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-simili-noir",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/2-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the black faux-leather seat seen close. Image 2 = the same stool closer, in a three-quarter view. That is the exact material and color to show. Ignore the icons and words in them.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat.\n\nCOMPOSITION\n- The softly rounded front corner of the padded black faux-leather seat fills most of the frame, the narrow matte black metal frame showing under its edge and the top of one slim black leg below it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the right, grazing the faux leather so its fine grain and soft creases read.\n\nTHE MATERIAL\n- Smooth matte black faux leather with a fine grain and a soft low sheen; matte black powder-coated metal. NOT glossy patent, NOT brown, NOT fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ },
+ "vue10": "the lower part of the four slim matte black legs, very slightly tapered, the thin black footrest crossbars joining them low down, and the small black caps on the floor."
+}
