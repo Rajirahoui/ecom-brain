@@ -1,7 +1,7 @@
 ---
 type: methode
 title: Recette maquette store (Assistant) : 5 pages en HTML, vérifiées puis capturées
-updated: 2026-11-23
+updated: 2026-12-07
 tags: [ecom, design, maquette, cortex, recette]
 ---
 
@@ -52,6 +52,13 @@ Modèle de page : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et 
 - Le runtime (`support.js`) est copié par `maquette_store.py` lui-même : ne rien copier à la main.
 - Trafic mobile à 80 % : dessiner le téléphone avec le même soin que l'ordinateur (390 px).
 
+**Contrats de planche** (le vérificateur refuse une planche qui ne les tient pas ; Cortex s'en sert pour les onglets Sections et Marque) :
+- **Sections** : chaque section de premier niveau des 5 pages ordinateur porte `data-section="<id>"` (`[a-z0-9-]{1,40}`, unique dans la planche) et `data-section-nom="<libellé court>"`. Jamais une section dans une autre. Les pages `Mobile` n'ont rien à porter.
+- **Marque** : toute planche hors `Mobile` déclare dans `<helmet><style>`, sur `:root`, les 7 variables `--cx-fond`, `--cx-texte`, `--cx-bouton`, `--cx-accent`, `--cx-police-titre`, `--cx-police-texte`, `--cx-rayon`, et s'en sert (`var(--cx-…)`).
+  - Les valeurs de départ viennent du BRIEF (§ direction artistique) quand il en porte, une ligne `--cx-nom: valeur` chacune.
+  - Les polices sont prises parmi `DM Sans`, `Work Sans`, `Jost`, `Lora`, `Playfair Display`, `Cormorant`, chargées par un `<link>` Google Fonts dans `<helmet>`. Le thème les reprend depuis la bibliothèque de polices Shopify.
+- Une section ajoutée depuis le catalogue ([[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Sections (catalogue)]]) se dessine neuve pour la niche, avec son BRIEF et ses variables.
+
 ## 3. Contenu
 
 - **Photos produit** : d'abord `Niches/<niche>/assets/`. Sinon les télécharger depuis la fiche fournisseur citée par le BRIEF ou par `00_CERVEAU_MERE/02_Catalogue_Produits`, puis les ranger dans `Niches/<niche>/assets/`. Chaque photo est regardée avant usage. Les photos utilisées sont copiées dans `Niches/<niche>/maquette/v<N>/img/` et référencées `img/<fichier>` : chaque version est autonome. Jamais d'URL `/_blob/`, jamais de hauteur en `vh` (le capteur mesure la page elle-même). Une photo montrant une femme est écartée (veto HALAL, `00_CERVEAU_MERE/04_Conformité HALAL` § 5).
@@ -67,3 +74,17 @@ Modèle de page : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et 
 4. Compter les captures (une par planche, plus les 10) avant de finir.
 
 Le vérificateur signale une faute qu'on ne sait pas corriger : s'arrêter et dire pourquoi, sans livrer de captures.
+
+## 5. Variantes d'une section
+
+Tâche `variantes` de Cortex : trois partis pris d'une seule section, pour que Raji en choisisse un.
+
+- Entrées (dans la consigne) : niche, version `v<N>`, planche, section `<id>` et son nom.
+- Dessiner A, B et C : trois partis pris différents de cette seule section (disposition, hiérarchie, image), même BRIEF, mêmes variables `--cx-*`, mêmes règles de contenu (§ 3).
+- Chaque planche est autonome : `support.js`, `<helmet>` avec ses variables, une seule section `data-section="<id>"`. Plus un `canvas.json` v3 qui ne liste que `A.dc.html`, `B.dc.html` et `C.dc.html`.
+- Dossier : `Niches/<niche>/maquette/v<N>/variantes/<id>/`.
+- Fin de tâche, depuis la racine du vault :
+  1. `python3 _Scripts/maquette_store.py verifier <dossier> --variantes <id>` jusqu'à zéro faute ;
+  2. `python3 _Scripts/maquette_store.py capturer <dossier> --sortie "$CORTEX_RELAIS_SORTIE" --variantes <id>` ;
+  3. copier `A.dc.html`, `B.dc.html` et `C.dc.html` dans `$CORTEX_RELAIS_SORTIE` ;
+  4. compter les 3 captures `A.webp`, `B.webp`, `C.webp` avant de finir.
