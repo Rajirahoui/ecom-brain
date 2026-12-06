@@ -1,6 +1,7 @@
-# Guide « quelle hauteur d'assise » du tabouret en velours bleu pétrole matelassé (Temu 608866557375344), assise FIXE à 65 cm
-# (88 cm au total). PC, 02-12. Copie du guide du N14 (velours, pieds noirs, 65 cm) : un seul panneau, îlot de cuisine de 90 à 95 cm (fiche).
-# à 92 cm. Silhouette = masque de _travail/06-profil-brut.png ; bande « sol » de 80 px comme au B8.
+# Guide « quelle hauteur d'assise » du tabouret en simili cuir marron vintage matelassé (Temu 608866557377722), assise FIXE à 65 cm
+# (88 cm au total). PC, 06-12. Repris du guide du N115 (même modèle en velours) : un seul panneau, îlot de cuisine de 90 à 95 cm (fiche).
+# Silhouette = masque de _travail/06-profil-brut.png ; sol y = 1220, assise y = 292 ; graines entre les pieds, au-dessus et au-dessous
+# du repose-pieds.
 #
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter

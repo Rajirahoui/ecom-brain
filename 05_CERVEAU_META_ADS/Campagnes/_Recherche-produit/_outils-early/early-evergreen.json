@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T13:00",
+ "maj": "2026-12-06T13:10",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -370,10 +370,10 @@
    "note": "FINI : 56 boutiques en 2 pages (23 neuves : 1 en file Meta, 22 ecartees sur le produit ; p2 = 8, 4 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 52 identifiants de Food & Drink, minActiveAds 60, sans pays ; 06/12 12h55"
   },
   "C4-AUTRE-60": {
-   "pages_lues": 1,
+   "pages_lues": 3,
    "total": 112,
-   "cursor": "v1.48.mZTSNDQ6bC8JHFLlGhy5vkqck9oWaUCLiTadaVVwnPE.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkyNTk3ODgxMDAwLCI0ZGQ5Yjk3ZS1mZThmLTQyYjUtYjQ0MC02OTIzMzVkNDZkMDciXX0",
-   "note": "page 1 lue (48 : 38 deja vues, 10 neuves : 4 en file Meta, 6 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants d'Other, minActiveAds 60, sans pays ; 06/12 13h00"
+   "cursor": null,
+   "note": "FINI : 111 boutiques recues en 3 pages (25 neuves : 4 en file Meta, 21 ecartees sur le produit ; p3 = 15, 6 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants d'Other, minActiveAds 60, sans pays ; 06/12 13h10"
   }
  },
  "boutiques": {
@@ -28630,6 +28630,96 @@
    "passe": "C4-AUTRE-60",
    "pubs_tt": "oui",
    "raison": "gouttes de molene, « Vitaldrops », drainage lymphatique (69 900 COP), CO : complements"
+  },
+  "modesthumble.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Modesthumble » (boutique suedoise, meme modele) : generaliste"
+  },
+  "wowtabuy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Wowtabuy », menu « Erbjudanden / Kategorier » (SE) : modele generaliste"
+  },
+  "tryclarivane.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "applicateur d'electrodessiccation (retrait des verrues et grains de peau, 182 AUD), AU : beaute / soin"
+  },
+  "doventrix.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "frigo a maquillage, brosse lissante chauffante, sauna facial, masseur des yeux + « Oravelle » / « Orenvia » (10 fiches), AU : generaliste beaute"
+  },
+  "trymizwak.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "batonnets de siwak et poudre blanchissante (27,99 a 32,99 AUD), AU : soin / hygiene"
+  },
+  "revorahealth.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "ail vieilli en gelules, gouttes de drainage lymphatique : complements"
+  },
+  "havebetterdates.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "« Date Night Ideas » (idees de rendez-vous en couple), 0 fiche dans TT : jeu de couple / cadeau"
+  },
+  "safereservesupply.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "iodure de potassium 130 mg (39,99 USD, 2 fiches de novembre) : complements / medicament"
+  },
+  "mirelyae.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "correcteur anti-cernes, bague a initiales, soutien-gorge sans armature (29,90 a 36,99 EUR) : generaliste beaute / mode"
+  },
+  "sanaad.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "« SANAAD », tous les cours du college et du lycee (1 200 DZD), DZ : numerique / formation"
+  },
+  "exival.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "0 pub active, couverture chauffante a porter + manteau matelasse en destockage, HK : mode / saison"
+  },
+  "americanlabspanama.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "gouttes « Mayaverra », « Curvas de Diosa », huile de nigelle (29,99 USD), CO : complements"
+  },
+  "fussplan.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page introuvable - Fussplan », bandeau « Bienvenue chez Symbolizean », offres de Noel : modele generaliste"
+  },
+  "levessi.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "complements (drainage lymphatique, cayenne, nattokinase, probiotiques, cannelle) + veste en maille, EE : complements / generaliste"
+  },
+  "velora-beauty.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-60",
+   "pubs_tt": "oui",
+   "raison": "leggings gainants, nuisette, filtre de douche, tete de massage (10 fiches), NL : generaliste beaute / mode"
   }
  },
  "passes_faites": [
@@ -28877,7 +28967,9 @@
   "2026-12-06T12:45 Meta 9340 BLOQUEE (kintex.store, theparopet.com vides avec rd_challenge, temoin vide a 12h43 -> pause jusqu'a 14h43) ; C4-ARTS-60 p2 (31, 8 neuves, 1 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T12:50 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ALIM-60 p1 (48 sur 56, 19 neuves, 1 en file Meta) ; 116 valides",
   "2026-12-06T12:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ALIM-60 p2 (8, 4 neuves ecartees) -> FINI ; 116 valides",
-  "2026-12-06T13:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p1 (48 sur 112, 10 neuves, 4 en file Meta) ; 116 valides"
+  "2026-12-06T13:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p1 (48 sur 112, 10 neuves, 4 en file Meta) ; 116 valides",
+  "2026-12-06T13:05 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p2 (48, 9 neuves ecartees) ; 116 valides",
+  "2026-12-06T13:10 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTRE-60 p3 (15, 6 neuves ecartees) -> FINI, tranche 60+ finie sur les 10 categories ; 116 valides"
  ],
  "pause_meta_historique": [
   {
