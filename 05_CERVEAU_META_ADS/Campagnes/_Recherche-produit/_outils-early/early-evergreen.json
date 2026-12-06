@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T15:20",
+ "maj": "2026-12-06T15:25",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -430,10 +430,10 @@
    "note": "FINI : 93 boutiques en 2 pages (59 neuves, toutes ecartees sur le produit : complements et alimentaire surtout ; p2 = 45, 30 neuves) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 52 identifiants de Food & Drink, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h10"
   },
   "C4-AUTRE-20": {
-   "pages_lues": 2,
+   "pages_lues": 3,
    "total": 225,
-   "cursor": "v1.96.FkO_elFIgc_foAlvGnoMDHSZPeFC0SQHHv1sVeIP5Yc.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkyNjkzNTQ3MDAwLCI3NTE4ZDM1Zi0yOGEwLTRiOTMtYjNiYS1mNWU3MDczZWVhYzEiXX0",
-   "note": "page 2 lue (48 : 26 deja vues, 22 neuves toutes ecartees sur le produit) ; en tout 96 sur 225, 2 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h20"
+   "cursor": "v1.144.vWQrR8Yytxl3ByuBsKfb933cbraa9QoJINImC6V3xfQ.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkxNzY3NTg1MDAwLCJkNWIzMTZmNS04OTExLTRkYjEtOWY5MS04YzM5YmQyZTFjZTEiXX0",
+   "note": "page 3 lue (48 : 30 deja vues, 18 neuves toutes ecartees sur le produit) ; en tout 144 sur 225, 2 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 104 identifiants de Other, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 15h25"
   }
  },
  "boutiques": {
@@ -31378,6 +31378,114 @@
    "passe": "C4-AUTRE-20",
    "pubs_tt": "oui",
    "raison": "collier « Birth Chart » : bijoux / personnalise"
+  },
+  "dexstrum.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "moniteur de sante 5-en-1 « G5 Glucose Edition » (36,97 USD, 1 fiche) : pseudo-sante (glycemie sans piqure)"
+  },
+  "zadh1y-yz.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Cronos Relojes » : copies de Rolex, Cartier, Patek Philippe (le masque anti-etouffement vu par TT n'y est plus), CO : contrefacon / revendeur de marque"
+  },
+  "rosepoudrebeauty.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "maquillage et parfums Dior (« authorized Dior retailer ») : beaute / revendeur de marque"
+  },
+  "uczesieprzezzabawe.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "PDF « 160 jeux pour enfants de 1 a 8 ans », PL : numerique"
+  },
+  "czerwonatalia.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "e-books « Kamasutra », jeux et coupons pour couples 18+ : adulte / numerique"
+  },
+  "shop.tryisabella.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "peluche vache lestee, soutien-gorge sans bretelles, abonnement VIP (produits sans lien) : generaliste"
+  },
+  "flashtienda.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "brosse lissante, oxymetre, projecteur solaire, facettes dentaires, antenne TV, CL : generaliste"
+  },
+  "themagen.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "collier etoile de David en acier : bijoux"
+  },
+  "veluna-magazin.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "magazine beaute, sante, longevite (advertorial), 0 fiche, DE : edition / service"
+  },
+  "warmtheneighborhood.org": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "dons symboliques a des refuges du New Jersey : caritatif / service"
+  },
+  "esaryy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "accessoires auto + cuisine et maison, site hors Shopify, FR : generaliste"
+  },
+  "stoicism365.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "livres et programmes sur le stoicisme : edition / numerique"
+  },
+  "discreto.ro": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« G XXL », « Elixirul Dorintei », « Instant Potent Shot » : adulte / complements"
+  },
+  "drpenacademy.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "formation au Dermapen et au microneedling pour professionnels : service / formation"
+  },
+  "0ma1iv-uu.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "« Pantera Pro », fourreau extenseur : adulte"
+  },
+  "auditek-ar.online": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "0 fiche, panier vide, AR : boutique vide"
+  },
+  "puradental.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "brosse a dents en bambou, dentifrice au misvak, gratte-langue, TR : hygiene / beaute"
+  },
+  "maysaunderwear.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTRE-20",
+   "pubs_tt": "oui",
+   "raison": "culottes menstruelles « Maysa » : mode (sous-vetements)"
   }
  },
  "passes_faites": [
@@ -31650,7 +31758,8 @@
   "2026-12-06T15:05 Meta bloquee jusqu'a minuit ; C4-ALIM-20 p1 (48 sur 93, 29 neuves, 0 en file Meta) ; 116 valides",
   "2026-12-06T15:10 Meta bloquee jusqu'a minuit ; C4-ALIM-20 p2 (45, 30 neuves, 0 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T15:15 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p1 (48 sur 225, 17 neuves, 2 en file Meta) ; 116 valides",
-  "2026-12-06T15:20 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p2 (48, 22 neuves, 0 en file Meta) ; 116 valides"
+  "2026-12-06T15:20 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p2 (48, 22 neuves, 0 en file Meta) ; 116 valides",
+  "2026-12-06T15:25 Meta bloquee jusqu'a minuit ; C4-AUTRE-20 p3 (48, 18 neuves, 0 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {

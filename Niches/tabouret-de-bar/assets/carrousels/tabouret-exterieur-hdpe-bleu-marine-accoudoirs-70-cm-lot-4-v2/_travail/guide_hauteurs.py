@@ -1,6 +1,8 @@
-# Guide « quelle hauteur d'assise » du tabouret fauteuil en résine HDPE noire à accoudoirs (Temu 607162730422451), assise FIXE
-# à 70 cm (121 cm au total). PC, 22-11. Copie du guide du lin gris foncé N16 (70 cm) : un seul panneau, îlot de bar à 97 cm.
+# Guide « quelle hauteur d'assise » du tabouret fauteuil en résine HDPE bleu marine à accoudoirs (Temu 608940645541331), assise FIXE
+# à 70 cm (121 cm au total). PC, 06-12. Copie du guide du N18 (même modèle en noir) : un seul panneau, îlot de bar à 97 cm.
 # Silhouette = masque de _travail/06-profil-brut.png, graines dans les vides fermés (sous l'accoudoir, entre les pieds).
+# Lancé avec SOL = 1197 et SEAT = 524 (échelle de la fiche : 121 cm du sol au haut du dossier = 1163 px, soit 9,6 px/cm),
+# graines 624,450 (sous l'accoudoir), 624,780 (sous l'assise), 624,960 (entre les deux traverses), 624,1080 (sous la traverse basse : ombre au sol, le remplissage depuis les coins ne l'atteint pas).
 #
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
