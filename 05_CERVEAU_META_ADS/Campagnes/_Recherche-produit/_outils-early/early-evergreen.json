@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T14:05",
+ "maj": "2026-12-06T14:15",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -400,10 +400,10 @@
    "note": "FINI : 42 boutiques en 1 page (31 deja vues, 11 neuves : 5 en file Meta, 6 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 99 identifiants d'Automotive, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h00"
   },
   "C4-TECH-20": {
-   "pages_lues": 1,
+   "pages_lues": 2,
    "total": 81,
-   "cursor": "v1.48.N5dgq4ajxHDRWHLlAyBuYRH7_ER6PYURMPZcPd40ybI.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkxOTQ4NDk3MDAwLCJjNDFmOTk1OC04Mjg3LTRmODYtYmNhNy1lN2M2ZGU1Y2NlNWIiXX0",
-   "note": "page 1 lue (48 : 16 deja vues, 32 neuves : 14 en file Meta, 18 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 63 identifiants d'Electronics & Tech, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h05"
+   "cursor": null,
+   "note": "FINI : 81 boutiques en 2 pages (51 neuves : 22 en file Meta, 29 ecartees sur le produit ; p2 = 33, 19 neuves dont 8 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 63 identifiants d'Electronics & Tech, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h15"
   }
  },
  "boutiques": {
@@ -30088,6 +30088,120 @@
    "passe": "C4-TECH-20",
    "pubs_tt": "oui",
    "raison": "emetteurs et recepteurs audio sans fil de marque MEASY (89,90 a 399,90 USD), MY : revendeur de marque"
+  },
+  "calmani.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "puericulture : siege rembourre pour caddie et chaise haute, coussin incline apres la tetee, bandeau audio et oreiller de voyage pour enfant (4 fiches, 24 990 a 64 990 CLP), CL ; ⚠️ 0 active vue par TT, catalogue"
+  },
+  "flexicareltd.co.uk": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "amplificateurs auditifs rechargeables « FlexiCare » (59,99 a 149,99 GBP, 8 fiches), GB ; ⚠️ sante (appareils), catalogue"
+  },
+  "fokus-cl.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "lunettes intelligentes « Fokus » HD 4K (59 900 CLP) + ecouteur auditif a IA « HearIA Pro », CL ; ⚠️ tech, meme famille que frameview.shop"
+  },
+  "jumaha.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "etuis clavier rotatifs pour iPad (39 USD) + manette « XGUN », traceur Bluetooth, lunettes a IA (10 fiches), GB ; ⚠️ catalogue tech"
+  },
+  "keptcamera.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "appareil photo numerique sans ecran « kept. » (64,99 USD, 1 fiche), GB ; ⚠️ 0 active vue par TT (105 pubs en tout), souvent offert"
+  },
+  "mellozen.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "masseur chauffant nuque et epaules « Mello » (114,99 a 129,95 AUD, 1 fiche), AU ; ⚠️ sante, 0 active vue par TT, meme famille que neckera.store"
+  },
+  "once.ai": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "bague enregistreuse a IA « Once AI Ring » (199 USD, 1 fiche), US ; ⚠️ tech, panier haut"
+  },
+  "tiendapy.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "produit": "« Tregua » (anti-stress ?), protection de batterie contre la surchauffe, cable de charge 3 en 1 (131 000 a 229 000 PYG, 3 fiches sans description), PY ; ⚠️ fiches muettes"
+  },
+  "lumevewell.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "brosse de massage du cuir chevelu a lumiere rouge « Lumeve Ritual Brush » (64,95 a 89,95 USD) : beaute / soin"
+  },
+  "matrizdigital.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "plateforme Impultienda Digital (« Tienda no encontrada »), 0 fiche : numerique"
+  },
+  "metodos3d.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "plateforme Impultienda Digital (« Tienda no encontrada »), 0 fiche : numerique"
+  },
+  "theretroera.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "console portable retro 20 000 jeux (200 AUD) : jeu video / souvent offert"
+  },
+  "afriinova.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "rouleau « guerir toutes maladies des yeux », kit pare-brise, dentifrice, porte-passeport, cle USB (9 fiches), BF : generaliste / pseudo-sante"
+  },
+  "secret-eternel.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "bouteille eternelle, sapin projecteur et gnomes lumineux de Noel, FR : saison (Noel) / cadeau"
+  },
+  "mytooni.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "figurine 3D personnalisee « TOONI » (99,90 USD) : personnalise"
+  },
+  "blackshop.sbs": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "batterie externe, housses d'appuie-tete d'horreur, complement « SELERB PRO », meduse LED, housses de Noel, CO : generaliste"
+  },
+  "nexobuds.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "« Beats Studio Pro » a 89,95 USD : revendeur de marque"
+  },
+  "varelva.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "pointeuse biometrique + diffuseur de parfum intelligent (2 produits sans lien), DZ : generaliste"
+  },
+  "lenorashop.dk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-TECH-20",
+   "pubs_tt": "oui",
+   "raison": "brosse chauffante coiffante « Lenora » (399 SEK) : beaute"
   }
  },
  "passes_faites": [
@@ -30348,7 +30462,8 @@
   "2026-12-06T13:50 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p1 (48 sur 60, 22 neuves, 9 en file Meta) ; 116 valides",
   "2026-12-06T13:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p2 (12, 5 neuves, 1 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T14:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTO-20 p1 (42, 11 neuves, 5 en file Meta) -> FINI ; 116 valides",
-  "2026-12-06T14:05 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-TECH-20 p1 (48 sur 81, 32 neuves, 14 en file Meta) ; 116 valides"
+  "2026-12-06T14:05 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-TECH-20 p1 (48 sur 81, 32 neuves, 14 en file Meta) ; 116 valides",
+  "2026-12-06T14:15 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-TECH-20 p2 (33, 19 neuves, 8 en file Meta) -> FINI ; 116 valides"
  ],
  "pause_meta_historique": [
   {
