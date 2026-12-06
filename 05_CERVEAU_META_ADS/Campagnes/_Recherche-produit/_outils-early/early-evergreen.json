@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T15:55",
+ "maj": "2026-12-06T16:30",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -442,10 +442,16 @@
    "note": "FINI : 53 boutiques en 2 pages (39 neuves : 13 en file Meta, 26 ecartees sur le produit ; p2 = 5, 4 neuves, 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 80 identifiants de Sports & Outdoors, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 15h45"
   },
   "C4-MAISON-10": {
-   "pages_lues": 2,
+   "pages_lues": 7,
    "total": 294,
-   "cursor": "v1.96.gwwzVf8HjKn4MEwVtlhneLU-a68On9bvuM8YgCu1vYI.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkzMzA5ODM5MDAwLCJmZGEwM2MwMy0zNzAwLTQ4YWUtYTM0MC00OGEzNzg4NDY4MDgiXX0",
-   "note": "page 2 lue (48 : 1 deja vue, 47 neuves : 28 en file Meta, 19 ecartees sur le produit) ; en tout 96 sur 294, 52 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 55 identifiants de Home & Garden, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 15h55"
+   "cursor": null,
+   "note": "FINI : 294 boutiques en 7 pages (284 neuves : 142 en file Meta, 142 ecartees sur le produit ; p7 = 6, 6 neuves : 4 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 55 identifiants de Home & Garden, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h20"
+  },
+  "C4-ANIMAUX-10": {
+   "pages_lues": 2,
+   "total": 60,
+   "cursor": null,
+   "note": "FINI : 60 boutiques en 2 pages (44 neuves : 19 en file Meta, 25 ecartees sur le produit ; p2 = 12, 7 neuves : 4 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 14 identifiants de Pet Supplies, minActiveAds 10, maxActiveAds 19, sans pays ; 06/12 16h30"
   }
  },
  "boutiques": {
@@ -32512,6 +32518,1404 @@
    "passe": "C4-MAISON-10",
    "pubs_tt": "oui",
    "raison": "chaises pliantes, LED de moto et de velo, pommeau de levier lumineux, CO : generaliste"
+  },
+  "shop.sunbooster.health": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "lampe proche infrarouge a clipser sur l'ecran « SunBooster » (199 EUR, humeur et energie), NL ; ⚠️ sante (appareil), proche pseudo-sante"
+  },
+  "freewolf.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "organiseur de coffre a 8 poches + organiseur de placard, TR"
+  },
+  "aydela.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "lampe LED rechargeable aimantee et tactile « Yakamoz » (699 TRY), TR"
+  },
+  "unwindcandles.co.za": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "bougies en perles de cire, meches, huiles essentielles, ZA ; ⚠️ souvent offert"
+  },
+  "snugglecape.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "chale chauffant USB « SnuggleCape » (69 USD, 1 fiche), US ; ⚠️ hiver, proche mode"
+  },
+  "wyspany.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "reveil silencieux « Wyspany » (149 PLN), oreiller ergonomique, taie en satin, masque 3D, PL ; ⚠️ 0 active vue par TT"
+  },
+  "danskskadedyrsbekaempelse.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "repulsif a souris a ultrasons « Skadedyrsfri Pro » (399 DKK, 1 fiche), DK"
+  },
+  "repozia.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "repulsif « Repozia Pro » (29 EUR) + sachets repulsifs naturels + guide de la maison saine, FR"
+  },
+  "cloudvalehome.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller « Puff Pillow » (39,99 USD), taies, couette, masque, US ; ⚠️ catalogue"
+  },
+  "mary-lisa.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "paniers a linge matelasses « Mary & Lisa » (49,95 USD) + sacs et trousses assortis, US ; ⚠️ proche mode, catalogue"
+  },
+  "myrugal.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "desodorisant en 1 clic contre le tabac, les animaux et la cuisine « Rugal » (899 MXN), ES/MX"
+  },
+  "avenzo.no": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "nettoyeur haute pression sans fil « Avenzo » (599 NOK, 1 fiche), NO"
+  },
+  "felpy.it": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de protection pour pieds de chaise « Felpy » (10,60 EUR) + e-book + sac de lavage, IT ; ⚠️ consommable"
+  },
+  "theartisansupplyco.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "couteau a pain a archet (39,99 USD) + sac a pain, US"
+  },
+  "rusteex.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "derouillant « Rustex » (129 MAD, 1 fiche), MA ; ⚠️ consommable"
+  },
+  "loudie.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "alarme de poche « loudie » (34,90 EUR) + guide « Sicher nach Hause », DE"
+  },
+  "shinedetail.ma": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "serviette microfibre de sechage pour voiture 90 x 70 cm (299 MAD, 1 fiche), MA"
+  },
+  "vorinta.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "pieges a acariens + anti-punaises de lit a brancher « Vorinta », LV ; ⚠️ 0 active vue par TT"
+  },
+  "home-night.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "lampe aurore + enceinte + bruit blanc « Home Night » (43 EUR, 1 fiche), FR"
+  },
+  "mhogar.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "bouchons anti-bruit, parapluie, bande faciale, couvre-chaussures, seche-chaussures, PE : generaliste"
+  },
+  "komfora.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "coussin pour tibias, chale chauffant, oreiller de voyage, ouvre-bouteille, sac de lavage (produits sans lien), SE : generaliste"
+  },
+  "naviideaa.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "lumieres de sapin, « mon premier sapin de Noel » : saison (Noel)"
+  },
+  "aeize5-6i.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "bas, chale, bracelet mere-fille, joint de porte, plaid : generaliste"
+  },
+  "alphalabss.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "cafe fonctionnel « Alpha Cafe » : alimentaire / complement"
+  },
+  "zj0ubx-pk.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "gel exfoliant, voiture jouet, compresseur, pistolet a bulles, huile, BJ : generaliste"
+  },
+  "viinnea.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "cubes de rangement, bain de bouche, masques, « Keto Burn », bandes de blanchiment : generaliste"
+  },
+  "xmaspartystore.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "lumieres de fete de Noel, NG : saison (Noel)"
+  },
+  "amgstore-ar.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "anti-moustiques, alarme personnelle, ventilateur de cou, moustiquaires, AR : saison (ete)"
+  },
+  "liveinest.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "couvertures chauffantes a enfiler, chauffe-mains, chaussettes thermiques : saison (hiver)"
+  },
+  "belvorena.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "spray de pousse des cheveux « FEG Plus » : beaute"
+  },
+  "pocketstyler.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« Pocket Styler » pour les cheveux : beaute"
+  },
+  "byyag0-bp.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "camera de surveillance + « imperimont termiuq », DZ : generaliste"
+  },
+  "gadgetland.ma": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "traceurs, corde a linge, ring light, aspirateur, rangement a epices, MA : generaliste"
+  },
+  "pfas-wijzer.nl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "comparatif « Top 5 des batteries de cuisine sans PFAS » (affiliation), 0 fiche : service / edition"
+  },
+  "foxtrek-africa.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "lampe solaire de voiture, adaptateur de sonde lambda, bande reflechissante, verre lumineux : generaliste"
+  },
+  "novandioco.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "filet de baseball, blocs geants, station d'energie, piques a griller : generaliste"
+  },
+  "tanex44.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "tondeuse, hachoir, cafetiere, diffuseurs de parfum, GN : generaliste"
+  },
+  "fluffycuddlecz.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "peluches « Tiny Runners » et accessoires : jouet"
+  },
+  "orbitashopchile.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "mascara, roll-on, camera ampoule, ardoise LED, masques, CL : generaliste"
+  },
+  "selectotienda.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "gaine amincissante, CO : mode"
+  },
+  "nevora.dk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "brosse chauffante sans fil + ustensiles en silicone (produits sans lien) : generaliste"
+  },
+  "terragrounding-shop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "drap et tapis de « mise a la terre » : pseudo-sante"
+  },
+  "hipclicks.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "genouillere, bracelet reveil, lampe projecteur, bruit blanc, bracelet d'hematite, 252 pubs : generaliste"
+  },
+  "moorarest.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "kits de bricolage, accessoires deco, site hors Shopify, DE : generaliste"
+  },
+  "momuna.uy": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "tuyau extensible, ventilateur de plafond, lampe UV pour WC, brosse vaisselle, UY : generaliste"
+  },
+  "trieti.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "poubelles inox automatiques, hachoir electrique, chaise pliante, « produit test », BR : generaliste"
+  },
+  "drfq1q-su.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "chauffe-eau instantanes, spray d'etancheite, diffuseur, CM : generaliste"
+  },
+  "freshflowfloss.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "hydropulseur sans fil « Freshflow » (85 AUD) : hygiene / beaute"
+  },
+  "paw-fresh.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "nano-pulverisateur de parfum d'interieur « PawFresh » (36 990 CLP) + essences, CL ; ⚠️ consommable"
+  },
+  "magyarpiac.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "bacteries pour fosse septique « SeptikPlus » + boules de ramonage « FustStop », HU ; ⚠️ consommable"
+  },
+  "monbureau.ma": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "mobilier de bureau : bureaux, chaise ergonomique, bras d'ecran, ecran Xiaomi (7 fiches), MA ; ⚠️ catalogue, revendeur en partie"
+  },
+  "massellostudio.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "porte-manteau en forme de piano (89 a 109 USD, 3 fiches), US"
+  },
+  "comfortlife.es": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "epauliere de compression chauffante (49,99 EUR) + chevillere, ES ; ⚠️ sante"
+  },
+  "stillandswirl.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "verres a whisky en cristal rotatifs (40 AUD), AU ; ⚠️ souvent offert"
+  },
+  "bultman.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "lampe frontale, rallonge de cle a cliquet, lampe de travail aimantee « Bultman », SE ; ⚠️ outils"
+  },
+  "tryluniare.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller d'alignement pour le sommeil « Luniare » (78,95 USD, 1 fiche), CA"
+  },
+  "trynomov.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller cervical de voyage « Nomov » (set, packs couple et famille), GB ; ⚠️ 0 active vue par TT"
+  },
+  "puriplex.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "desodoriseur electrique « Puriplex » (59,99 EUR) + neutraliseur de fumee + chauffe-mains, AT ; ⚠️ 0 active vue par TT, chauffe-mains d'hiver"
+  },
+  "mojemazlio.cz": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "ramasse-poils d'animaux (4 tailles) + nettoyant pour lave-linge, CZ ; ⚠️ 0 active vue par TT"
+  },
+  "apwal-france.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "dissolvant anti-poils pour la lessive « APWAL » (49,99 EUR) + e-book + gant, FR ; ⚠️ consommable"
+  },
+  "pisoclub.cl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "tapis de salon (155 690 CLP, 10 fiches), CL ; ⚠️ catalogue"
+  },
+  "shopsecureview.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "camera 4G solaire « SecureView » (149,99 USD), lanternes d'urgence, radio solaire, US ; ⚠️ catalogue"
+  },
+  "tryclearwindshield.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "nettoyant film gras pour pare-brise « ClearWindshield » (29,99 USD), US ; ⚠️ consommable"
+  },
+  "sandlio.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "tableau de sable mouvant « Sandlio » (53,95 EUR, 1 fiche), IT ; ⚠️ souvent offert ; curl 403, lu dans l'onglet 4"
+  },
+  "trendifyofficial-store.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "support de telephone, enceinte, brosse electrique, aspirateur, seche-chaussures, AR : generaliste"
+  },
+  "ahirihanem.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "tapis de priere educatif + bracelet a verset, TR : religieux / bijoux"
+  },
+  "yu10du-bu.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "batterie externe, gouttes « Nusivia » pour les yeux, DZ : generaliste / pseudo-sante"
+  },
+  "gb-gearbit.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "Samsung S25 a 119 EUR, Cialis, Makita : contrefacon / arnaque"
+  },
+  "uniqueshop.es": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« Naviluz » coin de Noel + « Pausa » : saison (Noel)"
+  },
+  "lestroispins.fr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« Sapinou », le sapin que l'enfant decore : saison (Noel) / jouet"
+  },
+  "louvidian.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "bandes elastiques, diffuseur, gourde : generaliste"
+  },
+  "getivora.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "pistolet a odeurs + « Purge Uric Acid » : generaliste / pseudo-sante"
+  },
+  "nordiskfilt.fi": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "chales et ponchos tricotes : mode"
+  },
+  "levialab.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "soin de la peau « Levia » + e-book : beaute"
+  },
+  "dormeria.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "parures de couette « Versace », « Saoudia » avec rideaux : contrefacon / revendeur de marque"
+  },
+  "beachshored.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "lumieres de fenetre de Noel, deco d'Halloween et d'automne, moules a gateau, site hors Shopify, SE : generaliste / saison"
+  },
+  "sitioshopcol.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "pistolet a peinture, egouttoir, casseroles, four 3 en 1, CO : generaliste"
+  },
+  "kensingtonrow.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "console retro, soutien-gorge, tensiometre, organiseur de maquillage : generaliste"
+  },
+  "lumicraftstudio.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "lampes dragon « Toothless », portrait personnalise, projecteur de Noel : licence / generaliste"
+  },
+  "dape0x-ts.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "ensemble pour enfant + renovateur plastique auto, DZ : generaliste"
+  },
+  "domora-store.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "drainage lymphatique, chauffe-eau de douche, brosse vitres, gel exfoliant, MX : generaliste"
+  },
+  "ebook.acrulehidroponia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "guides et formation en hydroponie, AR : numerique"
+  },
+  "casaestrelada.site": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "sapins et decorations de Noel, BR : saison (Noel)"
+  },
+  "getzowe.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "plasma pen, projecteur de galaxie, adaptateur de voyage, AR : generaliste"
+  },
+  "gresden.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "camera solaire, table pliante, bacs de congelateur, machine a fumee : generaliste"
+  },
+  "velkorastore.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "Pere Noel grimpeur, bible, bonnet chat, condimentier, CO : generaliste"
+  },
+  "weardrygrade.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "maillot de corps anti-transpiration « Dry Grade » : mode"
+  },
+  "autonomus-store.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "brosse pour le cuir chevelu « Scalpia » : beaute"
+  },
+  "klartochsmidigt.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "projecteur de Noel, rouleau anti-poils, laser game, canne-siege, tondeuse : generaliste"
+  },
+  "chetal7.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "porte-tuyau, table d'atelier, organiseur de frigo, etagere a chaussures, casseroles, DZ : generaliste"
+  },
+  "myspillproof.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "couverture impermeable « pour couples » (59,99 EUR), fiche sans description : adulte (probable) ; curl 403, lu dans l'onglet 4"
+  },
+  "probunicio.ro": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "patchs de sommeil, genouilleres, talonnettes, patchs d'armoise, appareil a ultrasons, RO : pseudo-sante / generaliste"
+  },
+  "crystalpool.online": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "gel clarifiant et algicide pour piscine, AR : saison (ete)"
+  },
+  "crystaliko.eu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "bracelets de pierres et pyramides « energetiques » (shungite anti-ondes), BG : bijoux / pseudo-sante ; curl 403, lu dans l'onglet 4"
+  },
+  "grillflex.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "panier rotatif pour barbecue « GrillFlex » (187,90 BRL, 1 fiche), BR"
+  },
+  "cookandco.ch": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "cuillere de cuisine 5 en 1 (24,90 CHF, 1 fiche), CH"
+  },
+  "moluna-seyehat-yastigi.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller gonflable de voyage et de repos « MOLUNA » (2 199 TRY, 1 fiche), TR"
+  },
+  "mundoprotectores.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "protege-canapes, housses de chaises, en partie en combo de Noel, CO ; ⚠️ catalogue, Noel en partie"
+  },
+  "vaultoracase.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "vitrine a 3 rangees pour cartes a collectionner gradees PSA/CGC (89,99 CAD, 1 fiche), CA ; ⚠️ niche (collectionneurs)"
+  },
+  "glimrahome.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "veilleuses sans fil a detecteur de mouvement « Glimt » (449 a 699 SEK, 3 fiches), SE/NO"
+  },
+  "hiverne.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "chaussettes de travail rembourrees (24,90 EUR, 1 fiche en ligne), FR ; ⚠️ meme famille que weardayin.com, proche mode"
+  },
+  "kalpex.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "planche a decouper en inox + protege-doigts, coupe-pate, spatule « KALPEX », TR"
+  },
+  "poselune.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "coussin gel decoupe coccyx (39,90 EUR) + coussin de nuque chauffant, RE ; ⚠️ 0 active vue par TT, sante"
+  },
+  "powergroupemaroc.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "batteries externes solaires 30 000 et 40 000 mAh, station 200 W, multiprise, MA ; ⚠️ catalogue"
+  },
+  "nocturnashop.it": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "bracelet reveil vibrant « Nocturna » (29,99 EUR, 1 fiche), IT"
+  },
+  "pelsrent.no": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "nettoyant pour lave-linge « Pelsrent » (499 NOK, 1 fiche), NO ; ⚠️ consommable"
+  },
+  "cloudnestsco.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "surmatelas en bambou (119,99 AUD, 1 fiche), AU"
+  },
+  "renhjalte.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "chiffons magiques, pastilles de nettoyage de lave-linge, bac de filtre « RenHjalte », SE/DE ; ⚠️ consommable"
+  },
+  "serestopetcollar.net": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "collier antipuces et antitiques impermeable (18,95 USD, 1 fiche), US ; ⚠️ 1 active vue par TT"
+  },
+  "educasa.ro": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "nettoyeur vapeur 2 500 W + 15 accessoires (299,99 RON, 1 fiche), RO"
+  },
+  "6bbqmi-bt.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "bureau d'appoint, lampe a pince, organiseur de bureau, panier « Hello Kitty » « NestDecor », TR ; ⚠️ catalogue, licence en partie"
+  },
+  "nordkoll.se": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "sachets repulsifs anti-souris « Nordkoll » (299 SEK, 1 fiche en ligne), SE ; ⚠️ consommable"
+  },
+  "travelroamly.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller de voyage « Passenger Princess », casque de sommeil, tour de cou « NeckNest », GB ; ⚠️ 0 active vue par TT, catalogue"
+  },
+  "carluxe.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "accoudoir organiseur pour voiture « CarLuxe » (1 399 TRY, 1 fiche), TR"
+  },
+  "nookdesign.it": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "kits d'organisation de placard en carton (79 EUR, 8 fiches), IT"
+  },
+  "kleen-shower.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "pommeau de douche filtrant « KLEEN » (34,90 EUR) + filtres de rechange, IT ; ⚠️ consommable (filtres)"
+  },
+  "montalvo-tienda.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "deboucheur en poudre, spray d'etancheite, cire d'abeille, chiffons, ES ; ⚠️ consommable, catalogue"
+  },
+  "rollschliff.de": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "affuteur de couteaux a rouleau diamante « Rollschliff » (49,95 EUR) + disques, PL/DE"
+  },
+  "nidou-france.fr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "coussin de grossesse « Nidou » (44,90 EUR) + ceinture de soutien, FR ; ⚠️ niche (grossesse)"
+  },
+  "salrima.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller cervical, coussin ergonomique a memoire de forme (39,99 EUR), ensemble cocooning, collant thermique, FR ; ⚠️ en partie mode d'hiver"
+  },
+  "detaillab-cardetail.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "chiffon microfibre de sechage auto 70x90 (19,90 EUR, 1 fiche), IT ; ⚠️ 0 active vue par TT, consommable"
+  },
+  "mylumereva.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "figurines decoratives en cristal « LUMEREVA » (31 a 144 USD, 8 fiches), CY ; ⚠️ souvent offert"
+  },
+  "terravivaco.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "activateur de sol aux phytohormones « TerraViva » (89 900 COP, 1 fiche), CO ; ⚠️ consommable, jardin"
+  },
+  "kidchen.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "set de cuisine securise pour enfants « Kidchen » (54,95 EUR) + gourde, assiette a ventouse, DE ; ⚠️ produit enfant, proche jouet"
+  },
+  "vinnyday.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "sweat porte-animal, pull en maille, ensemble en velours : mode"
+  },
+  "livestandset.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« Praktische Ideen fur Alltag & Zuhause », products.json illisible, DE : generaliste"
+  },
+  "dovia-shop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "nettoyeur d'oreilles adhesif + otoscope camera, ES : hygiene"
+  },
+  "blance-digital.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "aspirateur de piscine, plans de menuiserie, cours « Claude », robot aspirateur, UY : generaliste / numerique"
+  },
+  "kalohia.it": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "peluches relaxantes (koala, lapin, elephant) + lampe, IT : peluche / jouet, souvent offert"
+  },
+  "arventishop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "pyjama polaire : mode / hiver"
+  },
+  "nahvero.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "Milwaukee a 64 USD, machine Ninja a 69,90 USD, deco d'Halloween, laser game : contrefacon / generaliste"
+  },
+  "pragul.ro": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "housse auto pour animaux, ruban LED, rouleau anti-poils, kit d'hiver auto, guirlande solaire, RO : generaliste / saison"
+  },
+  "tyk0cm-81.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "kit d'hiver desembueur, ampoules de miroir, chale chauffant, cerumen, verrues, MA : generaliste"
+  },
+  "norven.ch": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "anti-souris, coussin, bande de fitness, anneau d'electrostimulation, CH : generaliste"
+  },
+  "7ck5gm-44.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "rape electrique pour les pieds, baton de reparation, creme hydratante, TR : generaliste / beaute"
+  },
+  "gizemlitohumlar.com.tr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "cartes a graines pour la fete des enseignants, le 29 octobre, le Nouvel An : carte cadeau / saison"
+  },
+  "unstuckhome.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "application de rangement en 21 jours + extensions : numerique"
+  },
+  "getkalvio.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "coffre-fort biometrique de chevet + masseur de genou chauffant (2 produits sans lien), US : generaliste"
+  },
+  "mavixoo.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "« Maxivoo », e-book, correcteur de nuque, boucleur, oreiller chauffant, DE : generaliste / beaute"
+  },
+  "f1mqt8-8u.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "poele 4 oeufs, serum pour cils, boucleur automatique, GT : generaliste"
+  },
+  "zimnykieliszek.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "baton rafraichisseur de vin (159 PLN, 1 fiche), PL ; ⚠️ souvent offert"
+  },
+  "czystyfotel.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "serviette de protection pour fauteuil (189 PLN, 1 fiche), PL"
+  },
+  "prokinetic.es": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "masseur d'articulations (49,99 EUR) + oreiller cervical « ProKinetic », ES ; ⚠️ sante"
+  },
+  "maisonasfalto.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "diffuseurs de parfum d'interieur + recharges « Maison Asfalto » (38,90 a 44,90 EUR), FR ; ⚠️ consommable"
+  },
+  "unuage.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "couette 2 en 1 « Cumulus » (79,99 EUR) + oreiller « Stratus », taies, FR (siege GB)"
+  },
+  "lunebi.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "baignoires pliables pour bebe (64,99 a 149,99 EUR), cape de bain, kit de soins « Lunebi », DE/ES ; ⚠️ niche (puericulture)"
+  },
+  "baskclean.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "nettoyant pour chaussures sans frotter « Baskclean » (39,99 EUR, 1 fiche), FR ; ⚠️ consommable"
+  },
+  "readyprotector.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "couverture anti-feu « Ready Protector » (29,99 USD) + crochets muraux, US"
+  },
+  "bemoahome.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "canapes, fauteuils et poufs modulables style annees 70 (229 a 1 249 EUR), FR ; ⚠️ catalogue, mobilier cher"
+  },
+  "hazane.si": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "poele en titane « Glidex » (79 EUR, 1 fiche), SI/LT ; ⚠️ meme produit que rentitan.eu et tinatitanium.se (valides)"
+  },
+  "bebilo.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "humidificateur veilleuse a projection d'etoiles pour chambre de bebe + station de chevet, anneau de dentition, TR ; ⚠️ puericulture, jouets en partie"
+  },
+  "glutt.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "barbecue professionnel XL « GLUTT » + cheminee d'allumage, grilles, TR ; ⚠️ barbecue, en partie saisonnier"
+  },
+  "grndless.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "sac de sport magnetique + gourdes isothermes « GRNDLESS », HU ; ⚠️ proche mode"
+  },
+  "jetnivo.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller de voyage, planche d'etirement, defroisseur, coussins « Jetnivo », DE ; ⚠️ catalogue"
+  },
+  "lumeva.me": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "support a ustensiles en acacia, set d'ustensiles qui ne fondent pas, surmatelas « Duvela », FR"
+  },
+  "theaeronest.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "set d'oreiller de voyage 360° « AeroNest » + bouchons d'oreille, GB (prix en AED)"
+  },
+  "warmia.jp": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "chale chauffant USB + chauffe-mains rechargeables « WARMIA », JP ; ⚠️ hiver"
+  },
+  "azamira.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "drap-housse en bambou a sangles + 2 taies (192 NZD, 1 fiche), NZ ; ⚠️ 0 active vue par TT"
+  },
+  "arrullokids.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller en peluche pour la ceinture de voiture des enfants « Arrullo » (49,95 USD), US ; ⚠️ produit enfant"
+  },
+  "rubytailz.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "eliminateurs d'odeurs pour chenil, serpillere rotative, gants de toilettage, gilet de sauvetage pour chien, US ; ⚠️ catalogue"
+  },
+  "blushshower.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "pommeau de douche filtrant a lumiere rouge (199,99 CAD) + gant exfoliant, CA ; ⚠️ proche beaute"
+  },
+  "shopmeriva.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "patchs anti-rides en silicone : beaute"
+  },
+  "babcinaszafka.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "livres numeriques de recettes et de menage « de grand-mere » : numerique"
+  },
+  "simyahane.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "camera-ampoule, casque POV, lampe « anneau unique », gant d'Iron Man : licences / generaliste"
+  },
+  "lapomysl.pl": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "ramasse-poils + « Ozempil » formule minceur : generaliste / pseudo-sante"
+  },
+  "ayazglow.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "miroir de maquillage LED + eponges : beaute"
+  },
+  "zonavip.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "cuiseur vapeur, boite a montres, livre musical pour enfant, distributeur de savon, rape, CO : generaliste"
+  },
+  "thedoorstepedit.co.uk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "paillassons au nom de la maison : personnalise"
+  },
+  "kojitowel.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "serviette exfoliante, deodorant au sel, nettoyant visage : beaute / hygiene"
+  },
+  "chesarcard.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "livres de recettes en bocal a telecharger : numerique"
+  },
+  "atenioshopp.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "figurines de lezard motard, egouttoir, cagoule en satin, CO : generaliste"
+  },
+  "vsjajb-wu.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "guirlandes de Noel solaires, talkies-walkies enfants, climatiseur, montre connectee, EC : generaliste"
+  },
+  "availbehoof.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "calendrier de l'Avent chihuahua, accessoires auto, « Alle produkter », products.json en 404, NO : generaliste / saison"
+  },
+  "ecuagoshop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "anti-moisissure, degraissant, poudre dentaire pour chien, correcteur d'hallux, EC : generaliste"
+  },
+  "elarune.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "serum capillaire, oreiller, defroisseur, housse de voyage, rasoir a textile : generaliste / beaute"
+  },
+  "tryeverstem.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "huile de pepins de courge + sachets anti-rongeurs + e-book sur les cheveux : complements / generaliste"
+  },
+  "x7tqur-x1.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "activateur de sol, tire-bouchon electrique, stick pour les pieds, pistolet jouet, set a the, SN : generaliste"
+  },
+  "fi.tinatitanium.se": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "poele en titane, FI : doublon, meme boutique que tinatitanium.se (validee)"
+  },
+  "breezaair.com.au": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "ventilateur portable rechargeable « pour la chaleur de l'ete » (34,99 AUD) : saison (ete)"
+  },
+  "quisqueyaonline.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "creme medicube, planche a decouper, protections de cuisiniere, piege a insectes, DO : generaliste"
+  },
+  "viceportrait.de": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "portrait « gaming » a partir d'une photo : personnalise"
+  },
+  "olenvya-house.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "livre educatif sonore + cartes memoire : jouet educatif"
+  },
+  "aprendehacervelas.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "cours pour fabriquer des bougies : numerique / formation"
+  },
+  "lilasiona.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "oreiller orthopedique visco a soutien de nuque (1 499,90 TRY), couette, coussin lombaire « Lilasiona », TR"
+  },
+  "neempets.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "repulsif naturel pour animaux + destructeur d'urine et d'odeurs, kit d'education (89 900 COP), CO ; ⚠️ consommable"
+  },
+  "gearbase.co.za": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "accessoires auto : porte-lunettes de pare-soleil « VisorLock », comble-espace de siege « GapGuard », chargeur, barre LED, ZA ; ⚠️ catalogue"
+  },
+  "my-rovena.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "produit": "fontaine a eau pour chiens « Rovena » (89,90 EUR) + filtres, FR ; ⚠️ meme famille que trymelys.com (en file Meta), lampe frontale FI sans lien a cote"
+  },
+  "r4v6rb-k4.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "pate comble-trous, gel dentaire, boules de ramonage, gloss, tablette LED a dessin, RO : generaliste"
+  },
+  "busybeaverexteriors.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-MAISON-10",
+   "pubs_tt": "oui",
+   "raison": "nettoyage de toitures, gouttieres et facades a Vancouver, 0 fiche : service local"
+  },
+  "trylevina.shop": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "panier-griffoir « Levina Skrabkosik » pour chat (39,99 EUR) + batonnets de matatabi, coussin a odeur, SK (siege PL) ; ⚠️ meme famille que numia.pet (valide)"
+  },
+  "drapito.cz": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "coupe-griffes electrique 2 en 1 a LED « Drapito » (999,99 CZK, 1 fiche), CZ"
+  },
+  "sottovocepet.it": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "cache-oreilles anti-bruit en feutre pour chien (32,90 EUR) + tapis a lecher, gilet 2 en 1, IT ; ⚠️ pic au Nouvel An (petards)"
+  },
+  "pawlykind.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "dissolvant de poils d'animaux pour la lessive « Pawlykind » (34,99 EUR, 1 fiche), DE ; ⚠️ consommable, meme famille que pulipelo.com (valide)"
+  },
+  "kuprea.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "gamelle d'eau en cuivre pur pour chien (69,99 USD, 1 fiche), US"
+  },
+  "petmoodie.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "medailles gravees, colliers, igloo et panier pour chat, FR ; ⚠️ catalogue, gravure en partie"
+  },
+  "furandsolace.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "manchon et manteau de luminotherapie a lumiere rouge pour chien (99,99 et 219,99 GBP), GB ; ⚠️ sante animale"
+  },
+  "revirka.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "panier « instinct » pour chat d'interieur « Revirka » (499 NOK, 1 fiche), SE/NO ; ⚠️ meme produit que numia.pet (valide)"
+  },
+  "shoppetheaven.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "nid-griffoir pour chat « Cat nest » (39 990 CLP) + kit, CL (siege US) ; ⚠️ 0 active vue par TT, meme famille que numia.pet"
+  },
+  "xn--4apysklep-qub.pl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "support pliable pour le bain et le toilettage du chien et du chat (159,99 PLN, 1 fiche), PL"
+  },
+  "getcanineassist.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "harnais de soutien orthopedique pour chien age (59,99 et 119,99 USD), FR/US"
+  },
+  "pawdorly.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "lime a griffes electrique « PawGlide Pro » (39,95 CAD) + baume pour coussinets, CA"
+  },
+  "miryuva.com.tr": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "nid « instinctif » pour chat (1 790 TRY, 1 fiche), TR ; ⚠️ meme famille que numia.pet"
+  },
+  "catmosphere.au": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "sphere d'exploration pliable en filet pour chat « Catmosphere » (49,95 AUD) + rouleau anti-poils, AU"
+  },
+  "michitabiuruguay.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "batonnets de matatabi, gant ramasse-poils, panier en peluche, UY ; ⚠️ catalogue, meme famille que clawval.com (valide)"
+  },
+  "mascotitassanas.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "probiotique quotidien pour animaux : complements pour animaux"
+  },
+  "loja.apetcore.com.br": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "probiotiques pour chiens : complements pour animaux"
+  },
+  "toutouroc.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "peluche renforcee pour chien : jouet pour chien (comme paw-besties.com)"
+  },
+  "tranquipets.es": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "cache-oreilles anti-bruit pour chien + masseur lombaire (2 produits sans lien) : generaliste"
+  },
+  "tryzoomieslab.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "NAD+ pour chien, friandises articulations, escalier, chaussettes : complements pour animaux (comme tryzoomies.com)"
+  },
+  "zoomidog.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "balle roulante interactive, jouet en corde, laisse, tapis, harnais personnalise, 0 active vue par TT : jouets pour chien / catalogue"
+  },
+  "zenalie.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "siege auto pour chien + ampoule au collagene (2 produits sans lien) : generaliste"
+  },
+  "northbounddogco.ca": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "pre-lancement (liste d'attente, harnais anti-traction), 0 fiche : boutique vide"
+  },
+  "tryhalvia.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "poudre de soutien renal et immunitaire pour chat + recharges : complements pour animaux"
+  },
+  "dbhehf-c1.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "pyjama a colorier : jouet / mode"
+  },
+  "purechew.dk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "jouet a macher pour chien « PureChew » : jouet pour chien"
+  },
+  "crofi.com.br": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "friandises molles articulations, relaxation, peau : complements pour animaux"
+  },
+  "baztur.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "drainage lymphatique, mini fer vapeur, eponge epilatoire, vitamine B12, CL : generaliste"
+  },
+  "focusarea.co": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "jouet accordeon pliable pour chat : jouet pour animal"
+  },
+  "patifresh.store": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "spray dentaire probiotique pour chien : complements / soins pour animaux"
+  },
+  "orisocare.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "nettoyant pour oreilles + lingettes-doigtiers dents et oreilles chien et chat : soins pour animaux, consommable (comme wookycare.com)"
+  },
+  "teddipet.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "soutien renal pour chat (meilleure vente) + fontaine : complements pour animaux"
+  },
+  "vaenashop.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "serums pour cils et sourcils, fond de teint coreen : beaute"
+  },
+  "nibbypet.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "soin dentaire quotidien + probiotiques pour chat : complements pour animaux"
+  },
+  "nuvoracoloficial.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "bande elastique, protege-siege pour animaux, roue abdominale, exerciseur pelvien, table a dessin, CO : generaliste"
+  },
+  "doucelore.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "nettoyant pour oreilles chien et chat : soins pour animaux, consommable"
+  },
+  "vitaluxshop.es": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "gilet reflechissant, brosse electrique, collier photo grave, cache-cou, ES : generaliste"
+  },
+  "buyelvero.co": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "ponceuse a griffes « WhisperGrind » (44,99 USD), gamelles surelevees, tapis rafraichissant, puzzle pour chat, paillasson absorbant, US ; ⚠️ catalogue"
+  },
+  "qvvcoop.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "abreuvoirs automatiques et chauffants pour poules, incubateurs (46,99 a 59,99 USD), US (siege HK) ; ⚠️ niche (basse-cour), chauffants en partie d'hiver"
+  },
+  "fauneto.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "cache-oreilles anti-bruit pour chien (29,90 EUR) + baton a macher en bois de cafeier, ES ; ⚠️ meme produit que sottovocepet.it (en file Meta)"
+  },
+  "diloxa.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "produit": "manchons de soutien des pattes avant pour chien (29,99 USD, 1 fiche), US"
+  },
+  "tryeverpurr.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "taurine pour chat « TauriLife » + guide : complements pour animaux"
+  },
+  "lavoragroup.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "capsules contre la mauvaise haleine, patchs anti-cernes, additif dentaire pour animaux, oreiller de voyage, PE : generaliste"
+  },
+  "bolta.com.au": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ANIMAUX-10",
+   "pubs_tt": "oui",
+   "raison": "batons a macher de yak et au collagene, friandises fonctionnelles : alimentaire pour animaux"
   }
  },
  "passes_faites": [
@@ -32791,7 +34195,14 @@
   "2026-12-06T15:40 Meta bloquee jusqu'a minuit ; C4-SPORT-10 p1 (48 sur 53, 35 neuves, 12 en file Meta) ; 116 valides",
   "2026-12-06T15:45 Meta bloquee jusqu'a minuit ; C4-SPORT-10 p2 (5, 4 neuves, 1 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T15:50 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p1 (48 sur 294, 48 neuves, 24 en file Meta) ; 116 valides",
-  "2026-12-06T15:55 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p2 (48, 47 neuves, 28 en file Meta) ; 116 valides"
+  "2026-12-06T15:55 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p2 (48, 47 neuves, 28 en file Meta) ; 116 valides",
+  "2026-12-06T16:00 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p3 (48, 48 neuves, 19 en file Meta) ; 116 valides",
+  "2026-12-06T16:05 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p4 (48, 46 neuves, 16 en file Meta) ; 116 valides",
+  "2026-12-06T16:10 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p5 (48, 46 neuves, 30 en file Meta) ; 116 valides",
+  "2026-12-06T16:15 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p6 (48, 43 neuves, 21 en file Meta) ; 116 valides",
+  "2026-12-06T16:20 Meta bloquee jusqu'a minuit ; C4-MAISON-10 p7 (6, 6 neuves, 4 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T16:25 Meta bloquee jusqu'a minuit ; C4-ANIMAUX-10 p1 (48 sur 60, 37 neuves, 15 en file Meta) ; 116 valides",
+  "2026-12-06T16:30 Meta bloquee jusqu'a minuit ; C4-ANIMAUX-10 p2 (12, 7 neuves, 4 en file Meta) -> FINI ; 116 valides"
  ],
  "pause_meta_historique": [
   {

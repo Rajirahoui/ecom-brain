@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de comptoir en métal doré : dossier en échelle (40 cm) à trois barreaux plats légèrement cintrés entre deux montants qui prolongent les pieds arrière, assise carrée rembourrée en velours gris clair (41 x 41 cm) sur un cadre doré, quatre pieds droits, traverses repose-pieds ; assise fixe à 57 cm, hauteur totale 96 cm, 40 x 46,5 cm, lot de 4 (Temu 609793733413198). PC, 06-12. Structure de configuration du N189, produit réécrit. Décor D14 (meubles noir mat, îlot plaqué noyer : le doré et le gris ressortent), îlot ramené à 84 cm (assise basse). Références (800 px portées à 1000) : 1 = galerie/06 nettoyée (`ref_n191.py`) puis recadrée (90,105,350,705), la vue de face du schéma, un seul tabouret (le lot de 4 n'est jamais en référence 1), 2 = galerie/01 (quatre tabourets devant un îlot : couleur et proportions), 3 = galerie/06 nettoyée puis recadrée (435,100,735,705), le profil du schéma, 5 = galerie/06 (cotes en pouces : 22,4 = 57 cm, 37,8 = 96 cm, 15,7 = 40 cm, 16,1 = 41 cm, 18,3 = 46,5 cm), 6 = galerie/04 recadrée (280,380,800,760), l'assise en velours de près (macro), 7 = galerie/03 (vue plongeante sur l'îlot, gardée). galerie/02 (personne assise) et galerie/05 (barreaux entourés de rouge) écartées. Pas de vue de dos : 9 = trois-quarts droite, 10 = pieds. Aucun avis : 12 = situation. Textes anglais des photos ignorés.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (kitchen, lines, arrows, numbers, words), only the stools matter. Image 1 = supplier picture of ONE of these stools seen from the front: the exact shape of the ladder backrest with its three flat gold slats between the two uprights, the square light grey velvet seat on its gold frame, the four straight gold legs and the low stretchers. Image 2 = four of these stools at a kitchen island: their true gold and grey colors and their proportions. Image 3 = the same stool seen exactly from the side: the backrest uprights leaning slightly back.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- counter stool with a slim frame of round metal tube in a soft brushed GOLD finish (warm champagne gold, satin, not mirror-polished), like images 1 to 3;\n- four straight round gold legs, small gold caps under the feet;\n- thin gold STRETCHERS joining the legs low down, serving as footrests, exactly as in images 1 and 3;\n- a SQUARE padded SEAT (about 41 x 41 cm) upholstered in soft LIGHT GREY short-pile VELVET, sitting on a thin gold metal frame;\n- the two rear legs continue up above the seat as two gold UPRIGHTS, leaning slightly back, with small rounded tops;\n- a LADDER BACKREST between the uprights: THREE flat horizontal gold SLATS, evenly spaced, gently curved to follow the back, open gaps between them.\nSeat height 57 cm, fixed; total height 96 cm. No armrests, no wood, no black frame, no chrome, no swivel, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: soft light grey short-pile velvet with a gentle sheen where the light grazes it, satin brushed gold metal with soft highlights. Not a 3D render.",
+ "haut": "backrest",
+ "bas": "feet",
+ "face01": "so the gold ladder backrests and the light grey velvet seats face the camera",
+ "decor": "D14",
+ "h": 84,
+ "ecart": 27,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 41,
+ "dossier_plan": "the top of each ladder backrest rises above the worktop edge",
+ "decor_plus": "",
+ "objets_plan": [
+  "a matte white ceramic vase with a few white tulips",
+  "an empty round walnut tray"
+ ],
+ "prise": "on the matte black wall cabinet side just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The gold frames and the light grey velvet seats stand out clearly against the matte black cabinets and the warm walnut island.",
+ "vues": {
+  "02-gauche": ", the gold ladder backrest with its three flat slats between the two uprights, the square light grey velvet seat, the four straight gold legs and the low stretchers",
+  "02-droite": ": the three gold slats of the backrest seen from the front, the front of the square grey velvet seat, the four gold legs and the stretchers",
+  "06": ": the rear leg rising above the seat as the upright, leaning slightly back, with the three slats seen edge-on, the grey velvet seat edge-on on its thin gold frame, the front leg, and the low side stretcher",
+  "08": ": the three gold slats centered above the square grey velvet seat, the two uprights, the four gold legs symmetrical and the stretchers"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "gold legs",
+ "img9": "09-trois-quarts-droite",
+ "img10": "10-gros-plan-pieds",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-velours-gris",
+  "refs": [
+   "refs/6-fournisseur-assise.jpg",
+   "refs/2-fournisseur-situation.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the light grey velvet seat on its gold frame seen close. Image 2 = four of these stools at a kitchen island. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the front corner of the seat.\n\nCOMPOSITION\n- The softly rounded front corner of the padded light grey velvet seat fills most of the frame, the thin satin gold metal frame showing under its edge and the top of one gold leg below it.\n- Macro lens, shallow depth of field: the corner is sharp, the rest melts into blur. Soft directional light from the left, grazing the velvet so its short pile and gentle sheen read.\n\nTHE MATERIAL\n- Soft light grey short-pile velvet with a gentle sheen; satin brushed gold metal. NOT beige, NOT blue-grey, NOT linen, NOT leather, NOT mirror-polished.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ },
+ "vue10": "the lower part of the four straight gold legs, the thin gold stretchers joining them low down, and the small gold caps on the floor."
+}

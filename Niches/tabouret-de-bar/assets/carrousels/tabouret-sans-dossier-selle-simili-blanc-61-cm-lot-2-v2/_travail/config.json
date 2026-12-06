@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise rectangulaire en forme de selle (creusée au milieu du grand côté, relevée aux deux bouts), 50 x 32 cm, rembourrage de 8 cm, simili cuir BLANC surpiqué en panneaux ; quatre pieds droits en métal blanc à section carrée, légèrement écartés ; ceinture blanche sous l'assise ; cadre repose-pieds de quatre traverses blanches ; assise fixe à 61 cm, 40 x 33 cm au sol, lot de 2 (Temu 609450136062151). PC, 06-12. Même forme et mêmes cotes que le N81 (gris à pieds blancs) : configuration et guide repris, matière, couleur et décor réécrits. Décor D6 (îlot en chêne fumé foncé : le blanc ressort). Références (800 px portées à 1000) : 1 = galerie/07 recadrée (0,40,385,790), le tabouret de gauche seul, de trois-quarts sur fond blanc, 2 = galerie/05 (deux tabourets devant un îlot), 3 = galerie/48 (deux tabourets sur fond blanc, autre angle), 5 = galerie/42 (cotes en pouces, schéma du coloris gris, mêmes cotes : 24 = 61 cm, 19,7 x 12,6 = 50 x 32 cm, 3,2 = 8 cm, 15,9 x 13 = 40 x 33 cm), 6 = galerie/01 recadrée (0,150,620,550), l'assise blanche de près (macro). Photos des coloris marron, noir et gris écartées. Pas de vue de dos : 9 = vue plongeante, 10 = pieds. Aucun avis : 12 = situation.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (the kitchen), only the stools matter. Image 1 = supplier picture of one stool on white in a three-quarter view: the thick saddle-shaped white faux-leather seat with its stitched panels, the four straight white legs and the footrest frame. Image 2 = supplier picture of two of these stools in front of a kitchen island. Image 3 = supplier picture of two of them on white from another angle.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS counter stool: NO backrest, NO armrests;\n- the SEAT is a thick RECTANGULAR cushion (50 x 32 cm, 8 cm thick) with softly rounded corners, SADDLE-SHAPED: seen from the long side, its top dips gently in the middle and rises at both short ends; upholstered in smooth WHITE faux leather (a clean soft white, not cream, not grey) with a thin piping along the top edge; light tone-on-tone topstitched seams divide the top into panels exactly as in image 1. Not fabric;\n- FOUR straight matte WHITE metal legs of square section, slightly splayed;\n- a thin white apron frame just under the seat, joining the tops of the legs, small screw heads visible;\n- the FOOTREST is a closed FRAME of four white rails, one on each side, screwed onto the legs low down, like image 1;\n- small white foot pads.\nSeat height 61 cm, fixed; footprint 40 x 33 cm. No swivel, no gas lift, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: smooth white faux leather with a fine grain and a soft sheen, crisp tone-on-tone topstitching and piping; matte white paint on the metal legs and rails. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the long sides of the saddle-shaped white seats and the white legs face the camera",
+ "decor": "D6",
+ "h": 88,
+ "ecart": 26,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a matte white ceramic jug with a few sprigs of eucalyptus",
+  "an empty round light oak board"
+ ],
+ "prise": "on the warm beige tiled backsplash just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The white seats and the white legs stand out clearly against the dark smoked-oak island and cabinets.",
+ "vues": {
+  "02-gauche": ", the saddle-shaped white faux-leather seat with its stitched panels, the four straight white legs and the low footrest frame",
+  "02-droite": ": the stool seen from the short end of the seat: the narrow end of the thick white cushion, two white legs in front and the footrest rail between them",
+  "06": ": the stool seen exactly from the short end of the seat: the thick white cushion edge-on as a flat rectangle, two straight white legs in front covering the two behind, the apron under the seat and the footrest rail low down",
+  "08": ": the long side of the seat facing the camera, its top dipping gently in the middle and rising at both ends, the four straight white legs symmetrical and the footrest frame"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "white legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four straight white metal legs, the four white rails of the footrest frame screwed onto them, and the small white foot pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-similicuir",
+  "refs": [
+   "refs/6-fournisseur-similicuir.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the white faux-leather seat seen close, with its piping and stitched seams. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one end of the seat.\n\nCOMPOSITION\n- The rounded corner of the thick white cushion fills the frame: the top of the seat rising towards the end, the thin piping along the edge, one topstitched seam crossing the top, the thick padded side below.\n- Macro lens, shallow depth of field: the piping at the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the fine grain and the soft sheen of the faux leather read.\n\nTHE MATERIAL\n- Smooth clean WHITE faux leather with a fine grain and a soft sheen, crisp tone-on-tone topstitching. Not cream, not grey, not fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}

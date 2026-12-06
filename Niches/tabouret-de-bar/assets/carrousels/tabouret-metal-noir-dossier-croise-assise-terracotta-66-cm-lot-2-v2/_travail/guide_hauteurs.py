@@ -1,7 +1,7 @@
-# Guide « quelle hauteur d'assise » du tabouret en métal noir à dossier en U et assise en simili noir (Temu 609707834068767), assise FIXE à 64 cm (95 cm au total).
-# PC, 06-12. Copie du guide du N185 (pieds noirs, assise fixe) : un panneau, îlot de cuisine, plan de 90 à 95 cm (fiche).
-# Silhouette = masque de _travail/06-profil-brut.png. Lancé avec SOL = 1207 (bas des pieds) et SEAT = 429 (échelle de la fiche :
-# 95 cm du sol au haut de la barre du dossier = 1155 px, soit 12,2 px/cm ; 64 cm d'assise = y 429). Graines 640,700 ; 640,940 (entre les deux traverses, à 890-906 et 978-998) ; 640,1050.
+# Guide « quelle hauteur d'assise » du tabouret en métal noir à dossier croisé et assise en simili terracotta (Temu 609381953444709), assise FIXE à 66 cm (104,5 cm au total).
+# PC, 06-12. Copie du guide du N186 : un panneau, îlot de cuisine, plan de 91 à 96 cm (règle des 25 à 30 cm ; la fiche reprend le fabricant, 89 à 109 cm, trop large pour un guide).
+# Silhouette = masque de _travail/06-profil-brut.png. Lancé avec SOL = 1176 (bas des pieds) et SEAT = 456 (échelle de la fiche :
+# 104,5 cm du sol au haut du dossier = 1140 px, soit 10,9 px/cm ; 66 cm d'assise = y 456). Graines 640,750 (entre les pieds, sous l'assise) ; 640,1100 (sous la traverse).
 #
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -87,8 +87,8 @@ def panneau(x0, x1, plan_cm, assise_cm, txt_assise, txt_plan, titre, sous_titre)
 
 # Un seul panneau, recentré : largeur des panneaux du gris (552 px) plus 60 px, comme le scandinave et l'industriel.
 LP = 612; X0 = (S - LP) // 2
-panneau(X0, X0 + LP, 92, 64, '64 cm', '90 à 95 cm', 'Îlot de cuisine', "plan de 90 à 95 cm")
-centre("Assise fixe à 64 cm : pour un plan de 90 à 95 cm.", 1030, D(28, 'Medium'))
+panneau(X0, X0 + LP, 94, 66, '66 cm', '91 à 96 cm', 'Îlot de cuisine', "plan de 91 à 96 cm")
+centre("Assise fixe à 66 cm : pour un plan de 91 à 96 cm.", 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2

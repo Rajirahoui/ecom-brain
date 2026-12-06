@@ -1,0 +1,50 @@
+{
+ "_note": "Tabouret de bar SANS DOSSIER : assise rectangulaire en forme de selle (creusée au milieu du grand côté, relevée aux deux bouts), 50 x 32 cm, rembourrage de 8 cm, simili cuir MARRON chocolat surpiqué en panneaux ; quatre pieds droits en métal NOIR à section carrée ; ceinture noire sous l'assise ; cadre repose-pieds de quatre traverses noires ; assise fixe à 61 cm, 40 x 33 cm au sol, lot de 4 (Temu 606632536852378). PC, 06-12. Même forme et mêmes cotes que le N81 et le N192 : configuration du N81 reprise, matière, couleur et décor réécrits. Décor D11 (cuisine blanche minimale, chêne clair : le marron et le noir ressortent). Références : 1 = galerie/01 nettoyée (`ref_n193.py` : étiquettes effacées) puis recadrée (80,150,580,910), le seul tabouret du schéma, 2 = galerie/05 (deux tabourets devant un îlot), 3 = galerie/12 de l'annonce 609450136062151 (même modèle marron à pieds noirs, deux tabourets sur fond blanc), 5 = galerie/01 (cotes en pouces : 24 = 61 cm, 19,7 x 12,6 = 50 x 32 cm, 3,2 = 8 cm, 15,9 x 13 = 40 x 33 cm), 6 = galerie/31 de l'annonce 609450136062151 (coin de l'assise marron de près, macro), 7 = galerie/02 (quatre tabourets, gardée). Pas de vue de dos : 9 = vue plongeante, 10 = pieds. Aucun avis : 12 = situation.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "backless bar stool",
+ "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stools in them (kitchen, lines, numbers, words), only the stools matter. Image 1 = supplier picture of one stool in a three-quarter view: the thick saddle-shaped dark brown faux-leather seat with its stitched panels, the four straight black legs and the footrest frame. Image 2 = supplier picture of two of these stools in front of a kitchen island. Image 3 = supplier picture of two of them on white.",
+ "ref4": null,
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- a BACKLESS counter stool: NO backrest, NO armrests;\n- the SEAT is a thick RECTANGULAR cushion (50 x 32 cm, 8 cm thick) with softly rounded corners, SADDLE-SHAPED: seen from the long side, its top dips gently in the middle and rises at both short ends; upholstered in smooth DARK CHOCOLATE BROWN faux leather with a fine grain and a thin piping along the top edge; light tone-on-tone topstitched seams divide the top into panels exactly as in images 1 and 3. Not black, not tan, not fabric;\n- FOUR straight matte BLACK metal legs of square section;\n- a thin black apron frame just under the seat, joining the tops of the legs, small screw heads visible;\n- the FOOTREST is a closed FRAME of four black rails, one on each side, screwed onto the legs low down, like image 1;\n- small black foot pads.\nSeat height 61 cm, fixed; footprint 40 x 33 cm. No swivel, no gas lift, no wood, no chrome, no label, no tag, no logo, nothing that is not in the pictures.",
+ "dos": null,
+ "fini": "Real photograph look: smooth dark chocolate brown faux leather with a fine grain and a soft sheen, crisp tone-on-tone topstitching and piping; matte black powder-coated metal legs and rails. Not a 3D render.",
+ "haut": "seat",
+ "bas": "feet",
+ "face01": "so the long sides of the saddle-shaped brown seats and the black legs face the camera",
+ "decor": "D11",
+ "h": 88,
+ "ecart": 26,
+ "angle01": "RIGHT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
+ "largeur01": 50,
+ "dossier_plan": "nothing rises above the seats: these stools have no backrest",
+ "decor_plus": "",
+ "objets_plan": [
+  "a matte white ceramic jug with a few sprigs of eucalyptus",
+  "an empty round light oak board"
+ ],
+ "prise": "on the plain white wall just above the back worktop, on the left",
+ "lumiere": "LEFT",
+ "contraste": "The dark brown seats and the black legs stand out clearly against the white island, the white wall and the light oak floor.",
+ "vues": {
+  "02-gauche": ", the saddle-shaped dark brown faux-leather seat with its stitched panels, the four straight black legs and the low footrest frame",
+  "02-droite": ": the stool seen from the short end of the seat: the narrow end of the thick brown cushion, two black legs in front and the footrest rail between them",
+  "06": ": the stool seen exactly from the short end of the seat: the thick brown cushion edge-on as a flat rectangle, two straight black legs in front covering the two behind, the apron under the seat and the footrest rail low down",
+  "08": ": the long side of the seat facing the camera, its top dipping gently in the middle and rising at both ends, the four straight black legs symmetrical and the footrest frame"
+ },
+ "img7": "07-gros-plan-assise",
+ "dessous": "black legs",
+ "img9": "09-vue-plongeante",
+ "img10": "10-gros-plan-pieds",
+ "vue10": "the lower part of the four straight black metal legs, the four black rails of the footrest frame screwed onto them, and the small black foot pads on the floor.",
+ "img12": "12-situation",
+ "macro": {
+  "nom": "04-macro-similicuir",
+  "refs": [
+   "refs/6-fournisseur-similicuir.jpg",
+   "refs/1-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = the dark brown faux-leather seat seen close, with its piping and stitched seams. Image 2 = the stool. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of one end of the seat.\n\nCOMPOSITION\n- The rounded corner of the thick dark brown cushion fills the frame: the top of the seat rising towards the end, the thin piping along the edge, one topstitched seam crossing the top, the thick padded side below.\n- Macro lens, shallow depth of field: the piping at the corner is sharp, the rest melts into blur. Soft directional light from the upper left, so the fine grain and the soft sheen of the faux leather read.\n\nTHE MATERIAL\n- Smooth DARK CHOCOLATE BROWN faux leather with a fine grain and a soft sheen, crisp tone-on-tone topstitching. Not black, not tan, not fabric.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural texture. Not a 3D render."
+ }
+}
