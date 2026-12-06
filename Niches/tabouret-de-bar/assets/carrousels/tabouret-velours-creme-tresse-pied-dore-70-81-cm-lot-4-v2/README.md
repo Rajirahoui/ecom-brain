@@ -25,7 +25,6 @@ Nouveau produit N179 : la fiche existait dans le vault, pas sur la boutique. Con
 - **Pivot** annoncé : jamais montré ni décrit (règle de Raji).
 - **Pas de vue de dos** : image 9 = trois-quarts droite, image 10 = gros plan du pied.
 - **Hauteur** : 70 à 81 cm, trop haut pour un îlot standard de 90 cm : le guide propose un bar (plan d'environ 100 cm) et une table haute (plan d'environ 105 cm).
-- **Image 8** : l'ombre de sol coupée par la réduction des marges faisait un liseré gris à bord net autour du socle ; remis en blanc.
 - **Hauteur** : Deux panneaux, bar (plan d'environ 100 cm, assise 70 à 75 cm) et table haute (plan d'environ 105 cm, assise 75 à 81 cm), avec la phrase « Ce tabouret se règle de 70 à 81 cm : pour un plan de 95 à 110 cm. » Script repris du N133, constantes reprises sur `_travail/06-profil-brut.png` (échelle sur le socle de 37 cm, contrôlée par le dossier) ; vide entre le dossier et l'assise et boucle du repose-pieds évidés ; socle vu de haut redessiné en cône et plaque plate.
 - **Cotes :** du fournisseur. `../_outils/cotes_v2.py trace _travail/03-cotes-base.png 03-cotes.png 1119 540 "v:88 à 100 cm:148:510:1050" "v:70 à 81 cm:455:700:880"`.
 - **Avis** : 24 avis sur l'annonce, 10 avec texte. Avis n° 2 (5 étoiles, en français, as***_1, 28-05-2026), mot pour mot : « Trop Trop beau! la qualité est juste top!!! ». Carte posée sur le fond `_travail/12-fond-avis.png` par `_travail/carte_avis.py` (y = 440), étoiles et texte seulement : image `12-avis-client.png`
@@ -35,7 +34,7 @@ Nouveau produit N179 : la fiche existait dans le vault, pas sur la boutique. Con
 
 **Retouches :**
 - Image 1 : prise déjà française (terre en haut), laissée telle quelle. Fond de l'image 12 (prise allemande) : plaque française greffée (`../_outils/prise_greffe.py --teinte`, plaque source 109,384,167,446 ; boîte 203,201,251,250), puis un flou de 0,8. Avant : `_travail/12-fond-avis-avant-prise.png`.
-- Marges des images 6, 8, 9 et 11 ramenées à 80 % (`_travail/marges.py`). Versions brutes : `_travail/*-brut.png`.
+- Marges des images 6, 8, 9 et 11 ramenées à 80 % par `scratchpad 888034603823/marges_doux.py` : même réduction que `_travail/marges.py`, mais les blancs passent à 255 par une rampe douce (220 à 250) au lieu du seuil net à 240, qui laissait un liseré gris à bord dur autour du socle. Versions brutes : `_travail/*-brut.png`.
 
 **Contrôle :** les 12 images ont été regardées. Le produit est fidèle aux photos du fournisseur :
 - velours crème, dossier large tressé en losanges sur deux montants dorés à boule, assise ronde sur liseré doré ;

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T13:55",
+ "maj": "2026-12-06T14:00",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -392,6 +392,12 @@
    "total": 60,
    "cursor": null,
    "note": "FINI : 60 boutiques en 2 pages (27 neuves : 10 en file Meta, 17 ecartees sur le produit ; p2 = 12, 5 neuves dont 1 en file Meta) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 14 identifiants de Pet Supplies, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 13h55"
+  },
+  "C4-AUTO-20": {
+   "pages_lues": 1,
+   "total": 42,
+   "cursor": null,
+   "note": "FINI : 42 boutiques en 1 page (31 deja vues, 11 neuves : 5 en file Meta, 6 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 99 identifiants d'Automotive, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h00"
   }
  },
  "boutiques": {
@@ -29818,6 +29824,72 @@
    "passe": "C4-ANIMAUX-20",
    "pubs_tt": "oui",
    "raison": "serum au retinal, bague, harnais anti-traction, laisse, bracelet (5 produits sans lien), ES : generaliste"
+  },
+  "shopogas.nl": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "produit": "emulsion pour vitres de voiture « OGAS Glass Emulsion » contre les traces d'essuie-glace (19,95 EUR, 1 fiche), NL ; ⚠️ consommable d'entretien auto"
+  },
+  "trytyremates.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "produit": "« TyreMates Air » (99,99 NZD, 1 fiche sans description, sans doute un gonfleur de pneus), NZ ; ⚠️ fiche muette"
+  },
+  "glowrun-argentina.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "produit": "lampe LED pour coureurs (49 990 ARS) + feu laser de velo, gilet LED, bande anti-rebond, protege-orteils (6 fiches), AR ; ⚠️ catalogue sport / visibilite"
+  },
+  "opticleanarg.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "produit": "spray de renovation des phares opaques « OptiClean » (39 900 ARS, 1 fiche), AR ; ⚠️ consommable d'entretien auto"
+  },
+  "plateshub-store.myshopify.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "produit": "cadres de plaque d'immatriculation (80 a 107 AED, 5 fiches), AE ; ⚠️ niche locale (Golfe)"
+  },
+  "promoshopcol.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "raison": "creme pour boucles, peinture haute temperature, revetement hydrophobe, creme raffermissante, shampooing, CO : generaliste"
+  },
+  "cimamarket.shop": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "raison": "sac seau, chargeur de batterie 12 V, sweat, kit d'empreinte d'animal, ramasse-poils pour lave-linge (10 fiches), MX : generaliste"
+  },
+  "cammasali.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "raison": "stylo et neige en spray pour vitres de Noel, guirlande LED, chemin de table du Nouvel An, TR : saison (Noel)"
+  },
+  "motova-tr.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "raison": "cagoule de moto, gants et chaussettes thermiques, TR : mode / hiver"
+  },
+  "poleedge.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "raison": "streetwear inspire de la moto (t-shirts, sweats), accueil « Motorcycle Streetwear, Graphic Tees & Hoodies » : mode"
+  },
+  "kyrobikes.co.uk": {
+   "statut": "ecarte-produit",
+   "passe": "C4-AUTO-20",
+   "pubs_tt": "oui",
+   "raison": "draisiennes electriques Kayo pour enfant (849 GBP), GB : revendeur de marque, panier eleve"
   }
  },
  "passes_faites": [
@@ -30076,7 +30148,8 @@
   "2026-12-06T13:40 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p4 (48, 24 neuves, 9 en file Meta) ; 116 valides",
   "2026-12-06T13:45 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-MAISON-20 p5 (44, 26 neuves, 16 en file Meta) -> FINI ; 116 valides",
   "2026-12-06T13:50 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p1 (48 sur 60, 22 neuves, 9 en file Meta) ; 116 valides",
-  "2026-12-06T13:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p2 (12, 5 neuves, 1 en file Meta) -> FINI ; 116 valides"
+  "2026-12-06T13:55 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-ANIMAUX-20 p2 (12, 5 neuves, 1 en file Meta) -> FINI ; 116 valides",
+  "2026-12-06T14:00 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-AUTO-20 p1 (42, 11 neuves, 5 en file Meta) -> FINI ; 116 valides"
  ],
  "pause_meta_historique": [
   {

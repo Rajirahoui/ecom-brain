@@ -35,7 +35,7 @@ Nouveau produit N178 : la fiche existait dans le vault, pas sur la boutique. Con
 
 **Retouches :**
 - Image 1 : prise déjà française (terre en haut), laissée telle quelle. Image 12 (prise à quatre trous) : plaque française greffée (`../_outils/prise_greffe.py --teinte`, plaque source 109,384,167,446 ; boîte 66,77,112,135), puis un flou de 0,8. Avant : `_travail/12-situation-avant-prise.png`.
-- Marges des images 6, 8, 9 et 11 ramenées à 80 % (`_travail/marges.py`). Versions brutes : `_travail/*-brut.png`.
+- Marges des images 6, 8, 9 et 11 ramenées à 80 % par `scratchpad 888034603823/marges_doux.py` : même réduction que `_travail/marges.py`, mais les blancs passent à 255 par une rampe douce (220 à 250) au lieu du seuil net à 240, qui laissait un liseré gris à bord dur autour du socle. Versions brutes : `_travail/*-brut.png`.
 
 **Contrôle :** les 12 images ont été regardées. Le produit est fidèle aux photos du fournisseur :
 - velours côtelé taupe à grosses côtes, coque à demi-accoudoirs aux côtes verticales, coussin d'assise aux côtes transversales ;
