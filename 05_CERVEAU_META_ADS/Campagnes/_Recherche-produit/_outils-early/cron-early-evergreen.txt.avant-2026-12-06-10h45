@@ -1,0 +1,79 @@
+RECHERCHE EARLY « EVERGREEN POUR JANVIER » — consigne d'UNE passe (cron toutes les 5 min, session principale, sans agent)
+
+Ordre de Raji du 05/12/2026 (mémoire early-evergreen-janvier-tous-marches) :
+- produit evergreen (se vend en janvier comme en juillet), PAS de cadeau, PAS de jouet, pas de saison (Noël, hiver seul, été seul) ;
+- tout marché : la France n'est plus imposée, on la note seulement pour info (jamais un rejet) ;
+- PAS de recherche AliExpress ;
+- « même marque sur un domaine plus ancien » n'est PAS un motif de rejet ;
+- la liste de novembre (pipeline-early.json) est ignorée : on repart de zéro ;
+- ne jamais s'arrêter, ne jamais demander « je continue ? » ; point d'étape tous les ~10 validés, mini top 3 par lot.
+
+NAVIGATEURS : un Chrome par tâche (règle de Raji, rappelée le 05/12).
+- TrendTrack + fiches = serveur playwright-meta : onglet 1 = TrendTrack (compte « red », espace red-6) ;
+- Bibliothèque Meta = serveur playwright-fb UNIQUEMENT (outils mcp__playwright-fb__*). S'il n'est pas disponible : PAS de Meta dans cette passe, jamais dans le Chrome de TrendTrack ;
+- l'onglet 0 du Chrome playwright-meta (ancienne page Meta) ne sert plus ;
+- onglet 3 = lecture des fiches (products.json) ; le créer s'il manque ;
+- ⛔ onglet 2 = la boîte Gmail de Raji : NE JAMAIS Y TOUCHER (ni select, ni navigate, ni close).
+- Boutique sans domaine propre (« xxx.myshopify.com ») : la Bibliothèque Meta ne la trouve pas par l'adresse ; chercher le nom de la marque ou du produit (05/12 : aerofoamsleep, hjjmgy-zi).
+- Les boutiques renvoient 429/403 à Python/curl : lire products.json DANS Chrome (onglet 3), une boutique à la fois.
+- Chaque evaluate a son délai (AbortController 15-20 s). Jamais de boucle goto + evaluate sans délai.
+- Ne jamais renvoyer de texte de pub coupé avec slice() : un emoji coupé en deux (ex. « 🇸\ud83c » sur rentitan, 05/12) part tel quel dans la conversation. Si un texte est utile, le nettoyer avant de le renvoyer : Array.from(s).slice(0, 200).join('').
+- L'onglet 3 du Chrome TrendTrack a été pris par Raji (fiche rentitan) : les fiches se lisent dans l'onglet dont l'adresse finit par products.json (créé le 05/12 en n° 4). Ne pas toucher aux onglets ouverts par Raji (05/12 vers 17h25 : il a aussi ouvert la fiche WorkProof en n° 5, puis Tredvik en 6, Lull & Root en 7 et la fiche Kintsugi de mynurvik en 8).
+
+ÉTAPES D'UNE PASSE
+1. Lire « Prochaine passe » en bas du journal `Campagnes/_Recherche-produit/2026-12-05 - Early evergreen janvier.md` et l'état `_outils-early/early-evergreen.json` (boutiques déjà vues + statut).
+2. TrendTrack : UNE SEULE recherche par passe (onglet 1), passe nommée.
+   POST /api/v1/explorer/websites/search, en-tête x-trendtrack-workspace-slug: red-6,
+   corps {workspaceId:'1b6f74a6-7b8f-4983-9f23-2c34b81da30b', filters:{…}, sort:{field:'newest',direction:'desc'}, limit:48, cursor} (jamais de tri activeAds : voir la règle de 17h45).
+   Filtres : voir `_outils-early/TT-v3-filtres-reference.md` (niches complètes dans tt-v3-niches.json). Garder la réponse dans `.playwright-mcp/evergreen-<passe>.json`.
+   Le pays des visiteurs se met UN PAYS À LA FOIS (US, GB, CA, AU, DE, FR, NL), jamais les 7 ensemble, et jamais seul.
+3. Tri à la main sur des faits de boutique (jamais sur les chiffres de pubs de TT) : écarter cadeaux, jouets, saison, mode, beauté/soin, santé/compléments, personnalisé, numérique, généralistes (> ~15 fiches ou produits sans lien), boutiques déjà dans early-evergreen.json.
+   Boutique sans produit visible dans TT → lire son products.json dans l'onglet 3 (4 boutiques au plus par passe).
+   products.json en 401 (mot de passe) ou 402 (boutique suspendue) = boutique fermée → écarter sans autre lecture.
+   products.json en 404 avec le titre « Page Not Found - <Nom> » (ou « Page introuvable - <Nom> ») = un même modèle de site généraliste, pas Shopify (nyttivo, gloriousdawn, solvianna, aelisara, olavanie, leisurelofty le 05/12 : bandeau « Buy More Save More » ou « boutique certifiée Meta », déco et bricolage mélangés). Lire 400 caractères de l'accueil pour confirmer, puis écarter comme généraliste.
+4. Bibliothèque Meta (Chrome playwright-fb seulement), 4 pages au plus par passe (≤ 50 pages / heure) :
+   a) q=<domaine>, active_status=active, country=ALL, keyword_unordered → nombre d'actives, dates « Début de diffusion », liens (fiche ?) ;
+   b) q=<domaine>, active_status=all → total, d'où les inactives.
+   Lecture des dates : Meta écrit « Début de diffusion le 13 oct. 2026 » OU « Début de la diffusion le 5 déc 2026 » → regex /Début de (?:la )?diffusion le (\d+ \S+ \d{4})/, mois avec ou sans point (déc / déc.). Sur la page « toutes », les pubs inactives s'écrivent « 5 nov 2026 - 28 nov 2026 » (sans « Début de diffusion ») : on n'y lit que le compteur. Toujours renvoyer « datees » (nombre de pubs dont la date a été lue) à côté de « lues » : si datees < lues, la lecture rate un format.
+   Septembre s'écrit aussi « sep » (sans t) : tout filtre fait main doit chercher « sep », pas « sept ». Ne pas sortir la date avec toISOString() (décalage d'un jour en arrière à cause du fuseau) : prendre getFullYear/getMonth/getDate.
+   Même page, ancien domaine (getstrydeco.store, 05/12) : quand la page principale a des pubs plus anciennes que la boutique, lister les liens de ces pubs SUR LA PAGE DÉJÀ OUVERTE (aucune page Meta en plus) ; dater la boutique à partir des seules pubs qui mènent à son domaine.
+   La recherche par mots ramène aussi des pubs d'autres annonceurs : prendre la date la plus ancienne SUR LA PAGE PRINCIPALE de la boutique (curpura : une pub du 20/05 venait de « Geoff Dakin »). Domaine fait de mots courants (straight-to-bed.com → 50 000 résultats) : lire la page Facebook de la boutique au lieu du compteur.
+   Rythme Meta : 4 pages toutes les 5 min = 48 pages/heure, juste sous la limite de 50. Ne jamais dépasser 4 pages par passe.
+   Le filtre TT « pays des visiteurs » a renvoyé 0 boutique le 05/12 (Sport + US + ≤ 20 K visites + ≥ 30 pubs) : le plafond de trafic en est la cause probable. Plus de plafond (correction de 17h40).
+   Critères (boutique) : 1re pub entre J-90 et J-30 (J = aujourd'hui) ; au moins 1 pub active lancée il y a plus d'1 mois ; inactives ≤ 3 × actives ; les pubs mènent à la fiche du produit.
+   Pour janvier, mettre en avant les boutiques parties en octobre-novembre qui grimpent encore. Trop jeune (< 1 mois) → « à surveiller » avec une date de revue.
+   0 pub lue alors que le compteur > 0 → témoin trybullseyeblower.com ; si 0 lue aussi → onglet Meta neuf, puis pause Meta 2 h.
+5. Écrire : une ligne par passe dans « Journal des passes » ; chaque validé dans « Validés » (boutique, produit, prix, marché, actives, inactives, 1re pub, + 1 mois, lien fiche, lien Bibliothèque, France pour info) ; mettre à jour early-evergreen.json ; réécrire « Prochaine passe ».
+
+⛔ CORRECTION DU 05/12 VERS 17H40 (Raji : « je t'ai jamais demandé de trier par chiffre d'affaires, d'où tu sors ça ? Je dois chercher pays par pays, jouer avec les filtres comme avant »)
+Le tri par CA estimé (passes R1, 17h20-17h33) était MON idée, pas la sienne : « mets les filtres que tu veux » ne voulait pas dire « quitte la méthode des coachs ». R1-R6 sont ABANDONNÉS.
+Deux autres écarts corrigés en même temps :
+- le plafond de trafic ≤ 20 K (E1, E3) va contre la règle de Raji « pas de filtre trafic, TT dit n'importe quoi même pour les visites » (mémoire jouer-avec-les-filtres-trendtrack) : on le retire partout ;
+- le pays des visiteurs n'a été essayé qu'une fois (Sport × US × trafic ≤ 20 K → 0), puis abandonné. Le 0 venait sans doute du plafond de trafic : on reprend PAYS PAR PAYS, sans plafond.
+Les boutiques déjà dans la file Meta y restent (Meta juge), sans priorité « haute » liée au CA. Les validés restent validés.
+
+⛔ PUBS ACTIVES DE TRENDTRACK = INUTILES (Raji, 05/12 vers 17h45 : « TrendTrack ment sur les pubs actives, ne te base pas dessus ; tu te bases que sur les pubs actives de la Bibliothèque Meta »)
+Plus de filtre minActiveAds / maxActiveAds, plus de tri activeAds (ni 'active-ads' dans l'onglet Produits), plus aucune lecture du nombre de pubs TT pour trier, écarter ou classer une boutique. Le nombre de pubs actives se lit UNIQUEMENT dans la Bibliothèque Meta.
+→ ASSOUPLI À 19H05, voir la règle suivante (le filtre de pubs revient comme tamis, pas comme juge).
+
+⛔ PUBS COUPÉES = META SEULEMENT (Raji, 05/12 vers 20h30 : « te base absolument pas sur TrendTrack, même pour les pubs coupées »)
+Inactives = compteur de la page « toutes » moins compteur de la page « actives » (mot-clé bruité : pubs de la page de la boutique lues sur la page « toutes », en descendant jusqu'à tomber sur les autres annonceurs). JAMAIS les totaux de pubs vus par TT (totalAds, metaAdsSeries), ni pour écarter (« relance », « > 3 × coupées »), ni pour mettre à surveiller, ni pour dater un départ. Une boutique dont toutes les actives sont récentes se juge sur la page « toutes » : 1re pub, coupées, puis « à surveiller » si elle n'a pas encore d'active de plus d'1 mois. Les 11 écartés qui reposaient sur TT ont le statut « a-rejuger-meta » et passent en tête de la file Meta.
+
+🔁 FILTRE DE PUBS = TAMIS, PAR TRANCHES (Raji, 05/12 vers 19h05, après le constat « 54 écartés sur Meta pour 1 validé sans filtre de pubs ») : « tu peux mettre les sites qui font de la pub […] tu joues avec les filtres : 60 pubs, 20, 10, 5, une pub même ».
+- Le filtre de pubs TT revient, par tranches qui ne se recouvrent pas (pour ne pas relire les mêmes boutiques) : 60+ (minActiveAds 60), 20-59 (minActiveAds 20, maxActiveAds 59), 10-19, 5-9, 1-4. Chaque tranche se ponce jusqu'à hasMore = false.
+- Toujours tri newest, JAMAIS de tri sur les pubs. Le nombre de pubs TT ne valide ni n'écarte rien : seule la Bibliothèque Meta juge (TT reste faux sur les actives, ex. ampternoffice : 0 dans TT, 9 sur Meta).
+- File Meta et fiches à lire : d'abord les boutiques où TT a vu au moins une pub (champ « pubs_tt »: « oui » dans early-evergreen.json, totalAds ou activeAds > 0 dans un dump), dans l'ordre où elles ont été trouvées ; les boutiques « pubs_tt »: « non » passent en dernier (elles ne sont pas supprimées). Toute nouvelle boutique reçoit son champ « pubs_tt » à l'enregistrement.
+
+⛔ PONCER CHAQUE COMBINAISON (Raji, 05/12 vers 17h52 : « tu ponces à mort chaque catégorie avant de changer ») : une combinaison (pays, niche, langue…) se lit page après page avec le curseur jusqu'à hasMore = false. On ne passe JAMAIS à la suivante avant. Chaque boutique de chaque page est triée à l'œil.
+
+ORDRE DES PASSES (méthode des coachs, vidéo 013 : départ → ouvrir → resserrer ; une combinaison nommée par passe ; jamais de filtre trafic)
+C1 départ × pays : maxProductsCount 10, createdAfter J-90, visitorCountryCodes [UN pays], AUCUN filtre de pubs, tri newest, toutes les pages (cursor), chaque boutique lue à l'œil. Un pays par passe, dans l'ordre : US, GB, CA, AU, DE, FR, NL. (C1 × US avec ≥ 60 pubs TT, 17h40 : 5 boutiques seulement → à refaire sans le filtre de pubs.)
+(État du 05/12 19h05 : C1 sans filtre de pubs FINI pour US, GB, CA, AU, DE, FR ; ces 6 pays n'ont pas à être refaits par tranches, C1 sans filtre contient déjà toutes leurs boutiques. Il reste C1 × NL, à faire directement par tranches 60+ → 1-4.)
+À partir de C2, chaque combinaison se fait PAR TRANCHE DE PUBS, la tranche en boucle extérieure : 60+ sur les 7 pays, puis 20-59 sur les 7 pays, puis 10-19, 5-9, 1-4.
+C2 ouvrir les fiches × pays : maxProductsCount 20, puis sans limite de fiches, pays par pays.
+C3 ouvrir la date × pays : createdAfter 2026-04-01 (boutique plus ancienne, produit récent : cas des poignées de golf), pays par pays.
+C4 resserrer : C1 × niche, TOUTES les catégories permises de tt-v3-niches.json, chacune avec toutes ses sous-niches, jusqu'à la dernière page : Sports & Outdoors, Home & Garden, Pet Supplies, Automotive, Electronics & Tech, Travel & Luggage, Business & Industrial, Arts & Hobbies, Food & Drink, Other (10 sur 16 ; les 6 autres = Fashion, Beauty & Care, Health & Supplements, Toys & Games, Gifts & Events, Books & Education, écartées par la règle evergreen). Sport, Maison, Animaux et Auto ont été faits le 05/12 avec l'ancien filtre de pubs et le plafond de trafic : à refaire. Puis × langue (de, nl, sv/no/da, es, it, fr), × prix du best-seller, × devise.
+C5 onglet Produits : POST /api/v1/explorer/products/search, published {from: J-90}, sans tri sur les pubs (tri par défaut de l'API).
+C6 compléments : préréglages weekly-gems et top-scaling.
+Si un pays renvoie 0 : noter le compteur (facets visitorCountryCodes) et passer au pays suivant ; ne jamais remplacer le pays par un tri inventé.
+Puis recommencer avec d'autres combinaisons. Ne jamais déclarer la recherche finie.

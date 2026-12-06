@@ -456,3 +456,72 @@ def test_accueil_section_blog_compare_le_handle_sans_le_blog():
     _, _, _, corps = _blog_accueil()
     assert re.search(r"assign ah = a\.handle \| split: '/' \| last", corps)
     assert "if ah == h" in corps and "a.handle == h" not in corps
+
+
+# --- Aucun Hn hors SEO, sur tout le site (Raji, 06/12 : « si on en a qui ne sont pas optimisés SEO, supprimer »,
+# bannière cookies comprise) ---
+
+def _sans_commentaire_json(s: str) -> dict:
+    import re
+    return json.loads(re.sub(r"^\s*/\*.*?\*/", "", s, flags=re.S))
+
+
+def _hn(liquid: str) -> list[str]:
+    import re
+    return re.findall(r"<h[1-6]\b[^>]*>(.*?)</h[1-6]>", liquid.split("{% schema %}")[0], re.S)
+
+
+def test_hn_de_toutes_les_sections_de_la_fiche_portent_le_mot_cle():
+    """Toutes les sections actives du gabarit produit ; un titre réglable vaut la valeur du gabarit (sinon le
+    défaut du schema). Le H1 = titre du produit, contrôlé à l'envoi par tb_produits."""
+    import re
+    f = tb.construire()
+    gabarit = _sans_commentaire_json(f["templates/product.json"])
+    for cle, sec in gabarit["sections"].items():
+        if sec.get("disabled"):
+            continue
+        liquid = f[f"sections/{sec['type']}.liquid"]
+        schema = json.loads(liquid.split("{% schema %}")[1].split("{% endschema %}")[0])
+        valeurs = {s["id"]: s.get("default", "") for s in schema.get("settings", []) if "id" in s}
+        valeurs.update(sec.get("settings", {}))
+        for h in _hn(liquid):
+            texte = re.sub(r"\{\{\s*section\.settings\.(\w+)[^}]*\}\}", lambda m: str(valeurs.get(m.group(1), "")), h)
+            if "product.title" in texte:
+                continue
+            texte = re.sub(r"\{[%{].*?[%}]\}|<[^>]+>", " ", texte, flags=re.S).replace("&nbsp;", " ")
+            assert re.search(r"tabourets?(?:\s+\S+){0,2}\s+de\s+bar", texte, re.I), (cle, texte)
+
+
+def test_panier_sans_aucun_hn():
+    """Formation SEO + Raji : aucun Hn dans le panier (page /cart et tiroir)."""
+    f = tb.construire()
+    for nom in ("tb-panier-page", "tb-panier"):
+        assert not _hn(f[f"sections/{nom}.liquid"]), nom
+
+
+def test_layout_tb_retire_les_hn_de_la_banniere_cookies():
+    """La bannière cookies de Shopify (privacy-banner.js, hors thème) injecte un H2 « Consentement aux cookies »,
+    puis H2/H3 dans ses préférences : un observateur (snippet partagé avec layout/theme.liquid) les remplace par
+    des <p>, rendu avant content_for_header."""
+    f = tb.construire()
+    lay, snip = f["layout/tb.liquid"], f["snippets/tb-sans-hn-cookies.liquid"]
+    assert "MutationObserver" in snip and "shopify-pc__" in snip and "createElement('p')" in snip
+    assert lay.index("render 'tb-sans-hn-cookies'") < lay.index("{{ content_for_header }}")
+
+def test_pages_legales_sans_hn_meme_rendu():
+    """Page dont le titre ne porte pas « de bar » (mentions, CGV, politiques) : titre et intertitres du contenu en
+    <p>, remplacés côté serveur ; une page au titre SEO garde son H1. Le CSS garde le rendu d'un h1 / h2."""
+    import re
+    f = tb.construire()
+    s = f["sections/tb-page.liquid"].split("{% schema %}")[0]
+    assert "titre_bas contains 'de bar'" in s
+    corps = s.split('<section class="tb-page">', 1)[1]
+    seo, legal = corps.split("{%- else -%}", 1)
+    legal = legal.split("{%- endif -%}", 1)[0]
+    assert "<h1>{{ page.title }}</h1>" in seo
+    assert not re.search(r"<h[1-6][\s>]", legal), legal
+    for n in range(1, 7):
+        assert f"replace: '<h{n}'" in legal and f"replace: '</h{n}>', '</p>'" in legal
+    css = f["assets/tb-commun.css"]
+    assert ".tb .tb-page .tb-page-titre{" in css.replace(".tb .tb-page h1,", "")
+    assert ".tb .rte .tb-inter{" in css

@@ -22,3 +22,16 @@ QUOTA compte 1 -> compte 2
 10-gros-plan-dos QUOTA
 11-trois-quarts-avant QUOTA
 12-situation QUOTA
+09-dos essai 1 compte 1 code 0 (313s)
+08-face essai 1 compte 1 code 0 (357s)
+10-gros-plan-dos essai 1 compte 1 code 0 (87s)
+11-trois-quarts-avant essai 1 compte 1 code 0 (85s)
+07-gros-plan-dossier-assise essai 1 compte 1 code 124 (451s)
+07-gros-plan-dossier-assise image reprise dans generated_images/01a23fbd-fd56-76f0-8840-69eee3a8092f (Codex bloqué après la génération)
+12-situation essai 1 compte 1 code 0 (119s)
+07-gros-plan-dossier-assise OK
+08-face OK
+09-dos OK
+10-gros-plan-dos OK
+11-trois-quarts-avant OK
+12-situation OK

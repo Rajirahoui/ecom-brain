@@ -55,10 +55,14 @@
 
 /* ---- Page ---- */
 .tb .tb-page{max-width:820px;margin:0 auto;padding:48px 20px 72px}
-.tb .tb-page h1{font-family:var(--titre);font-weight:400;font-size:34px;margin-bottom:24px}
+.tb .tb-page h1,.tb .tb-page .tb-page-titre{font-family:var(--titre);font-weight:400;font-size:34px;margin-bottom:24px}
 .tb .rte p,.tb .rte ul,.tb .rte ol{margin-bottom:14px}
 .tb .rte ul,.tb .rte ol{padding-left:22px}
 .tb .rte h2,.tb .rte h3{font-family:var(--titre);font-weight:400;margin:26px 0 10px}
+/* Titres des pages légales en <p> (aucun Hn hors SEO, Raji 2026-12-06) : même rendu qu'un h2 / h3 / h4. */
+.tb .rte .tb-inter{font-family:var(--titre);font-weight:400;margin:26px 0 10px;font-size:1.5em}
+.tb .rte .tb-inter-3{font-size:1.17em}
+.tb .rte .tb-inter-4{font-size:1em}
 .tb .rte a{text-decoration:underline}
 .tb .rte table{border-collapse:collapse;width:100%;margin:14px 0}
 .tb .rte td,.tb .rte th{border:1px solid var(--trait);padding:8px 10px;text-align:left}

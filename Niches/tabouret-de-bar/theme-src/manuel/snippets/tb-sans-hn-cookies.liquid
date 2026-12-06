@@ -1,0 +1,55 @@
+{%- comment -%}
+  Aucun Hn hors SEO, même injecté (Raji, 2026-12-06 : « le HN du cookie, je veux pas qu'il apparaisse »).
+  1. La bannière cookies de Shopify (privacy-banner.js, hors thème) insère un H2 « Consentement aux cookies »,
+     puis un H2 et des H3 dans la fenêtre des préférences.
+  2. Le composant <shopify-account> de Shopify (en-tête Horizon : contact, politiques, recherche, 404) porte un H2
+     « Se connecter ou créer un compte » dans son shadow DOM, que Google lit aussi.
+  Chaque titre devient un <p> qui garde ses attributs (id, aria) et son rendu (styles calculés recopiés).
+  Rendu dans layout/tb.liquid ET layout/theme.liquid, avant content_for_header (donc avant le script de Shopify).
+{%- endcomment -%}
+<script>
+  (function () {
+    var HN = 'h1,h2,h3,h4,h5,h6';
+    var ZONE = '[id^="shopify-pc__"],[class*="shopify-pc__"]';
+    var SEL = HN.split(',').map(function (t) {
+      return '[id^="shopify-pc__"] ' + t + ',[class*="shopify-pc__"] ' + t;
+    }).join(',');
+    var GARDER = ['color', 'font-family', 'font-size', 'font-weight', 'font-style', 'line-height', 'letter-spacing',
+      'text-transform', 'text-align', 'margin-top', 'margin-right', 'margin-bottom', 'margin-left'];
+    function enP(h) {
+      var cs = window.getComputedStyle(h), p = document.createElement('p'), i;
+      for (i = 0; i < h.attributes.length; i++) p.setAttribute(h.attributes[i].name, h.attributes[i].value);
+      for (i = 0; i < GARDER.length; i++) p.style.setProperty(GARDER[i], cs.getPropertyValue(GARDER[i]));
+      while (h.firstChild) p.appendChild(h.firstChild);
+      h.parentNode.replaceChild(p, h);
+    }
+    function tous(racine, sel) {
+      var l = racine.querySelectorAll(sel);
+      for (var i = 0; i < l.length; i++) enP(l[i]);
+    }
+    function ombre(el) {
+      if (!el.shadowRoot || el.__tbSansHn) return;
+      el.__tbSansHn = true;
+      var r = el.shadowRoot, f = function () { tous(r, HN); };
+      f();
+      new MutationObserver(f).observe(r, { childList: true, subtree: true });
+    }
+    function comptes() {
+      var l = document.querySelectorAll('shopify-account');
+      for (var i = 0; i < l.length; i++) ombre(l[i]);
+    }
+    new MutationObserver(function (lots) {
+      for (var i = 0; i < lots.length; i++) {
+        for (var j = 0; j < lots[i].addedNodes.length; j++) {
+          var n = lots[i].addedNodes[j];
+          if (n.nodeType !== 1) continue;
+          if (n.closest(ZONE) || n.querySelector(ZONE)) tous(document, SEL);
+          if (n.localName === 'shopify-account' || n.querySelector('shopify-account')) comptes();
+        }
+      }
+    }).observe(document.documentElement, { childList: true, subtree: true });
+    if (window.customElements) {
+      customElements.whenDefined('shopify-account').then(function () { comptes(); setTimeout(comptes, 1500); });
+    }
+  })();
+</script>

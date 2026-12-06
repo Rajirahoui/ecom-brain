@@ -30807,7 +30807,7 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-surveiller",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
   "rang": 43,
@@ -30822,7 +30822,7 @@
    "lu_le": "2026-11-14T16:02+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=irond-en.com"
   },
-  "note_meta": "1 082 actives, toutes depuis le 29/10 (les 4 pubs d avant J-30 sont d irondomecoffee.com) : relire le 29/11",
+  "note_meta": "05/12 (session principale, Bibliothèque Meta, témoin trybullseyeblower 670/30 lues) : irond-en.com = 0 pub active ; ses ~120 pubs (pages « Forearm Gains Daily » et « IronD ») ont toutes été coupées entre le 26/11 et le 05/12. La marque IROND tourne sur irond.shop : 420 actives (dont 47 lancées les 30/09-01/10, le reste depuis le 22/11), ~3 700 pubs au total (inactives ≈ 8 × actives), pubs IROND depuis mai 2026 (info seulement : « même marque sur un domaine plus ancien » n est plus un motif de rejet, Raji 05/12). Rejeté parce que irond-en.com n a plus aucune pub active.",
   "meta_avant": {
    "actives": 1082,
    "lues": 100,
@@ -30834,7 +30834,18 @@
    "lu_le": "2026-11-14T15:59+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=irond-en.com"
   },
-  "revoir_le": "2026-11-29"
+  "revoir_le": "2026-11-29",
+  "meta_avant_2026_12_05": {
+   "actives": 1082,
+   "lues": 100,
+   "plus_ancienne": "2026-10-29",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "100× irond-forearm-trainer",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=irond-en.com"
+  }
  },
  {
   "domaine": "irongrab.com",

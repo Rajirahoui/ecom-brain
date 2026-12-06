@@ -51,6 +51,13 @@ MODELE=(-m gpt-5.6-terra -c service_tier=default)
 JOURNAL="${SORTIE}.log"
 mkdir -p "$(dirname "$SORTIE")"
 
+# Windows (2026-12-06) : le config.toml de l'app dit [windows] sandbox = "elevated",
+# qui ouvrait la fenêtre Windows « Voulez-vous autoriser cette application… » à
+# CHAQUE image. « unelevated » garde la lecture seule sans aucun droit admin.
+# Test : _Scripts/test_codex_image_cli.sh
+BAC_WINDOWS=()
+case "${OSTYPE:-}" in msys*|cygwin*|win*) BAC_WINDOWS=(-c 'windows.sandbox="unelevated"') ;; esac
+
 CONSIGNE="Genere UNE image avec ton outil de generation d'images, d'apres le brief ci-dessous. Ne cree, ne modifie et ne supprime aucun fichier : l'image generee suffit. Reponds seulement « fait » une fois l'image generee.
 
 BRIEF :
@@ -58,7 +65,7 @@ $TEXTE"
 
 set +e
 "$CODEX" exec --json --skip-git-repo-check ${EPHEMERE[@]+"${EPHEMERE[@]}"} -s read-only -C "$TRAVAIL" \
-  "${MODELE[@]}" -c 'notify=[]' \
+  "${MODELE[@]}" -c 'notify=[]' ${BAC_WINDOWS[@]+"${BAC_WINDOWS[@]}"} \
   ${REFS[@]+"${REFS[@]}"} -- "$CONSIGNE" < /dev/null > "$JOURNAL" 2>&1
 CODE=$?
 set -e

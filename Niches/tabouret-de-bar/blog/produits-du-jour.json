@@ -72,5 +72,29 @@
     "collection": "tabouret-de-bar-sans-dossier",
     "maillage": "fait",
     "verification": "ok"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "tabouret-simili-bordeaux-pied-dore-reglable",
+    "handle": "tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2",
+    "collection": "tabouret-de-bar-rouge",
+    "maillage": "fait",
+    "verification": "ok"
+  },
+  {
+    "date": "2026-12-05",
+    "slug": "tabouret-metal-blanc-dossier-bois-75-cm",
+    "handle": "tabouret-de-bar-metal-blanc-dossier-bois-75-cm-lot-de-2",
+    "collection": "tabouret-de-bar-blanc-et-bois",
+    "maillage": "fait",
+    "verification": "ok"
+  },
+  {
+    "date": "2026-12-06",
+    "slug": "tabouret-simili-marron-vintage-reglable",
+    "handle": "tabouret-de-bar-vintage-simili-marron-reglable-lot-de-2",
+    "collection": "tabouret-de-bar-vintage",
+    "maillage": "fait",
+    "verification": "ok"
   }
 ]

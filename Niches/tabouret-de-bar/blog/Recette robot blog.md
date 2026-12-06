@@ -13,7 +13,12 @@ tags: [tabouret-de-bar, blog, robot]
 >
 > **Puis, étape 12 (2026-11-24)** : un brouillon prêt passe en ligne, un par jour (`_Scripts/tb_produit_du_jour.py`).
 >
-> **Le rendez-vous quotidien est un cron de session** (`CronCreate`, 10 h 47, étapes 1 à 13) : il meurt avec la session Claude qui le porte, et rien ne le signale. Le 01/12 au soir, la fermeture des vieilles sessions (mémoire pleine) l'a tué : aucun article le 02/12. Depuis le 03/12, il vit dans la session `7270d7a8`. Avant de fermer des sessions Claude, garder celle-là. Après un redémarrage du PC, le recréer (prompt dans le `📜 Journal sessions` du 03/12).
+> **Le rendez-vous quotidien est une tâche planifiée Windows** depuis le 04/12 (Raji : « qu'il ne dépende pas d'une conversation VS Code ; si le PC redémarre, la tâche continue quand le PC se rallume »). Tâche « Robot blog tabouret » → `pythonw _Scripts/robot_blog_tabouret.py passe`, à 10 h 47 puis toutes les heures pendant 12 h, et 5 min après chaque ouverture de session Windows ; une passe manquée (PC éteint) part dès que possible.
+> - Chaque passe regarde sans IA si l'article et le produit du jour sont faits. Sinon, à partir de 10 h 47 et 3 essais par jour au plus, elle relance le Chrome 9282 s'il est fermé et lance `claude -p … --permission-mode auto` sur les **étapes 1 à 12**.
+> - L'**étape 13** (indexation) est faite par le script lui-même, sans IA, dès que 24 h sont passées depuis la fournée précédente (relance du Chrome 9260 et de l'onglet Search Console si besoin).
+> - Journal : `~/.claude/robot-blog/AAAA-MM-JJ.log` (décisions), `…-claude.log` (sortie de Claude), `…-indexation.log`. Réinstaller : `powershell -NoProfile -ExecutionPolicy Bypass -File _Scripts\robot_blog_tabouret_installer.ps1`. Design : `docs/superpowers/specs/2026-12-04-robot-blog-tache-windows-design.md`.
+> - Limite : PC éteint ou session Windows fermée = rien ne tourne (Chrome a besoin de la session de Raji). Ça repart à la connexion.
+> - Ne plus créer de `CronCreate` pour ce robot : deux robots se battraient pour l'unique onglet ChatGPT du 9282.
 
 Toutes les commandes se lancent depuis la racine du vault, avec `PYTHONIOENCODING=utf-8`.
 
@@ -90,6 +95,8 @@ Juste après l'article, un brouillon dont le carrousel est fait passe en ligne. 
 5. **Trace** : une ligne au `📜 Journal sessions` et dans `_index.md` de la niche (produit, collection, maillage).
 
 ## 13. L'indexation Google des produits (ordre de Raji, 2026-11-25)
+
+**Depuis le 04/12, c'est `_Scripts/robot_blog_tabouret.py` qui fait cette étape**, à chaque passe horaire, dès que la fournée est permise : Claude lancé par la tâche ne la fait pas. La procédure ci-dessous sert pour une reprise à la main.
 
 Après le produit du jour, même si les étapes d'avant ont échoué. But : tous les produits en ligne sur Google (« indexe tous les produits en ligne »). La Search Console accepte environ 10 demandes d'indexation par 24 h glissantes, et les essais ratés comptent : on demande une fois par jour, jamais plus.
 

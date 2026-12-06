@@ -3,9 +3,10 @@
   tableau Produit / Prix / Quantité / Total, puis à droite les 4 réassurances, Total estimé,
   « Livraison à domicile offerte » et « Procéder au paiement ». Sur mobile, une colonne.
   Les quantités changent sans recharger la page (assets/tb-pavane.js, attribut data-tb-section).
+  Aucun Hn dans le panier (formation SEO, Raji 2026-12-06) : le titre est un <p class="tb-pp-titre">.
 {%- endcomment -%}
 <div class="tb-pp" data-tb-section="{{ section.id }}">
-  <h1>Votre panier</h1>
+  <p class="tb-pp-titre">Votre panier</p>
   {%- if cart.item_count == 0 -%}
     <div class="tb-pp-vide">
       <div>
