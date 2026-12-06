@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T14:50",
+ "maj": "2026-12-06T14:55",
  "curseurs": {
   "E1": "v1.144.EzVID2L9qBJbYPYFGGD6vDwjNGY89CSjBUN_QjvOgDg.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzIzNSwiZDNhYzM3YzgtNzBlZS00YTJhLWIzYTAtZDQ0YWZkZjFkM2I1Il19",
   "E3-maison": "v1.240.aw29yjrnK4xyIVDQ4HrssNmrKsCL8QNYXl5Kd2_VxkE.eyJmaWVsZCI6ImFjdGl2ZUFkcyIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImFkcy5tZXRhLmFjdGl2ZV9jb3VudCIsImhhc1RleHRRdWVyeSI6ZmFsc2UsInF1ZXJ5VGFyZ2V0IjoiYWxsIiwic29ydCI6WzMwLCIyNGQxN2QzNy00YjY1LTQwMjYtYjZlYi0wZDRhYTE1ZWZiNTEiXX0",
@@ -418,10 +418,10 @@
    "note": "FINI : 111 boutiques en 3 pages (41 neuves : 11 en file Meta, 30 ecartees sur le produit ; p3 = 15, 4 neuves toutes ecartees) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 93 identifiants de Business & Industrial, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h40"
   },
   "C4-ARTS-20": {
-   "pages_lues": 1,
+   "pages_lues": 2,
    "total": 101,
-   "cursor": "v1.48.V851hd8impXbSZE9PdM2g_6Y2nvEJrLwdjzFCLz3pZ8.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzkyNjIyMzk0MDAwLCI5MjJkZDljZi1iYWM4LTQ1Y2UtOTIwMy0zMjZiMDdjOTAwMTMiXX0",
-   "note": "page 1 lue (48 : 30 deja vues, 18 neuves : 5 en file Meta, 13 ecartees sur le produit) ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 67 identifiants d'Arts & Hobbies, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h50"
+   "cursor": "v1.96.HmGNfSy1fImEEBi6WKgu5CshZ_aQaEk3Azcha9TccW0.eyJmaWVsZCI6Im5ld2VzdCIsImRpcmVjdGlvbiI6ImRlc2MiLCJyZXNvbHZlZFNvcnRGaWVsZCI6ImlkZW50aXR5LmNyZWF0aW9uX2RhdGUiLCJoYXNUZXh0UXVlcnkiOmZhbHNlLCJxdWVyeVRhcmdldCI6ImFsbCIsInNvcnQiOlsxNzg5MDI4OTA1MDAwLCJlMDY2MzhlNC1lMzQ2LTRjNTAtOWI3OC1hMjJhM2FhNTI1NDkiXX0",
+   "note": "page 2 lue (48 : 27 deja vues, 21 neuves : 4 en file Meta, 17 ecartees sur le produit) ; en tout 96 sur 101, 9 en file Meta ; C4 = C1 x niche : maxProductsCount 10, createdAfter 2026-09-07, 67 identifiants d'Arts & Hobbies, minActiveAds 20, maxActiveAds 59, sans pays ; 06/12 14h55"
   }
  },
  "boutiques": {
@@ -30640,6 +30640,132 @@
    "passe": "C4-ARTS-20",
    "pubs_tt": "oui",
    "raison": "livres et guides sur Stephen King : edition"
+  },
+  "somosaquarella.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "kit d'aquarelle anti-stress (25 990 CLP) + feutres double pointe, pinceaux a reservoir, CL ; ⚠️ loisir creatif"
+  },
+  "shelfpike.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "kit de petit train d'etagere a construire « Shelf Railroad » (32 EUR) + packs de batiments et decors, IT ; ⚠️ modelisme, souvent offert"
+  },
+  "muzikoterapie.store": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "tambour harmonique a languettes (799 a 3 699 CZK, 2 fiches), CZ/PL ; ⚠️ instrument, souvent offert"
+  },
+  "trywronggirl.com": {
+   "statut": "a-valider-meta",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "produit": "autocollants d'ongles qui detectent le GHB et la ketamine dans un verre « THE CHECK » (29,90 USD, 1 fiche), HU/US ; ⚠️ securite, proche beaute ; curl 403, lu dans l'onglet 4"
+  },
+  "tryserrel.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "chaussettes de travail, glaciere electrique a 214,95 AUD, batterie, porte-bouteille (produits sans lien) : generaliste"
+  },
+  "lumizou.fr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "ardoise lumineuse a dessin pour enfant « Lumizou » (34,99 EUR) + feutres : jouet"
+  },
+  "coloreve.fr": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "plaid a colorier « Coloreve » (59,90 EUR) : jouet / activite enfant, souvent offert"
+  },
+  "nechsenakreslit.cz": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "portraits dessines sur toile a partir d'une photo : personnalise"
+  },
+  "aussiewearstyle.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Aussiewearstyle » : modele generaliste"
+  },
+  "shopdoodlelab.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "stylo 3D pour enfants + bobines, pochoirs : jouet"
+  },
+  "wydawnictwo-heva.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "maison d'edition (« wydawnictwo »), 0 fiche, PL : edition"
+  },
+  "event-billets.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "billets de concert (Celine Dion, Florent Pagny) : service / billetterie"
+  },
+  "cozyjournalgames.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "jeux de cartes de journaling (« One Card a Night », tarot, Yule) : jeu"
+  },
+  "merrythread.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Merrythread » : modele generaliste"
+  },
+  "hemiores-po.myshopify.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "bracelet d'hematite « contre la menopause », culotte post-partum : pseudo-sante / bijoux"
+  },
+  "valrinoco.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Valrinoco » : modele generaliste"
+  },
+  "nordaise.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "livres d'enquete « murder mystery » a resoudre soi-meme : edition / jeu"
+  },
+  "thescribblebot.com.au": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "robot dessinateur « Scribble Bot » (109,95 AUD) + couverture a colorier, « for the grandkids » : jouet"
+  },
+  "mysanctra.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "bracelets, colliers et bagues « attraction de l'amour », « protection » : bijoux"
+  },
+  "lelek.lelektisztito.hu": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "formations « Lelektisztito » en ligne et en salle : service / formation"
+  },
+  "raizmexicana.com": {
+   "statut": "ecarte-produit",
+   "passe": "C4-ARTS-20",
+   "pubs_tt": "oui",
+   "raison": "products.json en 404 « Page Not Found - Raizmexicana » : modele generaliste"
   }
  },
  "passes_faites": [
@@ -30906,7 +31032,8 @@
   "2026-12-06T14:25 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p1 (48 sur 111, 18 neuves, 6 en file Meta) ; 116 valides",
   "2026-12-06T14:35 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p2 (48, 19 neuves, 5 en file Meta) ; 116 valides",
   "2026-12-06T14:40 Meta en pause (bloquee depuis 12h41, jusqu'a 14h43) ; C4-PRO-20 p3 (15, 4 neuves, 0 en file Meta) -> FINI ; 116 valides",
-  "2026-12-06T14:50 Meta : temoin d'apres-pause VIDE a 14h44 -> bloquee jusqu'a minuit ; C4-ARTS-20 p1 (48 sur 101, 18 neuves, 5 en file Meta) ; 116 valides"
+  "2026-12-06T14:50 Meta : temoin d'apres-pause VIDE a 14h44 -> bloquee jusqu'a minuit ; C4-ARTS-20 p1 (48 sur 101, 18 neuves, 5 en file Meta) ; 116 valides",
+  "2026-12-06T14:55 Meta bloquee jusqu'a minuit ; C4-ARTS-20 p2 (48, 21 neuves, 4 en file Meta) ; 116 valides"
  ],
  "pause_meta_historique": [
   {
