@@ -265,6 +265,8 @@ V6 (charge émotionnelle) : les trois traces datées restent dues formellement �
 
 ## 6. SEO
 
+Mot-clé principal : `arbre a chat`
+
 Architecture arrêtée le 24/08, **testée à la cannibalisation par recouvrement de SERP** (top 12, FR) :
 
 | Page | Tête | Volume | SD | Intention |

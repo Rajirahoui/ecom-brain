@@ -121,6 +121,8 @@ variantes_ab:
 
 ## 6. SEO
 
+Mot-clé principal : `` (la tête de l'accueil, une seule ; lue par Cortex pour « À aller voir »)
+
 | Mot-clé | Intention | Volume estimé | Page cible |
 |---|---|---|---|
 | | | | |

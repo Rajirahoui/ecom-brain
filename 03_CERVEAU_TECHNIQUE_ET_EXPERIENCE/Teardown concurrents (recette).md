@@ -112,7 +112,30 @@ Quand Raji choisit « Calquer une boutique » dans une demande de maquette, Cort
 - Dossier : `Niches/<niche>/teardown/<domaine>/<AAAA-MM-JJ>/`. Un relevé de moins de 30 jours est réutilisé, pas refait.
 - Pages : accueil, collection phare, fiche produit phare, panier. Chaque page en 390 puis en ordinateur (1440). Arrêt avant le paiement : jamais l'adresse ni la carte.
 - Captures : `<page>-390.webp` et `<page>-ordinateur.webp` (page : accueil, collection, produit, panier).
-- `sections.json` : `marque` (le nom affiché par la boutique) et, par page, les sections dans l'ordre, avec leur rôle, l'angle, la promesse et la mécanique d'offre.
+- `sections.json`, au schéma fixe ci-dessous, relu tel quel par Cortex (onglet Calquer, bibliothèque de sections) :
+
+  ```json
+  { "marque": "Nom affiché",
+    "pages": { "accueil": [ { "id": "hero", "nom": "Hero", "role": "accroche", "angle": "…", "promesse": "…", "mecanique": "…" } ] } }
+  ```
+
+  - `marque` : le nom affiché par la boutique, non vide.
+  - `pages` : un objet dont les clés sont prises parmi `accueil`, `collection`, `produit`, `panier` (au moins une) ; chaque page porte ses sections dans l'ordre, de 1 à 40.
+  - Chaque section a exactement les clés `id`, `nom`, `role`, `angle`, `promesse`, `mecanique`. `id` : minuscules, chiffres et tirets, 40 caractères au plus, unique dans sa page. `nom` : non vide, 60 caractères au plus. `angle`, `promesse`, `mecanique` : textes de 300 caractères au plus, vides permis.
+  - `role`, un seul parmi :
+    - `accroche` : bannière d'ouverture, promesse principale ;
+    - `produits` : grille ou carrousel de produits ;
+    - `benefices` : pourquoi l'acheter ;
+    - `preuve` : labels, presse, chiffres sourcés ;
+    - `avis` : avis ou témoignages clients, notes, compteurs d'avis (jamais repris par la maquette) ;
+    - `offre` : prix, lot, remise, garantie mise en avant ;
+    - `reassurance` : livraison, retours, paiement, service ;
+    - `faq` : questions fréquentes ;
+    - `histoire` : la marque, l'atelier ;
+    - `contenu` : guide, conseils, vidéo ;
+    - `navigation` : menu, fil d'Ariane, pied de page ;
+    - `autre`.
+  - Vérifier avec `python3 _Scripts/maquette_store.py verifier-releve Niches/<niche>/teardown/<domaine>/<date>/` jusqu'à zéro faute, avant la copie vers `$CORTEX_RELAIS_SORTIE/toile/`.
 - `textes.json` : les textes relevés, datés et sourcés (page, section, date). C'est une donnée de contrôle : la maquette n'en reprend jamais 8 mots de suite.
 - `ecarts.json` : ce qui ne passe pas le gate HALAL ou le droit d'auteur (photos, avis, compteurs, fausse urgence, image avec une femme), avec la raison.
 - Les mêmes fichiers sont copiés dans `$CORTEX_RELAIS_SORTIE/toile/` : Cortex les garde dans son bucket privé, ils ne vont jamais dans un thème.

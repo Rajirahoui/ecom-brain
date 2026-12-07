@@ -336,6 +336,65 @@ def verifier(dossier: Path, calque: Path | None = None, variantes: str | None = 
 TEXTES_THEME = {".liquid", ".json", ".css", ".js", ".html", ".svg", ".txt", ".md"}
 
 
+# Relevé d'une boutique à calquer (recette Teardown § 6 bis) : schéma fixe de sections.json, relu tel quel par Cortex.
+PAGES_RELEVE = ("accueil", "collection", "produit", "panier")
+ROLES_RELEVE = ("accroche", "produits", "benefices", "preuve", "avis", "offre", "reassurance", "faq", "histoire", "contenu", "navigation", "autre")
+CLES_SECTION_RELEVE = ("id", "nom", "role", "angle", "promesse", "mecanique")
+
+
+def verifier_releve(dossier: Path) -> list[str]:
+    """Fautes de sections.json d'un relevé, une par ligne, préfixées « sections.json: » ; [] s'il est au format."""
+    try:
+        d = json.loads((dossier / "sections.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ["sections.json: sections.json absent ou illisible"]
+    if not isinstance(d, dict):
+        return ["sections.json: le fichier doit être un objet { marque, pages }"]
+    f = []
+    if not isinstance(d.get("marque"), str) or not d["marque"].strip():
+        f.append("marque absente")
+    pages = d.get("pages")
+    if not isinstance(pages, dict):
+        f.append("pages doit être un objet { accueil, collection, produit, panier }")
+        pages = {}
+    elif not pages:
+        f.append("aucune page")
+    for page, sections in pages.items():
+        if page not in PAGES_RELEVE:
+            f.append(f"page inconnue « {page} » ({', '.join(PAGES_RELEVE)})")
+            continue
+        if not isinstance(sections, list) or not sections:
+            f.append(f"{page} : aucune section")
+            continue
+        if len(sections) > 40:
+            f.append(f"{page} : plus de 40 sections")
+        vus = set()
+        for i, s in enumerate(sections):
+            o = f"{page}[{i}]"
+            if not isinstance(s, dict) or set(s) != set(CLES_SECTION_RELEVE):
+                f.append(f"{o} : clés attendues {', '.join(CLES_SECTION_RELEVE)}")
+                continue
+            ident = s["id"]
+            if not isinstance(ident, str) or not SECTION_ID.match(ident):
+                f.append(f"{o} : id « {ident} » hors format (a-z, 0-9, tiret, 40 au plus)")
+            elif ident in vus:
+                f.append(f"{o} : id « {ident} » en double")
+            else:
+                vus.add(ident)
+            if not isinstance(s["nom"], str) or not s["nom"].strip():
+                f.append(f"{o} : nom vide")
+            elif len(s["nom"]) > 60:
+                f.append(f"{o} : nom de plus de 60 caractères")
+            if s["role"] not in ROLES_RELEVE:
+                f.append(f"{o} : rôle « {s['role']} » hors liste ({', '.join(ROLES_RELEVE)})")
+            for k in ("angle", "promesse", "mecanique"):
+                if not isinstance(s[k], str):
+                    f.append(f"{o} : {k} doit être un texte")
+                elif len(s[k]) > 300:
+                    f.append(f"{o} : {k} de plus de 300 caractères")
+    return [f"sections.json: {x}" for x in f]
+
+
 def verifier_theme(theme: Path, calque: Path | None = None) -> list[str]:
     """Avant tout push d'un thème tiré d'une maquette calquée : rien du relevé ne sort vers un thème (spec maquette vivante § 6.3)."""
     import hashlib
@@ -475,6 +534,8 @@ def main(argv=None) -> int:
     t = sub.add_parser("verifier-theme")
     t.add_argument("theme", type=Path)
     t.add_argument("--calque", type=Path, help="dossier du relevé teardown/<domaine>/<date>/")
+    r = sub.add_parser("verifier-releve")
+    r.add_argument("dossier", type=Path, help="dossier du relevé Niches/<niche>/teardown/<domaine>/<date>/")
     c = sub.add_parser("capturer")
     c.add_argument("dossier", type=Path)
     c.add_argument("--sortie", type=Path, required=True)
@@ -482,6 +543,8 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.cmd == "verifier":
         lignes = verifier(a.dossier, a.calque, a.variantes)
+    elif a.cmd == "verifier-releve":
+        lignes = verifier_releve(a.dossier)
     elif a.cmd == "verifier-theme":
         lignes = verifier_theme(a.theme, a.calque)
     else:

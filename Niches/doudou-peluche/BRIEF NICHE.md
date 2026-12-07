@@ -150,6 +150,8 @@ Ce qui crée la confiance dans cette niche : certificat CE + EN 71 visible, « d
 
 ## 6. SEO
 
+Mot-clé principal : `peluche`
+
 | Mot-clé | Volume | Rôle |
 |---|---|---|
 | `peluche` | 33 100 | tête (Transactional) |

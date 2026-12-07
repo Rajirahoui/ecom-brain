@@ -48,6 +48,12 @@ Hors mission : linge de lit complet, ameublement, chauffage électrique.
 
 **Promesse** : délai `<à constater sur commande test, décomposé>` ; retours 14 jours ; garantie `<à définir>`.
 
+## 6. SEO
+
+Mot-clé principal : `plaid`
+
+Tête à 40 500 recherches par mois, source : `SEO — architecture et mots-clés (2026-10-12)`.
+
 ## 7. Direction artistique (amorce)
 
 Soirée d'hiver en famille, salon, lampe chaude, fenêtre avec neige qui tombe (motion design). Palettes : **neige et caramel** (en tête), nuit d'hiver, laine et sapin. Illustrations sans personne (gate).

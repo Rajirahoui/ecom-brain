@@ -347,6 +347,52 @@ def test_variantes_en_ligne_de_commande():
     assert p.returncode == 0, p.stdout
 
 
+def _S(ident: str, **k) -> dict:
+    return {"id": ident, "nom": ident.upper(), "role": "accroche", "angle": "a", "promesse": "p", "mecanique": "m", **k}
+
+
+def _sections_json(contenu) -> Path:
+    d = Path(tempfile.mkdtemp())
+    if contenu is not None:
+        (d / "sections.json").write_text(__import__("json").dumps(contenu), encoding="utf-8")
+    return d
+
+
+def test_releve_valide():
+    d = _sections_json({"marque": "Zolux", "pages": {"accueil": [_S("hero"), _S("avis-clients", role="avis")], "panier": [_S("recap", role="offre", angle="")]}})
+    assert m.verifier_releve(d) == []
+
+
+FAUTES_RELEVE = [
+    (None, "sections.json absent"),
+    ({"marque": "Z", "pages": [[]]}, "pages doit être un objet"),
+    ({"marque": "", "pages": {"accueil": [_S("hero")]}}, "marque absente"),
+    ({"marque": "Z", "pages": {}}, "aucune page"),
+    ({"marque": "Z", "pages": {"blog": [_S("hero")]}}, "page inconnue « blog »"),
+    ({"marque": "Z", "pages": {"accueil": [_S("hero", role="témoignages")]}}, "rôle « témoignages » hors liste"),
+    ({"marque": "Z", "pages": {"accueil": [_S("Hero 1")]}}, "id « Hero 1 »"),
+    ({"marque": "Z", "pages": {"accueil": [_S("hero"), _S("hero")]}}, "id « hero » en double"),
+    ({"marque": "Z", "pages": {"accueil": [_S("hero", nom="x" * 61)]}}, "nom de plus de 60"),
+    ({"marque": "Z", "pages": {"accueil": [_S("hero", angle="x" * 301)]}}, "angle de plus de 300"),
+    ({"marque": "Z", "pages": {"accueil": [_S(f"s{i}") for i in range(41)]}}, "plus de 40 sections"),
+    ({"marque": "Z", "pages": {"accueil": []}}, "aucune section"),
+    ({"marque": "Z", "pages": {"accueil": [dict(_S("hero"), en_trop=1)]}}, "clés"),
+]
+
+
+def test_releve_fautes():
+    for contenu, attendu in FAUTES_RELEVE:
+        f = m.verifier_releve(_sections_json(contenu))
+        assert any(attendu in x and x.startswith("sections.json: ") for x in f), (attendu, f)
+
+
+def test_releve_en_ligne_de_commande():
+    bon = _sections_json({"marque": "Z", "pages": {"accueil": [_S("hero")]}})
+    assert subprocess.run([sys.executable, str(SCRIPT), "verifier-releve", str(bon)], capture_output=True, text=True).returncode == 0
+    p = subprocess.run([sys.executable, str(SCRIPT), "verifier-releve", str(_sections_json(None))], capture_output=True, text=True)
+    assert p.returncode == 1 and "sections.json absent" in p.stdout
+
+
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
     for nom, f in sorted(globals().items()):
