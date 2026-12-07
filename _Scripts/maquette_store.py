@@ -3,6 +3,8 @@
 
   python3 _Scripts/maquette_store.py verifier <dossier>
   python3 _Scripts/maquette_store.py capturer <dossier> --sortie <dir>
+  python3 _Scripts/maquette_store.py controler <dossier>
+  python3 _Scripts/maquette_store.py perf --accueil <lh.json> --produit <lh.json> --apercu <url> --sortie <perf.json>
 
 Deux formes de version : la toile (canvas.json v3, une planche par .dc.html, autant que le store en demande, 60 au plus),
 ou l'ancienne forme à 5 pages fixes en ordinateur et téléphone, gardée pour les versions déjà faites.
@@ -432,6 +434,214 @@ def verifier_theme(theme: Path, calque: Path | None = None) -> list[str]:
     return sorties
 
 
+# --- Contrôles (spec Sites v2, lot 4) : la partie mesurable du SHIP GATE sur une version, et la Perf de l'aperçu codé ---
+
+PORTES_RAPPORT = ("halal", "brand", "cro", "seo")
+PORTES_JUGEES = ("halal", "brand", "cro")
+REGLES_HALAL = ("avis ou note chiffrée", "fausse rareté", "fausse urgence", "avis clients")
+DELAI_MAX_J = 30
+H1_MIN, H1_MAX = 10, 70
+INTRO_MOTS = 20
+FAUTES_MAX = 100
+COMPOSANTS = ("MenuOuvert.dc.html", "TiroirPanier.dc.html")
+CLES_FAUTE = ("id", "regle", "planche", "cible", "texte")
+ID_JUGE = re.compile(r"^j\d{1,3}$")
+CIBLE = re.compile(r"^body(?: > [a-z][a-z0-9-]*:nth-of-type\(\d{1,4}\))*$")  # = CIBLE de Cortex (src/lib/maquette/retravail.ts)
+DELAI = re.compile(r"livr|exp[ée]di|d[ée]lai", re.I)
+JOURS = re.compile(r"(\d{1,3})\s*(?:jours?|j)\b", re.I)
+LCP_MAX_MS = 2500
+POIDS_PRODUIT_MAX = 2 * 1024 * 1024
+
+
+class Element:
+    __slots__ = ("tag", "attrs", "chemin", "propre", "tout")
+
+    def __init__(self, tag, attrs, chemin):
+        self.tag, self.attrs, self.chemin, self.propre, self.tout = tag, attrs, chemin, [], []
+
+
+class _Elements(HTMLParser):
+    """Chaque élément du corps avec son chemin CSS, à la règle de cheminDe du cadre (body > tag:nth-of-type(rang)…)."""
+
+    def __init__(self):
+        super().__init__()
+        self.liste, self._pile, self._racine, self._tete, self._saut = [], [], {}, 0, 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "html":
+            return
+        if tag == "head":
+            self._tete += 1
+            return
+        if tag == "body":
+            self._racine = {}
+            return
+        if self._tete:
+            return
+        haut = self._pile[-1] if self._pile else None
+        freres = haut[1] if haut else self._racine
+        freres[tag] = freres.get(tag, 0) + 1
+        el = Element(tag, dict(attrs), f"{haut[0].chemin if haut else 'body'} > {tag}:nth-of-type({freres[tag]})")
+        self.liste.append(el)
+        if tag in ("script", "style"):
+            self._saut += 1
+        if tag not in VIDES:
+            self._pile.append((el, {}))
+
+    def handle_endtag(self, tag):
+        if tag == "head" and self._tete:
+            self._tete -= 1
+            return
+        if tag in ("script", "style") and self._saut:
+            self._saut -= 1
+        if any(e.tag == tag for e, _ in self._pile):  # balise non fermée dedans : on dépile jusqu'à elle
+            while self._pile and self._pile.pop()[0].tag != tag:
+                pass
+
+    def handle_data(self, data):
+        if self._saut or self._tete or not self._pile:
+            return
+        self._pile[-1][0].propre.append(data)
+        for e, _ in self._pile:
+            e.tout.append(data)
+
+
+def elements(html: str) -> list[Element]:
+    p = _Elements()
+    p.feed(html)
+    return p.liste
+
+
+def _un(t) -> str:
+    return re.sub(r"\s+", " ", "".join(t)).strip()
+
+
+def _mesures(nom: str, html: str) -> tuple[list[dict], list[dict]]:
+    """Fautes mesurées d'une planche ordinateur : (halal, seo), sans id."""
+    halal, seo = [], []
+    faute = lambda regle, texte, cible: {"regle": regle, "planche": nom, "cible": cible, "texte": texte}  # noqa: E731
+    els = elements(html)
+    for e in els:
+        t = _un(e.propre)
+        if not t:
+            continue
+        cite = f"« {t[:200]} »"
+        halal += [faute(r, cite, e.chemin) for r, motif in REGLES if r in REGLES_HALAL and re.search(motif, t, re.I)]
+        if DELAI.search(t) and any(int(n) > DELAI_MAX_J for n in JOURS.findall(t)):
+            halal.append(faute(f"délai de plus de {DELAI_MAX_J} jours", cite, e.chemin))
+    if nom not in COMPOSANTS:
+        h1 = [e for e in els if e.tag == "h1"]
+        if len(h1) != 1:
+            seo.append(faute("un seul H1", "Aucun H1" if not h1 else f"{len(h1)} H1", h1[1].chemin if len(h1) > 1 else None))
+        for e in h1[:1]:
+            n = len(_un(e.tout))
+            if not H1_MIN <= n <= H1_MAX:
+                seo.append(faute("longueur du H1", f"H1 de {n} caractères : de {H1_MIN} à {H1_MAX}", e.chemin))
+    seo += [faute("alt", "Image sans texte alternatif", e.chemin) for e in els if e.tag == "img" and not (e.attrs.get("alt") or "").strip()]
+    if nom == "Collection.dc.html" and not any(e.tag == "p" and len(re.findall(r"\w+", _un(e.tout))) >= INTRO_MOTS for e in els):
+        seo.append(faute("intro de collection", f"Pas de texte d'introduction de {INTRO_MOTS} mots au moins", None))
+    return halal, seo
+
+
+def _faute_jugee(f, noms: set) -> str | None:
+    if not isinstance(f, dict) or sorted(f) != sorted(CLES_FAUTE):
+        return f"clés attendues {', '.join(CLES_FAUTE)}"
+    if not isinstance(f["id"], str) or not ID_JUGE.match(f["id"]):
+        return f"id « {f['id']} » : j1, j2… pour une faute jugée"
+    if not isinstance(f["regle"], str) or not 1 <= len(f["regle"].strip()) <= 80 or len(f["regle"]) > 80:
+        return f"{f['id']} : regle de 1 à 80 caractères"
+    if f["planche"] not in noms:
+        return f"{f['id']} : planche « {f['planche']} » absente de la version"
+    if f["cible"] is not None and (not isinstance(f["cible"], str) or len(f["cible"]) > 500 or not CIBLE.match(f["cible"])):
+        return f"{f['id']} : cible hors motif (body > tag:nth-of-type(n)…) ou null"
+    if not isinstance(f["texte"], str) or not f["texte"].strip() or len(f["texte"]) > 300:
+        return f"{f['id']} : texte de 1 à 300 caractères"
+    return None
+
+
+def controler(dossier: Path) -> tuple[dict, list[str]]:
+    """controles.json d'une version : fautes mesurées m1… recalculées, fautes jugées j1… et « fait » des portes jugées gardés."""
+    dossier = Path(dossier)
+    v = re.fullmatch(r"v(\d+)", dossier.name)
+    if not v:
+        return {}, ["controles.json: dossier v<N> attendu"]
+    try:
+        lire_canvas(dossier)
+    except ValueError:
+        return {}, ["canvas.json: illisible"]
+    noms = {f for f, _ in planches(dossier) if NOM_PLANCHE.match(f) and (dossier / f).is_file()}
+    mesurees = {"halal": [], "brand": [], "cro": [], "seo": []}
+    for f, _ in planches(dossier):
+        if f in noms and not f.endswith("Mobile.dc.html"):
+            h, s = _mesures(f, (dossier / f).read_text(encoding="utf-8"))
+            mesurees["halal"] += h
+            mesurees["seo"] += s
+    ancien = {}
+    if (dossier / "controles.json").exists():
+        try:
+            ancien = json.loads((dossier / "controles.json").read_text(encoding="utf-8"))
+            if not isinstance(ancien, dict) or not isinstance(ancien.get("portes", {}), dict):
+                raise ValueError
+        except (ValueError, OSError):
+            return {}, ["controles.json: illisible"]
+    refus, portes = [], {}
+    for porte in PORTES_RAPPORT:
+        avant = ancien.get("portes", {}).get(porte) or {}
+        if not isinstance(avant, dict) or not isinstance(avant.get("fautes", []), list):
+            refus.append(f"controles.json: {porte} illisible")
+            continue
+        juges, vus = [], set()
+        for f in avant.get("fautes", []):
+            if isinstance(f, dict) and isinstance(f.get("id"), str) and re.fullmatch(r"m\d+", f["id"]):
+                continue  # mesurée : recalculée
+            err = _faute_jugee(f, noms)
+            if not err and f["id"] in vus:
+                err = f"{f['id']} en double"
+            if err:
+                refus.append(f"controles.json: {porte} : {err}")
+            else:
+                vus.add(f["id"])
+                juges.append(f)
+        fautes = [{"id": f"m{i}", **f} for i, f in enumerate(mesurees[porte], 1)] + juges
+        if len(fautes) > FAUTES_MAX:
+            refus.append(f"controles.json: {porte} : plus de {FAUTES_MAX} fautes")
+        fait = True if porte == "seo" else avant.get("fait") is True
+        portes[porte] = {"fait": fait, "fautes": [{k: f[k] for k in CLES_FAUTE} for f in fautes]}
+    return ({"version": int(v.group(1)), "portes": portes} if not refus else {}), refus
+
+
+def _lighthouse(p: Path):
+    try:
+        d = json.loads(Path(p).read_text(encoding="utf-8"))
+        a = d["audits"]
+        erreurs = ((a["errors-in-console"] or {}).get("details") or {}).get("items") or []
+        return str(d.get("finalDisplayedUrl") or d.get("finalUrl") or ""), float(a["largest-contentful-paint"]["numericValue"]), float(a["total-byte-weight"]["numericValue"]), len(erreurs)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return None
+
+
+def _virgule(x: float) -> str:
+    return f"{x:.1f}".replace(".", ",")
+
+
+def perf(accueil: Path, produit: Path, apercu: str) -> dict:
+    """perf.json de l'aperçu codé, depuis deux rapports Lighthouse mobile ; a_mesurer dit pourquoi rien n'est mesuré."""
+    from urllib.parse import urlparse
+    rapports = {"accueil": _lighthouse(accueil), "produit": _lighthouse(produit)}
+    for page, r in rapports.items():
+        if r is None:
+            return {"apercu": apercu, "a_mesurer": f"rapport Lighthouse illisible ({page})", "fautes": []}
+    if any(urlparse(r[0]).path.startswith("/password") for r in rapports.values()):
+        return {"apercu": apercu, "a_mesurer": "l'aperçu s'ouvre sur la page de mot de passe", "fautes": []}
+    planche = {"accueil": "Accueil.dc.html", "produit": "Produit.dc.html"}
+    f = lambda i, regle, page, texte: {"id": i, "regle": regle, "planche": planche[page], "cible": None, "texte": texte}  # noqa: E731
+    fautes = [f(f"{p}-lcp", "LCP", p, f"LCP de {_virgule(r[1] / 1000)} s sur l'aperçu téléphone : 2,5 s au plus.") for p, r in rapports.items() if r[1] >= LCP_MAX_MS]
+    if rapports["produit"][2] > POIDS_PRODUIT_MAX:
+        fautes.append(f("produit-poids", "poids", "produit", f"Page produit de {_virgule(rapports['produit'][2] / 1024 / 1024)} Mo : 2 Mo au plus."))
+    fautes += [f(f"{p}-console", "console", p, f"{r[3]} erreur{'s' if r[3] > 1 else ''} dans la console.") for p, r in rapports.items() if r[3]]
+    return {"apercu": apercu, "a_mesurer": None, "fautes": fautes}
+
+
 def _port_libre() -> int:
     with socket.socket() as s:
         s.bind(("127.0.0.1", 0))
@@ -536,11 +746,30 @@ def main(argv=None) -> int:
     t.add_argument("--calque", type=Path, help="dossier du relevé teardown/<domaine>/<date>/")
     r = sub.add_parser("verifier-releve")
     r.add_argument("dossier", type=Path, help="dossier du relevé Niches/<niche>/teardown/<domaine>/<date>/")
+    k = sub.add_parser("controler")
+    k.add_argument("dossier", type=Path, help="version Niches/<niche>/maquette/v<N>/ : écrit controles.json")
+    pf = sub.add_parser("perf")
+    pf.add_argument("--accueil", type=Path, required=True, help="rapport Lighthouse JSON de l'accueil de l'aperçu")
+    pf.add_argument("--produit", type=Path, required=True, help="rapport Lighthouse JSON d'une page produit de l'aperçu")
+    pf.add_argument("--apercu", required=True)
+    pf.add_argument("--sortie", type=Path, required=True)
     c = sub.add_parser("capturer")
     c.add_argument("dossier", type=Path)
     c.add_argument("--sortie", type=Path, required=True)
     c.add_argument("--variantes", help="id de la section : toile des variantes A, B et C de cette section")
     a = ap.parse_args(argv)
+    if a.cmd == "controler":
+        rapport, refus = controler(a.dossier)
+        if refus:
+            print("\n".join(refus))
+            return 1
+        (a.dossier / "controles.json").write_text(json.dumps(rapport, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"controles.json : {sum(len(p['fautes']) for p in rapport['portes'].values())} fautes")
+        return 0
+    if a.cmd == "perf":
+        a.sortie.parent.mkdir(parents=True, exist_ok=True)
+        a.sortie.write_text(json.dumps(perf(a.accueil, a.produit, a.apercu), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        return 0
     if a.cmd == "verifier":
         lignes = verifier(a.dossier, a.calque, a.variantes)
     elif a.cmd == "verifier-releve":

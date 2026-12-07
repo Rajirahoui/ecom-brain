@@ -69,9 +69,15 @@ Modèle de page : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et 
 ## 4. Fin de tâche (toujours depuis la racine du vault)
 
 1. `python3 _Scripts/maquette_store.py verifier Niches/<niche>/maquette/v<N>/` : corriger jusqu'à zéro faute (planches exigées, planches listées présentes, 60 au plus, textes).
-2. `python3 _Scripts/maquette_store.py capturer Niches/<niche>/maquette/v<N>/ --sortie "$CORTEX_RELAIS_SORTIE"` : écrit `<Planche>.webp` pour chaque planche de la toile, plus les 10 captures historiques `<page>-ordinateur.webp` et `<page>-telephone.webp`.
-3. Copier aussi dans `$CORTEX_RELAIS_SORTIE` toute la version : `canvas.json`, chaque `.dc.html` et `img/` (jamais `support.js`, Cortex sert le sien). Cortex affiche ainsi la toile vivante.
-4. Compter les captures (une par planche, plus les 10) avant de finir.
+2. `python3 _Scripts/maquette_store.py controler Niches/<niche>/maquette/v<N>/` écrit `controles.json` (§ 6). Puis juger, sans rien corriger de ce qu'on relève (Raji choisit) :
+   - HALAL : chaque image de `img/` regardée, aucune femme ; transparence sur commande dite sur Produit ou Livraison ;
+   - Brand : nom, voix et promesse du BRIEF § 0 ;
+   - CRO : la checklist § 2 du SHIP GATE (`00_CERVEAU_MERE/05_SHIP GATE`), page par page, téléphone d'abord.
+
+   Ajouter ses fautes `j1`, `j2`… dans `controles.json`, passer `fait` à `true` sur ces trois portes, relancer `controler` jusqu'à zéro refus, puis copier `controles.json` dans `$CORTEX_RELAIS_SORTIE/toile/`.
+3. `python3 _Scripts/maquette_store.py capturer Niches/<niche>/maquette/v<N>/ --sortie "$CORTEX_RELAIS_SORTIE"` : écrit `<Planche>.webp` pour chaque planche de la toile, plus les 10 captures historiques `<page>-ordinateur.webp` et `<page>-telephone.webp`.
+4. Copier aussi dans `$CORTEX_RELAIS_SORTIE` toute la version : `canvas.json`, chaque `.dc.html` et `img/` (jamais `support.js`, Cortex sert le sien). Cortex affiche ainsi la toile vivante.
+5. Compter les captures (une par planche, plus les 10) avant de finir.
 
 Le vérificateur signale une faute qu'on ne sait pas corriger : s'arrêter et dire pourquoi, sans livrer de captures.
 
@@ -88,3 +94,27 @@ Tâche `variantes` de Cortex : trois partis pris d'une seule section, pour que R
   2. `python3 _Scripts/maquette_store.py capturer <dossier> --sortie "$CORTEX_RELAIS_SORTIE/toile" --variantes <id>` ;
   3. copier `A.dc.html`, `B.dc.html` et `C.dc.html` dans `$CORTEX_RELAIS_SORTIE/toile/` (le relais ne remonte à Cortex que ce dossier) ;
   4. compter les 3 captures `A.webp`, `B.webp`, `C.webp` avant de finir.
+
+## 6. Contrôles
+
+`controles.json`, un par version, écrit par `controler` et lu par Cortex (onglet Contrôles) :
+
+```json
+{ "version": 3,
+  "portes": {
+    "halal": { "fait": false, "fautes": [ { "id": "m1", "regle": "fausse rareté", "planche": "Produit.dc.html", "cible": "body > x-dc:nth-of-type(1) > section:nth-of-type(2) > p:nth-of-type(1)", "texte": "« Plus que 3 en stock »" } ] },
+    "brand": { "fait": false, "fautes": [] },
+    "cro":   { "fait": false, "fautes": [] },
+    "seo":   { "fait": true,  "fautes": [] } } }
+```
+
+- `version` vient du nom du dossier `v<N>`.
+- Les fautes `m<k>` sont mesurées : recalculées à chaque passage, dans l'ordre des planches du canvas puis du document.
+- Les fautes `j<k>` sont jugées : `controler` les garde, avec le `fait` de halal, brand et cro.
+- Sans `controles.json` lisible, ces trois `fait` valent `false` ; `seo.fait` vaut toujours `true`.
+- Une faute jugée : clés `id`, `regle`, `planche`, `cible`, `texte` ; id `j1` à `j999`, unique dans sa porte ; `regle` de 1 à 80 caractères ; `planche` du canvas ; `cible` nulle ou chemin `body > <balise>:nth-of-type(<rang>)…` ; `texte` de 1 à 300 caractères.
+- Refus : `controles.json` illisible, une faute jugée hors schéma, plus de 100 fautes dans une porte.
+- Planches lues : celles du canvas, sauf `*Mobile.dc.html` (elles importent leur page ordinateur).
+- HALAL mesuré : avis ou note chiffrée, fausse rareté, fausse urgence, avis clients (`_Scripts/regles_copy.py`), délai de plus de 30 jours. Les images et la transparence sur commande sont jugées.
+- SEO mesuré sur les pages (pas MenuOuvert ni TiroirPanier) : un seul H1, H1 de 10 à 70 caractères, `alt` sur chaque image (toute planche), intro de 20 mots au moins sur `Collection.dc.html`.
+- La Perf n'est pas ici : elle se mesure après le code, dans `perf.json` (`Configuration_Shopify/Recette build Shopify (MCP)`, « Perf après le code »).

@@ -393,6 +393,139 @@ def test_releve_en_ligne_de_commande():
     assert p.returncode == 1 and "sections.json absent" in p.stdout
 
 
+# --- Contrôles (spec Sites v2, lot 4) ---
+
+def _version(pages: dict[str, str], nom: str = "v3") -> Path:
+    """Une version complète dans un dossier v<N>, PROPRE partout sauf les planches données (passées par _page)."""
+    racine = _toile(_completes())
+    d = racine.parent / f"{racine.name}-x" / nom
+    d.parent.mkdir()
+    racine.rename(d)
+    for f, html in pages.items():
+        (d / f).write_text(_page(html), encoding="utf-8")
+    return d
+
+
+def _x(corps: str) -> str:
+    return f"<!doctype html><html><body><x-dc>{corps}</x-dc></body></html>"
+
+
+def test_chemin_css():
+    html = "<section></section><section><p>a</p><p>b</p></section>"
+    attendu = "body > x-dc:nth-of-type(1) > section:nth-of-type(2) > p:nth-of-type(2)"
+    assert [e.chemin for e in m.elements(f"<body><x-dc>{html}</x-dc></body>") if e.tag == "p"][1] == attendu
+    assert [e.chemin for e in m.elements(f"<x-dc>{html}</x-dc>") if e.tag == "p"][1] == attendu
+
+
+def test_controler_mesure():
+    d = _version({
+        "Produit.dc.html": _x("<h1>Le plaid en laine du Berry</h1><p>Plus que 3 en stock</p><p>Livraison en 35 jours</p><p>Livraison en 7 à 12 jours</p>"),
+        "Accueil.dc.html": _x("<h1>Le plaid qui reste sur le canapé</h1><h1>Un second titre de trop</h1><img src=\"a.webp\">"),
+    })
+    r, refus = m.controler(d)
+    assert refus == [], refus
+    assert r["version"] == 3
+    p = r["portes"]
+    assert [p[k]["fait"] for k in ("halal", "brand", "cro", "seo")] == [False, False, False, True]
+    sec = "body > x-dc:nth-of-type(1) > section:nth-of-type(1)"
+    assert p["halal"]["fautes"] == [
+        {"id": "m1", "regle": "fausse rareté", "planche": "Produit.dc.html", "cible": f"{sec} > p:nth-of-type(1)", "texte": "« Plus que 3 en stock »"},
+        {"id": "m2", "regle": "délai de plus de 30 jours", "planche": "Produit.dc.html", "cible": f"{sec} > p:nth-of-type(2)", "texte": "« Livraison en 35 jours »"},
+    ]
+    seo = {(f["planche"], f["regle"], f["texte"], f["cible"]) for f in p["seo"]["fautes"]}
+    assert ("Accueil.dc.html", "un seul H1", "2 H1", f"{sec} > h1:nth-of-type(2)") in seo
+    assert ("Accueil.dc.html", "alt", "Image sans texte alternatif", f"{sec} > img:nth-of-type(1)") in seo
+    assert ("Collection.dc.html", "intro de collection", "Pas de texte d'introduction de 20 mots au moins", None) in seo
+    assert [f["id"] for f in p["seo"]["fautes"]] == [f"m{i}" for i in range(1, len(p["seo"]["fautes"]) + 1)]
+    assert p["brand"]["fautes"] == [] and p["cro"]["fautes"] == []
+
+
+def test_controler_h1_et_intro():
+    intro = "<p>" + " ".join(["laine"] * 20) + "</p>"
+    d = _version({"Collection.dc.html": _x("<h1>Plaids</h1>" + intro), "Panier.dc.html": _x("<p>rien</p>")})
+    seo = {(f["planche"], f["regle"], f["texte"]) for f in m.controler(d)[0]["portes"]["seo"]["fautes"]}
+    assert ("Collection.dc.html", "longueur du H1", "H1 de 6 caractères : de 10 à 70") in seo
+    assert ("Panier.dc.html", "un seul H1", "Aucun H1") in seo
+    assert not any(pl == "Collection.dc.html" and r == "intro de collection" for pl, r, _ in seo)
+    assert not any(pl in ("MenuOuvert.dc.html", "TiroirPanier.dc.html") and r == "un seul H1" for pl, r, _ in seo)
+
+
+def _juge(**k) -> dict:
+    return {"id": "j1", "regle": "bouton hors écran", "planche": "ProduitMobile.dc.html", "cible": None, "texte": "Le bouton Ajouter sort de l'écran au défilement", **k}
+
+
+def test_controler_garde_le_juge():
+    d = _version({})
+    vieux = {"version": 3, "portes": {"halal": {"fait": True, "fautes": [{"id": "m9", "regle": "fausse urgence", "planche": "Accueil.dc.html", "cible": None, "texte": "x"}]},
+                                       "brand": {"fait": False, "fautes": []}, "cro": {"fait": True, "fautes": [_juge()]}, "seo": {"fait": True, "fautes": []}}}
+    (d / "controles.json").write_text(json.dumps(vieux), encoding="utf-8")
+    r, refus = m.controler(d)
+    assert refus == [], refus
+    assert r["portes"]["cro"] == {"fait": True, "fautes": [_juge()]}
+    assert r["portes"]["halal"]["fait"] is True
+    assert all(f["id"] != "m9" for f in r["portes"]["halal"]["fautes"])
+
+
+FAUTES_CONTROLES = [
+    (_juge(planche="Absente.dc.html"), "planche"),
+    (_juge(cible="div.x"), "cible"),
+    (_juge(texte="x" * 301), "texte"),
+    (_juge(id="x1"), "id « x1 »"),
+    (None, "j1 en double"),
+    (dict(_juge(), en_trop=1), "clés"),
+]
+
+
+def test_controler_refus():
+    for faute, attendu in FAUTES_CONTROLES:
+        d = _version({})
+        fautes_cro = [_juge(), _juge()] if faute is None else [faute]
+        (d / "controles.json").write_text(json.dumps({"version": 3, "portes": {"cro": {"fait": True, "fautes": fautes_cro}}}), encoding="utf-8")
+        refus = m.controler(d)[1]
+        assert any(attendu in x and x.startswith("controles.json: ") for x in refus), (attendu, refus)
+    d = _version({})
+    (d / "controles.json").write_text("{", encoding="utf-8")
+    assert m.controler(d)[1] == ["controles.json: illisible"]
+
+
+def test_controler_en_ligne_de_commande():
+    d = _version({})
+    p = subprocess.run([sys.executable, str(SCRIPT), "controler", str(d)], capture_output=True, text=True)
+    assert p.returncode == 0 and "controles.json : " in p.stdout
+    assert json.loads((d / "controles.json").read_text(encoding="utf-8"))["version"] == 3
+    (d / "controles.json").write_text("{", encoding="utf-8")
+    assert subprocess.run([sys.executable, str(SCRIPT), "controler", str(d)], capture_output=True, text=True).returncode == 1
+
+
+def _lh(url: str, lcp: float, octets: float, erreurs: int) -> Path:
+    f = Path(tempfile.mkdtemp()) / "lh.json"
+    f.write_text(json.dumps({"finalDisplayedUrl": url, "audits": {"largest-contentful-paint": {"numericValue": lcp}, "total-byte-weight": {"numericValue": octets},
+                                                                   "errors-in-console": {"details": {"items": [{}] * erreurs}}}}), encoding="utf-8")
+    return f
+
+
+def test_perf():
+    A = "https://x.myshopify.com/?preview_theme_id=1"
+    r = m.perf(_lh(A, 3400, 1024 * 1024, 2), _lh("https://x.myshopify.com/products/p?preview_theme_id=1", 1200, 3 * 1024 * 1024, 0), A)
+    assert r["apercu"] == A and r["a_mesurer"] is None
+    assert [f["id"] for f in r["fautes"]] == ["accueil-lcp", "produit-poids", "accueil-console"]
+    assert r["fautes"][0] == {"id": "accueil-lcp", "regle": "LCP", "planche": "Accueil.dc.html", "cible": None, "texte": "LCP de 3,4 s sur l'aperçu téléphone : 2,5 s au plus."}
+    assert r["fautes"][1]["texte"] == "Page produit de 3,0 Mo : 2 Mo au plus."
+    assert r["fautes"][2]["texte"] == "2 erreurs dans la console."
+    mdp = m.perf(_lh("https://x.myshopify.com/password", 900, 1000, 0), _lh(A, 900, 1000, 0), A)
+    assert mdp["a_mesurer"] == "l'aperçu s'ouvre sur la page de mot de passe" and mdp["fautes"] == []
+    absent = m.perf(_lh(A, 900, 1000, 0), Path(tempfile.mkdtemp()) / "rien.json", A)
+    assert absent["a_mesurer"] == "rapport Lighthouse illisible (produit)" and absent["fautes"] == []
+
+
+def test_perf_en_ligne_de_commande():
+    A = "https://x.myshopify.com/?preview_theme_id=1"
+    sortie = Path(tempfile.mkdtemp()) / "toile" / "perf.json"
+    p = subprocess.run([sys.executable, str(SCRIPT), "perf", "--accueil", str(_lh(A, 900, 1000, 0)), "--produit", str(_lh(A, 900, 1000, 0)), "--apercu", A, "--sortie", str(sortie)], capture_output=True, text=True)
+    assert p.returncode == 0, p.stdout + p.stderr
+    assert json.loads(sortie.read_text(encoding="utf-8")) == {"apercu": A, "a_mesurer": None, "fautes": []}
+
+
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
     for nom, f in sorted(globals().items()):

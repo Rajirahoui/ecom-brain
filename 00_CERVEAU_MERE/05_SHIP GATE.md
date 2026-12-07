@@ -7,6 +7,8 @@ tags: [ecom, gate, cro, seo, perf, brand]
 
 # 🚦 SHIP GATE — checklist GO/NO-GO
 
+> Le gate se lit dans Cortex, onglet Contrôles : HALAL, Brand, CRO et SEO depuis `controles.json` de la maquette, Perf depuis `perf.json` du code.
+
 > Aucun store ne passe live sans dérouler cette checklist **dans l'ordre**. Un critère rate → NO-GO, on corrige, on repasse le gate. Le GO final appartient à Raji (après présentation screenshots + checklist).
 > Ordre = logique de confiance : un store halal mais moche ne convertit pas ; un store beau mais lent perd le trafic qu'il a gagné.
 

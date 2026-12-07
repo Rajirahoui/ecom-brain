@@ -182,6 +182,31 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 6. **Pages et politiques** : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Pages légales (gabarits FR)]]. Store sous mot de passe (6.9).
 6 bis. **Maquette calquée** (la consigne nomme le relevé `Niches/<niche>/teardown/<domaine>/<date>/`) : ses captures servent de références de mise en scène pour l'img2img, avec nos vraies photos comme produit. Avant chaque push du thème : `python3 _Scripts/maquette_store.py verifier-theme <dossier local du thème> --calque <relevé>`. Refus : un fichier de `teardown/` copié dans le thème, une référence à `teardown/`, une capture du concurrent (même octets), son nom ou son domaine. Un refus se corrige, il ne se contourne pas.
 7. **Fin** : une ligne « Aperçu : https://<boutique>.myshopify.com/?preview_theme_id=<id> » (le domaine myshopify, jamais le domaine public), les captures du rendu réel `apercu-ordinateur.webp` (1440) et `apercu-telephone.webp` (390) déposées dans `$CORTEX_RELAIS_SORTIE` (Cortex les montre sur la carte), et la liste de ce qu'il reste au SHIP GATE (`00_CERVEAU_MERE/05_SHIP GATE`).
+8. **Perf après le code** : sur le Chrome du relais (port 9444, session admin Shopify ouverte), mesurer l'aperçu puis une page `/products/<un handle>` de l'aperçu :
+   ```
+   npx -y lighthouse@12 "<aperçu>" --port=9444 --disable-storage-reset --only-categories=performance --output=json --output-path="$TMPDIR/cortex-perf-accueil.json" --quiet
+   npx -y lighthouse@12 "<aperçu produit>" --port=9444 --disable-storage-reset --only-categories=performance --output=json --output-path="$TMPDIR/cortex-perf-produit.json" --quiet
+   python3 _Scripts/maquette_store.py perf --accueil "$TMPDIR/cortex-perf-accueil.json" --produit "$TMPDIR/cortex-perf-produit.json" --apercu "<aperçu>" --sortie "$CORTEX_RELAIS_SORTIE/toile/perf.json"
+   ```
+   - Seuils : LCP 2,5 s au plus (accueil et produit), page produit 2 Mo au plus, zéro erreur console.
+   - L'aperçu s'ouvre sur la page de mot de passe : taper le mot de passe du store dans ce Chrome (carte de garde-fou), puis relancer les deux mesures. S'il y tombe encore, `perf.json` dit `a_mesurer` et la porte Perf reste « inconnu ».
+   - Ne rien corriger de ce que la mesure relève : Raji choisit dans Cortex.
+
+---
+
+## Mise en ligne (tâche Cortex)
+
+> Suivie par la tâche `mise_en_ligne` de Cortex, lancée depuis l'onglet Contrôles après SHIP GATE 5/5 et le GO écrit de Raji. Seul endroit où un thème se publie, où des produits passent `ACTIVE` et où le mot de passe tombe.
+
+Avant tout, sans rien écrire : `switch-shop` puis `get-shop-info` ; un store qui n'est pas celui de la niche (mapping dans `🗂️ DASHBOARD.md`) arrête tout. Trois gestes, dans cet ordre, chacun relu avant d'être fait (« Reprendre » ne refait rien de fait) :
+
+1. **Thème** : lire `theme(id: "gid://shopify/OnlineStoreTheme/<theme>") { role }`. `MAIN` : déjà fait. Sinon `theme_publish`, puis relire jusqu'à `MAIN`.
+2. **Produits** : lire `products(first: 250, query: "status:draft") { nodes { id title } }`, toutes les pages. Aucun : déjà fait. Sinon tous en `ACTIVE` en un seul appel `bulk-update-product-status` (une carte, qui les liste), puis relire jusqu'à zéro `DRAFT`.
+3. **Mot de passe** : lire `onlineStore { passwordProtection { enabled } }`. `false` : déjà fait. L'API Admin ne le retire pas : dans le Chrome du relais, ouvrir `https://admin.shopify.com/store/<handle>/online_store/preferences`, décocher la protection, enregistrer, relire jusqu'à `false`. Le garde-fou demande une carte pour toute action sur cette page.
+
+- Après le 3 seulement : `statut: live` et `live_depuis: <AAAA-MM-JJ>` dans le frontmatter de `Niches/<niche>/_index.md`. Rien d'autre dans le vault.
+- Un geste échoue ou une carte est refusée : s'arrêter, dire lequel, ne rien écrire dans le vault. Le store n'est pas public tant que le 3 n'est pas fait.
+- Livrable : une ligne par geste, « fait » ou « déjà fait ».
 
 ---
 
