@@ -134,8 +134,9 @@ class Chrome:
 
     def goto(self, url, wait=4.0):
         self.cmd("Page.enable")
-        self.cmd("Page.navigate", url=url)
+        r = self.cmd("Page.navigate", url=url)
         time.sleep(wait)
+        return r  # errorText si la page n'a pas pu être chargée
 
     def emulate(self, w, h, dpr=2, mobile=True):
         self.cmd("Emulation.setDeviceMetricsOverride", width=w, height=h,

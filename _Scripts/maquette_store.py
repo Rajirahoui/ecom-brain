@@ -710,11 +710,17 @@ def capturer_site(url: str, sortie: Path, port: int = PORT_RELAIS) -> int:
         return 4
     try:
         chrome.emulate(SITE_LARGEUR, SITE_HAUTEUR, dpr=1, mobile=False)
-        chrome.goto(propre, wait=1.0)
+        nav = chrome.goto(propre, wait=1.0) or {}
         _attendre_rendu(chrome)
         if est_mot_de_passe(chrome.js("location.pathname") or ""):
             print("Page de mot de passe : tape le mot de passe du store dans ce Chrome, puis relance.")
             return 3
+        # jamais l'image d'une page d'erreur : domaine introuvable, store fermé, réseau coupé
+        statut = chrome.js("performance.getEntriesByType('navigation')[0]?.responseStatus || 0") or 0
+        erreur = nav.get("errorText") or ("page d'erreur de Chrome" if chrome.js("location.protocol") == "chrome-error:" else f"HTTP {statut}" if statut >= 400 else None)
+        if erreur:
+            print(f"Site injoignable : {erreur}.")
+            return 6
         chrome.js(MASQUER_BANDEAU)
         for q in (80, 70, 60, 50):
             data = _webp(chrome, SITE_LARGEUR, SITE_HAUTEUR, q)

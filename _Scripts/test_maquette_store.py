@@ -538,6 +538,37 @@ def test_est_mot_de_passe():
     assert not m.est_mot_de_passe("/") and not m.est_mot_de_passe("/products/password")
 
 
+class _FauxOnglet:
+    """Un onglet du Chrome du relais, sans réseau : ce que rend la navigation, puis la page qu'il affiche."""
+    def __init__(self, nav, protocole="https:", statut=200):
+        self.nav, self.lu, self.ferme = nav, {"location.protocol": protocole, "location.pathname": "/", "performance.getEntriesByType('navigation')[0]?.responseStatus || 0": statut}, False
+    def emulate(self, *a, **k): pass
+    def goto(self, url, wait=0): return self.nav
+    def js(self, expr): return self.lu.get(expr, 10)
+    def close(self): self.ferme = True
+
+
+def test_capturer_site_page_d_erreur():
+    import contextlib, io
+    import cdp_headless
+    vrai = cdp_headless.Chrome.attacher
+    try:
+        for onglet, raison in [
+            (_FauxOnglet({"errorText": "net::ERR_NAME_NOT_RESOLVED"}, "chrome-error:"), "net::ERR_NAME_NOT_RESOLVED"),
+            (_FauxOnglet({}, "chrome-error:"), "page d'erreur de Chrome"),
+            (_FauxOnglet({}, statut=402), "HTTP 402"),
+        ]:
+            cdp_headless.Chrome.attacher = classmethod(lambda cls, port, o=onglet: o)
+            with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()) as sortie_texte:
+                sortie = Path(d) / "site.webp"
+                sortie.write_bytes(b"vieux")
+                code = m.capturer_site("https://x.com/", sortie, 1)
+            assert code == 6 and f"Site injoignable : {raison}." in sortie_texte.getvalue(), (code, sortie_texte.getvalue())
+            assert not sortie.exists() and onglet.ferme
+    finally:
+        cdp_headless.Chrome.attacher = vrai
+
+
 def test_capturer_site_sans_chrome():
     with tempfile.TemporaryDirectory() as d:
         sortie = Path(d) / "site.webp"
