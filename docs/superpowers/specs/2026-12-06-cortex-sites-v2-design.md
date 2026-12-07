@@ -333,6 +333,28 @@ Route `/sites/voir?niche=&source=`. Sources :
   - l'ancien thème est gardé, « Remettre l'ancien » le republie (carte aussi) ;
   - Shopify limite à 20 thèmes : la retouche refuse de démarrer à 19 et le dit.
 
+### 9. Image du site (lot 6, ajouté le 07/12)
+
+**Pourquoi.** Sur Mes sites, la carte d'une niche dont le store existe reste vide tant qu'aucune maquette n'est dans l'atelier (Calinuage, Douce Veillée le 07/12). Raji veut reconnaître chaque site d'un coup d'œil : le haut de sa page d'accueil.
+
+**Approches pesées le 07/12, choix de Raji : la capture par le Mac.**
+- **Capture par le Chrome du relais (retenue).** C'est une vraie image de l'en-tête, mot de passe compris, grâce à la session admin du Chrome du relais. Coût : une courte tâche Claude Code par prise, Mac en ligne.
+- **Image lue sur l'accueil public (écartée).** Calinuage n'a aucune image de partage et sa première image est une photo produit. Douce Veillée, sous mot de passe, resterait vide.
+- **Le store dans un cadre (impossible).** Shopify envoie `frame-ancestors 'none'` et `X-Frame-Options: DENY` (relevé le 07/12).
+- **Chrome sans tête sur le serveur (écartée).** Il ne passe pas le mot de passe et alourdit les fonctions.
+
+**Le design.**
+- **L'image** : le haut de l'accueil vu sur ordinateur, 1440 × 900, webp de 1 Mo au plus. Le bandeau de cookies Shopify est masqué, jamais accepté : Clarity ne compte pas Raji.
+- **Qui la prend** : un nouveau métier relais `capture_site`, une tâche dans son propre fil comme les boutiques Meta. Claude Code lance `maquette_store.py capturer-site` dans le Chrome du relais et dépose `site.webp` dans la toile de la tâche. Sur la page de mot de passe, il tape le mot de passe du store dans ce Chrome et relance une fois.
+- **Quand** : au bouton de la carte, et à la fin de `publier_theme` et de `mise_en_ligne`, avec la même commande. Une prise ratée ne défait pas la publication.
+- **La carte** : image du site s'il y en a une, sinon vignette de la maquette, sinon vide.
+  - Sous l'image : « Image du JJ/MM » et « Reprendre l'image ».
+  - Store relié sans image : « Prendre l'image du site » dans le cadre.
+  - Prise en cours : « Claude Code prend l'image du site. »
+  - Dernière prise arrêtée : « La dernière prise de l'image s'est arrêtée. » et « Reprendre l'image ». L'image d'avant reste, avec sa date.
+  - Sans store : rien ne change.
+- **Stockage** : `site.webp` dans la toile de la tâche (bucket `cortex-maquettes`), servi par la route à jeton des vignettes. Aucune migration.
+
 ## Données
 
 Migration unique par lot, jamais en même temps qu'une autre (mémoire « db push »).
@@ -363,6 +385,7 @@ Une ligne par changement, dans la forme de `corrections.ts` :
 3. **Calquer et À aller voir** : relevé par section, avis écartés, sources Veille, Google et Meta.
 4. **Contrôles et mise en ligne** : `controles.json`, `maquette_store.py controler`, onglet, voyants sur la liste, PageSpeed, tâche `mise_en_ligne`.
 5. **En ligne** : ShopifyQL par page, Clarity (Réglages, stockage, consentement), Cortex propose, retouche sur thème dupliqué.
+6. **Image du site** (ajouté le 07/12) : métier `capture_site`, `capturer-site` dans le vault, image sur la carte de Mes sites, prise reprise à la fin des publications. Aucune migration.
 
 Chaque lot :
 - passe en production seul ;
