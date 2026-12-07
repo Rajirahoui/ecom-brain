@@ -122,6 +122,14 @@
       <button type="submit" class="btn" data-cl="ajouter" style="flex: 1; background: #3D6A8E; color: #ffffff" {% unless v.available %}disabled{% endunless %}>{% if v.available %}Ajouter au panier{% else %}Épuisé{% endif %}</button>
     </form>
 
+    {%- unless brode -%}
+      {%- comment -%} Raji, 07/12 : le délai sous le bouton, là où il freine l'achat. Brodé exclu : la broderie ne part pas sous 48 h. {%- endcomment -%}
+      <div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid #E3DDD2; border-radius: 18px; background: #ffffff; font-size: 14px; line-height: 1.5; color: #273444">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg>
+        <p style="margin: 0"><strong>Expédiée sous 24 à 48 h.</strong><br>Livraison offerte, avec numéro de suivi envoyé dès l'expédition.{% if settings.delai_livraison != blank %}<br>Délai de livraison estimé pour ce modèle : {{ settings.delai_livraison | escape }}.{% endif %}</p>
+      </div>
+    {%- endunless -%}
+
     {% render 'cl-avis-vedette', produit: product %}
 
     {%- comment -%} Les trois réassurances sur une rangée (03/11) : icône au-dessus du mot, le délai en sous-ligne. {%- endcomment -%}

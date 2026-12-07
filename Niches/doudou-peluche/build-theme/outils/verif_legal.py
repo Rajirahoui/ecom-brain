@@ -18,7 +18,7 @@ from delai_retour import JOURS, ecarts  # noqa: E402
 
 BASE = "https://calinuage.com"
 EMAIL = "contact@calinuage.com"
-DELAIS = ["1 à 3 jours ouvrés", "3 à 17 jours ouvrés", "4 à 20 jours ouvrés"]
+DELAIS = ["1 à 2 jours ouvrés", "5 à 8 jours ouvrés", "6 à 10 jours ouvrés"]
 # À 14 jours seul le délai légal s'affiche ; à 30, l'extension commerciale doit être écrite.
 RETOUR_ATTENDU = "trente (30) jours" if JOURS == 30 else "quatorze (14) jours"
 

@@ -150,8 +150,12 @@ def test_textes_sans_trace_chateliers():
 def test_textes_portent_les_valeurs_de_raji():
     t = legal.textes()
     for cle in ["SHIPPING_POLICY", "livraison"]:
-        for d in ["1 à 3 jours ouvrés", "3 à 17 jours ouvrés", "4 à 20 jours ouvrés"]:
+        for d in ["1 à 2 jours ouvrés", "5 à 8 jours ouvrés", "6 à 10 jours ouvrés"]:
             assert d in t[cle], (cle, d)
+    # Délai de Raji (07/12) : aucune trace de l'ancien délai hérité de Chateliers, CGU comprises.
+    for cle in ["SHIPPING_POLICY", "livraison", "cgu", "TERMS_OF_SERVICE"]:
+        for vieux in ["1 à 3 jours", "3 à 17 jours", "4 à 20 jours", "au plus tard 3 jours"]:
+            assert vieux not in t[cle], (cle, vieux)
     for cle in ["REFUND_POLICY", "retours"]:
         assert "L221-28" in t[cle], cle
     assert "L221-28" in t["TERMS_OF_SERVICE"]

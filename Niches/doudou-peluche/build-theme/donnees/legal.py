@@ -51,6 +51,12 @@ PREPARATION = [(
     "<p>Nos peluches sont préparées à la commande : votre peluche est commandée auprès de notre fournisseur partenaire"),
     ("au moment de votre achat, puis expédié directement.", "au moment de votre achat, puis expédiée directement.")]
 
+# Délai réel donné par Raji le 07/12, compté depuis la commande : expédiée sous 24 à 48 h, livrée en 6 à 10 jours ouvrés.
+# Mêmes chaînes sur la fiche (réglage delai_livraison du thème) et dans Merchant Center : site et compte doivent concorder.
+DELAIS = [("1 à 3 jours ouvrés", "1 à 2 jours ouvrés"), ("3 à 17 jours ouvrés", "5 à 8 jours ouvrés"),
+          ("4 à 20 jours ouvrés", "6 à 10 jours ouvrés")]
+DELAI_CGU = [("au plus tard 3 jours ouvrés", "au plus tard 2 jours ouvrés")]
+
 # Pas de Track123 sur Calinuage (/apps/track123 rend 404) : le suivi passe par l'e-mail d'expédition et l'espace client.
 BOUTON_SUIVI = ('<a href="/apps/track123" style="display:inline-block;background:#B4532A;color:#FDFBF7;padding:14px 24px;'
                 'border-radius:12px;font-weight:700;text-decoration:none;">Suivre ma commande</a>')
@@ -113,10 +119,10 @@ def textes():
                                       PRODUITS + L221_28_CGV + (SANS_EXTENSION_CGV if JOURS == 14 else [])),
         "REFUND_POLICY": remplacer(_global(pol["REFUND_POLICY"]),
                                    L221_28_RETOURS + (SANS_EXTENSION_RETOURS if JOURS == 14 else [])),
-        "SHIPPING_POLICY": remplacer(_global(pol["SHIPPING_POLICY"]), PREPARATION),
+        "SHIPPING_POLICY": remplacer(_global(pol["SHIPPING_POLICY"]), PREPARATION + DELAIS),
         "PRIVACY_POLICY": remplacer(src["calinuage_privacy"], PRIVACY),
-        "cgu": _global(pg["cgu"]),
-        "livraison": remplacer(_global(pg["livraison"]), PREPARATION + SUIVI_LIVRAISON),
+        "cgu": remplacer(_global(pg["cgu"]), DELAI_CGU),
+        "livraison": remplacer(_global(pg["livraison"]), PREPARATION + DELAIS + SUIVI_LIVRAISON),
         "suivi-de-commande": remplacer(_global(pg["suivi-de-commande"]), SUIVI_PAGE),
         "plan-du-site": "",
     }
