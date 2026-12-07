@@ -5,9 +5,9 @@ cerveau: ETUDES
 matiere: logiciel-d-edition
 etablissement: HELMo — Campus Guillemins, 1re Marketing
 prof: Charline Dejace et Michel Vanderheyden
-examen: ⚠️ non daté — modalités non données · exercice de synthèse Word (2 h, /100) reçu le 2026-11-23
+examen: ⚠️ non daté · « exactement un truc comme » BELNATURA, même examen pour tous les groupes, 1 h (dit en classe le 2026-12-07 ; consignes écrites 2 h ⚠️) · police, interligne, couleur sans importance ; les fonctions demandées comptent
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-07
 tags: [etudes, logiciel-d-edition]
 ---
 
@@ -39,6 +39,15 @@ Le cours est pratique : savoir faire chaque manipulation dans Word.
 
 **Examen (annoncé par Raji le 2026-11-23)** : on reçoit un texte brut du type BELNATURA et il faut reproduire **le même document que le corrigé, le plus vite possible**. Corrigé de référence : `raw/cours/logiciel-d-edition/2026-11-23-exercice-synthese-belnatura-corrige-style-classique.pdf`. ⚠️ date non donnée.
 
+**Dit en classe le 2026-12-07** (transcription : `raw/cours/logiciel-d-edition/2026-12-07-transcription-prof-examen-belnatura.md`) :
+- BELNATURA « c'est ton exemple d'examen, t'auras exactement un truc comme ça » ; tous les groupes auront le même examen.
+- « Une heure pour le faire ». ⚠️ les consignes écrites disent 2 h.
+- Pas la même police, pas le même interligne, une autre couleur : « on s'en fout ».
+- Ce qui compte : avoir utilisé les fonctions demandées. Citées : justifier le texte (« première chose à faire »), encadrement / bordure, WordArt (« un Word » dans la transcription), note de bas de page.
+- L'image entre les textes ou à droite : pas de problème.
+- ⚠️ « Vous avez une mordure de page » : sans doute « bordure de page », contexte non clair.
+- ⚠️ « l'examen devront le passer en juin » : phrase coupée, sens non clair (seconde session ?).
+
 Insistances du syllabus (triangles d'avertissement) :
 - toujours commencer par les **marges**, puis l'**en-tête**, le **pied de page** et la **pagination**, pour ne pas devoir recommencer dans chaque section (ch. 02) ;
 - l'habillage concerne **tous** les objets : image, WordArt, forme, zone de texte (ch. 03) ;
@@ -50,6 +59,12 @@ Insistances du syllabus (triangles d'avertissement) :
 | Date | Travail | Fichiers | Statut |
 |---|---|---|---|
 | 2026-11-23 | **Exercice de synthèse Word « BELNATURA »** (2 h, individuel, /100). Transformer le texte brut en dossier professionnel + publipostage. 5 parties : mise en page et styles (20), texte et paragraphes (20), objets, tabulations et tableau (30), publipostage (20), vérifications finales (10). À remettre : 3 fichiers (dossier, lettre type, lettres fusionnées). | consignes : `raw/cours/logiciel-d-edition/2026-11-23-exercice-synthese-belnatura-consignes.pdf` (+ `.docx`) · texte brut : `raw/cours/logiciel-d-edition/2026-11-23-exercice-synthese-belnatura-texte-brut.docx` (+ `.pdf`) | Raji le fait lui-même ; Claude explique chaque étape à la demande · corrigé reçu le 2026-11-23 (`…-corrige-style-classique.pdf`) · écarts corrigé / consignes : pas de lettrine, note de bas de page après « consommateurs. », bloc « Lettre type » retiré du dossier, ajouts « ÉDITION 2027 \| LIÈGE », photo en page de garde, « Prix TVAC (€) » · ⚠️ date et lieu de remise non connus |
+| 2026-12-07 | **BELNATURA refait dans Word** (modèle à comparer) + fiche d'entraînement pas à pas pour 1 h, avec grille d'auto-correction /100. Reproduit **le corrigé** « style classique », pas les consignes (demande de Raji le 2026-12-07) : rendu proche, police et espaces approximatifs acceptés. | modèle : `travaux/belnatura/` (dossier .docx + .pdf, lettre type, liste des destinataires, lettres fusionnées) · fiche : [[06_ETUDES/logiciel-d-edition/travaux/2026-12-07-belnatura-pas-a-pas]] | livré · Raji s'entraîne seul, chrono 1 h |
+
+## Révision d'examen : où on en est
+
+- 2026-12-07 : modèle BELNATURA et fiche pas à pas livrés. Pas encore d'essai chronométré de Raji.
+- Prochaine étape : Raji refait l'exercice en 1 h sans la fiche, coche la grille (§ 5 de la fiche), on note ici le score et les ratés.
 
 ## Points faibles
 

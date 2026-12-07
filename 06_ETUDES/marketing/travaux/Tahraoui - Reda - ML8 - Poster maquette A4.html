@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Poster Marketing Lab : bille rechargeable Unilever (maquette A4)</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; height: 297mm; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 6.5pt;
+    line-height: 1.19;
+    color: #2A211C;
+    background: #F5EFE6;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 5.5mm 6.5mm 4.5mm;
+    display: flex;
+    flex-direction: column;
+    gap: 1.35mm;
+    overflow: hidden;
+  }
+
+  header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 43mm;
+    gap: 4.5mm;
+    align-items: stretch;
+    border-top: 2mm solid #A0441F;
+    border-bottom: .65mm solid #2A211C;
+    padding: 2.4mm 0 2.1mm;
+  }
+  header .q {
+    max-width: 148mm;
+    font-size: 24pt;
+    font-weight: 850;
+    line-height: .89;
+    letter-spacing: -1.15pt;
+  }
+  header .sub {
+    max-width: 148mm;
+    margin-top: 1.6mm;
+    font-size: 6.5pt;
+    line-height: 1.18;
+    color: #6D5E54;
+  }
+  .legend {
+    border-left: .55mm solid #2A211C;
+    padding-left: 2.5mm;
+    display: grid;
+    grid-template-columns: 12mm 1fr;
+    gap: .55mm 1.7mm;
+    align-content: end;
+  }
+  .bottle-sketch {
+    grid-row: 1 / 4;
+    align-self: end;
+    width: 12mm;
+    height: 23mm;
+  }
+  .legend > div { display: grid; grid-template-columns: 12mm 1fr; align-items: baseline; }
+
+  .t {
+    display: inline;
+    margin-left: .8mm;
+    font-size: 6.5pt;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .t::before { display: inline; margin-right: .45mm; font-weight: 900; }
+  .pour { color: #3E6B3A; }
+  .pour::before { content: "+"; }
+  .contre { color: #A0441F; }
+  .contre::before { content: "−"; }
+  .comment { color: #2F5470; }
+  .comment::before { content: "›"; }
+  .legend .t { margin-left: 0; }
+
+  .block {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: .72mm;
+    border-top: .8mm solid #2A211C;
+    padding-top: .9mm;
+  }
+  .block h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 1.2mm;
+    min-height: 3.8mm;
+    font-size: 8.5pt;
+    line-height: 1;
+    font-weight: 850;
+    letter-spacing: -.12pt;
+  }
+  .block h2 .n {
+    flex: none;
+    color: #A0441F;
+    font-size: 13pt;
+    line-height: .68;
+    font-weight: 850;
+    letter-spacing: -.5pt;
+  }
+  .block h2 small { font-size: 6.5pt; font-weight: 500; color: #6D5E54; }
+  .so {
+    margin-top: auto;
+    border-top: .55mm solid #A0441F;
+    padding-top: .65mm;
+    font-weight: 500;
+  }
+  .so b { color: #A0441F; }
+  .src { color: #6D5E54; font-size: 5.9pt; }
+  .gap { color: #A0441F; font-weight: 800; font-size: 5.9pt; }
+  ul { list-style: none; display: flex; flex-direction: column; gap: .42mm; }
+  li { position: relative; padding-left: 2mm; }
+  li::before { content: "▪"; position: absolute; left: 0; color: #A0441F; }
+
+  .page > .block { flex: none; }
+  .page > .block h2 { margin-bottom: .15mm; }
+  .kpis {
+    display: grid;
+    grid-template-columns: .92fr 1.1fr .82fr 1.16fr;
+    border-top: .28mm solid #6D5E54;
+    border-bottom: .28mm solid #6D5E54;
+  }
+  .kpi {
+    min-width: 0;
+    min-height: 17mm;
+    padding: 1.35mm 1.8mm 1.1mm;
+    border-left: .35mm solid #6D5E54;
+  }
+  .kpi:first-child { border-left: 0; padding-left: 0; }
+  .kpi:nth-child(4) {
+    background: #A0441F;
+    color: #F5EFE6;
+    border-left: 0;
+    padding-left: 2mm;
+  }
+  .kpi b {
+    display: block;
+    color: #A0441F;
+    font-size: 16.3pt;
+    line-height: .9;
+    font-weight: 850;
+    letter-spacing: -.65pt;
+    margin-bottom: .9mm;
+  }
+  .kpi:nth-child(4) b { color: #F5EFE6; font-size: 18.5pt; }
+  .kpi:nth-child(4) .t,
+  .kpi:nth-child(4) .src { color: #F5EFE6; }
+  .trends {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4mm 2mm;
+    line-height: 1.17;
+  }
+  .trends > span:first-child { flex-basis: 100%; }
+
+  .mid {
+    display: grid;
+    grid-template-columns: .94fr 1.13fr .93fr;
+    gap: 2.2mm;
+    flex: 1 1 auto;
+    min-height: 0;
+    border-top: .28mm solid #6D5E54;
+    padding-top: 1.15mm;
+  }
+  .col {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5mm;
+    min-width: 0;
+    min-height: 0;
+    border-left: .28mm solid #6D5E54;
+    padding-left: 2.2mm;
+  }
+  .col:first-child { border-left: 0; padding-left: 0; }
+
+  .mind { display: grid; grid-template-columns: 1fr 1fr; gap: .8mm 1.25mm; }
+  .mind > div { padding-top: .55mm; border-top: .25mm solid #B9AA9E; }
+  .mind .need {
+    grid-column: 1 / 3;
+    border-top: .75mm solid #A0441F;
+    color: #A0441F;
+    font-weight: 700;
+    padding-top: .7mm;
+  }
+  .mind .need b, .mind .box b {
+    display: block;
+    color: #2A211C;
+    font-size: 6.5pt;
+    font-weight: 850;
+  }
+  .mind .gen { grid-column: 1 / 3; font-weight: 500; }
+  .mind .main { border-top-color: #3E6B3A; border-top-width: .75mm; }
+  .mind .comp { grid-column: 1 / 3; }
+
+  .tree { display: flex; flex-direction: column; border-top: .25mm solid #B9AA9E; }
+  .tree .r {
+    display: grid;
+    grid-template-columns: 14.5mm 1fr;
+    gap: 1mm;
+    align-items: baseline;
+    border-bottom: .2mm solid #C8B9AE;
+    padding: .38mm 0;
+  }
+  .tree .r > span:first-child { color: #A0441F; font-weight: 850; }
+  .tree .opts { display: flex; flex-wrap: wrap; gap: .25mm 1mm; }
+  .tree .o::after { content: " /"; color: #927E70; }
+  .tree .o:last-child::after { content: ""; }
+  .tree .r:nth-child(3) {
+    border-top: .7mm solid #3E6B3A;
+    border-bottom: .7mm solid #3E6B3A;
+    margin: .35mm 0;
+    padding: .7mm 0;
+  }
+  .tree .o.vide { color: #3E6B3A; font-weight: 850; }
+  .draft { color: #A0441F; font-size: 6.5pt; font-weight: 800; }
+
+  .offre-top {
+    display: grid;
+    grid-template-columns: 20mm 1fr;
+    gap: 2mm;
+    align-items: center;
+  }
+  .pie-legend div { display: flex; align-items: center; gap: .8mm; line-height: 1.12; }
+  .sw { width: 2mm; height: 2mm; flex: none; }
+  .h3 { font-weight: 850; color: #A0441F; font-size: 6.5pt; }
+  .bars { display: flex; flex-direction: column; gap: .3mm; margin-top: .4mm; }
+  .bar { display: grid; grid-template-columns: 15.5mm 1fr 3mm; gap: .7mm; align-items: center; }
+  .bar i { display: block; height: 1.35mm; background: #8E7C70; }
+  .bar.u i { background: #A0441F; }
+  .prices {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr .92fr;
+    border-top: .28mm solid #6D5E54;
+    border-bottom: .28mm solid #6D5E54;
+  }
+  .price { padding: .7mm .9mm; border-left: .28mm solid #6D5E54; }
+  .price:first-child { border-left: 0; padding-left: 0; }
+  .price:last-child { padding-right: 0; }
+  .price b { display: block; color: #A0441F; font-size: 8.2pt; line-height: 1; margin-bottom: .35mm; }
+
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: .48mm .15mm; vertical-align: top; border-bottom: .2mm solid #C8B9AE; }
+  td:first-child { width: 13mm; color: #A0441F; font-weight: 850; padding-right: 1mm; }
+  .pestel td:first-child { width: 7mm; color: #2F5470; text-align: left; }
+  .pestel .gap { color: #A0441F; font-weight: 800; }
+
+  .bottom {
+    display: grid;
+    grid-template-columns: 1.57fr 1fr;
+    gap: 2.2mm;
+    flex: none;
+  }
+  .swot { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: .28mm solid #6D5E54; }
+  .swot > div { padding: .8mm 1.4mm 0 0; }
+  .swot > div + div { border-left: .28mm solid #6D5E54; padding-left: 1.6mm; padding-right: 0; }
+  .swot h4 { margin-bottom: .55mm; font-size: 7.2pt; font-weight: 850; }
+  .swot .o h4 { color: #3E6B3A; }
+  .swot .m h4 { color: #A0441F; }
+  .swot ol { padding-left: 3mm; display: flex; flex-direction: column; gap: .32mm; }
+  .swot li { padding-left: 0; }
+  .swot li::before { display: none; }
+  .swot li em { color: #6D5E54; font-style: normal; }
+  .cross {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .35mm 2.3mm;
+    border-top: .7mm solid #2A211C;
+    margin-top: .65mm;
+    padding-top: .65mm;
+  }
+  .cross div b { color: #A0441F; }
+
+  .verdict {
+    background: #A0441F;
+    color: #F5EFE6;
+    padding: 2.1mm 2.6mm 1.9mm;
+    display: flex;
+    flex-direction: column;
+    gap: 1mm;
+  }
+  .verdict .big {
+    font-size: 15pt;
+    line-height: .93;
+    font-weight: 850;
+    letter-spacing: -.45pt;
+    border-bottom: .3mm solid #F5EFE6;
+    padding-bottom: 1.35mm;
+  }
+  .verdict b.l { display: block; color: #F5EFE6; font-size: 6.5pt; font-weight: 850; }
+  .verdict .follow { margin-top: auto; border-top: .3mm solid #F5EFE6; padding-top: .65mm; font-weight: 850; }
+
+  footer {
+    flex: none;
+    border-top: .4mm solid #2A211C;
+    padding-top: .65mm;
+    color: #6D5E54;
+    font-size: 5.9pt;
+    line-height: 1.12;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <div class="q">Une bille rechargeable Unilever a-t-elle du potentiel en Belgique ?</div>
+      <div class="sub">Marketing Lab · Équipe «&nbsp;recherche et veille marketing&nbsp;» d'Unilever · Analyse de l'environnement externe · Groupe TP … · Décembre&nbsp;2026</div>
+    </div>
+    <div class="legend">
+      <svg class="bottle-sketch" viewBox="0 0 48 92" aria-hidden="true">
+        <g fill="none" stroke="#2A211C" stroke-width="2">
+          <path d="M9 33h20v7c4 3 6 8 6 14v27H3V54c0-6 2-11 6-14z"/>
+          <path d="M12 25h14v8H12z"/>
+          <circle cx="19" cy="18" r="7"/>
+          <path d="M38 52h8v29h-8zM36 49h12v4H36z"/>
+          <path d="M9 62h20" stroke="#A0441F" stroke-width="3"/>
+        </g>
+      </svg>
+      <div><span class="t pour">pour</span><span>pousse à lancer</span></div>
+      <div><span class="t contre">contre</span><span>montre un risque</span></div>
+      <div><span class="t comment">comment</span><span>dit comment faire</span></div>
+    </div>
+  </header>
+
+  <section class="block">
+    <h2><span class="n">1</span>Indicateurs et tendances</h2>
+    <div class="kpis">
+      <div class="kpi"><b>123&nbsp;M€</b>marché du déodorant, +1,7&nbsp;%/an <span class="t contre">contre</span> <span class="src">Statista</span></div>
+      <div class="kpi hl"><b>17&nbsp;M€ · +4&nbsp;%</b>la bille, plus vite que le marché <span class="t pour">pour</span> <span class="src">Passport</span></div>
+      <div class="kpi"><b>+7&nbsp;%</b>prix en supermarché, en un an <span class="t comment">comment</span> <span class="src">Test-Achats</span></div>
+      <div class="kpi hl"><b>0 sur 26</b>billes rechargeables en rayon <span class="t pour">pour</span> <span class="src">relevés Aldi, Delhaize, 23/11/2026</span></div>
+    </div>
+    <div class="trends"><span><b>Évolution&nbsp;:</b> 2023 volumes stables malgré l'inflation · 2024 hausse en valeur <span class="src">(Euromonitor)</span> · 2025 bille +4&nbsp;% <span class="src">(Passport)</span>.</span> <b>Tendances&nbsp;:</b>
+      <span>Sans aluminium <span class="t comment">comment</span> <span class="src">(emballages Lacura, Sanex)</span></span>
+      <span>Moins de jetable&nbsp;: solide +16&nbsp;% (France) <span class="t pour">pour</span><span class="t contre">contre</span> <span class="src">(LSA, 2025)</span> <span class="gap">source à vérifier</span></span>
+      <span>Pharmacie en hausse <span class="t pour">pour</span> <span class="src">(Team France Export)</span></span>
+      <span>Pression des prix et des marques de distributeur <span class="t contre">contre</span> <span class="src">(Passport)</span></span>
+      <span>Bio certifié −13,1&nbsp;% (France) <span class="t comment">comment</span> <span class="src">(Plan Bio, 2025)</span></span>
+    </div>
+    <div class="so"><b>Pour notre bille&nbsp;:</b> un petit segment qui grandit, des tendances favorables si le prix suit.</div>
+  </section>
+
+  <div class="mid">
+    <div class="col">
+      <section class="block">
+        <h2><span class="n">2</span>Le marché défini par le besoin</h2>
+        <div class="mind">
+          <div class="need"><b>Besoin</b>«&nbsp;Ne pas sentir la transpiration sous les aisselles, toute la journée, pour se sentir propre, être à l'aise avec les autres et garder confiance en soi.&nbsp;» <span class="src" style="color:inherit;opacity:.75">(fiche besoin)</span></div>
+          <div class="gen"><b>Marché générique&nbsp;:</b> la lutte contre les odeurs de transpiration des aisselles</div>
+          <div class="box main"><b>Marché principal</b>le déodorant à bille<br><b style="margin-top:.6mm">Segment étudié</b>la bille rechargeable</div>
+          <div class="box"><b>Substituts proches</b>spray (78&nbsp;% <span class="src">Passport</span>), stick, crème, pierre d'alun, solide <span class="t contre">contre</span></div>
+          <div class="box"><b>Substituts éloignés</b>lingettes, déodorant pour tout le corps, parfum</div>
+          <div class="box"><b>Complémentaires</b>obligatoire&nbsp;: la recharge <span class="t comment">comment</span><br>non obligatoires&nbsp;: gel douche, rasoir</div>
+        </div>
+        <div><b>Définition&nbsp;:</b> produit cosmétique (Règlement (CE) n° 1223/2009). Le déodorant masque l'odeur, l'anti-transpirant réduit la sueur <span class="src">(Das, Manuel MSD, 2024)</span>.</div>
+        <div class="so"><b>Pour notre bille&nbsp;:</b> même besoin que le spray, il faut aussi convaincre ses clients.</div>
+      </section>
+
+      <section class="block" style="flex:1">
+        <h2><span class="n">3</span>Structure de l'offre</h2>
+        <div class="draft">Version provisoire&nbsp;: à remplacer par notre schéma.</div>
+        <div class="src">Critères lus sur les emballages (Aldi, delhaize.be, 23/11/2026)</div>
+        <div class="tree">
+          <div class="r"><span>Sexe</span><span class="opts"><span class="o">femme</span><span class="o">homme</span><span class="o">mixte</span></span></div>
+          <div class="r"><span>Forme</span><span class="opts"><span class="o">spray</span><span class="o">bille</span><span class="o">stick</span><span class="o">crème</span></span></div>
+          <div class="r"><span>Recharge</span><span class="opts"><span class="o">jetable</span><span class="o vide">rechargeable&nbsp;: aucune offre</span></span></div>
+          <div class="r"><span>Action</span><span class="opts"><span class="o">anti-transpirant</span><span class="o">déodorant</span></span></div>
+          <div class="r"><span>Aluminium</span><span class="opts"><span class="o">avec</span><span class="o">0&nbsp;%</span></span></div>
+          <div class="r"><span>Alcool</span><span class="opts"><span class="o">avec</span><span class="o">0&nbsp;%</span></span></div>
+          <div class="r"><span>Peau</span><span class="opts"><span class="o">normale</span><span class="o">sensible</span></span></div>
+          <div class="r"><span>Durée</span><span class="opts"><span class="o">24&nbsp;h</span><span class="o">48&nbsp;h</span><span class="o">72&nbsp;h</span></span></div>
+          <div class="r"><span>Parfum</span><span class="opts"><span class="o">frais</span><span class="o">floral, fruité</span><span class="o">boisé</span><span class="o">sans</span></span></div>
+          <div class="r"><span>Contenance</span><span class="opts"><span class="o">50&nbsp;ml</span><span class="o">150&nbsp;ml</span><span class="o">200&nbsp;ml</span></span></div>
+        </div>
+        <div class="so"><b>Pour notre bille&nbsp;:</b> la case «&nbsp;rechargeable&nbsp;» est vide.</div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="block">
+        <h2><span class="n">4</span>Offre et concurrence</h2>
+        <div class="offre-top">
+          <svg viewBox="0 0 42 42" width="19mm" height="19mm" aria-label="Parts de marché">
+            <circle cx="21" cy="21" r="15.915" fill="none" stroke="#A0441F" stroke-width="8" stroke-dasharray="34 66" stroke-dashoffset="25"/>
+            <circle cx="21" cy="21" r="15.915" fill="none" stroke="#2F5470" stroke-width="8" stroke-dasharray="16 84" stroke-dashoffset="-9"/>
+            <circle cx="21" cy="21" r="15.915" fill="none" stroke="#3E6B3A" stroke-width="8" stroke-dasharray="8 92" stroke-dashoffset="-25"/>
+            <circle cx="21" cy="21" r="15.915" fill="none" stroke="#9C8A7B" stroke-width="8" stroke-dasharray="8 92" stroke-dashoffset="-33"/>
+            <circle cx="21" cy="21" r="15.915" fill="none" stroke="#D7C9BD" stroke-width="8" stroke-dasharray="34 66" stroke-dashoffset="-41"/>
+          </svg>
+          <div class="pie-legend">
+            <div class="h3">Parts de marché en valeur, 2025</div>
+            <div><span class="sw" style="background:#A0441F"></span>Unilever 34&nbsp;%</div>
+            <div><span class="sw" style="background:#2F5470"></span>Beiersdorf (Nivea) 16&nbsp;%</div>
+            <div><span class="sw" style="background:#3E6B3A"></span>Colgate (Sanex) 8&nbsp;%</div>
+            <div><span class="sw" style="background:#9C8A7B"></span>Henkel (Fa) 8&nbsp;%</div>
+            <div><span class="sw" style="background:#D7C9BD"></span>Autres, dont distributeurs 34&nbsp;%</div>
+            <div class="src">Passport, 2026</div>
+          </div>
+        </div>
+        <div>
+          <div class="h3">Billes en rayon (Delhaize, 25 billes) <span class="t contre">contre</span></div>
+          <div class="bars">
+            <div class="bar"><span>Nivea</span><i style="width:100%"></i><span>8</span></div>
+            <div class="bar"><span>Sanex</span><i style="width:87.5%"></i><span>7</span></div>
+            <div class="bar u"><span>Unilever</span><i style="width:62.5%"></i><span>5</span></div>
+            <div class="bar"><span>Men Expert</span><i style="width:37.5%"></i><span>3</span></div>
+            <div class="bar"><span>Fa, Borotalco</span><i style="width:12.5%"></i><span>1</span></div>
+          </div>
+        </div>
+        <div class="prices">
+          <div class="price"><b>4,70&nbsp;€</b>prix moyen, bille de marque <span class="t comment">comment</span></div>
+          <div class="price"><b>3,15-6,05&nbsp;€</b>fourchette des marques</div>
+          <div class="price low"><b>1,19&nbsp;€</b>bille Aldi, indice 32,6 (Dove = 100) <span class="t contre">contre</span></div>
+        </div>
+        <div><b>Un bénéfice par marque&nbsp;:</b> soin (Dove), anti-taches (Nivea), naturel (Sanex), prix (Aldi). La recharge&nbsp;: personne <span class="t pour">pour</span></div>
+        <div class="src">Rayon, prix, indice, bénéfices&nbsp;: relevés Aldi et delhaize.be, 23/11/2026</div>
+        <div><b>Nolla</b> (belge)&nbsp;: 200 000 déodorants sans plastique par an <span class="t pour">pour</span> <span class="src">DH, 2026</span></div>
+        <div class="so"><b>Pour notre bille&nbsp;:</b> arriver vite, se différencier par la recharge, rester au prix des marques.</div>
+      </section>
+
+      <section class="block" style="flex:1">
+        <h2><span class="n">5</span>La demande</h2>
+        <table>
+          <tr><td>Qui</td><td>Femmes et hommes&nbsp;: 14 billes femme, 11 homme <span class="src">(delhaize.be)</span>. Cible&nbsp;: peaux sensibles, clients du naturel (gammes en rayon) <span class="t comment">comment</span></td></tr>
+          <tr><td>Quoi</td><td>48&nbsp;h, pas de traces, peau, sans aluminium, prix <span class="t comment">comment</span> <span class="src">(emballages relevés)</span></td></tr>
+          <tr><td>Pourquoi</td><td>Hygiène et regard des autres <span class="src">(fiche besoin)</span></td></tr>
+          <tr><td>Où</td><td>Supermarché, discount et Kruidvat <span class="src">(Passport)</span>, pharmacie <span class="src">(Team France Export)</span></td></tr>
+          <tr><td>Comment</td><td>Volumes stables malgré l'inflation <span class="src">(Euromonitor)</span> · paient plus pour mieux <span class="t pour">pour</span> <span class="src">(Passport)</span> · remplace le parfum si le budget baisse <span class="t pour">pour</span> <span class="src">(Euromonitor)</span></td></tr>
+          <tr><td>Combien</td><td>17&nbsp;M€ de billes par an <span class="src">(Passport)</span> · ≈ 11 $ par habitant et par an <span class="t comment">comment</span> <span class="src">(Statista, 2024)</span></td></tr>
+        </table>
+        <div class="so"><b>Pour notre bille&nbsp;:</b> une demande large et stable, prête à payer pour mieux, attentive au prix.</div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="block">
+        <h2><span class="n">6</span>Macro-environnement <small>PESTEL</small></h2>
+        <table class="pestel">
+          <tr><td>P L</td><td>Aluminium max 7,73&nbsp;% (bille), 3,24&nbsp;% (aérosol) dès 2027 <span class="t pour">pour</span> <span class="src">Règl. (UE) 2026/909</span></td></tr>
+          <tr><td>P L</td><td>Emballages (PPWR)&nbsp;: recyclables obligatoires en 2030 <span class="t pour">pour</span> <span class="src">Règl. (UE) 2025/40</span></td></tr>
+          <tr><td>E</td><td>Inflation 3,5&nbsp;% en 2026, pouvoir d'achat −0,4&nbsp;% <span class="t contre">contre</span> <span class="src">Bureau du Plan, IRES</span></td></tr>
+          <tr><td>E</td><td>56&nbsp;% des Belges comparent plus les prix, 53&nbsp;% cherchent les promos <span class="t contre">contre</span> <span class="src">YouGov</span></td></tr>
+          <tr><td>E</td><td>Pétrole cher = flacons et bouchons plus chers <span class="t pour">pour</span> <span class="src">RTBF</span></td></tr>
+          <tr><td>E</td><td>Dépenses des ménages&nbsp;: 313,9 puis 380,2&nbsp;Md€ en 2030 <span class="t pour">pour</span> <span class="src">Euromonitor</span></td></tr>
+          <tr><td>S</td><td>Méfiance envers l'aluminium, attrait du naturel <span class="t pour">pour</span> <span class="gap">source à ajouter</span></td></tr>
+          <tr><td>T</td><td>Recharges et emballages réutilisables <span class="t comment">comment</span> <span class="gap">source à trouver</span></td></tr>
+          <tr><td>É</td><td>Été pluvieux = ventes en baisse (France 2024&nbsp;: −5,4&nbsp;%) <span class="t contre">contre</span> <span class="gap">source à vérifier</span></td></tr>
+          <tr><td>D</td><td>11,7 millions d'habitants <span class="gap">source à ajouter (Statbel)</span></td></tr>
+        </table>
+        <div class="draft">Version provisoire&nbsp;: à remplacer par le PESTEL d'Arno.</div>
+        <div class="so"><b>Pour notre bille&nbsp;:</b> la loi pousse, le porte-monnaie freine.</div>
+      </section>
+
+      <section class="block">
+        <h2><span class="n">7</span>Distribution</h2>
+        <ul>
+          <li>Supermarchés 55&nbsp;% des ventes <span class="src">(Passport)</span> · 5 groupes ≈ 85&nbsp;% <span class="src">(La Libre)</span> <span class="t comment">comment</span></li>
+          <li>Discounters et Kruidvat en hausse <span class="t contre">contre</span> <span class="src">(Passport, La Libre)</span></li>
+          <li>Pharmacie&nbsp;: 224&nbsp;M€, +12,6&nbsp;% <span class="t pour">pour</span> <span class="src">(Team France Export, 2023)</span></li>
+        </ul>
+        <div class="so"><b>Pour notre bille&nbsp;:</b> supermarché, Kruidvat et pharmacie.</div>
+      </section>
+
+      <section class="block" style="flex:1">
+        <h2><span class="n">8</span>Influences publiques</h2>
+        <ul>
+          <li>Test-Achats publie les hausses de prix <span class="t contre">contre</span> <span class="src">(DH, 06/10/2026)</span></li>
+          <li>Des médecins s'inquiètent des déodorants pour tout le corps <span class="t comment">comment</span> <span class="src">(La Libre, 30/09/2026)</span></li>
+        </ul>
+        <div class="so"><b>Pour notre bille&nbsp;:</b> une formule douce et un prix lisible.</div>
+      </section>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <section class="block">
+      <h2><span class="n">9</span>Diagnostic <small>opportunités et menaces pour la bille rechargeable, et leurs croisements</small></h2>
+      <div class="swot">
+        <div class="o">
+          <h4>Opportunités</h4>
+          <ol>
+            <li>Aucune bille rechargeable <span class="src">(relevés 23/11)</span> <em>: le premier arrivé prend la place</em></li>
+            <li>Bille +4&nbsp;% contre +1,7&nbsp;% <span class="src">(Passport ; Statista)</span> <em>: le segment monte</em></li>
+            <li>Loi aluminium 2027 et emballages 2030 <span class="src">(Règl. 2026/909 ; 2025/40)</span> <em>: tout le monde doit changer</em></li>
+            <li>Les clients paient plus pour mieux <span class="src">(Passport)</span> <em>: prix au-dessus de la base</em></li>
+            <li>Le «&nbsp;sans plastique&nbsp;» se vend déjà, Nolla <span class="src">(DH, 2026)</span> <em>: demande réelle</em></li>
+          </ol>
+        </div>
+        <div class="m">
+          <h4>Menaces</h4>
+          <ol>
+            <li>Pouvoir d'achat en recul <span class="src">(IRES ; YouGov)</span> <em>: kit plus cher au départ</em></li>
+            <li>Bille Aldi à 1,19&nbsp;€ <span class="src">(relevé Aldi ; Passport)</span> <em>: pas de hard discount</em></li>
+            <li>Nivea et Sanex bien installés <span class="src">(delhaize.be)</span> <em>: ils peuvent copier</em></li>
+            <li>Stick plus rapide, spray à 78&nbsp;% <span class="src">(Passport)</span> <em>: la bille reste petite</em></li>
+            <li>Le bio certifié recule <span class="src">(Plan Bio, France)</span> <em>: l'écologie seule ne vend pas</em></li>
+          </ol>
+        </div>
+      </div>
+      <div class="cross">
+        <div><b>O1 × M1</b>&nbsp;: la recharge doit coûter moins qu'une bille jetable.</div>
+        <div><b>O3 × M4</b>&nbsp;: la loi frappe surtout le spray, ses clients peuvent passer à la bille.</div>
+        <div><b>O5 × M3</b>&nbsp;: Sanex a le naturel mais pas de recharge.</div>
+        <div><b>O4 × M5</b>&nbsp;: vendre l'efficacité et l'économie, l'écologie en plus.</div>
+      </div>
+    </section>
+
+    <section class="verdict">
+      <div class="big">Oui, elle a du potentiel. Nous recommandons un lancement test.</div>
+      <div><b class="l">Pourquoi oui</b>Place libre, segment qui grandit, loi qui oblige toutes les marques à changer.</div>
+      <div><b class="l">Pourquoi un test</b>La bille ne fait que 14,5&nbsp;% du marché (Passport&nbsp;: 17 sur 117&nbsp;M€), le pouvoir d'achat recule, la demande pour la recharge n'est pas encore mesurée.</div>
+      <div><b class="l">Le produit</b>Bille 50&nbsp;ml, flacon durable et recharges · version 0&nbsp;% aluminium pour peaux sensibles · 48&nbsp;h · femme et homme · recharge sous 4,70&nbsp;€ (prix moyen relevé) · supermarché, Kruidvat, pharmacie.</div>
+      <div class="follow">À suivre pendant le test&nbsp;: les ventes de recharges.</div>
+    </section>
+  </div>
+
+  <footer>
+    <b>Sources&nbsp;:</b> Euromonitor International (2026), Deodorants in Belgium, Passport · Statista, Deodorants Belgium · Test-Achats via La Dernière Heure / Belga (6 octobre 2026) · Règlement (UE) 2026/909 · Règlement (UE) 2025/40 (PPWR) · Bureau du Plan · IRES UCLouvain · YouGov (2026), Belgian Shopper Trends · RTBF (8 avril 2026) · La Libre Belgique (2026) · La Dernière Heure (11 août 2026, Nolla) · Team France Export · Règlement (CE) n° 1223/2009 · Das, S. (2024), Manuel MSD · Plan Bio (2025) · LSA (2025) · Relevés de prix Aldi (magasin) et Delhaize (e-shop), 23/11/2026.
+  </footer>
+</div>
+</body>
+</html>

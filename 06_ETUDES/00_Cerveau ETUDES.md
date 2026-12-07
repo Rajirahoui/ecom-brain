@@ -84,7 +84,7 @@ Une matière n'est **jamais** liée à une autre. Pas de wikilink croisé entre 
 | Actualité économique | `actualite-economique/` | 4 | écrit en janvier (⚠️ jour non donné) · rattrapage juin et août · dossier dette publique à rendre le mar. 03/11/2026 23:59 · calcul d'évolution d'une population sur base d'un article « très probable » | 2026-11-21 |
 | Mathématiques pour marketeurs | `mathematiques/` | 1 | écrit par partie (Q1, Q2) — ⚠️ dates non données | 2026-10-01 |
 | Recherche d'information (Technique d'apprentissage, Senterre) | `recherche-d-information/` | 2 | travail déposé sur la plateforme · bibliographie APA 7 parfaite = prérequis (sinon 1/20) · ⚠️ date non donnée | 2026-11-08 |
-| Logiciel d'édition (UE 13, Word — Dejace, Vanderheyden) | `logiciel-d-edition/` | 6 | ⚠️ non daté · exercice de synthèse Word BELNATURA (2 h, /100) reçu le 2026-11-23 | 2026-11-23 |
+| Logiciel d'édition (UE 13, Word — Dejace, Vanderheyden) | `logiciel-d-edition/` | 6 | ⚠️ non daté · « exactement » un exercice type BELNATURA, 1 h (prof, 07-12 ; consignes : 2 h ⚠️), même examen pour tous les groupes · police et couleur sans importance, les fonctions demandées comptent | 2026-12-07 |
 | Dynamique de groupe (UE Outils collaboratifs, Senterre) | `dynamique-de-groupe/` | 6 (slides archivées) | rapport réflexif « Moi dans le groupe » (Semaine digitale) à déposer le lun. 21/12/2026 minuit · −1,5 pt par absence | 2026-11-28 |
 | Portfolio | `portfolio/` | 1 | ⚠️ non daté · site web perso (journal de bord professionnel) présenté en fin d'année · rien avant janvier · 2e séance de travail en février 2027 · petite liste d'activités à préparer ⚠️ | 2026-11-30 |
 <!-- MATIERES:END -->
