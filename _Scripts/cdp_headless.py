@@ -108,6 +108,20 @@ class Chrome:
         self.ws = WS(page["webSocketDebuggerUrl"])
         self.id = 0
 
+    @classmethod
+    def attacher(cls, port):
+        """Un onglet neuf dans un Chrome déjà lancé sur `port` (le Chrome du relais) : aucun processus lancé ni tué."""
+        self = cls.__new__(cls)
+        self.port, self.proc, self.id = port, None, 0
+        try:
+            req = urllib.request.Request(f"http://127.0.0.1:{port}/json/new?about:blank", method="PUT")
+            cible = json.load(urllib.request.urlopen(req, timeout=5))
+        except Exception as e:
+            raise ConnectionError(f"aucun Chrome sur le port {port}") from e
+        self.cible = cible["id"]
+        self.ws = WS(cible["webSocketDebuggerUrl"])
+        return self
+
     def cmd(self, method, **params):
         self.id += 1
         self.ws.send(json.dumps({"id": self.id, "method": method, "params": params}))
@@ -137,6 +151,12 @@ class Chrome:
         return path
 
     def close(self):
+        if self.proc is None:  # onglet attaché : on ne ferme que lui, jamais le Chrome d'un autre
+            try:
+                urllib.request.urlopen(f"http://127.0.0.1:{self.port}/json/close/{self.cible}", timeout=5)
+            except Exception:
+                pass
+            return
         try:
             self.proc.terminate()
         except Exception:

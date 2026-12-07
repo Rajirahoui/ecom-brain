@@ -662,6 +662,73 @@ def _webp(chrome, largeur: int, h: int, qualite: int) -> bytes:
     return base64.b64decode(r["data"])
 
 
+def _attendre_rendu(chrome) -> None:
+    taille, stable = -1, 0
+    for _ in range(40):  # jusqu'à ~10 s : on attend que le rendu client se stabilise
+        t = chrome.js("document.body.innerText.length") or 0
+        stable = stable + 1 if t == taille and t > 0 else 0
+        taille = t
+        if stable >= 3:
+            break
+        time.sleep(0.25)
+
+
+SITE_LARGEUR, SITE_HAUTEUR = 1440, 900
+SITE_MAX_OCTETS = 1024 * 1024
+PORT_RELAIS = 9444
+# Bandeau de cookies Shopify (Customer Privacy) masqué, jamais accepté : Clarity ne compte pas la visite.
+MASQUER_BANDEAU = """document.querySelectorAll('[id^="shopify-pc__"]').forEach(e => e.style.setProperty('display', 'none', 'important')); scrollTo(0, 0);"""
+_HOTE = re.compile(r"^[a-z0-9.-]+$")
+
+
+def url_site(url: str) -> str | None:
+    """L'accueil https d'un domaine (« https://<hôte>/ »), sinon None : aucun chemin, aucun autre schéma, rien à échapper."""
+    u = url.strip().lower()
+    if not u.startswith("https://"):
+        return None
+    hote = u[len("https://"):].removesuffix("/")
+    return f"https://{hote}/" if _HOTE.fullmatch(hote) else None
+
+
+def est_mot_de_passe(chemin: str) -> bool:
+    return chemin.rstrip("/") == "/password"
+
+
+def capturer_site(url: str, sortie: Path, port: int = PORT_RELAIS) -> int:
+    """Le haut de l'accueil vu sur ordinateur, pris dans le Chrome du relais (session admin Shopify) ; code de sortie."""
+    from cdp_headless import Chrome
+
+    sortie.unlink(missing_ok=True)  # jamais une image périmée
+    propre = url_site(url)
+    if propre is None:
+        print("URL refusée : https seulement.")
+        return 2
+    try:
+        chrome = Chrome.attacher(port)
+    except ConnectionError:
+        print(f"Chrome du relais absent sur le port {port}.")
+        return 4
+    try:
+        chrome.emulate(SITE_LARGEUR, SITE_HAUTEUR, dpr=1, mobile=False)
+        chrome.goto(propre, wait=1.0)
+        _attendre_rendu(chrome)
+        if est_mot_de_passe(chrome.js("location.pathname") or ""):
+            print("Page de mot de passe : tape le mot de passe du store dans ce Chrome, puis relance.")
+            return 3
+        chrome.js(MASQUER_BANDEAU)
+        for q in (80, 70, 60, 50):
+            data = _webp(chrome, SITE_LARGEUR, SITE_HAUTEUR, q)
+            if len(data) <= SITE_MAX_OCTETS:
+                sortie.parent.mkdir(parents=True, exist_ok=True)
+                sortie.write_bytes(data)
+                print(f"{sortie.name} : {SITE_LARGEUR}×{SITE_HAUTEUR}, {len(data) // 1024} Ko")
+                return 0
+        print("Image trop lourde : plus de 1 Mo même en qualité 50.")
+        return 5
+    finally:
+        chrome.close()
+
+
 def capturer(dossier: Path, sortie: Path, variantes: str | None = None) -> tuple[list[str], list[str]]:
     from cdp_headless import Chrome
 
@@ -693,14 +760,7 @@ def capturer(dossier: Path, sortie: Path, variantes: str | None = None) -> tuple
                     continue
                 chrome.emulate(largeur, 900, dpr=1, mobile=False)
                 chrome.goto(f"{base}/{chemin.name}", wait=1.0)
-                taille, stable = -1, 0
-                for _ in range(40):  # jusqu'à ~10 s : on attend que le rendu client se stabilise
-                    t = chrome.js("document.body.innerText.length") or 0
-                    stable = stable + 1 if t == taille and t > 0 else 0
-                    taille = t
-                    if stable >= 3:
-                        break
-                    time.sleep(0.25)
+                _attendre_rendu(chrome)
                 texte = chrome.js("document.body.innerText") or ""
                 fautes_page = fautes_rendu(court, texte)
                 if not texte.strip():
@@ -753,11 +813,17 @@ def main(argv=None) -> int:
     pf.add_argument("--produit", type=Path, required=True, help="rapport Lighthouse JSON d'une page produit de l'aperçu")
     pf.add_argument("--apercu", required=True)
     pf.add_argument("--sortie", type=Path, required=True)
+    cs = sub.add_parser("capturer-site", help="le haut de l'accueil d'un store, pris dans le Chrome du relais")
+    cs.add_argument("url")
+    cs.add_argument("--port", type=int, default=PORT_RELAIS)
+    cs.add_argument("--sortie", type=Path, required=True)
     c = sub.add_parser("capturer")
     c.add_argument("dossier", type=Path)
     c.add_argument("--sortie", type=Path, required=True)
     c.add_argument("--variantes", help="id de la section : toile des variantes A, B et C de cette section")
     a = ap.parse_args(argv)
+    if a.cmd == "capturer-site":
+        return capturer_site(a.url, a.sortie, a.port)
     if a.cmd == "controler":
         rapport, refus = controler(a.dossier)
         if refus:

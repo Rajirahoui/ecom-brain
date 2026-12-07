@@ -526,6 +526,30 @@ def test_perf_en_ligne_de_commande():
     assert json.loads(sortie.read_text(encoding="utf-8")) == {"apercu": A, "a_mesurer": None, "fautes": []}
 
 
+def test_url_site():
+    for u in ["http://calinuage.com/", "javascript:1", "//x.com/", "https://", "file:///etc/passwd", 'https://x.com/"; rm -rf /', "https://x.com/\nA", "https://x.com\n/"]:
+        assert m.url_site(u) is None, u
+    assert m.url_site("https://calinuage.com") == "https://calinuage.com/"
+    assert m.url_site(" https://Calinuage.com/ ") == "https://calinuage.com/"
+
+
+def test_est_mot_de_passe():
+    assert m.est_mot_de_passe("/password") and m.est_mot_de_passe("/password/")
+    assert not m.est_mot_de_passe("/") and not m.est_mot_de_passe("/products/password")
+
+
+def test_capturer_site_sans_chrome():
+    with tempfile.TemporaryDirectory() as d:
+        sortie = Path(d) / "site.webp"
+        sortie.write_bytes(b"vieux")  # jamais une image périmée laissée derrière
+        r = subprocess.run([sys.executable, str(SCRIPT), "capturer-site", "http://x.com/", "--sortie", str(sortie)], capture_output=True, text=True)
+        assert r.returncode == 2 and "URL refusée : https seulement." in r.stdout, r.stdout + r.stderr
+        port = m._port_libre()
+        r = subprocess.run([sys.executable, str(SCRIPT), "capturer-site", "https://x.com/", "--port", str(port), "--sortie", str(sortie)], capture_output=True, text=True)
+        assert r.returncode == 4 and f"Chrome du relais absent sur le port {port}." in r.stdout, r.stdout + r.stderr
+        assert not sortie.exists()
+
+
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
     for nom, f in sorted(globals().items()):
