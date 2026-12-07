@@ -569,6 +569,49 @@ def test_capturer_site_page_d_erreur():
         cdp_headless.Chrome.attacher = vrai
 
 
+def _faux_chrome(ws_port):
+    """Un faux point CDP : /json/new rend l'onglet T1 (websocket sur ws_port), /json/close est noté."""
+    import http.server, json, threading
+    vus = []
+    class H(http.server.BaseHTTPRequestHandler):
+        def log_message(self, *a): pass
+        def _rendre(self, corps):
+            vus.append((self.command, self.path))
+            b = json.dumps(corps).encode()
+            self.send_response(200); self.send_header("Content-Length", str(len(b))); self.end_headers(); self.wfile.write(b)
+        def do_PUT(self): self._rendre({"id": "T1", "webSocketDebuggerUrl": f"ws://127.0.0.1:{ws_port or self.server.server_port}/devtools/page/T1"})
+        def do_GET(self): self._rendre({})
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv, vus
+
+
+def test_attacher_websocket_rate_ferme_l_onglet():
+    import cdp_headless
+    srv, vus = _faux_chrome(m._port_libre())  # websocket vers un port fermé
+    try:
+        try:
+            cdp_headless.Chrome.attacher(srv.server_port)
+            assert False, "attacher aurait dû lever"
+        except ConnectionError:
+            pass
+        assert ("GET", "/json/close/T1") in vus, vus
+    finally:
+        srv.shutdown()
+
+
+def test_close_ferme_le_websocket_et_l_onglet():
+    import cdp_headless
+    srv, vus = _faux_chrome(None)  # le websocket répond sur le même serveur
+    try:
+        c = cdp_headless.Chrome.attacher(srv.server_port)
+        c.close()
+        assert c.ws.s.fileno() == -1
+        assert ("GET", "/json/close/T1") in vus, vus
+    finally:
+        srv.shutdown()
+
+
 def test_capturer_site_sans_chrome():
     with tempfile.TemporaryDirectory() as d:
         sortie = Path(d) / "site.webp"

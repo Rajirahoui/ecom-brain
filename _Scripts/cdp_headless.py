@@ -118,8 +118,12 @@ class Chrome:
             cible = json.load(urllib.request.urlopen(req, timeout=5))
         except Exception as e:
             raise ConnectionError(f"aucun Chrome sur le port {port}") from e
-        self.cible = cible["id"]
-        self.ws = WS(cible["webSocketDebuggerUrl"])
+        self.cible, self.ws = cible["id"], None
+        try:
+            self.ws = WS(cible["webSocketDebuggerUrl"])
+        except Exception as e:
+            self.close()  # l'onglet ouvert ne reste pas derrière
+            raise ConnectionError(f"onglet injoignable sur le port {port}") from e
         return self
 
     def cmd(self, method, **params):
@@ -157,6 +161,8 @@ class Chrome:
                 urllib.request.urlopen(f"http://127.0.0.1:{self.port}/json/close/{self.cible}", timeout=5)
             except Exception:
                 pass
+            if self.ws:
+                self.ws.s.close()
             return
         try:
             self.proc.terminate()
