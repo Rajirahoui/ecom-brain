@@ -1,7 +1,7 @@
 {% comment %} CALINUAGE guide debut : pose par ebook/diffusion.py {% endcomment %}
-{% assign cl_guide = false %}
+{% assign cl_guide = false %}{% assign cl_peluches = 0 %}
 {% for line in subtotal_line_items %}
-  {% if line.product.type contains 'Peluche' %}{% assign cl_guide = true %}{% endif %}
+  {% if line.product.type contains 'Peluche' %}{% assign cl_guide = true %}{% assign cl_peluches = cl_peluches | plus: line.quantity %}{% endif %}
 {% endfor %}
 {% if cl_guide %}
           <table class="row section">
@@ -19,7 +19,7 @@
                 </tr>
               </table>
               <p style="margin-top: 20px;">Ce lien est le vôtre, gardez-le : le guide n'est pas en téléchargement sur le site.</p>
-              <p style="margin-top: 20px;">Et votre bon de 5 €, à saisir au panier sur votre prochaine commande : <strong>MERCI5-TSW8X52A</strong></p>
+              {% if cl_peluches >= 2 %}<p style="margin-top: 20px;">Et votre bon de 5 €, à saisir au panier sur votre prochaine commande : <strong>MERCI5-TSW8X52A</strong></p>{% endif %}
             </td>
           </tr>
         </table>

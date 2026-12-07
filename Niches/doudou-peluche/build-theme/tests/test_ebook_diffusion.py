@@ -55,6 +55,16 @@ def test_chaque_gabarit_boucle_sur_sa_propre_variable():
     assert "subtotal_line_items" not in expedition
 
 
+def test_le_bon_ne_part_qu_a_partir_de_deux_peluches():
+    """Raji, 07/12 : guide dès 1 peluche, bon de 5 € dès 2. Le code ne s'écrit que sous la condition."""
+    for g in diffusion.GABARITS:
+        bloc = diffusion.bloc_email(g)
+        assert "plus: line.quantity" in bloc, g
+        condition = bloc.index("{% if cl_peluches >= 2 %}")
+        assert condition < bloc.index(diffusion.CODE_BON) < bloc.index("{% endif %}", condition), g
+        assert bloc.count(diffusion.CODE_BON) == 1, g
+
+
 def test_chaque_gabarit_dit_ou_le_coller():
     for g in diffusion.GABARITS:
         assert diffusion.ou_coller(g), g

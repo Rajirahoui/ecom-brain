@@ -323,6 +323,21 @@ def test_le_panier_rappelle_les_cadeaux_quand_il_contient_une_peluche():
         assert "render 'cl-cadeaux-panier'" in (THEME / ou).read_text(), ou
 
 
+def test_le_bon_ne_vaut_qu_a_partir_de_deux_peluches():
+    """Raji, 07/12 : le bon de 5 € part dès 2 peluches dans la commande, quelle que soit la façon
+    (formule 1 + 1, trio, quantité 2). À une peluche la tuile reste visible, grisée, et le dit en
+    toutes lettres : la couleur seule ne suffit pas."""
+    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    assert "data-cl-bon data-off" in bande, "à l'affichage la quantité vaut 1 : tuile éteinte d'emblée"
+    assert "Dès 2 peluches" in bande
+    assert "grayscale" in bande, "photo en gris tant que le bon ne vaut pas"
+    assert '[data-cl="quantite"]' in bande and ".clf input" in bande, "la quantité ET la formule comptent"
+    rappel = (THEME / "snippets/cl-cadeaux-panier.liquid").read_text()
+    assert "plus: item.quantity" in rappel, "le panier compte les peluches, pas les lignes"
+    assert "nb_peluches >= 2" in rappel
+    assert "Dès 2 peluches" in rappel
+
+
 def test_la_bande_ne_barre_que_de_vrais_montants():
     """Un barré n'existe que s'il est un prix pratiqué. Le guide n'a jamais été vendu, la livraison
     est offerte à tout le monde : seul le bon porte sa valeur."""

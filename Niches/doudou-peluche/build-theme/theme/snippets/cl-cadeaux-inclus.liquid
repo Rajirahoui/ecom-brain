@@ -36,13 +36,16 @@
         <span style="{{ valeur }}">12 pages</span>
       </a>
 
-      <span style="{{ tuile }}">
+      {%- comment -%} Raji, 07/12 : le bon part dès 2 peluches dans la commande (formule, quantité, peu importe).
+        À une peluche la tuile reste, grisée, et le dit en toutes lettres. Même règle que les e-mails et le panier. {%- endcomment -%}
+      <span style="{{ tuile }}" data-cl-bon data-off>
         <span style="{{ vignette }}">
-          <span style="{{ pastille }}">Offert</span>
-          <img src="{{ 'cl-cadeau-bon.jpg' | asset_url }}" alt="" width="400" height="400" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block">
+          <span class="cl-bon-on" style="{{ pastille }}">Offert</span>
+          <span class="cl-bon-off" style="{{ pastille }}; background: #6B7684">Dès 2 peluches</span>
+          <img class="cl-bon-v" src="{{ 'cl-cadeau-bon.jpg' | asset_url }}" alt="" width="400" height="400" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block; transition: filter .2s ease, opacity .2s ease">
         </span>
-        <span style="{{ nom }}">Un bon de 5 €</span>
-        <span style="{{ valeur }}"><s>5,00 €</s></span>
+        <span class="cl-bon-t" style="{{ nom }}">Un bon de 5 €</span>
+        <span class="cl-bon-t" style="{{ valeur }}"><s>5,00 €</s></span>
       </span>
 
       <span style="{{ tuile }}">
@@ -55,6 +58,27 @@
       </span>
 
     </div>
-    <p style="margin: 0; font-size: 11.5px; text-align: center; color: #6B7684; line-height: 1.4">Guide et bon envoyés par e-mail avec votre commande. Le bon est à valoir sur la suivante.</p>
+    <p style="margin: 0; font-size: 11.5px; text-align: center; color: #6B7684; line-height: 1.4">Guide et bon envoyés par e-mail avec votre commande. Le bon, dès 2 peluches, est à valoir sur la suivante.</p>
   </div>
+  <style>
+    [data-cl-bon][data-off] .cl-bon-v{filter:grayscale(1);opacity:.45}
+    [data-cl-bon][data-off] .cl-bon-t{opacity:.5}
+    [data-cl-bon][data-off] .cl-bon-on,[data-cl-bon]:not([data-off]) .cl-bon-off{display:none}
+  </style>
+  <script>
+    (function () {
+      var bon = document.currentScript.parentNode.querySelector('[data-cl-bon]');
+      var fiche = bon && (bon.closest('.shopify-section') || document);
+      if (!fiche) return;
+      function maj() {
+        var f = fiche.querySelector('.clf input[type="radio"]:checked');
+        var q = fiche.querySelector('[data-cl="quantite"]');
+        var n = Math.max(f ? +f.value || 1 : 1, q ? +q.value || 1 : 1);
+        bon.toggleAttribute('data-off', n < 2);
+      }
+      // Les boutons + et − changent la quantité sans émettre d'événement : on relit après chaque clic.
+      ['change', 'input', 'click'].forEach(function (e) { fiche.addEventListener(e, function () { setTimeout(maj, 0); }); });
+      maj();
+    })();
+  </script>
 {%- endif -%}

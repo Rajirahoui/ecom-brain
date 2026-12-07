@@ -40,6 +40,7 @@ LIEN_PAGE = "https://calinuage.com/pages/guide-7-premiers-jours"
 CONTACT = "contact@calinuage.com"
 # Le bon de 5 euros, cree le 03/11. Code volontairement illisible : un « MERCI5 » se tape
 # au hasard, et le bon est reserve a celles qui ont commande.
+# Raji, 07/12 : le bon part des 2 peluches dans la commande (cl_peluches, somme des quantites).
 CODE_BON = "MERCI5-TSW8X52A"
 
 DEBUT = "{% comment %} CALINUAGE guide debut : pose par ebook/diffusion.py {% endcomment %}"
@@ -81,9 +82,9 @@ def bloc_email(gabarit):
     conf = GABARITS[gabarit]
     titre, phrase = conf["titre"], conf["phrase"]
     return DEBUT + f"""
-{{% assign cl_guide = false %}}
+{{% assign cl_guide = false %}}{{% assign cl_peluches = 0 %}}
 {conf["boucle"]}
-  {{% if {conf["type_ligne"]} contains 'Peluche' %}}{{% assign cl_guide = true %}}{{% endif %}}
+  {{% if {conf["type_ligne"]} contains 'Peluche' %}}{{% assign cl_guide = true %}}{{% assign cl_peluches = cl_peluches | plus: line.quantity %}}{{% endif %}}
 {{% endfor %}}
 {{% if cl_guide %}}
           <table class="row section">
@@ -101,7 +102,7 @@ def bloc_email(gabarit):
                 </tr>
               </table>
               <p style="margin-top: 20px;">Ce lien est le vôtre, gardez-le : le guide n'est pas en téléchargement sur le site.</p>
-              <p style="margin-top: 20px;">Et votre bon de 5 €, à saisir au panier sur votre prochaine commande : <strong>{CODE_BON}</strong></p>
+              {{% if cl_peluches >= 2 %}}<p style="margin-top: 20px;">Et votre bon de 5 €, à saisir au panier sur votre prochaine commande : <strong>{CODE_BON}</strong></p>{{% endif %}}
             </td>
           </tr>
         </table>
