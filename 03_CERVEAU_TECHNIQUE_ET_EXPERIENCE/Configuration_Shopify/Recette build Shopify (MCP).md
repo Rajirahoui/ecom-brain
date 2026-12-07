@@ -210,6 +210,62 @@ Avant tout, sans rien écrire : `switch-shop` puis `get-shop-info` ; un store qu
 
 ---
 
+## Retouche (tâche Cortex)
+
+> Suivie par la tâche `code` d'une niche déjà en ligne (Cortex la marque `retouche`), puis par la tâche `publier_theme`. Le store est public : la retouche se code sur une copie, jamais sur le thème en ligne.
+
+**Coder la retouche** (tâche `code`) :
+- Jamais d'écriture dans le thème `MAIN`, ni sur les produits, ni sur le mot de passe.
+- Avant toute écriture : lire `themes(first: 50) { nodes { id role } }`. À 19 thèmes ou plus, s'arrêter avec « Le store a déjà N thèmes, Shopify en garde 20 : supprime un thème non publié dans Shopify avant la retouche. »
+- `themeDuplicate` du thème `MAIN`, nommé « Retouche v<version> » (champ de retour `newTheme`).
+- Relire `theme(id) { processing }` jusqu'à `false` avant de pousser : la copie continue après la réponse et écraserait les fichiers poussés.
+- Pousser le code de la version dans cette copie, puis relire la taille distante des fichiers poussés.
+- Aperçu, Perf et `perf.json` comme pour un build (§ Depuis une maquette validée).
+- Ne rien publier : la publication est la tâche `publier_theme`, avec sa carte.
+
+**Publier un thème** (tâche `publier_theme`, « Publier la retouche » ou « Remettre l'ancien ») :
+- Avant tout, sans rien écrire : `switch-shop` puis `get-shop-info`, comme pour la mise en ligne.
+- Lire l'id du thème `MAIN`, puis `theme(id) { role processing }` du thème demandé. Introuvable ou `processing: true` : s'arrêter et le dire. Déjà `MAIN` : déjà fait.
+- Sinon `theme_publish` (la carte de garde-fou attend l'accord de Raji), puis relire jusqu'à `MAIN`.
+- Écrire « Ancien thème : <id numérique du MAIN lu avant> » sur sa propre ligne : c'est ce que « Remettre l'ancien » republie.
+- Ne jamais supprimer l'ancien thème.
+
+---
+
+## Microsoft Clarity
+
+> Mesure du comportement (défilement, clics morts, clics de rage, retours rapides), lue par Cortex dans l'onglet En ligne. Rien n'est collecté avant l'accord du visiteur.
+
+- Un projet Clarity par store.
+- Jeton : dans Clarity, Paramètres, Exportation de données, « Générer un jeton ». Raji le colle dans Cortex, Réglages, ligne Microsoft Clarity, avec l'ID du projet.
+- Dans Clarity, Paramètres, Configuration : cookies désactivés par défaut.
+- Jamais l'app Clarity de l'App Store Shopify : sa doc ne gère ni le bandeau cookies ni la Customer Privacy API.
+- Réglage de thème `cx_clarity` (type texte, libellé « Clarity : ID du projet ») dans `config/settings_schema.json`. Raji y colle l'ID dans Personnaliser. Une retouche duplique le thème, et le réglage suit.
+- Snippet `snippets/cx-clarity.liquid`, rendu dans `layout/theme.liquid` juste avant `</body>`. Il ne charge Clarity qu'une fois l'analyse acceptée dans le bandeau (Customer Privacy API de Shopify, `loadFeatures` version `1.0`) :
+
+```liquid
+{%- if settings.cx_clarity != blank -%}
+<script>
+(function () {
+  var id = {{ settings.cx_clarity | json }}, fait = false;
+  function charger() {
+    if (fait) return; fait = true;
+    (function (c, l, a, r, i, t, y) { c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); }; t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i; y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y); })(window, document, "clarity", "script", id);
+    window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+  }
+  function verifier() { var p = window.Shopify && window.Shopify.customerPrivacy; if (p && p.analyticsProcessingAllowed()) charger(); }
+  document.addEventListener("visitorConsentCollected", function (e) { if (e.detail && e.detail.analyticsAllowed) charger(); });
+  if (window.Shopify && window.Shopify.loadFeatures) window.Shopify.loadFeatures([{ name: "consent-tracking-api", version: "1.0" }], function (err) { if (!err) verifier(); });
+})();
+</script>
+{%- endif -%}
+```
+
+- Vérification : refuser le bandeau puis recharger, aucune requête vers `clarity.ms` dans l'onglet Réseau. Accepter : `clarity.ms/tag/` part.
+- Un store déjà en ligne reçoit le snippet à sa prochaine retouche.
+
+---
+
 ## Brouillon sans tap : pousser_brouillon.py
 
 > Suivi par la tâche Mac de Cortex (chantier `brouillon`). Contrat JSON et arrêts : `02_CERVEAU_CREATION_ET_CONVERSION/Recette métiers (Assistant)` § 7, en texte (autre cerveau). Décision de Raji du 2026-11-23 : ce script est le **seul** chemin d'écriture Shopify sans tap ; le MCP Shopify, une mutation GraphQL à la main, `curl` ou tout autre script restent interdits dans ce chantier.
