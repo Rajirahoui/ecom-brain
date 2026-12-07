@@ -60,3 +60,6 @@ Niches/*/assets/carrousels/*/_travail/*.png.log
 # Équipe Ads (omar, hamid, ziad, yassine — rapatriée de ~/AgentsAds le 2026-11-14) : essais
 # intermédiaires de génération, régénérables. Seuls les fichiers finis de livraisons/ voyagent.
 05_CERVEAU_META_ADS/Equipe_Ads/**/_travail/
+
+# Fichiers verrou de Word/Office (fichier ouvert) : jamais synchronisés
+~$*
