@@ -201,7 +201,7 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 Avant tout, sans rien écrire : `switch-shop` puis `get-shop-info` ; un store qui n'est pas celui de la niche (mapping dans `🗂️ DASHBOARD.md`) arrête tout. Trois gestes, dans cet ordre, chacun relu avant d'être fait (« Reprendre » ne refait rien de fait) :
 
 1. **Thème** : lire `theme(id: "gid://shopify/OnlineStoreTheme/<theme>") { role }`. `MAIN` : déjà fait. Sinon `theme_publish`, puis relire jusqu'à `MAIN`.
-2. **Produits** : lire `products(first: 250, query: "status:draft") { nodes { id title } }`, toutes les pages. Aucun : déjà fait. Sinon tous en `ACTIVE` en un seul appel `bulk-update-product-status` (une carte, qui les liste), puis relire jusqu'à zéro `DRAFT`.
+2. **Produits** : lire `products(first: 100, query: "status:draft") { nodes { id title } }`, toutes les pages (100 par page : le connecteur refuse au-delà). Aucun : déjà fait. Sinon tous en `ACTIVE` en un seul appel `bulk-update-product-status` (une carte, qui les liste), puis relire jusqu'à zéro `DRAFT`.
 3. **Mot de passe** : lire `onlineStore { passwordProtection { enabled } }`. `false` : déjà fait. L'API Admin ne le retire pas : dans le Chrome du relais, ouvrir `https://admin.shopify.com/store/<handle>/online_store/preferences`, décocher la protection, enregistrer, relire jusqu'à `false`. Le garde-fou demande une carte pour toute action sur cette page.
 
 - Après le 3 seulement : `statut: live` et `live_depuis: <AAAA-MM-JJ>` dans le frontmatter de `Niches/<niche>/_index.md`. Rien d'autre dans le vault.
