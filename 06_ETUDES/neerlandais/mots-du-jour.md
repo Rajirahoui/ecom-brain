@@ -64,12 +64,15 @@ _Demandé par Raji le 2026-12-02 : chaque mot qu'il n'a pas su traduire dans un 
 | de student | l'étudiant | 2026-12-02 (test 8 série 2, Q1) | ~~studeer~~ | |
 | het gesprek | la conversation | 2026-12-02 (test 8 série 2, Q1) | « conversation » | |
 | goedkoop | bon marché | 2026-12-02 (test 8, Q5) | ~~goodkopen~~ (mot approché, mal écrit) | |
-| maandag | lundi | 2026-12-02 (test 8, Q3) | ~~Mondag~~ (mal écrit) | |
-| het meisje | la fille | 2026-12-02 (test 8, Q4) | ~~miesje~~ (mal écrit, article inconnu) | |
-| met de bus | en bus | 2026-12-02 (test 8, Q3) | ~~in bus~~ | |
-| Nederland | les Pays-Bas (le pays) · *Nederlands* = la langue | 2026-12-02 (test 8 série 2, Q2) | ~~Nerderlands~~ (pays confondu avec la langue, mal écrit) | |
-| na | après | 2026-12-02 (test 8 série 2, Q3) | ~~achter~~ (= derrière) | |
-| naar huis gaan | rentrer à la maison | 2026-12-02 (test 8 série 2, Q3) | « rentre » op thuis | |
+| maandag | lundi | 2026-12-02 (test 8, Q3) · 2026-12-07 (test 11, Q2) | ~~Mondag~~ (mal écrit, 2 fois) | |
+| het meisje | la fille | 2026-12-02 (test 8, Q4) | ~~miesje~~ (mal écrit, article inconnu) | 2026-12-07 ✅ écrit juste (test 11, Q6) · *dit* encore raté une fois |
+| met de bus | en bus | 2026-12-02 (test 8, Q3) · 2026-12-07 (test 11, Q2) | ~~in bus~~ (2 fois) | |
+| Nederland | les Pays-Bas (le pays) · *Nederlands* = la langue | 2026-12-02 (test 8 série 2, Q2) | ~~Nerderlands~~ (pays confondu avec la langue, mal écrit) | 2026-12-07 ✅ (test 11, Q5) |
+| na | après | 2026-12-02 (test 8 série 2, Q3) | ~~achter~~ (= derrière) | 2026-12-07 ✅ (test 11, Q1 et Q10) |
+| naar huis gaan | rentrer à la maison | 2026-12-02 (test 8 série 2, Q3) · 2026-12-07 (test 11, Q1 et Q10) | « rentre » op thuis · ~~thuis~~ · ~~naar in de huis~~ | |
+| de les | le cours | 2026-12-07 (test 11, Q1 et Q10) | ~~less~~, ~~leer~~ | |
+| de kat | le chat | 2026-12-07 (test 11, Q8) | ~~cat~~ (anglais) | |
+| de kamer | la chambre | 2026-12-07 (test 11, Q8) | « chambre » | |
 
 ## File d'attente
 

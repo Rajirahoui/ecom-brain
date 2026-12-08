@@ -126,6 +126,16 @@ IA autorisée pour préparer le guide **selon le protocole du cours** (générer
 - **Séance 9** : mesure de la satisfaction (Oliver, 1980).
 - **S2** : la **journey map** (les 5 facteurs situationnels de Belk en seront une colonne).
 
+## Révision d'examen : où on en est
+
+- 2026-12-07 : fiche de défense orale écrite : [[06_ETUDES/experience-client/travaux/2026-12-07-fiche-defense-orale]] (le passage de Reda concept par concept, avec la définition du cours et la phrase de la dame ; les étapes 4 et 5 ; les questions types de la prof avec réponse ; le recul ; 5 phrases par cœur). Date de passage du groupe toujours inconnue (entre le 8 et le 17 déc.).
+- 2026-12-07 (soir) : interro façon prof, niveau 1, une question à la fois. Déclencheur : interne ✅ (mais a dit « moisi » au lieu de « trop vieux »), externe = pub ✅. Besoin / désir : idée juste (le désir, c'est en plus), mais besoin formulé « avoir un canapé » ❌ au lieu de « s'asseoir », mots inné / acquis absents. Recherche d'info : a confondu **interne** et **Internet** ❌, a inventé « Google, cliqué » ; types de source ensuite 3/3 ✅. Ensemble évoqué : ne savait pas ce que c'était (le mot est pourtant dans son texte de vidéo) ; redit : « les sites sur lesquels il tombe » ❌ (ce sont les marques qu'il considère), « 1 à 4 » ❌ (3 à 5), importance ✅ + « mieux s'il pense déjà à eux » ✅.
+- Règle répétée 3 fois : **les mots exacts de la dame** (la prof a l'interview).
+- Suite : SONCASE **Confort compris comme « confortable »** ❌ puis corrigé (= l'habitude, zone de confort) ✅ ; Nouveauté ✅. Freins : ne connaissait pas les 3 familles → P-R-I donné (peurs, risques perçus, inhibitions) ; pression à la vente classée risque perçu ✅ (financier non dit). Sympathie : définition redite ✅, phrase de preuve oubliée 2 fois. Raji : « la prof ne va pas demander la phrase » → grille montrée (Assurée = relier spontanément ses verbatims aux concepts).
+- **Simulation de défense, 3 questions** : Q1 Confort = Minimale (« par peur de » en trop, pas de verbatim, pas de Mailleux) · Q2 frein = sous la Minimale (2e moitié de la question, Mailleux, sans réponse) · Q3 pourquoi la question 4 du guide = Minimale (pas le « pourquoi cette formulation »). Constante : idée juste, réponse trop courte ; jamais de verbatim, jamais de Mailleux, jamais de recul.
+- **Simulation, 2e essai** : Q1 Confort = **Assurée** (hésitation tissu / cuir racontée ; manquent Mailleux et recul ; dit encore « peur du changement ») · Q2 frein = **Assurée** (deux parties répondues, lien frein / Sympathie trouvé seul ; manquent « financier », « demi-tour en une seconde », une action concrète pour Mailleux) · Q3 question 4 du guide = **Minimale** (question ouverte ✅, besoin et désir ✅ ; ce qu'elle a répondu absent). Reste : **aucun recul spontané** en 6 réponses, verbatims encore rares.
+- Prochaine étape : apprendre les 5 phrases de la dame (fiche § 6) et une phrase de recul, puis simulation sur d'autres questions (ensemble évoqué, recherche documentaire, question 14 du guide) ; niveau 2 ensuite.
+
 ## Points faibles
 
 _Alimenté à chaque session d'apprentissage._
