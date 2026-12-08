@@ -20,16 +20,157 @@ Chaque bloc a deux parties : **sur le poster** (court, à écrire) et **à l'ora
 Consigne : « seules les justifications objectives et justifiées convaincront la direction » → des faits chiffrés et sourcés ; une opinion seulement quand c'est elle l'info (influences publiques). Grille : quantifier et qualifier l'offre et la demande ; SWOT = analyse du segment et liens macro / micro / segment.
 
 0. **Titre** : « Une bille rechargeable Unilever a-t-elle du potentiel en Belgique ? Analyse de l'environnement externe. »
-1. **Introduction : indicateurs et tendances** (consigne : « les principaux indicateurs de marché (son évolution) et les grandes tendances »). Évolution : 2023 volumes presque stables malgré l'inflation · 2024 hausse en valeur (Euromonitor) · 2025 marché ≈ 123 M€, bille 17 M€ (+4 %) · prix +7 % sur un an (Test-Achats, 2026).
+1. **Introduction : indicateurs et tendances** (consigne : « les principaux indicateurs de marché (son évolution) et les grandes tendances »). Évolution : 2023 volumes presque stables malgré l'inflation · 2024 hausse en valeur (Euromonitor) · 2025 marché 119 M€ (+3 %, Passport), bille 17 M€ (+4 %) · prix du déodorant +7 % (Test-Achats, 2026).
 2. **Définition du marché sur base du besoin** : phrase du besoin, 4 niveaux, mind map principal et substituts.
 3. **Offre et concurrence** : camembert, concurrents sur la bille, prix moyen relevé et indice, points communs et différences (fiche 4P / concurrents).
 4. **Structure de l'offre** : le schéma de Raji (en cours).
 5. **Demande** : qui, quoi, pourquoi, où, comment, combien.
 6. **Distribution**.
 7. **Influences publiques** (micro ; rappel du prof : « ne pas oublier l'environnement public ») : Test-Achats relève et publie les prix des déodorants (+7 %, 3 000 prix, 2026) ; des médecins s'inquiètent des nouveaux déodorants pour tout le corps (La Libre, 30 septembre 2026). En option : Générations Futures alerte sur des ingrédients de parfum en cours d'évaluation (La Libre, 28 avril 2026).
-8. **Macro-environnement** : Arno.
+8. **Macro-environnement** : refait par nous le 2026-12-08 (Raji : « choisis toi-même le PESTEL, la stratégie doit concorder »). Voir la section suivante.
 9. **Diagnostic (étape 2)** : 5 opportunités, 5 menaces, leur influence sur le segment, croisements.
 10. **Conclusion = réponse aux trois questions de la mission** : potentiel ? oui, en test · quelle demande ? jeunes attirés par le naturel et peaux sensibles, signaux réels (Nolla, Lacura 0 % aluminium, Sanex Natur) mais pas de demande mesurée · quelles caractéristiques ? voir § 8.
+
+---
+
+## Version bandeau du 2026-12-08 : PESTEL choisi par nous, SWOT relié ligne par ligne
+
+Fichier : `Tahraoui - Reda - ML8 - Poster bandeau.pdf` (+ `.html`), 1400 × 360 mm, une page. Forme copiée sur l'exemple envoyé par Raji (poster « biscuits petit-déjeuner », groupe 5) : un long bandeau, une colonne par étape, titres en capitales. Ordre : en-tête + question + introduction + définition du marché (schéma en formes) · structure de l'offre (titre vertical, marché principal puis marché substitut) · analyse de l'offre · demande + distribution + influences publiques · macro-environnement (tableau à 6 lignes) · SWOT en tableau + croisements + conclusion.
+
+**Cette section remplace les § 6 et § 7 plus bas, et le SWOT de la fiche oral.** Les sources « à vérifier » ou françaises ont été retirées (solide +16 %, bio −13,1 %, été pluvieux en France, Statbel « à ajouter ») : tout ce qui reste est belge ou européen et vérifié le 2026-12-08.
+
+### Audit des sources du 2026-12-08 (Raji : « la source à côté de chaque info, vérifie-les toutes »)
+
+Chaque info du bandeau a sa source juste à côté. Toutes ont été revérifiées le 2026-12-08 : Passport en direct (tableaux « Datagraphics » et texte du rapport), EUR-Lex, Commission européenne, Bureau fédéral du Plan, YouGov, Statbel, IRM, Test-Achats, Eurobaromètre, et les extraits mot à mot de la recherche du 8 novembre (articles Belga Press).
+
+**Corrigé (c'était faux sur la version d'avant) :**
+- « Marché 123 M€, +1,7 % par an (Statista) » : aucune source ne donne ça. Statista dit 129,7 M€ en 2025 (−1,9 %), Passport 118,8 M€ (+3,0 %). On garde **Passport seul** (119 M€, +3 %, volumes stables) : c'est lui qui sépare la bille. Donc O5 devient « +4 % contre **+3 %** ».
+- Parts de marché : **Henkel 7,5 %, Colgate-Palmolive 7,2 %** (pas 8 % chacun) ; marques de distributeur 5,1 % ; autres 30 % (Passport, « Company Shares 2025 »).
+- Spray : **77 %** des ventes (91,0 ÷ 118,8), pas 78 %.
+- La bille : **14 %** du marché (16,9 ÷ 118,8), pas 14,5 % (14,5 % = bille ÷ spray + bille + stick seulement).
+- Dépense par habitant : **≈ 10 €** (118,8 M€ ÷ 11,87 millions d'habitants, Passport et Statbel), au lieu de 11 € (Statista).
+- Bille Fa et bille Borotalco : deux barres séparées (1 chacune), total 25 chez Delhaize.
+- Nolla : « 200 000 déodorants vendus **en 2026** » (l'article dit « cette année »), pas « par an ».
+- YouGov (12/03/2026) : « vérifieront plus souvent les prix » (56 %) et « chercheront plus de promotions » (53 %) : ce sont des intentions, pas « comparent plus ».
+
+**Retiré (source impossible à vérifier, ou texte en trop) :** 5 groupes ≈ 85 % (La Libre, pas retrouvé) · pharmacie 224 M€ +12,6 % (Team France Export 2023, tous produits, vieux) remplacé par Passport : magasins santé-beauté (Kruidvat, Medi-Market) 18 % des ventes en 2025 contre 14 % en 2020 · définition MSD et Règlement 1223/2009 · « volumes stables en 2023 (Euromonitor) » · dépenses des ménages 313,9 → 380,2 Md€ · Ecourage · 12 millions en 2030 · « 50 % utilisent des emballages réutilisables ».
+
+**Ajouté :** évolution 92 M€ (2011) → 119 M€ (2025) → 132 M€ (2030) (Passport) · prix le plus bas des marques : Nivea Men Dry Impact 3,15 € (indice 86,3) · bille 26 en rayon dans le tableau des substituts (25 Delhaize + Lacura) · crème 2 M€ (Passport).
+
+### Comment la stratégie concorde
+
+Le SWOT reprend **les mêmes lignes** que le PESTEL, comme dans l'exemple : macro-externe (politico-légal, économique, socio-culturel, technologique, naturel, démographique), puis micro-externe (offre, demande, distribution). Une info par ligne : **5 opportunités, 5 menaces** (consigne : « les 5 plus importantes »). Chaque info du SWOT est déjà dans un bloc du poster, avec la même source. La conclusion cite les codes (O1… M5) : chaque caractéristique du produit vient d'une ligne du SWOT.
+
+| Ligne | Opportunité | Menace | Ce que ça change dans le produit |
+|---|---|---|---|
+| Politico-légal | **O1** aluminium plafonné dès 2027 + emballages recyclables en 2030 | | version 0 % aluminium, bille conforme dès le départ |
+| Économique | | **M1** inflation 3,7 % puis 4 % ; 56 % vérifieront plus souvent les prix | recharge sous 4,70 € |
+| Socio-culturel | **O2** 71 % jugent les déchets plastiques les plus graves ; 63 % paieraient plus pour du recyclable | | flacon durable + recharges |
+| Technologique | | **M2** INCI Beauty note la composition, propose d'autres marques | formule courte, version 0 % aluminium |
+| Naturel | **O3** été 2026 le plus chaud depuis 1991 | | 48 h affiché |
+| Démographique | | **M3** population +0,36 % | prendre des clients au spray |
+| Offre | **O4** 0 bille rechargeable sur 26 | **M4** Nivea 8 billes, Sanex 7, Aldi 1,19 € | arriver vite, en test |
+| Demande | **O5** bille +4 % contre +3 % ; paient plus pour une meilleure formule | | prix au-dessus de la bille de base |
+| Distribution | | **M5** discounters (Aldi, Lidl) gagnent des parts | supermarché et Kruidvat ; pas de hard discount |
+
+Croisements sur le poster : O1 × M1 · O2 × M2 · O4 × M4 · O3 × M3.
+
+### Fiche oral PESTEL : les 4 questions des profs pour chaque info
+
+Pour chaque info : **où l'as-tu trouvée ? pourquoi ici (macro) ? pourquoi intéressante ? que peut en faire Unilever ?** Plus le piège probable et la réponse. Règle pour « pourquoi macro » : l'info ne parle pas d'un acteur de mon marché (ni l'offre, ni la demande, ni un distributeur, ni une influence publique sur le déodorant), elle vaut pour toute la société ou tout le pays.
+
+#### Politico-légal
+
+**1. Aluminium plafonné à 7,73 % (bille) et 3,24 % (spray) dès le 01/01/2027.** *(O1)*
+- **Où** : Règlement (UE) 2026/909 de la Commission du 27 avril 2026, Journal officiel de l'UE, annexe III, entrée 379 (EUR-Lex, lu le 8 novembre 2026). Dates : plus **mis sur le marché** non conforme au 1er janvier 2027, plus **en rayon** au 1er juillet 2028.
+- **Pourquoi macro** : c'est une loi européenne, elle vient des pouvoirs publics, pas d'un acteur du marché.
+- **Pourquoi intéressante** : toutes les marques doivent revoir leurs formules en même temps. Le spray est plus touché (3,24 %).
+- **Unilever** : lancer une bille déjà conforme, avec une version 0 % aluminium.
+- **Piège** : « Une nouvelle loi, ça coûte : c'est une menace ? » → Pour les produits existants, oui. Notre bille est neuve : elle est conçue conforme dès le départ, sans coût de reformulation. Et la loi touche tout le monde pareil.
+
+**2. Emballages : tous recyclables dès 2030 ; règlement applicable depuis le 12/08/2026.** *(O1)*
+- **Où** : Règlement (UE) 2025/40 (PPWR) ; Commission européenne (11 août 2026), « New EU rules on packaging enter into application » : « From 12 August, the Packaging and Packaging Waste Regulation (PPWR) applies across the EU » et « the requirement that all packaging is recyclable, will apply from 2030 ».
+- **Pourquoi intéressante** : moins d'emballage jetable devient une obligation, plus seulement un argument.
+- **Piège** : « La PPWR oblige-t-elle à vendre des recharges ? » → Non. Son article 28 demande, dès 2030, aux magasins de plus de 400 m² de viser 10 % de surface en stations de recharge, mais pour le **vrac**. Les recharges de cosmétiques (cartouches) ne sont pas de la « recharge » au sens de la PPWR (Belgian Reuse Barometer 2026). La loi pousse vers moins d'emballage, elle n'impose pas notre produit.
+
+#### Économique
+
+**3. Inflation : 3,7 % en 2026, 4 % prévus en 2027.** *(M1)*
+- **Où** : Bureau fédéral du Plan, « Indice des prix à la consommation - Prévisions d'inflation [01/12/2026] » (plan.be) : « en moyenne 3,7 % en 2026 et 4,0 % en 2027 ». Repris par Belga dans Paris Match le même jour (les prévisions précédentes disaient 4,4 % pour 2027).
+- **Pourquoi macro** : l'inflation touche tous les prix du pays, pas seulement le déodorant.
+- **Pourquoi intéressante** : le kit de départ (flacon + recharge) coûte plus qu'une bille jetable : en période de hausse des prix, c'est un frein.
+- **Unilever** : la recharge doit coûter moins qu'une bille jetable, et le dire.
+- **Piège** : « Les salaires sont indexés, non ? » → Oui, en partie : l'indice pivot dépassé en décembre et en mars donne +2 % aux allocations et salaires publics en mars et juin 2027 (même article). Mais l'indexation vient trois mois après la hausse, et 56 % des Belges disent qu'ils vérifieront plus souvent les prix.
+
+**4. 56 % des Belges vont vérifier plus souvent les prix, 53 % chercher plus de promotions.** *(M1)*
+- **Où** : YouGov (12 mars 2026), « Belgian shopper trends 2026 », Yves Uerlings : « Check prices (56%) », « Search for promotions (53%) » (les actions que les Belges disent qu'ils feront plus souvent).
+- **Pourquoi macro** : l'étude porte sur tous les achats des Belges, pas sur le déodorant.
+- **Unilever** : un prix lisible par usage (prix de la recharge face au prix d'une bille).
+
+**5. Dépenses des ménages : 313,9 Md€ en 2025, 380,2 Md€ en 2030.** *(pour)* Retiré du poster le 2026-12-08 (moins de texte) ; à garder pour l'oral.
+- **Où** : Euromonitor International (2026, 15 juin), Deodorants in Belgium, Passport, partie « What's Next? ».
+- **Piège** : « Ça contredit l'inflation ? » → Non : ce sont des euros courants, ils montent aussi avec les prix. Passport en tire une possibilité de montée en gamme, pas une hausse des volumes.
+
+#### Socio-culturel
+
+**6. 71 % des Belges jugent les déchets plastiques les plus problématiques (UE : 61 %).** *(O2)*
+- **Où** : Eurobaromètre « Attitudes des Européens à l'égard de l'environnement » (mai 2024), résumé pour la Belgique par la Représentation de la Commission européenne en Belgique (29 mai 2024).
+- **Pourquoi macro** : c'est l'opinion de toute la population, pas des acheteurs de déodorant.
+- **Pourquoi intéressante** : les Belges sont plus sensibles au plastique que la moyenne européenne. La recharge répond directement à ça.
+- **Unilever** : mettre en avant « moins de plastique » sur l'emballage et en rayon.
+- **Piège 1** : « 2024, ce n'est pas vieux ? » → C'est la dernière enquête européenne sur ce thème ; une opinion de fond change lentement. Elle concorde avec Nolla (200 000 déodorants sans plastique vendus en 2026).
+- **Piège 2** : « Dire n'est pas acheter. » → Exact, c'est pour ça qu'on recommande un test et qu'on suit les ventes de recharges.
+
+**7. 63 % sont prêts à payer plus pour des produits recyclables.** *(O2)* (Le « 50 % utilisent des emballages réutilisables » est retiré du poster.)
+- **Où** : même Eurobaromètre (2024).
+- **Piège** : « Les exemples de l'enquête sont des meubles, des textiles, de l'électronique. » → Oui, c'est une attitude générale, d'où sa place en macro. Pour le déodorant, le test dira si elle se traduit en achats.
+
+**8. Les jeunes donnent de plus en plus d'importance à la santé.** *(comment)*
+- **Où** : Passport, Deodorants in Belgium (2026), « Consumer Context », graphique 13 : « Health and wellness increasingly prioritised by younger generations ».
+- **Unilever** : version 0 % aluminium, formule douce.
+
+#### Technologique
+
+**9. Les applis notent la composition : INCI Beauty scanne 1,3 million de cosmétiques et propose des alternatives, souvent bio ou de petites marques.** *(M2)*
+- **Où** : Test-Achats (23 novembre 2026), « INCI Beauty : que vaut vraiment la note des cosmétiques ? », expertise Ann Lievens, rédaction Helena Coupette. L'appli couvre 17 000 ingrédients et donne une note sur 20 à partir de la liste INCI.
+- **Pourquoi macro** : c'est une technologie utilisée pour tous les cosmétiques, pas un acteur du marché du déodorant.
+- **Pourquoi intéressante** : au rayon, le client scanne. Une formule mal notée l'envoie vers une autre marque, même si notre flacon est rechargeable.
+- **Unilever** : une formule courte, une version 0 % aluminium, vérifier la note avant le lancement.
+- **Piège** : « L'appli note-t-elle la recharge ? » → Non, seulement les ingrédients. La recharge ne rattrape pas une mauvaise note.
+
+**10. Des systèmes de recharge automatiques sont déjà proposés en Belgique (Ecourage).** *(pour)* Retiré du poster le 2026-12-08 (moins de texte) ; à garder pour l'oral.
+- **Où** : InOff Plastic (2026), Belgian Reuse Barometer 2026, relu par Fost Plus et Zero Waste Europe (reusebarometer.eu, PDF publié en décembre 2026).
+- **Piège** : « C'est pour la lessive, pas le déodorant. » → Oui : c'est un signal que la technique de recharge en magasin existe en Belgique. Notre recharge est plus simple (une cartouche).
+
+#### Naturel (écologique)
+
+**11. Été 2026 : 20,3 °C de moyenne à Uccle, le plus chaud depuis 1991 (normale : 17,9 °C).** *(O3)*
+- **Où** : IRM, bilan climatologique de l'été 2026 (meteo.be). Ancien record : 19,9 °C en 2018. Ensoleillement : 778 h contre 595 h en temps normal.
+- **Pourquoi macro** : le climat, c'est l'environnement naturel.
+- **Pourquoi intéressante** : on transpire plus quand il fait chaud : le besoin de protection longue durée augmente. Les records récents (2018, 2026) montrent une tendance, pas un accident.
+- **Unilever** : afficher 48 h, tester la bille en été.
+- **Piège** : « Les ventes montent-elles vraiment avec la chaleur ? » → On n'a pas de chiffre belge. C'est le lien logique avec le besoin (transpiration). Passport dit que la demande est portée par le besoin de « fraîcheur durable ».
+
+**12. 74 % des emballages plastiques ménagers ont été recyclés en 2025.** *(contre)*
+- **Où** : rapport annuel de Fost Plus, repris par Belga dans La Libre (9 juin 2026). Chaque Belge a trié 26 kg de PMC, environ 15 sacs bleus par an.
+- **Pourquoi c'est une menace** : le client peut penser que sa bille jetable est recyclée de toute façon : le gain écologique de la recharge se voit moins.
+- **Unilever** : dire que la recharge **évite** le plastique, au lieu de le recycler.
+
+#### Démographique
+
+**13. 11 867 634 habitants au 01/01/2026, +0,36 % en un an.** *(M3)*
+- **Où** : Statbel (10 juin 2026), population au 1er janvier 2026. Croissance due à l'immigration (+47 562) ; plus de décès que de naissances (−4 890).
+- **Pourquoi intéressante** : presque pas de nouveaux clients. Le marché grandit en valeur (+3 %) mais ses volumes sont stables (Passport) : une nouvelle bille doit prendre des clients aux autres formes, surtout au spray.
+- **Unilever** : convaincre les clients du spray (efficacité 48 h, moins d'emballage).
+
+**14. 12 millions d'habitants prévus en 2030.** *(comment)* Retiré du poster le 2026-12-08 (moins de texte).
+- **Où** : Passport (2026), « What's Next? ». Même lecture : une croissance lente.
+
+### Questions transversales
+
+- **« Pourquoi Passport et pas Statista ? »** Statista donne 129,7 M€ en 2025 (−1,9 %) : une estimation par modèle. Passport donne 118,8 M€ (+3 %) et c'est la seule source qui sépare la bille (16,9 M€). On prend une seule source pour tous les chiffres du marché, sinon les pourcentages ne s'additionnent pas.
+- **« Pourquoi le SWOT n'a pas de forces ni de faiblesses ? »** La direction demande l'environnement externe seulement. Forces et faiblesses = l'interne d'Unilever.
+- **« Pourquoi telle info en O et pas en M ? »** Chaque info est jugée pour **la bille rechargeable**, pas pour tout le marché du déodorant. Exemple : la loi sur l'aluminium est une menace pour les produits existants, une opportunité pour un produit neuf.
 
 ---
 
@@ -38,7 +179,7 @@ Consigne : « seules les justifications objectives et justifiées convaincront l
 **Oui, on lance, mais d'abord en test.**
 
 1. **La place est libre.** Aucune bille rechargeable sur 26 billes relevées (Aldi et Delhaize, 23/11/2026).
-2. **La bille grandit plus vite que le marché** : +4 % contre +1,7 % par an (Passport, 2026 ; Statista).
+2. **La bille grandit plus vite que le marché** : +4 % contre +3 % en 2025 (Passport, 2026).
 3. **La loi pousse dans notre sens.** Plafond d'aluminium dès le 1er janvier 2027 (Règlement (UE) 2026/909) et règlement emballages PPWR (recyclabilité obligatoire en 2030) : toutes les marques doivent changer formule et emballage.
 
 **À condition que** la recharge coûte moins cher qu'une bille jetable de marque. Sinon, en pleine baisse du pouvoir d'achat, le produit ne se vend pas.
@@ -102,6 +243,10 @@ Mettre la case « rechargeable » en couleur : c'est elle qui justifie tout le p
 
 ## 4. L'offre
 
+> [!warning] Chiffres corrigés le 2026-12-08
+> Les 123 M€ / +1,7 % (Statista), Colgate et Henkel à 8 %, le spray à 78 % et la bille à 14,5 % de cette partie sont faux ou dépassés. Les bons chiffres sont dans « Audit des sources du 2026-12-08 » plus haut.
+
+
 **Sur le poster**
 
 Indicateurs du marché (introduction demandée par la consigne) :
@@ -149,6 +294,8 @@ Distribution : supermarchés 55 % des ventes · discounters (Aldi, Lidl, Action)
 
 ## 6. Macro-environnement (PESTEL)
 
+> Remplacé le 2026-12-08 : voir « Version bandeau du 2026-12-08 » en haut du fichier. Gardé pour l'historique.
+
 Une ou deux infos par lettre, chacune marquée O (opportunité) ou M (menace).
 
 **Sur le poster**
@@ -171,6 +318,8 @@ Une ou deux infos par lettre, chacune marquée O (opportunité) ou M (menace).
 - **Sources faibles** : la ligne socio-culturelle n'a pas de source précise dans la synthèse. La lettre T n'a aucune info sourcée : soit on trouve une source, soit on ne la met pas. Démographique : seulement les 11,7 millions d'habitants.
 
 ## 7. SWOT (externe : 5 opportunités, 5 menaces)
+
+> Remplacé le 2026-12-08 : le SWOT suit maintenant les lignes du PESTEL. Voir « Version bandeau du 2026-12-08 » en haut du fichier.
 
 La direction veut l'externe seul : **pas de forces ni de faiblesses**. On ne garde que O et M, avec leur influence.
 
@@ -240,6 +389,10 @@ Les 4 questions des profs, pour chaque info : **où l'as-tu trouvée ? pourquoi 
 
 ### Indicateurs (introduction)
 
+> [!warning] Chiffres corrigés le 2026-12-08
+> Les 123 M€ / +1,7 % (Statista), Colgate et Henkel à 8 %, le spray à 78 % et la bille à 14,5 % de cette partie sont faux ou dépassés. Les bons chiffres sont dans « Audit des sources du 2026-12-08 » plus haut.
+
+
 1. **Marché belge ≈ 123 M€ en 2025, +1,7 % par an** (Statista, Learning Centre HELMo). Pourquoi : la consigne demande les indicateurs en introduction ; +1,7 % = marché mûr, presque tout le monde utilise déjà un déodorant. Pour Unilever : pas de nouveaux clients à gagner, un nouveau produit doit prendre des ventes aux autres formes ou se vendre plus cher.
 2. **Spray 91 M€ · bille 17 M€ (+4 %) · stick 9 M€** (Passport, juin 2026, chiffres 2025). Pourquoi : seul chiffre qui isole notre marché principal ; la bille pèse 14,5 % mais grandit plus de deux fois plus vite que le marché. Pour Unilever : segment petit mais en hausse, bon moment pour y entrer ; le spray est le grand réservoir de clients à convertir.
 3. **Prix du déodorant +7 % en supermarché** (Test-Achats, 3 000 prix dans 6 enseignes, La Dernière Heure / Belga, 6 octobre 2026). Pourquoi : belge, récent, méthode claire ; la valeur du marché monte surtout par les prix. Pour Unilever : les clients sentent la hausse, un produit qui fait économiser sur la durée (la recharge) a un argument.
@@ -283,6 +436,8 @@ Les 4 questions des profs, pour chaque info : **où l'as-tu trouvée ? pourquoi 
 
 ### SWOT (O3 et M1 viennent du PESTEL d'Arno)
 
+> Remplacé le 2026-12-08 : SWOT et PESTEL refaits par nous, voir « Version bandeau du 2026-12-08 ».
+
 - **O1 Aucune bille rechargeable (0 sur 26, Aldi et Delhaize, 23/11).** C'est la question de la direction, prouvée sur le terrain → arriver le premier.
 - **O2 Bille +4 % contre +1,7 %.** Le segment grandit plus vite que le marché → investir là où ça monte.
 - **O3 Aluminium 2027 et emballages PPWR.** Obligation pour toutes les marques → lancer une bille déjà conforme.
@@ -302,6 +457,8 @@ Pourquoi croiser : la prof l'a demandé (« le SWOT, c'est regarder les choses l
 
 ### Pour Arno (PESTEL)
 
+> Plus d'actualité depuis le 2026-12-08 : Raji a demandé de choisir le PESTEL nous-mêmes.
+
 - Citer le **Règlement (UE) 2026/909** (texte adopté) à la place du « projet Omnibus » et de l'avis SCCS ; dates : plus mis sur le marché le 1er janvier 2027, plus en rayon le 1er juillet 2028.
 - **YouGov (56 %, 53 %)** = macro économique : il parle de tous les achats des Belges.
 - **LSA (emballages)** = offre, pas écologique. **Report du parfum vers le déodorant** = demande, pas socio-culturel.
@@ -311,6 +468,10 @@ Pourquoi croiser : la prof l'a demandé (« le SWOT, c'est regarder les choses l
 ---
 
 ## Fil rouge : chaque info répond à la question (2026-12-07)
+
+> [!warning] Chiffres corrigés le 2026-12-08
+> Les 123 M€ / +1,7 % (Statista), Colgate et Henkel à 8 %, le spray à 78 % et la bille à 14,5 % de cette partie sont faux ou dépassés. Les bons chiffres sont dans « Audit des sources du 2026-12-08 » plus haut.
+
 
 Question de la direction : **une bille rechargeable Unilever a-t-elle du potentiel en Belgique ?**
 Test pour chaque info : est-ce qu'elle dit **pour** (on lance), **contre** (risque) ou **comment** (comment faire le produit, le prix, le circuit) ? Si elle ne dit rien des trois : on la coupe ou on la garde pour l'oral.

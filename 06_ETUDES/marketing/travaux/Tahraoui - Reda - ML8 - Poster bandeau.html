@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Poster Marketing Lab : bille rechargeable Unilever (bandeau)</title>
+<style>
+  @page { size: 1400mm 360mm; margin: 0; }
+  :root { --k: 1; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .col { --k: 1.3; font-size: calc(12.7pt * var(--k)); }
+  section.col:nth-of-type(3) { --k: 1.4; }
+  section.col:nth-of-type(4) { --k: 1.46; }
+  section.col:nth-of-type(5) { --k: 1.56; }
+  section.col:nth-of-type(6) { --k: 1.06; }
+  .col:first-child, footer { --k: 1; }
+  html, body { width: 1400mm; height: 360mm; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: calc(12.7pt * var(--k));
+    line-height: 1.22;
+    color: #1d1d1b;
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .sheet {
+    width: 1400mm;
+    height: 360mm;
+    padding: 7mm 8mm 6mm;
+    display: grid;
+    grid-template-columns: 318mm 205mm 200mm 168mm 222mm 1fr;
+    grid-template-rows: 1fr auto;
+    column-gap: 0;
+  }
+  .col {
+    min-width: 0;
+    padding: 0 5mm;
+    border-left: .5mm solid #1d1d1b;
+    display: flex;
+    flex-direction: column;
+    gap: 3mm;
+  }
+  .col:first-child { border-left: 0; padding-left: 0; }
+  .col:last-of-type { padding-right: 0; }
+
+  h2 {
+    font-family: "Avenir Next Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+    font-weight: 600;
+    font-size: calc(30.0pt * var(--k));
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: .7.2pt;
+    text-align: center;
+    padding-bottom: 1mm;
+  }
+  h3 {
+    font-family: "Avenir Next Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+    font-weight: 600;
+    font-size: calc(16.8pt * var(--k));
+    line-height: 1.05;
+    text-transform: uppercase;
+    letter-spacing: .3.6pt;
+  }
+  h4 {
+    font-size: calc(12.7pt * var(--k));
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 1mm;
+    margin-bottom: .8mm;
+  }
+  .src { color: #5c5c58; font-size: calc(10.8pt * var(--k)); }
+  .t { font-weight: 800; font-size: calc(11.3pt * var(--k)); white-space: nowrap; }
+  .pour { color: #2f7a35; }
+  .pour::before { content: "+ "; }
+  .contre { color: #c0392b; }
+  .contre::before { content: "− "; }
+  .comment { color: #1f5f99; }
+  .comment::before { content: "› "; }
+  .so {
+    margin-top: auto;
+    border-top: .5mm solid #1d1d1b;
+    padding-top: 1.2mm;
+    font-weight: 600;
+  }
+  .so b { text-transform: uppercase; font-size: calc(11.3pt * var(--k)); letter-spacing: .3.6pt; }
+  ul { list-style: none; display: flex; flex-direction: column; gap: 1.1mm; }
+  li { position: relative; padding-left: 3mm; }
+  li::before { content: "•"; position: absolute; left: 0; font-weight: 700; }
+
+  /* ---------- colonne 1 : en-tête, intro, définition ---------- */
+  .head { display: grid; grid-template-columns: 26mm 1fr; gap: 4mm; align-items: start; }
+  .logo {
+    width: 26mm; height: 22mm;
+    border: .5mm solid #8a8a86;
+    color: #8a8a86;
+    font: 700 calc(20.4pt * var(--k))/0.95 "Avenir Next Condensed", "Arial Narrow", sans-serif;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+  }
+  .ident { font-size: calc(11.5pt * var(--k)); line-height: 1.3; }
+  .ident b { font-size: calc(12.5pt * var(--k)); }
+  .question {
+    font-family: "Avenir Next Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+    font-weight: 700;
+    font-size: calc(37.2pt * var(--k));
+    line-height: .98;
+    text-transform: uppercase;
+    letter-spacing: .4.8pt;
+  }
+  .sub { color: #5c5c58; font-size: calc(12.0pt * var(--k)); margin-top: 1.2mm; }
+  .legend { display: flex; gap: 6mm; font-size: calc(11.5pt * var(--k)); }
+  .legend span { white-space: nowrap; }
+
+  .intro { border: .5mm solid #1d1d1b; padding: 2.2mm 3mm 2.4mm; }
+  .intro h3 { margin-bottom: 1.6mm; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-bottom: 2mm; }
+  .kpi { padding: 0 2.6mm; border-left: .35mm solid #8a8a86; }
+  .kpi:first-child { padding-left: 0; border-left: 0; }
+  .kpi b {
+    display: block;
+    font: 700 calc(25.2pt * var(--k))/1 "Avenir Next Condensed", "Arial Narrow", sans-serif;
+    margin-bottom: .6mm;
+  }
+  .kpi.hot b { color: #c0392b; }
+  .trends { font-size: calc(12.0pt * var(--k)); display: flex; flex-direction: column; gap: .8mm; }
+
+  .def h2 { text-align: left; font-size: calc(25.2pt * var(--k)); }
+  .need-phrase {
+    font-weight: 700;
+    font-size: calc(12.5pt * var(--k));
+    margin: 1mm 0 2mm;
+  }
+  .diagram { position: relative; height: 168mm; }
+  .gen-box {
+    position: absolute; left: 38mm; top: 0; width: 262mm; height: 116mm;
+    background: #f1ddb0; border: .6mm solid #1d1d1b;
+  }
+  .gen-box .txt { position: absolute; left: 3mm; top: 2.5mm; width: 150mm; font-weight: 700; font-size: calc(11.6pt * var(--k)); text-transform: uppercase; line-height: 1.15; }
+  .label {
+    position: absolute;
+    border: .6mm solid #1d1d1b;
+    font: 600 calc(14.4pt * var(--k))/1.05 "Avenir Next Condensed", "Arial Narrow", sans-serif;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 1.6mm 2.4mm;
+  }
+  .lab-gen { left: 0; top: 50mm; width: 34mm; background: #f1ddb0; }
+  .lab-sub { left: 250mm; top: 16mm; width: 46mm; background: #5fb2e6; }
+  .lab-comp { left: 254mm; top: 128mm; width: 46mm; background: #e0564f; color: #fff; font-size: calc(12.6pt * var(--k)); }
+  .prin-oval {
+    position: absolute; left: 44mm; top: 18mm; width: 128mm; height: 98mm;
+    border-radius: 50%; background: #9c6a3c; border: .6mm solid #1d1d1b;
+  }
+  .prin-name {
+    position: absolute; left: 62mm; top: 30mm; width: 92mm;
+    background: #8fd19e; border: .5mm solid #1d1d1b; text-align: center;
+    font: 600 calc(14pt * var(--k))/1.1 "Avenir Next Condensed", "Arial Narrow", sans-serif; text-transform: uppercase; padding: 1.4mm;
+  }
+  .prin-name small { display: block; font: 800 calc(11.6pt * var(--k))/1.15 "Helvetica Neue", Helvetica, sans-serif; }
+  .prin-info {
+    position: absolute; left: 66mm; top: 80mm; width: 84mm; text-align: center;
+    color: #fff; font-weight: 700; font-size: calc(11pt * var(--k)); line-height: 1.25;
+  }
+  .prin-info span { font-weight: 500; color: #f1ddb0; }
+  .seg {
+    position: absolute; left: 64mm; top: 58mm; width: 88mm;
+    background: #fff; border: .7mm dashed #c0392b; text-align: center;
+    font-size: calc(11.6pt * var(--k)); padding: 1.6mm; line-height: 1.2;
+  }
+  .seg b { color: #c0392b; }
+  .bubble {
+    position: absolute; border-radius: 50%; background: #5fb2e6; border: .6mm solid #1d1d1b;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+    font-weight: 800; font-size: calc(11.6pt * var(--k)); text-transform: uppercase; line-height: 1.12; padding: 4mm;
+  }
+  .b1 { left: 176mm; top: 30mm; width: 76mm; height: 50mm; }
+  .b3 { left: 196mm; top: 74mm; width: 66mm; height: 44mm; }
+  .bubble small { display: block; font-weight: 500; text-transform: none; font-size: calc(10.8pt * var(--k)); margin-top: .8mm; }
+  .comp-oval {
+    position: absolute; left: 144mm; top: 118mm; width: 108mm; height: 50mm;
+    border-radius: 50%; background: #e0564f; border: .6mm solid #1d1d1b;
+  }
+  .comp-in {
+    position: absolute; border-radius: 50%; background: #f1ddb0; border: .5mm solid #1d1d1b;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-weight: 800; font-size: calc(10.6pt * var(--k)); text-transform: uppercase; line-height: 1.12; padding: 2mm;
+  }
+  .c1 { left: 154mm; top: 125mm; width: 44mm; height: 30mm; font-size: calc(9.8pt * var(--k)); }
+  .c2 { left: 198mm; top: 130mm; width: 50mm; height: 34mm; }
+  .def-notes { font-size: calc(12.0pt * var(--k)); display: flex; flex-direction: column; gap: 1mm; }
+
+  /* ---------- colonne 2 : structure de l'offre ---------- */
+  .struct { display: grid; grid-template-columns: 16mm 1fr; gap: 3mm; height: 100%; }
+  .vtitle {
+    writing-mode: vertical-rl; transform: rotate(180deg);
+    font: 600 calc(36.0pt * var(--k))/1 "Avenir Next Condensed", "Arial Narrow", sans-serif;
+    text-transform: uppercase; letter-spacing: 2.0pt; text-align: center;
+    border-right: .5mm solid #1d1d1b;
+  }
+  .struct-body { display: flex; flex-direction: column; gap: 3mm; min-width: 0; }
+  .struct-body h3 { text-align: center; font-size: calc(19.2pt * var(--k)); }
+  .ladder { border-collapse: collapse; width: 100%; font-size: calc(12.2pt * var(--k)); }
+  .ladder td { border: .35mm solid #1d1d1b; padding: 1.3mm 2mm; vertical-align: middle; }
+  .ladder td:first-child { width: 31mm; font-weight: 800; background: #eef6ff; }
+  .ladder .opt { display: inline-block; border: .35mm solid #1d1d1b; border-radius: 3mm; padding: .2mm 2mm; margin: .4mm .6mm .4mm 0; background: #fff; }
+  .ladder .gap { border: .6mm solid #c0392b; color: #c0392b; font-weight: 800; background: #fff3f1; border-radius: 3mm; }
+  .subs { border-collapse: collapse; width: 100%; font-size: calc(11.5pt * var(--k)); }
+  .subs th, .subs td { border: .35mm solid #1d1d1b; padding: 1.1mm 1.5mm; text-align: left; vertical-align: top; }
+  .subs th { background: #5fb2e6; font-size: calc(11.5pt * var(--k)); }
+  .subs th:first-child { background: #fff; }
+  .subs td:first-child { font-weight: 800; }
+  .subs .none { color: #c0392b; font-weight: 800; }
+
+  /* ---------- colonne 3 : offre ---------- */
+  .pie-row { display: grid; grid-template-columns: 50mm 1fr; gap: 4mm; align-items: center; }
+  .pie { width: 48mm; height: 48mm; border-radius: 50%; border: .5mm solid #1d1d1b;
+    background: conic-gradient(#3b6ea8 0 34.3%, #f0b429 34.3% 50.2%, #e0564f 50.2% 57.7%, #2f7a35 57.7% 64.9%, #8a8a86 64.9% 70%, #d9d6cf 70% 100%); }
+  .keys { display: flex; flex-direction: column; gap: 1mm; font-size: calc(12.0pt * var(--k)); }
+  .keys i { display: inline-block; width: 4mm; height: 4mm; border: .3mm solid #1d1d1b; margin-right: 1.6mm; vertical-align: -.6mm; }
+  .bars { display: grid; grid-template-columns: 40mm 1fr 8mm; gap: 1mm 2mm; align-items: center; font-size: calc(12.0pt * var(--k)); }
+  .bars .bar { height: 4.2mm; background: #8a8a86; }
+  .bars .bar.u { background: #3b6ea8; }
+  .bars span:nth-child(3n) { text-align: right; font-weight: 700; }
+  .price { border-collapse: collapse; width: 100%; font-size: calc(12.0pt * var(--k)); }
+  .price th, .price td { border: .35mm solid #1d1d1b; padding: 1mm 1.6mm; text-align: left; }
+  .price th { background: #f3f3f1; }
+  .price td:nth-child(2), .price td:nth-child(3), .price th:nth-child(2), .price th:nth-child(3) { text-align: right; }
+  .price tr.avg td { font-weight: 800; }
+  .price tr.mdd td { color: #c0392b; font-weight: 700; }
+
+  /* ---------- colonne 4 : demande, distribution, influences ---------- */
+  .qq { display: flex; flex-direction: column; gap: 1.6mm; font-size: calc(12.2pt * var(--k)); }
+  .qq div b { display: block; text-decoration: underline; text-underline-offset: .8mm; }
+  .mini h3 { margin-bottom: 1.2mm; font-size: calc(18.0pt * var(--k)); }
+
+  /* ---------- colonne 5 : macro ---------- */
+  .macro { border-collapse: collapse; width: 100%; font-size: calc(12.1pt * var(--k)); }
+  .macro td { border: .5mm solid #1d1d1b; padding: 1.5mm 2mm; vertical-align: middle; }
+  .macro td:first-child {
+    width: 36mm; text-align: center;
+    font: 600 calc(16.2pt * var(--k))/1.05 "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  }
+  .macro td:first-child small { display: block; font: 600 calc(10.8pt * var(--k))/1.1 "Helvetica Neue", Helvetica, sans-serif; color: #5c5c58; margin-top: .6mm; text-transform: none; }
+  .macro ul { gap: 1.2mm; }
+
+  /* ---------- colonne 6 : SWOT + conclusion ---------- */
+  .swot { border-collapse: collapse; width: 100%; font-size: calc(11.6pt * var(--k)); line-height: 1.18; }
+  .swot th, .swot td { border: .5mm solid #1d1d1b; padding: 1.2mm 1.8mm; vertical-align: top; text-align: left; }
+  .swot th { font: 600 calc(15.6pt * var(--k))/1 "Avenir Next Condensed", "Arial Narrow", sans-serif; }
+  .swot th.o { color: #2f7a35; }
+  .swot th.m { color: #c0392b; }
+  .swot td.grp { width: 18mm; font-weight: 700; font-size: calc(11.3pt * var(--k)); vertical-align: middle; text-align: center; }
+  .swot td.crit { width: 25mm; font-weight: 700; font-size: calc(11.5pt * var(--k)); vertical-align: middle; }
+  .swot td.o, .swot td.m { width: 44%; }
+  .swot td b.code { font-weight: 900; }
+  .swot td.o b.code { color: #2f7a35; }
+  .swot td.m b.code { color: #c0392b; }
+  .swot .inf { display: block; margin-top: .5mm; font-style: italic; }
+  .swot td.empty { background: #f6f6f4; }
+  .cross { font-size: calc(11.8pt * var(--k)); display: grid; grid-template-columns: 1fr 1fr; gap: 1mm 5mm; }
+  .cross b { font-weight: 900; }
+  .verdict {
+    background: #c0392b; color: #fff; padding: 3mm 4mm; margin-top: auto;
+    display: grid; grid-template-columns: 82mm 1fr; gap: 2mm 6mm;
+  }
+  .verdict .big {
+    grid-row: 1 / 4;
+    font: 700 calc(26.4pt * var(--k))/1 "Avenir Next Condensed", "Arial Narrow", sans-serif;
+    text-transform: uppercase;
+  }
+  .verdict .big small { display: block; font: 600 calc(13.2pt * var(--k))/1.25 "Helvetica Neue", Helvetica, sans-serif; text-transform: none; margin-top: 2.4mm; }
+  .verdict p { font-size: calc(12.0pt * var(--k)); }
+  .verdict p b { display: block; text-transform: uppercase; font-size: calc(11.5pt * var(--k)); letter-spacing: .3.6pt; }
+
+  footer {
+    grid-column: 1 / -1;
+    margin-top: 3mm;
+    border-top: .5mm solid #1d1d1b;
+    padding-top: 1.5mm;
+    font-size: calc(10.1pt * var(--k));
+    line-height: 1.25;
+    color: #3d3d3a;
+  }
+  footer b { color: #1d1d1b; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <!-- ===================== 1. EN-TÊTE · INTRODUCTION · DÉFINITION ===================== -->
+  <section class="col">
+    <div class="head">
+      <div class="logo">HEL<br>Mo</div>
+      <div class="ident">
+        <b>MKT · Bloc 1 · UE 12 · Marketing Lab Q1</b><br>
+        Groupe TP …… · Groupe …… · Équipe « recherche et veille marketing » d'Unilever<br>
+        Tahraoui Reda · …………… · …………… · …………… · ……………
+      </div>
+    </div>
+
+    <div>
+      <div class="question">Une bille rechargeable Unilever a-t-elle du potentiel en Belgique ?</div>
+      <div class="sub">Analyse de l'environnement externe uniquement (macro et micro) · Décembre 2026</div>
+    </div>
+    <div class="legend">
+      <span class="t pour">pour</span><span>pousse à lancer</span>
+      <span class="t contre">contre</span><span>montre un risque</span>
+      <span class="t comment">comment</span><span>dit comment faire</span>
+    </div>
+
+    <div class="intro">
+      <h3>Introduction : indicateurs et tendances du marché</h3>
+      <div class="kpis">
+        <div class="kpi"><b>119 M€ · +3 %</b>marché du déodorant en 2025, volumes stables <span class="t comment">comment</span> <span class="src">(Passport, 2026)</span></div>
+        <div class="kpi"><b>17 M€ · +4 %</b>la bille grandit plus vite que le marché <span class="t pour">pour</span> <span class="src">(Passport, 2026)</span></div>
+        <div class="kpi"><b>+7 %</b>prix du déodorant en supermarché <span class="t contre">contre</span> <span class="src">(Test-Achats, via DH, 06/10/2026)</span></div>
+        <div class="kpi hot"><b>0 sur 26</b>billes rechargeables en rayon <span class="t pour">pour</span> <span class="src">(relevés Aldi et delhaize.be, 23/11/2026)</span></div>
+      </div>
+      <div class="trends">
+        <span><b>Évolution :</b> 92 M€ en 2011, 119 M€ en 2025, 132 M€ prévus en 2030 <span class="src">(Passport, 2026)</span>.</span>
+        <span><b>Tendances :</b> sans aluminium, parfums naturels, vegan <span class="t comment">comment</span> <span class="src">(Passport, 2026)</span> · moins de plastique <span class="t pour">pour</span> <span class="src">(Eurobaromètre, 2024)</span> · fortes promotions <span class="t contre">contre</span> <span class="src">(Passport, 2026)</span>.</span>
+      </div>
+    </div>
+
+    <div class="def">
+      <h2>Définition du marché sur base du besoin</h2>
+      <div class="need-phrase">Besoin : « Ne pas sentir la transpiration sous les aisselles, toute la journée, pour se sentir propre, être à l'aise avec les autres et garder confiance en soi. » <span class="src">(fiche besoin)</span></div>
+      <div class="diagram">
+        <div class="gen-box"><div class="txt">Tous les produits qui empêchent de sentir la transpiration des aisselles</div></div>
+        <div class="label lab-gen">Marché générique</div>
+        <div class="prin-oval"></div>
+        <div class="prin-name">Marché principal<small>le déodorant à bille (roll-on)</small></div>
+        <div class="seg">Segment étudié : <b>la bille rechargeable</b><br>aucune offre en rayon <span class="src">(relevés 23/11/2026)</span></div>
+        <div class="prin-info">26 billes en rayon : 3,15 € à 6,05 € pour les marques, 1,19 € chez Aldi<br><span>(relevés Aldi et delhaize.be, 23/11/2026)</span></div>
+        <div class="label lab-sub">Marché substitut</div>
+        <div class="bubble b1">Substituts proches<small>même besoin, autre forme : spray (77 % des ventes, Passport 2026), stick, crème, pierre d'alun, solide</small></div>
+        <div class="bubble b3">Substituts éloignés<small>lingettes, déodorant pour tout le corps, parfum</small></div>
+        <div class="comp-oval"></div>
+        <div class="comp-in c1">Produits utilisés avec la bille</div>
+        <div class="comp-in c2">La recharge (obligatoire) · gel douche, rasoir</div>
+        <div class="label lab-comp">Marché des produits complémentaires</div>
+      </div>
+      <div class="def-notes">
+        <span class="src">Classement en marchés principal, substitut et complémentaire : notre application du cours (chapitre 3) à la fiche besoin.</span>
+      </div>
+      <div class="so"><b>Pour notre bille :</b> même besoin que le spray, il faut aussi convaincre ses clients.</div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. STRUCTURE DE L'OFFRE ===================== -->
+  <section class="col">
+    <div class="struct">
+      <div class="vtitle">Structure de l'offre</div>
+      <div class="struct-body">
+        <h3>Marché principal : la bille</h3>
+        <table class="ladder">
+          <tr><td>Sexe</td><td><span class="opt">femme</span><span class="opt">homme</span><span class="opt">mixte</span></td></tr>
+          <tr><td>Forme</td><td><span class="opt">bille</span> <span class="src">(spray, stick, crème : substituts)</span></td></tr>
+          <tr><td>Recharge</td><td><span class="opt">jetable</span><span class="opt gap">rechargeable : aucune offre</span></td></tr>
+          <tr><td>Action</td><td><span class="opt">anti-transpirant</span><span class="opt">déodorant</span></td></tr>
+          <tr><td>Aluminium</td><td><span class="opt">avec</span><span class="opt">0 %</span></td></tr>
+          <tr><td>Alcool</td><td><span class="opt">avec</span><span class="opt">0 %</span></td></tr>
+          <tr><td>Peau</td><td><span class="opt">normale</span><span class="opt">sensible</span></td></tr>
+          <tr><td>Durée</td><td><span class="opt">24 h</span><span class="opt">48 h</span><span class="opt">72 h</span></td></tr>
+          <tr><td>Parfum</td><td><span class="opt">frais</span><span class="opt">floral, fruité</span><span class="opt">boisé</span><span class="opt">sans</span></td></tr>
+          <tr><td>Contenance</td><td><span class="opt">50 ml</span> <span class="src">(53 ml : Sanex Sensitive)</span></td></tr>
+          <tr><td>Marque</td><td><span class="opt">nationale 3,15 € à 6,05 €</span><span class="opt">distributeur 1,19 €</span></td></tr>
+        </table>
+        <span class="src">Critères lus sur les emballages : Aldi (magasin) et delhaize.be, 23/11/2026. Une option par ligne, le sexe d'abord.</span>
+
+        <h3>Marché substitut</h3>
+        <table class="subs">
+          <tr><th></th><th>Bille</th><th>Spray</th><th>Stick</th><th>Crème, tout le corps</th></tr>
+          <tr><td>Ventes 2025</td><td>17 M€ · +4 %</td><td>91 M€ · n° 1</td><td>9 M€ · croîtra le plus vite</td><td>2 M€ (crème)</td></tr>
+          <tr><td>En rayon</td><td>26</td><td>80</td><td>15</td><td>5</td></tr>
+          <tr><td>Prix</td><td>1,19 à 6,05 €</td><td>1,59 à 8,99 €</td><td>5,19 à 11,99 €</td><td>6,99 à 9,99 €</td></tr>
+          <tr><td>Rechargeable</td><td class="none">aucune</td><td class="none">aucune</td><td class="none">aucune</td><td class="none">aucune</td></tr>
+        </table>
+        <span class="src">Ventes : Passport (2026). Rayon et prix : nos relevés en grande distribution belge, en magasin et en ligne, novembre 2026.</span>
+        <div class="so"><b>Pour notre bille :</b> la case « rechargeable » est vide, dans toutes les formes.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 3. ANALYSE DE L'OFFRE ===================== -->
+  <section class="col">
+    <h2>Analyse de l'offre</h2>
+    <div>
+      <h4>Concurrents : parts de marché en valeur, 2025</h4>
+      <div class="pie-row">
+        <div class="pie"></div>
+        <div class="keys">
+          <span><i style="background:#3b6ea8"></i>Unilever (Dove, Rexona, Axe) 34,3 %</span>
+          <span><i style="background:#f0b429"></i>Beiersdorf (Nivea) 15,9 %</span>
+          <span><i style="background:#e0564f"></i>Henkel (Fa) 7,5 %</span>
+          <span><i style="background:#2f7a35"></i>Colgate-Palmolive (Sanex) 7,2 %</span>
+          <span><i style="background:#8a8a86"></i>Marques de distributeur 5,1 %</span>
+          <span><i style="background:#d9d6cf"></i>Autres 30 %</span>
+          <span class="src">(Passport, 2026)</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h4>Billes en rayon chez Delhaize (25 billes) <span class="t contre">contre</span></h4>
+      <div class="bars">
+        <span>Nivea</span><span class="bar" style="width:100%"></span><span>8</span>
+        <span>Sanex</span><span class="bar" style="width:87.5%"></span><span>7</span>
+        <span>Unilever</span><span class="bar u" style="width:62.5%"></span><span>5</span>
+        <span>Men Expert</span><span class="bar" style="width:37.5%"></span><span>3</span>
+        <span>Fa</span><span class="bar" style="width:12.5%"></span><span>1</span>
+        <span>Borotalco</span><span class="bar" style="width:12.5%"></span><span>1</span>
+      </div>
+      <span class="src">(delhaize.be, 23/11/2026) Nombre de produits, pas part de marché.</span>
+    </div>
+    <div>
+      <h4>Relevé de prix et indice (bille 50 ml)</h4>
+      <table class="price">
+        <tr><th>Bille</th><th>Prix</th><th>Indice</th></tr>
+        <tr><td>Dove Original (Unilever)</td><td>3,65 €</td><td>100</td></tr>
+        <tr><td>Nivea Men Dry Impact (la moins chère)</td><td>3,15 €</td><td>86,3</td></tr>
+        <tr><td>Sanex Zero% Extra Control</td><td>4,99 €</td><td>136,7</td></tr>
+        <tr><td>Borotalco Original (la plus chère)</td><td>6,05 €</td><td>165,8</td></tr>
+        <tr class="avg"><td>Prix moyen des 25 billes de marque</td><td>4,70 €</td><td>128,8</td></tr>
+        <tr class="mdd"><td>Lacura (Aldi, distributeur)</td><td>1,19 €</td><td>32,6</td></tr>
+      </table>
+      <span class="src">Indice = prix ÷ prix de Dove Original × 100 (relevés Aldi et delhaize.be, 23/11/2026).</span>
+    </div>
+    <ul>
+      <li>Chaque marque a son bénéfice : soin (Dove), anti-taches (Nivea), naturel (Sanex), prix (Lacura) ; aucune ne vend de recharge <span class="t pour">pour</span> <span class="src">(emballages relevés, 23/11/2026)</span></li>
+      <li>Nolla, marque belge sans plastique : 200 000 déodorants vendus en 2026 <span class="t pour">pour</span> <span class="src">(La Dernière Heure, 11/08/2026)</span></li>
+    </ul>
+    <div class="so"><b>Pour notre bille :</b> arriver vite, se différencier par la recharge, rester au prix des marques.</div>
+  </section>
+
+  <!-- ===================== 4. DEMANDE · DISTRIBUTION · INFLUENCES ===================== -->
+  <section class="col">
+    <h2>Analyse de la demande</h2>
+    <div class="qq">
+      <div><b>Qui ?</b>Femmes et hommes : 14 billes femme, 11 homme <span class="src">(delhaize.be, 23/11/2026)</span> · peaux sensibles, clients du naturel <span class="t comment">comment</span> <span class="src">(gammes en rayon, 23/11/2026)</span></div>
+      <div><b>Quoi ?</b>48 h, pas de traces, peau douce, sans aluminium <span class="t comment">comment</span> <span class="src">(emballages relevés, 23/11/2026)</span></div>
+      <div><b>Pourquoi ?</b>Hygiène et regard des autres <span class="src">(fiche besoin)</span></div>
+      <div><b>Quand ?</b>Chaque jour ; achat de renouvellement <span class="src">(fiche besoin)</span></div>
+      <div><b>Où ?</b>Surtout en supermarché : voir distribution <span class="src">(Passport, 2026)</span></div>
+      <div><b>Comment ?</b>Volumes stables, prix en hausse : paient plus pour une meilleure formule <span class="t pour">pour</span> <span class="src">(Passport, 2026)</span></div>
+      <div><b>Combien ?</b>17 M€ de billes en 2025 <span class="src">(Passport, 2026)</span> · ≈ 10 € de déodorant par habitant et par an <span class="t comment">comment</span> <span class="src">(118,8 M€ ÷ 11,87 M d'habitants : Passport, Statbel)</span></div>
+    </div>
+
+    <div class="mini">
+      <h3>Distribution</h3>
+      <ul>
+        <li>Supermarchés : 55 % des ventes <span class="t comment">comment</span> <span class="src">(Passport, 2026)</span></li>
+        <li>Magasins santé-beauté (Kruidvat, Medi-Market) : 18 %, contre 14 % en 2020 <span class="t pour">pour</span> <span class="src">(Passport, 2026)</span></li>
+        <li>Discounters (Aldi, Lidl) gagnent des parts <span class="t contre">contre</span> <span class="src">(Passport, 2026)</span></li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h3>Influences publiques</h3>
+      <ul>
+        <li>Test-Achats publie les hausses de prix (déodorant +7 %) <span class="t contre">contre</span> <span class="src">(DH, 06/10/2026)</span></li>
+        <li>Des médecins s'inquiètent des déodorants pour tout le corps <span class="t comment">comment</span> <span class="src">(La Libre, 30/09/2026)</span></li>
+      </ul>
+    </div>
+    <div class="so"><b>Pour notre bille :</b> supermarché et Kruidvat ; formule douce, prix lisible.</div>
+  </section>
+
+  <!-- ===================== 5. MACRO-ENVIRONNEMENT ===================== -->
+  <section class="col">
+    <h2>Macro-environnement</h2>
+    <table class="macro">
+      <tr><td>Politico-légal</td><td><ul>
+        <li>Aluminium plafonné à 7,73 % (bille) et 3,24 % (spray) pour tout produit mis sur le marché dès le 01/01/2027 <span class="t pour">pour</span> <span class="src">(Règlement (UE) 2026/909)</span></li>
+        <li>Tous les emballages devront être recyclables dès 2030 ; règlement appliqué depuis le 12/08/2026 <span class="t pour">pour</span> <span class="src">(Règlement (UE) 2025/40 ; Commission européenne, 11/08/2026)</span></li>
+      </ul></td></tr>
+      <tr><td>Économique</td><td><ul>
+        <li>Inflation : 3,7 % en 2026, 4 % prévus en 2027 <span class="t contre">contre</span> <span class="src">(Bureau fédéral du Plan, 01/12/2026)</span></li>
+        <li>56 % des Belges vont vérifier plus souvent les prix, 53 % chercher plus de promotions <span class="t contre">contre</span> <span class="src">(YouGov, 12/03/2026)</span></li>
+      </ul></td></tr>
+      <tr><td>Socio-culturel</td><td><ul>
+        <li>71 % des Belges jugent les déchets plastiques les plus problématiques (UE : 61 %) ; 63 % paieraient plus pour du recyclable <span class="t pour">pour</span> <span class="src">(Eurobaromètre, 2024)</span></li>
+        <li>Les jeunes donnent de plus en plus d'importance à la santé <span class="t comment">comment</span> <span class="src">(Passport, 2026)</span></li>
+      </ul></td></tr>
+      <tr><td>Technologique</td><td><ul>
+        <li>L'appli INCI Beauty note 1,3 million de cosmétiques et propose d'autres produits, souvent bio ou de petites marques <span class="t contre">contre</span> <span class="src">(Test-Achats, 23/11/2026)</span></li>
+      </ul></td></tr>
+      <tr><td>Naturel<small>(écologique)</small></td><td><ul>
+        <li>Été 2026 : 20,3 °C de moyenne à Uccle, le plus chaud depuis 1991 (normale : 17,9 °C) <span class="t pour">pour</span> <span class="src">(IRM, 2026)</span></li>
+        <li>74 % des emballages plastiques ménagers déjà recyclés en 2025 <span class="t contre">contre</span> <span class="src">(Fost Plus, via La Libre, 09/06/2026)</span></li>
+      </ul></td></tr>
+      <tr><td>Démographique</td><td><ul>
+        <li>11 867 634 habitants au 01/01/2026, +0,36 % en un an <span class="t contre">contre</span> <span class="src">(Statbel, 2026)</span></li>
+      </ul></td></tr>
+    </table>
+    <div class="so"><b>Pour notre bille :</b> la loi et les Belges poussent vers moins de plastique ; le porte-monnaie freine.</div>
+  </section>
+
+  <!-- ===================== 6. SWOT · CONCLUSION ===================== -->
+  <section class="col">
+    <h2>Analyse SWOT <small style="font-size:14.4pt; text-transform:none; letter-spacing:0">(environnement externe : opportunités et menaces pour la bille rechargeable)</small></h2>
+    <table class="swot">
+      <tr><th colspan="2">Critère d'analyse</th><th class="o">Opportunités</th><th class="m">Menaces</th></tr>
+      <tr>
+        <td class="grp" rowspan="6">Macro-externe</td>
+        <td class="crit">Politico-légal</td>
+        <td class="o"><b class="code">O1</b> Plafond d'aluminium dès 2027, emballages recyclables dès 2030 <span class="src">(Règl. (UE) 2026/909 ; 2025/40)</span><span class="inf">→ toutes les marques doivent changer : une bille neuve arrive au bon moment</span></td>
+        <td class="empty"></td>
+      </tr>
+      <tr>
+        <td class="crit">Économique</td>
+        <td class="empty"></td>
+        <td class="m"><b class="code">M1</b> Inflation 3,7 % puis 4 % <span class="src">(Bureau fédéral du Plan, 01/12/2026)</span> ; 56 % vérifieront plus les prix <span class="src">(YouGov, 12/03/2026)</span><span class="inf">→ le kit de départ coûte plus qu'une bille jetable : moins d'achats</span></td>
+      </tr>
+      <tr>
+        <td class="crit">Socio-culturel</td>
+        <td class="o"><b class="code">O2</b> 71 % des Belges jugent les déchets plastiques les plus graves ; 63 % paieraient plus pour du recyclable <span class="src">(Eurobaromètre, 2024)</span><span class="inf">→ la recharge répond à une attente : plus d'achats</span></td>
+        <td class="empty"></td>
+      </tr>
+      <tr>
+        <td class="crit">Technologique</td>
+        <td class="empty"></td>
+        <td class="m"><b class="code">M2</b> INCI Beauty note la composition et propose d'autres marques <span class="src">(Test-Achats, 23/11/2026)</span><span class="inf">→ une formule mal notée perd des clients, même rechargeable</span></td>
+      </tr>
+      <tr>
+        <td class="crit">Naturel</td>
+        <td class="o"><b class="code">O3</b> Été 2026 le plus chaud depuis 1991 à Uccle <span class="src">(IRM, 2026)</span><span class="inf">→ plus de transpiration : la protection 48 h fait vendre</span></td>
+        <td class="empty"></td>
+      </tr>
+      <tr>
+        <td class="crit">Démographique</td>
+        <td class="empty"></td>
+        <td class="m"><b class="code">M3</b> Population +0,36 % en un an <span class="src">(Statbel, 2026)</span><span class="inf">→ peu de nouveaux clients : il faut les prendre au spray</span></td>
+      </tr>
+      <tr>
+        <td class="grp" rowspan="3">Micro-externe</td>
+        <td class="crit">Offre</td>
+        <td class="o"><b class="code">O4</b> 0 bille rechargeable sur 26 en rayon <span class="src">(relevés Aldi et delhaize.be, 23/11/2026)</span><span class="inf">→ le premier arrivé prend la place</span></td>
+        <td class="m"><b class="code">M4</b> Nivea (8 billes) et Sanex (7) bien installés ; bille Aldi à 1,19 € <span class="src">(relevés delhaize.be et Aldi, 23/11/2026)</span><span class="inf">→ ils peuvent copier vite, le prix plancher est très bas</span></td>
+      </tr>
+      <tr>
+        <td class="crit">Demande</td>
+        <td class="o"><b class="code">O5</b> La bille grandit : +4 % contre +3 % pour le marché ; les clients paient plus pour une meilleure formule <span class="src">(Passport, 2026)</span><span class="inf">→ un segment qui monte, un prix au-dessus de la bille de base possible</span></td>
+        <td class="empty"></td>
+      </tr>
+      <tr>
+        <td class="crit">Distribution</td>
+        <td class="empty"></td>
+        <td class="m"><b class="code">M5</b> Les discounters (Aldi, Lidl) gagnent des parts <span class="src">(Passport, 2026)</span><span class="inf">→ le client qui veut payer moins part vers la bille à 1,19 €</span></td>
+      </tr>
+    </table>
+
+    <div class="cross">
+      <span><b>O1 × M1</b> changer maintenant, avec une recharge moins chère qu'une bille jetable.</span>
+      <span><b>O2 × M2</b> « moins de plastique » et une formule bien notée : 0 % aluminium.</span>
+      <span><b>O4 × M4</b> place libre, mais copiable : arriver vite, en test.</span>
+      <span><b>O3 × M3</b> peu de nouveaux clients : les prendre au spray avec le 48 h.</span>
+    </div>
+
+    <div class="verdict">
+      <div class="big">Oui, elle a du potentiel. Nous recommandons un lancement test.<small>À suivre pendant le test : les ventes de recharges.</small></div>
+      <p><b>Pourquoi oui</b>Place libre (O4), segment qui grandit (O5), loi qui oblige toutes les marques à changer (O1), Belges contre le plastique (O2).</p>
+      <p><b>Pourquoi un test</b>La bille ne fait que 14 % du marché (Passport, 2026 : 16,9 sur 118,8 M€), le pouvoir d'achat freine (M1), la demande pour la recharge n'est pas encore mesurée.</p>
+      <p><b>Le produit</b>Bille 50 ml, flacon durable et recharges · 0 % aluminium, peaux sensibles (O1, M2) · 48 h (O3) · femme et homme · recharge sous 4,70 €, le prix moyen des billes de marque (M1) · supermarché et Kruidvat (M5).</p>
+    </div>
+  </section>
+
+  <footer>
+    <b>Sources :</b> Euromonitor International (2026, 15 juin), Deodorants in Belgium, Passport · Nos relevés : Aldi (magasin) et delhaize.be, 23/11/2026 · Fiche besoin du groupe · Belga (2026, 6 octobre), relevé Test-Achats des prix des supermarchés, La Dernière Heure · Règlement (UE) 2026/909 de la Commission (27 avril 2026) · Règlement (UE) 2025/40 (PPWR) ; Commission européenne (2026, 11 août), New EU rules on packaging enter into application · Bureau fédéral du Plan (2026, 1er décembre), Prévisions d'inflation · YouGov (2026, 12 mars), Belgian shopper trends 2026 · Commission européenne, Représentation en Belgique (2024, 29 mai), Eurobaromètre « Attitudes des Européens à l'égard de l'environnement » · Test-Achats (2026, 23 novembre), INCI Beauty : que vaut vraiment la note des cosmétiques ? · IRM (2026), Bilan climatologique de l'été 2026 · Fost Plus via La Libre / Belga (2026, 9 juin) · Statbel (2026), Population au 1er janvier 2026 · Fiévet, P. (2026, 11 août), La Dernière Heure (Nolla) · Debluts, K. (2026, 30 septembre), De nouveaux types de déodorants inquiètent les médecins, La Libre Belgique.
+  </footer>
+</div>
+</body>
+</html>
