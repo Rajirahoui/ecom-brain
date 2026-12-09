@@ -358,7 +358,7 @@ def test_la_bande_ne_barre_que_de_vrais_montants():
     bande = lu("snippets/cl-cadeaux-inclus.liquid")
     client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", bande, flags=re.S)
     assert client.count("<s>") == 1, "un seul montant barré, celui du bon"
-    assert "{{ 500 | money }}" in client, "le bon vaut 5 €, dans la devise du panier"
+    assert "assign montant_bon = 500 | money_without_currency" in client, "le bon vaut 5 €, rien d'autre"
     for invente in ("de cadeaux offerts", "Valeur", "valeur :", "14,90"):
         assert invente not in client, invente
 
@@ -555,6 +555,15 @@ def test_locales_memes_variables_et_listes():
             if autre.get(cle) != GLOSSAIRE[terme][langue]:
                 fautes.append(f"{langue} {cle} ≠ glossaire")
     assert fautes == [], fautes[:15]
+
+
+def test_prix_ecrits_comme_dans_chaque_langue():
+    """09/12 : | money suit le format de la boutique (« €5,00 ») ; le français écrit « 5,00 € ».
+    Montant et symbole passent par cl.theme.prix, dont chaque locale fixe l'ordre."""
+    for f in ("sections/cl-article.liquid", "snippets/cl-encart-produit.liquid", "snippets/cl-cadeaux-inclus.liquid"):
+        s = (THEME / f).read_text()
+        assert "| money }}" not in s and "'cl.theme.prix' | t" in s, f
+    assert aplatir(_locale("fr.default.json"))["cl.theme.prix"] == "{{ p1 }} {{ p2 }}"
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

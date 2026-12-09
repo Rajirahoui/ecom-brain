@@ -54,7 +54,7 @@
         <a href="{{ p.url }}" class="cl-maillage-c">
           <span class="cl-maillage-k">{{ 'cl.article.une_fiche' | t }}</span>
           <span class="cl-maillage-t">{{ p.title }}</span>
-          <span class="cl-maillage-p">{{ p.price | money }}</span>
+          {%- assign montant = p.price | money_without_currency -%}<span class="cl-maillage-p">{{ 'cl.theme.prix' | t: p1: montant, p2: cart.currency.symbol }}</span>
         </a>
         {%- endfor -%}
       </div>

@@ -19,7 +19,8 @@
   },
   "cl": {
     "theme": {
-      "aller_au_contenu": "Aller au contenu"
+      "aller_au_contenu": "Aller au contenu",
+      "prix": "{{ p1 }} {{ p2 }}"
     },
     "404": {
       "voir_les_doudous": "Voir les doudous",

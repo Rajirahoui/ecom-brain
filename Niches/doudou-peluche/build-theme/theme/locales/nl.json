@@ -19,7 +19,8 @@
   },
   "cl": {
     "theme": {
-      "aller_au_contenu": "Naar de inhoud"
+      "aller_au_contenu": "Naar de inhoud",
+      "prix": "{{ p2 }} {{ p1 }}"
     },
     "404": {
       "voir_les_doudous": "Bekijk de knuffeldoekjes",

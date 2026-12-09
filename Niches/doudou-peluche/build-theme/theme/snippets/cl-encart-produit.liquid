@@ -37,7 +37,7 @@
       </span>
       {%- endif -%}
       <span class="cl-encart-prod-pied">
-        <span class="cl-encart-prod-prix">{{ p.price | money }}</span>
+        {%- assign montant = p.price | money_without_currency -%}<span class="cl-encart-prod-prix">{{ 'cl.theme.prix' | t: p1: montant, p2: cart.currency.symbol }}</span>
         <span class="cl-encart-prod-cta">{{ 'cl.encart_produit.voir_la_fiche' | t }} <span aria-hidden="true">→</span></span>
       </span>
     </span>

@@ -19,7 +19,8 @@
   },
   "cl": {
     "theme": {
-      "aller_au_contenu": "Zum Inhalt springen"
+      "aller_au_contenu": "Zum Inhalt springen",
+      "prix": "{{ p1 }} {{ p2 }}"
     },
     "404": {
       "voir_les_doudous": "Schnuffeltücher ansehen",
