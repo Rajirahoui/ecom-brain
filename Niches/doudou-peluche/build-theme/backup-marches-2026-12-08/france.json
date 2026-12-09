@@ -1,0 +1,89 @@
+{
+ "id": "gid://shopify/Market/116593230155",
+ "name": "France",
+ "handle": "fr",
+ "status": "ACTIVE",
+ "delivery": {
+  "shipping": {
+   "isEnabled": true,
+   "optionDefinitions": {
+    "nodes": [
+     {
+      "__typename": "DeliveryFlatRateOptionDefinition",
+      "id": "gid://shopify/DeliveryFlatRateOptionDefinition/1490172117323",
+      "name": "Standard",
+      "description": null,
+      "isActive": true,
+      "currency": "EUR",
+      "rateGroups": {
+       "nodes": [
+        {
+         "id": "gid://shopify/DeliveryFlatRateGroup/698086555979",
+         "rate": {
+          "price": {
+           "amount": "0.0",
+           "currencyCode": "EUR"
+          },
+          "transitTimeMinSeconds": 259200,
+          "transitTimeMaxSeconds": 432000
+         },
+         "conditions": {
+          "originLocations": {
+           "nodes": [
+            {
+             "id": "gid://shopify/Location/125494427979",
+             "name": "178 Chemin des Postes"
+            },
+            {
+             "id": "gid://shopify/Location/125671113035",
+             "name": "dsers-fulfillment-service"
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "__typename": "DeliveryFlatRateOptionDefinition",
+      "id": "gid://shopify/DeliveryFlatRateOptionDefinition/1490172150091",
+      "name": "Express",
+      "description": null,
+      "isActive": false,
+      "currency": "EUR",
+      "rateGroups": {
+       "nodes": [
+        {
+         "id": "gid://shopify/DeliveryFlatRateGroup/698086588747",
+         "rate": {
+          "price": {
+           "amount": "10.99",
+           "currencyCode": "EUR"
+          },
+          "transitTimeMinSeconds": 86400,
+          "transitTimeMaxSeconds": 172800
+         },
+         "conditions": {
+          "originLocations": {
+           "nodes": [
+            {
+             "id": "gid://shopify/Location/125494427979",
+             "name": "178 Chemin des Postes"
+            },
+            {
+             "id": "gid://shopify/Location/125671113035",
+             "name": "dsers-fulfillment-service"
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ }
+}
