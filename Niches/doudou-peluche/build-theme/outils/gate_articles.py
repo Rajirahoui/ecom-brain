@@ -177,7 +177,12 @@ def controler_corps(html, refus, forme="long", langue="fr"):
         refus.append(f"H2 de FAQ absente : « {regles['h2_paa']} »")
     if langue != "fr":
         # Les questions de Google, reprises verbatim, n'affirment rien : seules les réponses comptent.
-        for m in CHIFFRES_HORS_FR.finditer(texte(sans_questions_paa(html, langue))):
+        corps = texte(sans_questions_paa(html, langue))
+        for m in CHIFFRES_HORS_FR.finditer(corps):
+            refus.append(f"chiffre interdit hors français : « {m.group(0)} »")
+        # Filet : tout autre nombre écrit en chiffres (EUR 29, 7 days, 9 von 10) et toute part en mots.
+        for m in re.finditer(r"\d[\d.,]*|\b(?:prozent|procent|percent|per cent)\b",
+                             CHIFFRES_HORS_FR.sub(" ", corps), re.I):
             refus.append(f"chiffre interdit hors français : « {m.group(0)} »")
 
 
@@ -384,7 +389,7 @@ def controler_liens_guides(manifeste, refus_par_handle):
 
 
 def liens_relatifs(html):
-    return set(re.findall(r'href="(/(?!/)[^"#?]*)"', html))
+    return set(re.findall(r'href="(/(?!/)[^"]*)"', html))
 
 
 def statut_servi(url):

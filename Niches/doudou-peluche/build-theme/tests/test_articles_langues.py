@@ -39,6 +39,22 @@ def test_anglais_refuse_age_et_dollars():
     assert "from birth" in r and "$49" in r and "49 AUD" in r, r
 
 
+def test_tout_chiffre_refuse_hors_francais():
+    for phrase in ["29.90 EUR", "AUD 49", "20 Prozent", "zwanzig Prozent", "7 days", "3 Tage",
+                   "a 6-month gift", "9 von 10 Eltern"]:
+        assert "hors français" in _refus(f"<p>Ein Satz mit {phrase} darin.</p>", "de"), phrase
+
+
+def test_question_paa_garde_son_chiffre():
+    html = "<h2>Die Fragen, die Google stellt</h2><h3>Was ist die 4-Geschenke-Regel?</h3><p>Vier Dinge.</p>"
+    assert "hors français" not in _refus(html, "de")
+
+
+def test_liens_avec_ancre_ou_requete_controles():
+    assert g.liens_relatifs('<a href="/collections/x?v=1">a</a><a href="/collections/y#haut">b</a>') == \
+        {"/collections/x?v=1", "/collections/y#haut"}
+
+
 def test_aucun_lien_externe_hors_francais():
     assert "lien externe" in _refus('<p><a href="https://www.ameli.fr/x">x</a></p>', "nl")
 
