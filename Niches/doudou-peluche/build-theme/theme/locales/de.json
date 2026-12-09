@@ -20,7 +20,8 @@
   "cl": {
     "theme": {
       "aller_au_contenu": "Zum Inhalt springen",
-      "prix": "{{ p1 }} {{ p2 }}"
+      "prix": "{{ p1 }} {{ p2 }}",
+      "deux_points": ":"
     },
     "404": {
       "voir_les_doudous": "Schnuffeltücher ansehen",
@@ -69,7 +70,8 @@
       "tris": "created-descending|Neuheiten,price-ascending|Preis aufsteigend,price-descending|Preis absteigend",
       "nouveautes": "Neuheiten",
       "coffrets_bientot": "Unsere Geschenksets kommen bald",
-      "elles_arrivent_bientot": "Sie kommen bald"
+      "elles_arrivent_bientot": "Sie kommen bald",
+      "sous_collections": "Unterkategorien"
     },
     "entete": {
       "ouvrir_le_menu": "Menü öffnen",
@@ -221,7 +223,8 @@
       "rassure_bras": "In seinen Armen ist alles weniger beängstigend",
       "rassure_lui": "An ihn gekuschelt ist die Nacht weniger beängstigend",
       "rassure_elle": "An sie gekuschelt ist die Nacht weniger beängstigend",
-      "marqueur_jumelle": "Ihre Zwillingsschwester"
+      "marqueur_jumelle": "Ihre Zwillingsschwester",
+      "coloris_defaut": "Farben"
     },
     "recherche": {
       "doudous": "Schnuffeltücher ({{ p1 }})",

@@ -3,7 +3,8 @@
   assign titre = page_title
   if current_tags
     assign etiquettes = current_tags | join: ', '
-    assign titre = titre | append: ' : ' | append: etiquettes
+    assign sep = 'cl.theme.deux_points' | t | append: ' '
+    assign titre = titre | append: sep | append: etiquettes
   endif
   if current_page != 1
     assign page_n = 'cl.meta.page_n' | t: p1: current_page

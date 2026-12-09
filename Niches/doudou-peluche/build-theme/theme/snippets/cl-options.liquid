@@ -34,7 +34,7 @@
       endif
     -%}
     <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px" data-cl-option-groupe="{{ forloop.index0 }}">
-      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">{{ option.name | escape }}{% if en_pastilles %} : <span data-cl-option-libelle>{{ option.selected_value | escape }}</span>{% endif %}</legend>
+      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">{{ option.name | escape }}{% if en_pastilles %}{{ 'cl.theme.deux_points' | t }} <span data-cl-option-libelle>{{ option.selected_value | escape }}</span>{% endif %}</legend>
       {%- if en_pastilles and avec_photos or nom_option == o_coloris -%}
         <div style="display: flex; gap: 12px; flex-wrap: wrap">
           {%- for valeur in option.values -%}

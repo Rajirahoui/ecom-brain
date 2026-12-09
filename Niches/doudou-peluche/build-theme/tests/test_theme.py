@@ -577,6 +577,18 @@ def test_selecteur_formulaire_localization():
     assert "localization.available_languages" in s   # bascule de langue si le pays en a deux
     assert 'type="submit" name="country_code"' in s, "sans JS : un bouton natif par pays"
 
+
+def test_aucun_defaut_ni_deux_points_a_la_francaise():
+    """09/12 : un défaut d'un seul mot (« Coloris ») et l'espace avant « : » échappaient au détecteur."""
+    fautes = []
+    for f in FICHIERS_I18N():
+        s = _sans_muets(f.read_text())
+        fautes += [f"{f.name}: {m.group(0)}" for m in re.finditer(r"default:\s*'((?!cl\.)[^']*[A-Za-zÀ-ÿ][a-zà-ÿ]{2,}[^']*)'", s)
+                   if m.group(1) not in TOLERES_LIQUID and not m.group(1).startswith(("/", "#", "http"))
+                   and re.search(r"[A-ZÀ-ÿ ]", m.group(1))]  # un code en minuscules ('fiche') n'est pas du texte
+        fautes += [f"{f.name}: espace avant deux-points" for m in re.finditer(r"(}}|%}) : <", s)]
+    assert fautes == [], fautes
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

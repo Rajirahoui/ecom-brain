@@ -74,8 +74,9 @@
 
     {%- comment -%} Une couleur = une fiche (21/10) : les fiches soeurs, en vrais liens crawlables. {%- endcomment -%}
     {%- if m.fratrie != blank -%}
-      <nav aria-label="{{ m.fratrie_titre | default: 'Coloris' | escape }}" style="display: flex; flex-direction: column; gap: 10px">
-        <p style="margin: 0; font-size: 15px; font-weight: 800">{{ m.fratrie_titre | default: 'Coloris' | escape }} : <span style="font-weight: 600">{{ m.pastille | escape }}</span></p>
+      {%- assign titre_fratrie = 'cl.produit.coloris_defaut' | t -%}
+      <nav aria-label="{{ m.fratrie_titre | default: titre_fratrie | escape }}" style="display: flex; flex-direction: column; gap: 10px">
+        <p style="margin: 0; font-size: 15px; font-weight: 800">{{ m.fratrie_titre | default: titre_fratrie | escape }}{{ 'cl.theme.deux_points' | t }} <span style="font-weight: 600">{{ m.pastille | escape }}</span></p>
         <div class="clp-fratrie" style="display: flex; gap: 10px; flex-wrap: wrap">
           {%- for s in m.fratrie.value -%}
             {%- comment -%} La couverture de la fiche, pas l'image de variante (restée sur une ancienne photo). {%- endcomment -%}

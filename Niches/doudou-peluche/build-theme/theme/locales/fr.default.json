@@ -20,7 +20,8 @@
   "cl": {
     "theme": {
       "aller_au_contenu": "Aller au contenu",
-      "prix": "{{ p1 }} {{ p2 }}"
+      "prix": "{{ p1 }} {{ p2 }}",
+      "deux_points": " :"
     },
     "404": {
       "voir_les_doudous": "Voir les doudous",
@@ -69,7 +70,8 @@
       "tris": "created-descending|Nouveautés,price-ascending|Prix croissant,price-descending|Prix décroissant",
       "nouveautes": "Nouveautés",
       "coffrets_bientot": "Nos coffrets arrivent bientôt",
-      "elles_arrivent_bientot": "Elles arrivent bientôt"
+      "elles_arrivent_bientot": "Elles arrivent bientôt",
+      "sous_collections": "Sous-collections"
     },
     "entete": {
       "ouvrir_le_menu": "Ouvrir le menu",
@@ -221,7 +223,8 @@
       "rassure_bras": "Dans ses bras, tout fait moins peur",
       "rassure_lui": "Contre lui, la nuit fait moins peur",
       "rassure_elle": "Contre elle, la nuit fait moins peur",
-      "marqueur_jumelle": "Sa jumelle"
+      "marqueur_jumelle": "Sa jumelle",
+      "coloris_defaut": "Coloris"
     },
     "recherche": {
       "doudous": "Doudous ({{ p1 }})",

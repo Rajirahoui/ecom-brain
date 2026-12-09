@@ -20,7 +20,8 @@
   "cl": {
     "theme": {
       "aller_au_contenu": "Skip to content",
-      "prix": "{{ p2 }}{{ p1 }}"
+      "prix": "{{ p2 }}{{ p1 }}",
+      "deux_points": ":"
     },
     "404": {
       "voir_les_doudous": "See the comforters",
@@ -69,7 +70,8 @@
       "tris": "created-descending|New in,price-ascending|Price: low to high,price-descending|Price: high to low",
       "nouveautes": "New in",
       "coffrets_bientot": "Our gift boxes are coming soon",
-      "elles_arrivent_bientot": "They are coming soon"
+      "elles_arrivent_bientot": "They are coming soon",
+      "sous_collections": "Sub-collections"
     },
     "entete": {
       "ouvrir_le_menu": "Open menu",
@@ -221,7 +223,8 @@
       "rassure_bras": "In their arms, everything feels less scary",
       "rassure_lui": "Held close to him, the night feels less scary",
       "rassure_elle": "Held close to her, the night feels less scary",
-      "marqueur_jumelle": "Her twin sister"
+      "marqueur_jumelle": "Her twin sister",
+      "coloris_defaut": "Colours"
     },
     "recherche": {
       "doudous": "Comforters ({{ p1 }})",

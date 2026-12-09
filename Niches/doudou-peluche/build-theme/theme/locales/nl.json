@@ -20,7 +20,8 @@
   "cl": {
     "theme": {
       "aller_au_contenu": "Naar de inhoud",
-      "prix": "{{ p2 }} {{ p1 }}"
+      "prix": "{{ p2 }} {{ p1 }}",
+      "deux_points": ":"
     },
     "404": {
       "voir_les_doudous": "Bekijk de knuffeldoekjes",
@@ -69,7 +70,8 @@
       "tris": "created-descending|Nieuw binnen,price-ascending|Prijs oplopend,price-descending|Prijs aflopend",
       "nouveautes": "Nieuw binnen",
       "coffrets_bientot": "Onze cadeausets komen eraan",
-      "elles_arrivent_bientot": "Ze komen eraan"
+      "elles_arrivent_bientot": "Ze komen eraan",
+      "sous_collections": "Subcategorieën"
     },
     "entete": {
       "ouvrir_le_menu": "Menu openen",
@@ -221,7 +223,8 @@
       "rassure_bras": "In zijn armen is alles minder eng",
       "rassure_lui": "Tegen hem aan is de nacht minder eng",
       "rassure_elle": "Tegen haar aan is de nacht minder eng",
-      "marqueur_jumelle": "Haar tweelingzus"
+      "marqueur_jumelle": "Haar tweelingzus",
+      "coloris_defaut": "Kleuren"
     },
     "recherche": {
       "doudous": "Knuffeldoekjes ({{ p1 }})",

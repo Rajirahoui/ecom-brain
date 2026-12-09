@@ -51,9 +51,10 @@
 
 {%- if m.enfants != blank -%}
   {%- comment -%} Déroulant fermé (Raji, 22/10 : les pastilles prenaient tout l'écran mobile) ; les liens restent dans le DOM pour Google. {%- endcomment -%}
-  <nav class="wrap" aria-label="{{ m.enfants_titre | default: 'Sous-collections' | escape }}" style="padding-top: 32px">
+  {%- assign titre_enfants = 'cl.collection.sous_collections' | t -%}
+  <nav class="wrap" aria-label="{{ m.enfants_titre | default: titre_enfants | escape }}" style="padding-top: 32px">
     <details class="cl-anim">
-      <summary><span class="serif" style="font-size: 22px; font-weight: 600">{{ m.enfants_titre | default: 'Sous-collections' | escape }}</span><span style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; color: #3D6A8E">{{ 'cl.collection.choix' | t: p1: m.enfants.value.size }}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></span></summary>
+      <summary><span class="serif" style="font-size: 22px; font-weight: 600">{{ m.enfants_titre | default: titre_enfants | escape }}</span><span style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; color: #3D6A8E">{{ 'cl.collection.choix' | t: p1: m.enfants.value.size }}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></span></summary>
       <div class="cl-anim-g">
         {%- for c in m.enfants.value -%}<a href="{{ c.url }}">{{ c.title | split: ',' | first | split: ' :' | first | escape }}</a>{%- endfor -%}
       </div>
