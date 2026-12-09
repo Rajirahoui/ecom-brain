@@ -72,6 +72,13 @@ def test_acheminement_annonce_par_marche():
     assert all(marches.acheminement(h) == (5, 8) for h in ["fr", "be", "lu", "de", "nl"])
     assert marches.transit_en_secondes((5, 8)) == (5 * 86400, 8 * 86400)
 
+
+def test_arrondi_des_prix_convertis_seulement_hors_euro():
+    """Design du 08/12 : AUD arrondi (,95) ; l'euro n'est pas converti."""
+    cs = {m["handle"]: m["currencySettings"]["roundingEnabled"] for m in marches.entrees_creation(FRANCE, {"fr"})}
+    assert cs.pop("au") is True
+    assert set(cs.values()) == {False}
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

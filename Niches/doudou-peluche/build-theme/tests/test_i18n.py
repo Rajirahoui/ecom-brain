@@ -143,6 +143,7 @@ def test_anglais_australien_au_delai_australie():
     assert GLOSSAIRE["6 à 10 jours ouvrés"]["en"] == "8 to 15 business days"
     mem = json.loads((Path(__file__).resolve().parents[1] / "i18n" / "memoire" / "en.json").read_text())
     assert not [k for k, v in mem.items() if "6 to 10" in v]
+    assert not [v for v in mem.values() if re.search(r"\d\s?€|€\s?\d", v)], "offre en euros promise en AUD"
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

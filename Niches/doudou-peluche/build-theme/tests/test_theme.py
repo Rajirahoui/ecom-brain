@@ -497,7 +497,8 @@ def test_zero_euro_en_dur():
 
 
 def test_offres_euros_masquees_hors_eur():
-    for f in ("snippets/cl-formule.liquid", "snippets/cl-cadeaux-inclus.liquid", "snippets/cl-cadeaux-panier.liquid"):
+    for f in ("snippets/cl-formule.liquid", "snippets/cl-cadeaux-inclus.liquid", "snippets/cl-cadeaux-panier.liquid",
+              "sections/cl-double.liquid"):
         assert "cart.currency.iso_code == 'EUR'" in (THEME / f).read_text(), f
 
 

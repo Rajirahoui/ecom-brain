@@ -75,7 +75,7 @@ def entrees_creation(france, existants):
     return [{"name": m["nom"], "handle": m["handle"],
              "status": "DRAFT" if m["handle"] in BROUILLON else "ACTIVE",
              "conditions": {"regionsCondition": {"regions": [{"countryCode": m["pays"]}]}},
-             "currencySettings": {"baseCurrency": m["devise"], "localCurrencies": False},
+             "currencySettings": {"baseCurrency": m["devise"], "localCurrencies": False, "roundingEnabled": m["devise"] != "EUR"},
              "delivery": {"shipping": {"isEnabled": True, "optionDefinitions": _definitions(france, m["devise"])}}}
             for m in MARCHES if m["handle"] not in existants]
 
@@ -91,7 +91,7 @@ def langues_a_publier():
     return sorted({l for p in presences() if p["handle"] not in BROUILLON for l in [p["langue_defaut"], *p["autres"]]} - {"fr"})
 
 
-Q_WEB = """{ markets(first: 20) { nodes { id handle status webPresences(first: 5) { nodes { id subfolderSuffix } }
+Q_WEB = """{ markets(first: 20) { nodes { id handle status currencySettings { baseCurrency { currencyCode } roundingEnabled } webPresences(first: 5) { nodes { id subfolderSuffix } }
   delivery { shipping { optionDefinitions(first: 5) { nodes { ... on DeliveryFlatRateOptionDefinition { id name
   rateGroups(first: 5) { nodes { id rate { transitTimeMinSeconds transitTimeMaxSeconds } } } } } } } } } }
   shopLocales { locale published } }"""
@@ -121,13 +121,18 @@ def main_web(ecrire):
                if d.get("name") == "Standard"]
         maj = [x for x in maj if x["flatRate"]["rateGroupsToUpdate"]]
         activer = m["status"] == "DRAFT" and h not in BROUILLON and any(x["handle"] == h for x in MARCHES)
-        if not maj and not activer:
+        cs = m.get("currencySettings") or {}
+        arrondir = bool(cs) and cs["baseCurrency"]["currencyCode"] != "EUR" and not cs["roundingEnabled"]  # AUD en ,95
+        if not maj and not activer and not arrondir:
             continue
-        print(("" if ecrire else "simulation : ") + h, "acheminement", acheminement(h) if maj else "inchangé", "ACTIVE" if activer else "")
+        print(("" if ecrire else "simulation : ") + h, "acheminement", acheminement(h) if maj else "inchangé",
+              "ACTIVE" if activer else "", "arrondi" if arrondir else "")
         if ecrire:
             i = {"delivery": {"shipping": {"optionDefinitionsToUpdate": maj}}} if maj else {}
             if activer:
                 i["status"] = "ACTIVE"
+            if arrondir:
+                i["currencySettings"] = {"roundingEnabled": True}
             _ok(graphql(env, """mutation($id: ID!, $i: MarketUpdateInput!) { marketUpdate(id: $id, input: $i) {
               market { id status } userErrors { field message } } }""", {"id": m["id"], "i": i}), f"marché {h}")
     for l in langues_a_publier():
