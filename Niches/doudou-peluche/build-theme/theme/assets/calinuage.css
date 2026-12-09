@@ -359,5 +359,10 @@ form:has(.cl-cadeau input:checked) .cl-message{display:flex}
   .cl-pdh>summary{height:44px;padding:0 10px;margin:0;border:0}
   .cl-pdh-c,.cl-pdh-chev{display:none}
   .cl-pdh[open]>summary{background:transparent;color:#273444;box-shadow:inset 0 -3px 0 #273444}
-  .cl-pdh-p{position:fixed;left:12px;right:12px;top:68px;width:auto}
+  .cl-pdh-p{top:calc(100% + 1px);left:-54px;right:auto;width:calc(100vw - 24px)}
 }
+/* La pilule prend la place du menu : de 821 à 1240 px, menu resserré et pilule sans texte ;
+   de 821 à 960 px, le menu allemand ne tient plus, l'en-tête passe au burger (mesuré le 09/12). */
+.navl>li{white-space:nowrap}
+@media (min-width:821px) and (max-width:1240px){.navl,.navd{gap:12px}.navd{font-size:14px}.cl-pdh-c{display:none}.cl-pdh>summary{padding:0 10px;gap:6px}}
+@media (min-width:821px) and (max-width:960px){.navd{display:none}.burger{display:flex !important}}
