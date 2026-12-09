@@ -639,6 +639,30 @@ def test_accueil_montre_le_blog_de_sa_langue():
     assert "request.locale.iso_code == 'fr'" not in g
 
 
+def test_menu_mene_au_blog_de_sa_langue():
+    """Le menu pointe le blog conseils : hors fr, sa colonne liste le blog de la langue et ses liens
+    vers la racine du blog y mènent (09/12, le menu allemand ouvrait un article français)."""
+    n = (THEME / "snippets/cl-blog-natif.liquid").read_text()
+    for handle, langue in BLOGS_PAR_LANGUE.items():
+        assert re.search(rf"when '{langue}'.*?'{handle}'", n, re.S), handle
+    for f in ["snippets/cl-mega-menu.liquid", "snippets/cl-tiroir-menu.liquid"]:
+        assert "blogs[natif].articles" in (THEME / f).read_text(), f
+    for f in ["sections/cl-entete.liquid", "snippets/cl-tiroir-menu.liquid", "sections/cl-pied.liquid",
+              "snippets/cl-mega-menu.liquid"]:
+        bruts = re.findall(r'href="\{\{ (?:link|sous_link)\.url \}\}"', (THEME / f).read_text())
+        assert not bruts, (f, bruts)
+    assert "blogs[natif]" in (THEME / "sections/cl-plan-du-site.liquid").read_text()
+
+
+def test_selecteur_pays_en_haut_a_droite():
+    """Comme maison-aubeval.com : drapeau, pays · devise, panneau Pays & devise (capture de Raji, 09/12)."""
+    e = (THEME / "sections/cl-entete.liquid").read_text()
+    droite = e.split('data-cl="loupe"')[0].rsplit('<div style="display: flex; gap: 2px; align-items: center">', 1)[1]
+    assert "render 'cl-pays-devise', id: 'pays-entete'" in droite
+    assert "localization.country.iso_code" in droite and "localization.country.currency.iso_code" in droite
+    assert "details.cl-pdh" in (THEME / "assets/calinuage.js").read_text()
+
+
 def test_liens_du_corps_gardent_la_langue():
     """Shopify préfixe lui-même les liens de article.content (/fr-be/...) : les repréfixer donnait /fr-be/fr-be/ (09/12)."""
     a = (THEME / "sections/cl-article.liquid").read_text()

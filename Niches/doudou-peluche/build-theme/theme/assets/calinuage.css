@@ -340,3 +340,24 @@ form:has(.cl-cadeau input:checked) .cl-message{display:flex}
 .cl-pd--sombre .cl-pd-d{background:rgba(255,255,255,.16);color:#fff}
 .cl-pd--sombre .cl-pd-b[aria-current] .cl-pd-d,.cl-pd--sombre .cl-pd-lg[aria-current]{background:#fff;color:#273444;border-color:#fff}
 .cl-pd--sombre .cl-pd-lg{border-color:rgba(255,255,255,.4)}
+/* Pays et devise dans l'en-tête (09/12) : bouton pilule, panneau sous le bouton, pays actif barré à gauche. */
+.cl-pdh{position:relative}
+.cl-pdh>summary{list-style:none;display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;margin-right:6px;border:1px solid #E3DDD2;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#273444;cursor:pointer;white-space:nowrap}
+.cl-pdh>summary::-webkit-details-marker{display:none}
+.cl-pdh>summary img{width:22px;height:16px;border-radius:3px;object-fit:cover}
+.cl-pdh[open]>summary{background:#273444;border-color:#273444;color:#fff}
+.cl-pdh-chev{transition:transform .2s}
+.cl-pdh[open] .cl-pdh-chev{transform:rotate(180deg)}
+.cl-pdh-p{position:absolute;right:0;top:calc(100% + 10px);width:330px;max-height:calc(100vh - 110px);overflow:auto;background:#fff;border:1px solid #E3DDD2;border-radius:18px;box-shadow:0 18px 40px rgba(39,52,68,.14);z-index:60}
+.cl-pdh-p .cl-pd{padding:0 0 8px}
+.cl-pdh-p .cl-pd-t{margin:0 0 6px;padding:16px 20px;background:#FBF8F2;border-bottom:1px solid #E3DDD2}
+.cl-pdh-p .cl-pd-b{padding:0 20px;border-left:3px solid transparent}
+.cl-pdh-p .cl-pd-b[aria-current]{background:#FBF8F2;border-left-color:#273444}
+.cl-pdh-p .cl-pd-langues{padding:6px 20px 10px 56px}
+@media (max-width:820px){
+  .cl-pdh{position:absolute;left:66px;top:0;bottom:0;display:flex;align-items:center}
+  .cl-pdh>summary{height:44px;padding:0 10px;margin:0;border:0}
+  .cl-pdh-c,.cl-pdh-chev{display:none}
+  .cl-pdh[open]>summary{background:transparent;color:#273444;box-shadow:inset 0 -3px 0 #273444}
+  .cl-pdh-p{position:fixed;left:12px;right:12px;top:68px;width:auto}
+}

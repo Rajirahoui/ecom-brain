@@ -1,0 +1,17 @@
+{%- comment -%}
+  Handle du blog natif de la langue courante (lot 2, 09/12), vide en français ou si ce blog n'a encore
+  aucun article. Usage : {%- capture natif -%}{%- render 'cl-blog-natif' -%}{%- endcapture -%}
+{%- endcomment -%}
+{%- liquid
+  case request.locale.iso_code
+    when 'de'
+      assign h = 'ratgeber'
+    when 'nl'
+      assign h = 'advies'
+    when 'en'
+      assign h = 'guides'
+  endcase
+  if h and blogs[h].articles_count > 0
+    echo h
+  endif
+-%}

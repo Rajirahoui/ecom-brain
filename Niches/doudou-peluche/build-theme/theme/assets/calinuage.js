@@ -465,6 +465,24 @@
     }
   };
 
+  /* Pays et devise de l'en-tête : <details> natif ; un clic dehors ou Échap le referme. */
+  Cl.paysEntete = {
+    init: function () {
+      function fermer(focus) {
+        document.querySelectorAll('details.cl-pdh[open]').forEach(function (d) {
+          d.open = false;
+          if (focus) d.querySelector('summary').focus();
+        });
+      }
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('details.cl-pdh')) fermer(false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') fermer(true);
+      });
+    }
+  };
+
   document.addEventListener('DOMContentLoaded', function () {
     Object.keys(Cl).forEach(function (nom) {
       if (Cl[nom] && typeof Cl[nom].init === 'function') Cl[nom].init();

@@ -1,0 +1,14 @@
+{%- comment -%}
+  URL d'un lien de menu dans la langue courante : la racine du blog conseils devient le blog natif
+  (cl-blog-natif). Toute autre URL ressort telle quelle. Paramètre : url.
+{%- endcomment -%}
+{%- capture natif -%}{%- render 'cl-blog-natif' -%}{%- endcapture -%}
+{%- liquid
+  assign fin = url | split: '?' | first | slice: -15, 15
+  if natif != blank and fin == '/blogs/conseils'
+    assign cible = '/blogs/' | append: natif
+    echo url | replace: '/blogs/conseils', cible
+  else
+    echo url
+  endif
+-%}

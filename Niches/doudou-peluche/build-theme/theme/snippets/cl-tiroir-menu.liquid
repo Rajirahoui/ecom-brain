@@ -17,6 +17,7 @@
   endfor
   assign premier_deplie = true
 -%}
+{%- capture natif -%}{%- render 'cl-blog-natif' -%}{%- endcapture -%}
 <div class="mveil" data-cl="voile"></div>
 <nav id="menu-mobile" class="mdrawer" data-cl="tiroir" aria-label="{{ 'cl.tiroir_menu.menu' | t }}">
   <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 12px 10px 22px; border-bottom: 1px solid #E3DDD2">
@@ -28,15 +29,22 @@
       {%- if link.links.size > 0 -%}
         <li><button type="button" class="mlink" aria-controls="sous-{{ link.handle }}" aria-expanded="{{ premier_deplie }}" data-cl="sous">{{ link.title | escape }}<span data-cl="signe" style="font-size: 24px; color: #3D6A8E">{% if premier_deplie %}−{% else %}+{% endif %}</span></button>
           <ul id="sous-{{ link.handle }}" class="msubl{% if premier_deplie %} on{% endif %}">
-            <li><a class="msub" href="{{ link.url }}">{%- assign cl_p1 = link.title | escape -%}{{ 'cl.tiroir_menu.voir_tout' | t: p1: cl_p1 }}</a></li>
+            <li><a class="msub" href="{% render 'cl-url-lien', url: link.url %}">{%- assign cl_p1 = link.title | escape -%}{{ 'cl.tiroir_menu.voir_tout' | t: p1: cl_p1 }}</a></li>
             {%- for sous_link in link.links -%}
               {%- if sous_link.links.size > 0 -%}
                 <li><p class="msubt">{{ sous_link.title | escape }}</p></li>
-                {%- for petit_link in sous_link.links -%}
-                  <li><a class="msub" href="{{ petit_link.url }}">{{ petit_link.title | escape }}</a></li>
-                {%- endfor -%}
+                {%- assign fin = sous_link.url | slice: -15, 15 -%}
+                {%- if natif != blank and fin == '/blogs/conseils' -%}
+                  {%- for a in blogs[natif].articles limit: sous_link.links.size -%}
+                    <li><a class="msub" href="{{ a.url }}">{{ a.title | escape }}</a></li>
+                  {%- endfor -%}
+                {%- else -%}
+                  {%- for petit_link in sous_link.links -%}
+                    <li><a class="msub" href="{{ petit_link.url }}">{{ petit_link.title | escape }}</a></li>
+                  {%- endfor -%}
+                {%- endif -%}
               {%- else -%}
-                <li><a class="msub" href="{{ sous_link.url }}">{{ sous_link.title | escape }}</a></li>
+                <li><a class="msub" href="{% render 'cl-url-lien', url: sous_link.url %}">{{ sous_link.title | escape }}</a></li>
               {%- endif -%}
             {%- endfor -%}
           </ul>
@@ -44,7 +52,7 @@
         {%- assign premier_deplie = false -%}
       {%- else -%}
         {%- assign cle = '|' | append: link.url | append: '|' -%}
-        {%- unless deja contains cle -%}<li><a class="mlink" href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endunless -%}
+        {%- unless deja contains cle -%}<li><a class="mlink" href="{% render 'cl-url-lien', url: link.url %}">{{ link.title | escape }}</a></li>{%- endunless -%}
       {%- endif -%}
     {%- endfor -%}
     {%- if lien_aide != blank -%}<li><a class="mlink" href="{{ routes.root_url | append: lien_aide | replace: '//', '/' }}">{{ 'cl.tiroir_menu.aide_et_contact' | t }}</a></li>{%- endif -%}

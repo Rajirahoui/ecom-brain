@@ -37,14 +37,27 @@
       <ul class="navl">
         {%- for link in liens -%}
           {%- if link.links.size > 0 -%}
-            <li class="navdd"><a href="{{ link.url }}" data-cl="lien-mega" data-mega="mega-{{ link.handle }}">{{ link.title | escape }}</a><button type="button" class="navchev" aria-label="{{ 'cl.entete.afficher_menu_aria' | t: p1: link.title }}" aria-controls="mega-{{ link.handle }}" aria-expanded="false" data-cl="chevron">{% render 'cl-icone', nom: 'chevron' %}</button></li>
+            <li class="navdd"><a href="{% render 'cl-url-lien', url: link.url %}" data-cl="lien-mega" data-mega="mega-{{ link.handle }}">{{ link.title | escape }}</a><button type="button" class="navchev" aria-label="{{ 'cl.entete.afficher_menu_aria' | t: p1: link.title }}" aria-controls="mega-{{ link.handle }}" aria-expanded="false" data-cl="chevron">{% render 'cl-icone', nom: 'chevron' %}</button></li>
           {%- else -%}
-            <li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>
+            <li><a href="{% render 'cl-url-lien', url: link.url %}">{{ link.title | escape }}</a></li>
           {%- endif -%}
         {%- endfor -%}
       </ul>
     </nav>
     <div style="display: flex; gap: 2px; align-items: center">
+      {%- comment -%} Pays et devise en haut à droite, comme maison-aubeval.com (capture de Raji, 09/12).
+         Sur téléphone, le drapeau seul passe à côté du burger : à droite il ne reste que 11 px à 390 px. {%- endcomment -%}
+      {%- if localization.available_countries.size > 1 -%}
+        <details class="cl-pdh">
+          <summary>
+            <img src="https://cdn.shopify.com/static/images/flags/{{ localization.country.iso_code | downcase }}.svg" alt="" width="22" height="16">
+            <span class="visually-hidden">{{ 'cl.pays.titre' | t }} :</span>
+            <span class="cl-pdh-c">{{ localization.country.iso_code }} · {{ localization.country.currency.iso_code }}</span>
+            <svg class="cl-pdh-chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="cl-pdh-p">{% render 'cl-pays-devise', id: 'pays-entete' %}</div>
+        </details>
+      {%- endif -%}
       <button type="button" aria-label="{{ 'cl.entete.rechercher' | t }}" aria-controls="panneau-recherche" aria-expanded="false" data-cl="loupe" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer">{% render 'cl-icone', nom: 'recherche' %}</button>
       <a href="{{ routes.cart_url }}" aria-label="{{ 'cl.entete.panier_article' | t: p1: cart.item_count }}" data-cl="panier-ouvrir" style="width: 44px; height: 44px; color: #273444; display: flex; align-items: center; justify-content: center; position: relative">{% render 'cl-icone', nom: 'panier' %}
         <span data-cl="compteur" style="position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; border-radius: 999px; background: #3D6A8E; color: #ffffff; font-size: 11px; font-weight: 800; align-items: center; justify-content: center; display: {% if cart.item_count > 0 %}flex{% else %}none{% endif %}">{{ cart.item_count }}</span>

@@ -7,7 +7,7 @@
           <button type="button" class="fcol-h" aria-expanded="false" aria-controls="pied-{{ forloop.index }}" data-cl="pied">{{ link.title | escape }}<span class="fcol-sign" data-cl="signe">+</span></button>
           <div id="pied-{{ forloop.index }}" class="fcol-body">
             {%- for sous_link in link.links -%}
-              <a href="{{ sous_link.url }}" style="min-height: 34px; display: flex; align-items: center; opacity: .9">{{ sous_link.title | escape }}</a>
+              <a href="{% render 'cl-url-lien', url: sous_link.url %}" style="min-height: 34px; display: flex; align-items: center; opacity: .9">{{ sous_link.title | escape }}</a>
             {%- endfor -%}
           </div>
         </div>

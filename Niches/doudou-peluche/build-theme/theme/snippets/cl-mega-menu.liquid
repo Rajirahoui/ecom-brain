@@ -4,6 +4,7 @@
   Un lien de niveau 2 sans enfant devient une colonne d'un seul lien.
   Paramètres : link (entrée de niveau 1), carte (HTML de la carte coffret, facultatif).
 {%- endcomment -%}
+{%- capture natif -%}{%- render 'cl-blog-natif' -%}{%- endcapture -%}
 {%- assign nb_colonnes = link.links.size -%}
 {%- if carte != blank -%}{%- assign nb_colonnes = nb_colonnes | plus: 1 -%}{%- endif -%}
 <div id="mega-{{ link.handle }}" class="mega" data-cl="mega">
@@ -13,12 +14,21 @@
         {%- if sous_link.links.size > 0 -%}
           <p class="mtitle">{{ sous_link.title | escape }}</p>
           <ul class="mlist">
-            {%- for petit_link in sous_link.links -%}
-              <li><a href="{{ petit_link.url }}">{{ petit_link.title | escape }}</a></li>
-            {%- endfor -%}
+            {%- comment -%} Colonne du blog conseils : hors fr, les articles du blog de la langue (09/12).
+               shortcut: un article français lié hors de cette colonne resterait français ; aucun ne l'est. {%- endcomment -%}
+            {%- assign fin = sous_link.url | slice: -15, 15 -%}
+            {%- if natif != blank and fin == '/blogs/conseils' -%}
+              {%- for a in blogs[natif].articles limit: sous_link.links.size -%}
+                <li><a href="{{ a.url }}">{{ a.title | escape }}</a></li>
+              {%- endfor -%}
+            {%- else -%}
+              {%- for petit_link in sous_link.links -%}
+                <li><a href="{{ petit_link.url }}">{{ petit_link.title | escape }}</a></li>
+              {%- endfor -%}
+            {%- endif -%}
           </ul>
         {%- else -%}
-          <ul class="mlist"><li><a href="{{ sous_link.url }}">{{ sous_link.title | escape }}</a></li></ul>
+          <ul class="mlist"><li><a href="{% render 'cl-url-lien', url: sous_link.url %}">{{ sous_link.title | escape }}</a></li></ul>
         {%- endif -%}
       </div>
     {%- endfor -%}

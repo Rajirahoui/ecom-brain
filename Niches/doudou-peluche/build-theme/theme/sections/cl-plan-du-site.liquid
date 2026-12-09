@@ -18,7 +18,8 @@
       {%- endif -%}
     {%- endfor -%}
 
-    {%- assign conseils = blogs.conseils -%}
+    {%- capture natif -%}{%- render 'cl-blog-natif' -%}{%- endcapture -%}
+    {%- assign conseils = blogs[natif] | default: blogs.conseils -%}
     {%- if conseils and conseils.articles_count > 0 -%}
     <div class="cl-ps-bloc">
       <h2 class="serif" style="font-size: 22px; font-weight: 600; margin: 0 0 8px"><a href="{{ conseils.url }}">{{ 'cl.plan_du_site.conseils' | t }}</a></h2>
