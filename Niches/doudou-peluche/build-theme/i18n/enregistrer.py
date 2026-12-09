@@ -173,6 +173,7 @@ def entrees(source, memoires, surcharges, langue, manquants=None):
 
     pris = {(r["type"], v) for r in source for (h, k, l), v in surcharges.items()
             if k == "handle" and l == langue and h == r["handle"]}
+    pris |= {(r["type"], r["handle"]) for r in source}  # un handle d'origine reste pris dans chaque langue
     out = {}
     for res in source:
         legal = res["type"] == "SHOP_POLICY" or (res["type"] == "PAGE" and res["handle"] in LEGAUX)
@@ -203,11 +204,14 @@ def entrees(source, memoires, surcharges, langue, manquants=None):
         titre = next((i["value"] for i in inputs if i["key"] == "title"), None)
         if poignee and (res["handle"], "handle", langue) not in surcharges and titre:
             base = _slug(titre, langue) or res["handle"]
+            if base == res["handle"]:
+                base = None  # même handle qu'en français : rien à traduire
             h, n = base, 2
-            while (res["type"], h) in pris:
+            while base and (res["type"], h) in pris:
                 h, n = f"{base}-{n}", n + 1
-            pris.add((res["type"], h))
-            inputs.append({"locale": langue, "key": "handle", "value": h, "translatableContentDigest": poignee["digest"]})
+            if base:
+                pris.add((res["type"], h))
+                inputs.append({"locale": langue, "key": "handle", "value": h, "translatableContentDigest": poignee["digest"]})
         if inputs:
             out[res["resourceId"]] = inputs
     return out

@@ -127,6 +127,14 @@ def test_avis_traduits_dates_et_marques():
     out = json.loads(enregistrer._appliquer(r, {"key": "value", "value": json.dumps(v), "digest": "d"}, lambda s: "So weich!", "de"))
     assert out["avis"][0] == {"texte": "So weich!", "date": "29. März 2026", "pays": "FR", "traduit": True}
 
+
+def test_handle_identique_a_l_original_non_envoye():
+    """09/12 : Shopify refuse « contact » traduit en « contact » (déjà pris) ; un handle d'origine est réservé."""
+    src = [res("gid://shopify/Page/1", "PAGE", "contact", title="Contact", handle="contact"),
+           res("gid://shopify/Page/2", "PAGE", "aide", title="Aide", handle="aide")]
+    e = enregistrer.entrees(src, {"en": {"Contact": "Contact", "Aide": "Contact"}}, {}, "en")
+    assert handles(e) == ["contact-2"], handles(e)
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
