@@ -5,7 +5,7 @@
     <div class="breathe" style="width: 220px">{% render 'cl-illus', animal: 'nuage', teinte: '#ffffff' %}</div>
     <h1 class="serif h1" style="font-weight: 600">{{ section.settings.titre | escape }}</h1>
     <p style="margin: 0; font-size: 19px; max-width: 520px">{{ section.settings.texte | escape }}</p>
-    <div style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: center"><a class="btn" href="{{ routes.collections_url }}/doudou" style="background: #3D6A8E; color: #ffffff">Voir les doudous</a><a class="btn" href="{{ routes.root_url }}" style="background: #ffffff; color: #273444; border: 2px solid #E3DDD2">Retour à l'accueil</a></div>
+    <div style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: center"><a class="btn" href="{{ routes.collections_url }}/doudou" style="background: #3D6A8E; color: #ffffff">{{ 'cl.404.voir_les_doudous' | t }}</a><a class="btn" href="{{ routes.root_url }}" style="background: #ffffff; color: #273444; border: 2px solid #E3DDD2">{{ 'cl.404.retour_a_l_accueil' | t }}</a></div>
   </div>
 </section>
 

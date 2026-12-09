@@ -20,7 +20,7 @@
 -%}
 {%- if cl_ved -%}
 {%- liquid
-  assign cl_pays = 'FR:en France|BE:en Belgique|CH:en Suisse|CA:au Canada|US:aux États-Unis|GB:au Royaume-Uni|IE:en Irlande|ES:en Espagne|PT:au Portugal|IT:en Italie|DE:en Allemagne|NL:aux Pays-Bas|PL:en Pologne|CZ:en Tchéquie|HU:en Hongrie|EE:en Estonie|BG:en Bulgarie|UA:en Ukraine|RU:en Russie|IL:en Israël|SA:en Arabie saoudite|MA:au Maroc|KR:en Corée du Sud|JP:au Japon|AU:en Australie|NZ:en Nouvelle-Zélande|BR:au Brésil|MX:au Mexique|CL:au Chili|PE:au Pérou|CO:en Colombie|AR:en Argentine|PY:au Paraguay' | split: '|'
+  assign cl_pays = 'cl.avis_vedette.pays' | t | split: '|'
   assign cl_lieu = ''
   for p in cl_pays
     assign cl_k = p | split: ':'
@@ -31,14 +31,14 @@
 -%}
 <a href="#avis" class="cl-vedette" style="display: flex; align-items: flex-start; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 22px; padding: 16px 18px; color: #273444">
   <span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
-    <span style="display: flex; gap: 2px" role="img" aria-label="{{ cl_ved.etoiles }} sur 5">
+    <span style="display: flex; gap: 2px" role="img" aria-label="{{ 'cl.avis_vedette.sur_5' | t: p1: cl_ved.etoiles }}">
       {%- for i in (1..5) -%}
         {%- if i <= cl_ved.etoiles -%}<svg width="16" height="16" viewBox="0 0 24 24" fill="#F2B441" stroke="#B97A0B" stroke-width="1.2" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
         {%- else -%}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B97A0B" stroke-width="1.4" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>{%- endif -%}
       {%- endfor -%}
     </span>
     <span style="font-size: 16px; line-height: 1.45; text-decoration: underline; text-underline-offset: 3px">« {{ cl_ved.texte | escape }} »</span>
-    <span style="font-size: 14px; line-height: 1.45; opacity: .75; text-decoration: underline; text-underline-offset: 3px">Acheteur{% if cl_lieu != blank %} {{ cl_lieu }}{% endif %}{% if cl_ved.date != blank %}, {{ cl_ved.date }}{% endif %}{% if cl_ved.traduit %}, avis traduit{% endif %} · {{ cl_n }} notes, lire les avis</span>
+    <span style="font-size: 14px; line-height: 1.45; opacity: .75; text-decoration: underline; text-underline-offset: 3px">{{ 'cl.avis_vedette.acheteur' | t }}{% if cl_lieu != blank %} {{ cl_lieu }}{% endif %}{% if cl_ved.date != blank %}, {{ cl_ved.date }}{% endif %}{% if cl_ved.traduit %}, {{ 'cl.avis_vedette.avis_traduit' | t }}{% endif %} · {{ 'cl.avis_vedette.notes_lire' | t: p1: cl_n }}</span>
   </span>
 </a>
 {%- endif -%}

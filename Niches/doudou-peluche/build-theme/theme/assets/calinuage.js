@@ -140,7 +140,7 @@
     var prenomOk = !champ || champ.value.trim() !== '';
     Cl.toutes('[data-cl="ajouter"]', fiche.parentNode).forEach(function (b) {
       b.disabled = !(dispo && prenomOk);
-      if (!dispo) b.textContent = 'Épuisé';
+      if (!dispo) b.textContent = CL_T.epuise;
       else if (champ) b.textContent = prenomOk ? (b.dataset.textePret || 'Ajouter au panier') : (b.dataset.texteVide || 'Ajouter au panier');
       else b.textContent = 'Ajouter au panier';
     });
@@ -344,7 +344,7 @@
           .then(function (r) {
             if (r.ok) return { ok: true };
             return r.json().catch(function () { return {}; }).then(function (j) {
-              return { ok: false, texte: (r.status === 422 && j.description) ? j.description : 'Ce doudou n’a pas pu être ajouté. Réessayez dans un instant.' };
+              return { ok: false, texte: (r.status === 422 && j.description) ? j.description : CL_T.ajout_echec };
             });
           })
           .then(function (res) {
@@ -356,7 +356,7 @@
           })
           .catch(function () {
             Cl.panier.ouvert(true);
-            Cl.panier.erreur('Le panier ne répond pas. Réessayez dans un instant.');
+            Cl.panier.erreur(CL_T.panier_muet);
           })
           .then(function () { boutons.forEach(function (b) { b.removeAttribute('aria-busy'); }); });
       });
@@ -368,13 +368,13 @@
           .then(function (r) {
             if (Cl.une('[data-cl="page-panier"]')) { window.location.reload(); return; }
             if (!r.ok) return r.json().catch(function () { return {}; }).then(function (j) {
-              Cl.panier.erreur(j.description || 'La quantité n’a pas pu être modifiée.');
+              Cl.panier.erreur(j.description || CL_T.quantite_echec);
               return Cl.panier.rafraichir();
             });
             Cl.panier.erreur('');
             return Cl.panier.rafraichir();
           })
-          .catch(function () { Cl.panier.erreur('Le panier ne répond pas. Réessayez dans un instant.'); });
+          .catch(function () { Cl.panier.erreur(CL_T.panier_muet); });
       });
     },
     init: function () {
@@ -443,7 +443,7 @@
         copier.addEventListener('click', function () {
           navigator.clipboard.writeText(copier.dataset.url).then(function () {
             var avant = copier.textContent;
-            copier.textContent = 'Lien copié';
+            copier.textContent = CL_T.lien_copie;
             setTimeout(function () { copier.textContent = avant; }, 2000);
           }, function () {});
         });

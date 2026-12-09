@@ -1,20 +1,20 @@
 {%- comment -%} Couleur de pastille d'un coloris. Paramètre : nom. Rend un code hexadécimal. {%- endcomment -%}
 {%- assign n = nom | downcase | strip -%}
 {%- case n -%}
-  {%- when 'crème', 'creme' -%}#EADBC6
-  {%- when 'bleu ciel', 'nuage' -%}#D5E6F3
-  {%- when 'cacao', 'marron' -%}#C9A98A
-  {%- when 'rose poudré', 'rose' -%}#F3D2CF
-  {%- when 'sauge', 'vert' -%}#D3DDCB
-  {%- when 'moutarde', 'jaune' -%}#EBC77A
-  {%- when 'blanc' -%}#FFFFFF
-  {%- when 'terracotta' -%}#E2B39B
-  {%- when 'gris' -%}#D9D9D9
-  {%- when 'noir' -%}#2E2E2E
-  {%- when 'bleu' -%}#A9C6E8
-  {%- when 'violet' -%}#BBA4DA
-  {%- when 'brun' -%}#8A6248
-  {%- when 'roux' -%}#C46A2E
+  {%- when 'crème', 'creme', 'cremeweiß', 'cream' -%}#EADBC6
+  {%- when 'bleu ciel', 'nuage', 'himmelblau', 'hellblau', 'lichtblauw', 'hemelsblauw', 'sky blue', 'light blue' -%}#D5E6F3
+  {%- when 'cacao', 'marron', 'kakao', 'cocoa' -%}#C9A98A
+  {%- when 'rose poudré', 'rose', 'puderrosa', 'rosa', 'poederroze', 'roze', 'powder pink', 'pink' -%}#F3D2CF
+  {%- when 'sauge', 'vert', 'salbei', 'grün', 'salie', 'groen', 'sage', 'green' -%}#D3DDCB
+  {%- when 'moutarde', 'jaune', 'senf', 'senfgelb', 'gelb', 'mosterd', 'geel', 'mustard', 'yellow' -%}#EBC77A
+  {%- when 'blanc', 'weiß', 'weiss', 'wit', 'white' -%}#FFFFFF
+  {%- when 'terracotta', 'terrakotta' -%}#E2B39B
+  {%- when 'gris', 'grau', 'grijs', 'grey', 'gray' -%}#D9D9D9
+  {%- when 'noir', 'schwarz', 'zwart', 'black' -%}#2E2E2E
+  {%- when 'bleu', 'blau', 'blauw', 'blue' -%}#A9C6E8
+  {%- when 'violet', 'violett', 'lila', 'paars', 'purple' -%}#BBA4DA
+  {%- when 'brun', 'braun', 'bruin', 'brown' -%}#8A6248
+  {%- when 'roux', 'rotbraun', 'rossig', 'ginger', 'red' -%}#C46A2E
   {%- when 'beige' -%}#E2CFB3
   {%- else -%}#EAF3FA
 {%- endcase -%}

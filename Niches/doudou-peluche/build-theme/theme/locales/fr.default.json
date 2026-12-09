@@ -16,5 +16,396 @@
     "code": "Votre code",
     "expiree": "Cette carte cadeau a expiré.",
     "boutique": "Aller sur la boutique"
+  },
+  "cl": {
+    "theme": {
+      "aller_au_contenu": "Aller au contenu"
+    },
+    "404": {
+      "voir_les_doudous": "Voir les doudous",
+      "retour_a_l_accueil": "Retour à l'accueil"
+    },
+    "article": {
+      "par_publie_le": "Par {{ p1 }} · Publié le",
+      "ce_guide_a_servi_passez": "Ce guide a servi ? Passez-le à quelqu'un que ça concerne.",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook",
+      "e_mail": "E-mail",
+      "copier_le_lien": "Copier le lien",
+      "a_voir_dans_la_boutique": "À voir dans la boutique",
+      "la_collection": "La collection",
+      "une_fiche": "Une fiche",
+      "a_lire_aussi": "À lire aussi",
+      "mis_a_jour_le": "Mis à jour le",
+      "min_de_lecture": "{{ p1 }} min de lecture"
+    },
+    "blog": {
+      "tous": "Tous",
+      "nos_premiers_conseils_arrivent_bientot": "Nos premiers conseils arrivent bientôt.",
+      "themes": "Thèmes",
+      "pages": "Pages"
+    },
+    "coffret": {
+      "dans_votre_coffret": "Dans votre coffret",
+      "livraison_offerte": "Livraison offerte"
+    },
+    "collection": {
+      "choix": "{{ p1 }} choix",
+      "trier_par": "Trier par",
+      "aucun_doudou_pour_ce_choix": "Aucun doudou pour ce choix",
+      "voir_tous_les_doudous": "Voir tous les doudous",
+      "voir": "Voir {{ p1 }}",
+      "voir_toutes_les_peluches": "Voir toutes les peluches",
+      "filtrer_et_trier": "Filtrer et trier",
+      "effacer": "Effacer",
+      "a_decouvrir_aussi": "À découvrir aussi",
+      "nos_univers": "Nos univers",
+      "cadeau_de_naissance": "Cadeau de naissance",
+      "categories": "Catégories",
+      "pages": "Pages",
+      "fermer": "Fermer",
+      "collections_liees": "Collections liées",
+      "tris": "created-descending|Nouveautés,price-ascending|Prix croissant,price-descending|Prix décroissant",
+      "nouveautes": "Nouveautés",
+      "coffrets_bientot": "Nos coffrets arrivent bientôt",
+      "elles_arrivent_bientot": "Elles arrivent bientôt"
+    },
+    "entete": {
+      "ouvrir_le_menu": "Ouvrir le menu",
+      "accueil": "{{ p1 }}, accueil",
+      "menu_principal": "Menu principal",
+      "afficher_le_menu": "Afficher le menu {{ p1 }}",
+      "rechercher": "Rechercher",
+      "panier_article": "Panier, {{ p1 }} article",
+      "accueil_aria": "{{ p1 }}, accueil",
+      "afficher_menu_aria": "Afficher le menu {{ p1 }}"
+    },
+    "moments": {
+      "decouvrir": "Découvrir"
+    },
+    "motdepasse": {
+      "votre_e_mail": "Votre e-mail",
+      "me_prevenir": "Me prévenir",
+      "un_seul_e_mail_a": "Un seul e-mail à l'ouverture. Désinscription en un clic.",
+      "vous_etes_la_boutique_entrer": "Vous êtes la boutique ? Entrer avec le mot de passe",
+      "mot_de_passe": "Mot de passe",
+      "entrer": "Entrer"
+    },
+    "page_aide": {
+      "contact": "Contact",
+      "ecrivez_nous": "Écrivez-nous",
+      "une_vraie_personne_vous_repond": "Une vraie personne vous répond par e-mail.",
+      "message_envoye": "Message envoyé",
+      "merci_nous_vous_repondons_par": "Merci, nous vous répondons par e-mail.",
+      "votre_prenom": "Votre prénom",
+      "votre_e_mail": "Votre e-mail",
+      "numero_de_commande_si_vous": "Numéro de commande (si vous en avez un)",
+      "votre_message": "Votre message",
+      "envoyer": "Envoyer",
+      "rubriques_d_aide": "Rubriques d'aide",
+      "rubriques": "livraison|Livraison|Offerte, sur toutes les commandes|M3 7h11v9H3zM14 10h4l3 3v3h-7~~retours|Retours|14 jours pour changer d’avis|M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4~~paiement|Paiement|Sécurisé, en une fois|M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z~~doudous|Nos peluches|Taille, cadeau, envoi|M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"
+    },
+    "page_securite": {
+      "notre_regle": "Notre règle",
+      "ce_que_veulent_dire_les": "Ce que veulent dire les normes",
+      "ce_et_en_71_en": "CE et EN 71, en clair",
+      "le_sommeil_des_tout_petits": "Le sommeil des tout-petits",
+      "vous_voulez_voir_un_certificat": "Vous voulez voir un certificat ?",
+      "donnez_nous_le_nom_du": "Donnez-nous le nom du doudou : nous vous envoyons le document du fabricant.",
+      "demander_un_certificat": "Demander un certificat"
+    },
+    "panier": {
+      "decouvrir_les_doudous": "Découvrir les doudous",
+      "recapitulatif": "Récapitulatif",
+      "remise": "Remise",
+      "livraison": "Livraison",
+      "offerte": "Offerte",
+      "total_ttc": "Total TTC",
+      "c_est_un_cadeau_ajouter": "C'est un cadeau : ajouter une carte avec mon message",
+      "votre_message_120_caracteres": "Votre message (120 caractères)",
+      "bienvenue_au_monde_petit_nuage": "Bienvenue au monde, petit nuage.",
+      "paiement_retours": "Paiement sécurisé · Retours sous 14 jours",
+      "livraison_delai": "Livraison : {{ p1 }}"
+    },
+    "pied": {
+      "raji_rahoui_entrepreneur_individuel_ei": "Raji Rahoui, entrepreneur individuel (EI) ·",
+      "siren_109_561_860": "SIREN : 109 561 860",
+      "178_chemin_des_postes_59120": "178 Chemin des Postes, 59120 Loos, France",
+      "contact_calinuage_com": "contact@calinuage.com",
+      "service_client_ouvert_du_lundi": "Service client ouvert du lundi au vendredi, de 9 h à 18 h (heure de Paris)",
+      "calinuage_sur_tiktok": "Calinuage sur TikTok"
+    },
+    "plan_du_site": {
+      "conseils": "Conseils",
+      "aide_et_commande": "Aide et commande",
+      "questions_frequentes": "Questions fréquentes",
+      "livraison": "Livraison",
+      "retours_et_remboursements": "Retours et remboursements",
+      "suivi_de_commande": "Suivi de commande",
+      "contact": "Contact",
+      "informations": "Informations",
+      "a_propos": "À propos",
+      "mentions_legales": "Mentions légales",
+      "conditions_generales_de_vente": "Conditions générales de vente",
+      "conditions_generales_d_utilisation": "Conditions générales d'utilisation",
+      "politique_de_confidentialite": "Politique de confidentialité",
+      "sous": "Toutes les pages de la boutique : collections, peluches, conseils et informations."
+    },
+    "produit_perso": {
+      "apercu_de_la_broderie": "Aperçu de la broderie",
+      "apercu_indicatif_la_broderie_reelle": "Aperçu indicatif : la broderie réelle suit le modèle du fabricant.",
+      "ttc_livraison_offerte": "TTC · Livraison offerte",
+      "qui_est": "Qui est {{ p1 }} ?",
+      "1_l_animal": "1. L'animal",
+      "son_prenom": "Son prénom",
+      "jusqu_a_lettres_nous_brodons": "Jusqu'à {{ p1 }} lettres. Nous brodons exactement ce que vous écrivez : vérifiez l'orthographe.",
+      "l_ecriture": "L'écriture",
+      "douce": "Douce",
+      "ronde": "Ronde",
+      "capitales": "Capitales",
+      "la_couleur_du_fil": "La couleur du fil :",
+      "bleu_nuit": "Bleu nuit",
+      "fil": "Fil {{ p1 }}",
+      "brode_pour_votre_enfant": "Brodé pour votre enfant :",
+      "ce_doudou_ne_peut_etre": "ce doudou ne peut être ni repris ni échangé, c'est un article personnalisé (Code de la consommation, art. L221-28). Un défaut de fabrication reste pris en charge.",
+      "attention": "Attention :",
+      "fabricant": "Fabricant :",
+      "responsable_dans_l_ue": "Responsable dans l'UE :",
+      "reference": "Référence :",
+      "ecrivez_son_prenom_pour_continuer": "Écrivez son prénom pour continuer",
+      "brode_puis_livre": "Brodé puis livré : {{ p1 }}",
+      "livraison_offerte_paiement_securise": "Livraison offerte · Paiement sécurisé",
+      "choisir_l_animal": "Choisir l'animal",
+      "par_exemple_lea": "Par exemple : Léa",
+      "parent": "Doudou personnalisé",
+      "fils": "Bleu nuit:#273444,Bleu Calinuage:#3D6A8E,Rose:#D98C8C,Crème:#CDB898"
+    },
+    "produit": {
+      "ttc_livraison_offerte": "TTC · Livraison offerte",
+      "qui_est": "Qui est {{ p1 }} ?",
+      "prevu_en_double_maison_et": "Prévu en double, maison et crèche",
+      "attention": "Attention :",
+      "fabricant": "Fabricant :",
+      "responsable_dans_l_ue": "Responsable dans l'UE :",
+      "reference": "Référence :",
+      "prenom_a_broder": "Prénom à broder",
+      "jusqu_a_12_lettres_nous": "Jusqu'à 12 lettres. Nous brodons exactement ce que vous écrivez : vérifiez l'orthographe.",
+      "brode_pour_votre_enfant": "Brodé pour votre enfant :",
+      "ce_doudou_ne_peut_etre": "ce doudou ne peut être ni repris ni échangé, c'est un article personnalisé (Code de la consommation, art. L221-28). Un défaut de fabrication reste pris en charge.",
+      "quantite": "Quantité",
+      "expediee_sous_24_a_48": "Expédiée sous 24 à 48 h.",
+      "retours": "Retours",
+      "sous_14_jours": "sous 14 jours",
+      "paiement": "Paiement",
+      "securise": "sécurisé",
+      "voir_la_collection": "Voir la collection {{ p1 }} →",
+      "prevu_en_double": "Prévu en double",
+      "un_pour_la_maison_son": "Un pour la maison, son jumeau pour la crèche",
+      "le_jour_ou_il_se": "Le jour où il se perd, ou le jour de la lessive, son jumeau prend le relais.",
+      "le_prendre_en_double": "Le prendre en double",
+      "pourquoi_il_va_l_adorer": "Pourquoi il va l'adorer",
+      "questions_frequentes": "Questions fréquentes",
+      "on_vous_repond": "On vous répond",
+      "ecrivez_le_prenom_a_broder": "Écrivez le prénom à broder",
+      "par_exemple_lea": "Par exemple : Léa",
+      "retirer_un": "Retirer un",
+      "ajouter_un": "Ajouter un",
+      "ajouter_au_panier": "Ajouter au panier",
+      "epuise": "Épuisé",
+      "livraison_suivi": "Livraison offerte, avec numéro de suivi envoyé dès l'expédition.",
+      "delai_estime": "Délai de livraison estimé pour ce modèle : {{ p1 }}.",
+      "livraison_offerte": "Livraison offerte",
+      "doudous": "Doudous",
+      "peluches": "Peluches",
+      "rassure_bras": "Dans ses bras, tout fait moins peur",
+      "rassure_lui": "Contre lui, la nuit fait moins peur",
+      "rassure_elle": "Contre elle, la nuit fait moins peur",
+      "marqueur_jumelle": "Sa jumelle"
+    },
+    "recherche": {
+      "doudous": "Doudous ({{ p1 }})",
+      "conseils": "Conseils ({{ p1 }})",
+      "essayez_un_autre_mot_ou": "Essayez un autre mot, ou l'une de ces pistes :",
+      "voir_tous_les_doudous": "Voir tous les doudous",
+      "doudous_2": "Doudous",
+      "conseils_2": "Conseils",
+      "rechercher": "Rechercher",
+      "un_doudou_un_coffret": "Un doudou, un coffret…",
+      "types_de_resultats": "Types de résultats",
+      "resultats_pour": "Résultats pour « {{ p1 }} »",
+      "que_cherchez_vous": "Que cherchez-vous ?",
+      "aucun_resultat": "Aucun résultat pour « {{ p1 }} »",
+      "tapez_un_mot": "Tapez un mot pour chercher",
+      "pistes": "Doudou lapin,Ours,Personnalisé,Coffret"
+    },
+    "accordeons_produit": {
+      "description": "Description",
+      "matiere_et_dimensions": "Matière et dimensions",
+      "entretien": "Entretien",
+      "fabricant_et_responsable_dans_l": "Fabricant et responsable dans l'UE",
+      "fabricant": "Fabricant : {{ p1 }}.",
+      "responsable_ue": "Responsable dans l'UE : {{ p1 }}.",
+      "reference": "Référence du modèle : {{ p1 }}.",
+      "broderie_livraison_retours": "Broderie, livraison et retours",
+      "livraison_retours": "Livraison et retours",
+      "delai": "Délai : {{ p1 }}.",
+      "livraison_offerte": "Livraison offerte.",
+      "perso_l221": "Article personnalisé : ni repris ni échangé (art. L221-28) ; un défaut de fabrication reste pris en charge.",
+      "retours_14": "Retours sous 14 jours."
+    },
+    "auteur": {
+      "redige_par": "Rédigé par",
+      "fondateur_de_calinuage": "Fondateur de Calinuage",
+      "je_choisis_un_par_un": "Je choisis un par un les doudous et les peluches que nous vendons, et je publie la matière, les dimensions et le prix tels que le fournisseur nous les donne. Quand une information manque, nous l'écrivons aussi."
+    },
+    "avis_vedette": {
+      "sur_5": "{{ p1 }} sur 5",
+      "acheteur": "Acheteur",
+      "avis_traduit": "avis traduit",
+      "notes_lire": "{{ p1 }} notes, lire les avis",
+      "pays": "FR:en France|BE:en Belgique|CH:en Suisse|CA:au Canada|US:aux États-Unis|GB:au Royaume-Uni|IE:en Irlande|ES:en Espagne|PT:au Portugal|IT:en Italie|DE:en Allemagne|NL:aux Pays-Bas|PL:en Pologne|CZ:en Tchéquie|HU:en Hongrie|EE:en Estonie|BG:en Bulgarie|UA:en Ukraine|RU:en Russie|IL:en Israël|SA:en Arabie saoudite|MA:au Maroc|KR:en Corée du Sud|JP:au Japon|AU:en Australie|NZ:en Nouvelle-Zélande|BR:au Brésil|MX:au Mexique|CL:au Chili|PE:au Pérou|CO:en Colombie|AR:en Argentine|PY:au Paraguay"
+    },
+    "avis": {
+      "ils_l_ont_recu": "Ils l'ont reçu",
+      "ce_qu_en_disent_ceux": "Ce qu'en disent ceux qui l'ont reçu",
+      "sur_5": "sur 5",
+      "notes": "{{ p1 }} notes",
+      "avis_des_parents": "Avis des parents",
+      "vient_d_arriver_chez_nous": "{{ p1 }} vient d'arriver chez nous. Les premiers avis apparaîtront ici après les premières livraisons, tels qu'ils nous sont envoyés.",
+      "et_ecrits": "et {{ p1 }} avis écrits",
+      "chez_fournisseur": ", chez notre fournisseur",
+      "origine": "Avis d'acheteurs de la même annonce chez notre fournisseur, importés tels quels, sans retouche.",
+      "traduits_fournisseur": "Traduits automatiquement par le fournisseur.",
+      "traduit": "Traduit de l'avis d'origine.",
+      "une_et_deux": "1 et 2",
+      "n_etoiles": "{{ p1 }} étoiles"
+    },
+    "cadeaux_inclus": {
+      "inclus_avec_votre_peluche": "Inclus avec votre peluche",
+      "offert": "Offert",
+      "le_guide_des_7_premiers": "Le guide des 7 premiers jours",
+      "12_pages": "12 pages",
+      "des_2_peluches": "Dès 2 peluches",
+      "un_bon_de_5": "Un bon de 5 €",
+      "livraison_offerte": "Livraison offerte",
+      "guide_et_bon_envoyes_par": "Guide et bon envoyés par e-mail avec votre commande. Le bon, dès 2 peluches, est à valoir sur la suivante.",
+      "couverture_du_guide_les_7": "Couverture du guide Les 7 premiers jours"
+    },
+    "cadeaux_panier": {
+      "inclus_avec_votre_peluche": "Inclus avec votre peluche",
+      "le_guide_des_7_premiers": "Le guide des 7 premiers jours",
+      "12_pages": "12 pages",
+      "offert": "Offert",
+      "un_bon_de_5": "Un bon de 5 €",
+      "sur_votre_prochaine_commande": "sur votre prochaine commande",
+      "des_2_peluches": "Dès 2 peluches",
+      "couverture_du_guide_les_7": "Couverture du guide Les 7 premiers jours",
+      "guide_envoye": "Le guide vous est envoyé par e-mail, avec votre commande.",
+      "les_deux_envoyes": "Les deux vous sont envoyés par e-mail, avec votre commande.",
+      "guide_et_bon": "Le guide vous est envoyé par e-mail, avec votre commande. Le bon part dès 2 peluches."
+    },
+    "carte_article": {
+      "min": "{{ p1 }} · {{ p2 }} min"
+    },
+    "carte_produit": {
+      "brode_au_prenom": "Brodé au prénom",
+      "personnaliser": "Personnaliser {{ p1 }}",
+      "ajouter_au_panier": "Ajouter {{ p1 }} au panier",
+      "des": "Dès",
+      "personnaliser_aria": "Personnaliser {{ p1 }}",
+      "ajouter_aria": "Ajouter {{ p1 }} au panier"
+    },
+    "chips_filtres": {
+      "tous": "Tous"
+    },
+    "encart_produit": {
+      "le_modele_dont_parle_ce": "Le modèle dont parle ce guide",
+      "voir_la_fiche": "Voir la fiche"
+    },
+    "etoiles": {
+      "avis_fournisseur": "{{ p1 }} avis fournisseur",
+      "sur_5": "{{ p1 }} sur 5"
+    },
+    "fil_ariane": {
+      "accueil": "Accueil",
+      "fil_d_ariane": "Fil d'Ariane"
+    },
+    "formule_rang": {
+      "meme": "même"
+    },
+    "formule": {
+      "formule": "Formule",
+      "le_calin_a_l_unite": "Le câlin à l'unité",
+      "5_de_moins_sur_le": "5 € DE MOINS SUR LE 2E",
+      "des_jumeaux": "{{ p1 }} + {{ p2 }}, des jumeaux",
+      "15_de_moins_sur_le": "15 € DE MOINS SUR LE TRIO",
+      "des_triples": "{{ p1 }} + {{ p2 }} + {{ p3 }}, des triplés",
+      "15_de_moins": "15 € de moins",
+      "votre_2e_peluche": "Votre 2e peluche",
+      "votre_3e_peluche": "Votre 3e peluche",
+      "votre_2e_doudou": "Votre 2e doudou",
+      "votre_3e_doudou": "Votre 3e doudou",
+      "le_meme": "le même",
+      "le_meme_maj": "Le même",
+      "js_le_2e_a": "le 2e à {p}",
+      "js_des_jumeaux": ", des jumeaux",
+      "js_des_triples": ", des triplés",
+      "js_ajouter_les_n": "Ajouter les {n} au panier"
+    },
+    "galerie": {
+      "voir_l_image": "Voir l'image {{ p1 }}"
+    },
+    "options": {
+      "deux_doudous_identiques": "Deux doudous identiques",
+      "un_doudou": "Un doudou",
+      "formule": "Formule",
+      "coloris": "coloris",
+      "imprime": "imprimé"
+    },
+    "panier_ligne": {
+      "retirer_un": "Retirer un",
+      "ajouter_un": "Ajouter un"
+    },
+    "panneau_recherche": {
+      "recherches_frequentes": "Recherches fréquentes",
+      "voir_tous_les_resultats": "Voir tous les résultats",
+      "rechercher": "Rechercher",
+      "un_doudou_un_coffret": "Un doudou, un coffret…"
+    },
+    "resume_ia": {
+      "resumer_ce_guide_avec": "Résumer ce guide avec",
+      "chatgpt": "ChatGPT",
+      "claude": "Claude",
+      "perplexity": "Perplexity",
+      "grok": "Grok"
+    },
+    "tiroir_menu": {
+      "voir_tout": "Voir tout : {{ p1 }}",
+      "aide_et_contact": "Aide et contact",
+      "livraison_offerte": "Livraison offerte",
+      "retours_sous_14_jours": "Retours sous 14 jours",
+      "une_vraie_personne_vous_repond": "Une vraie personne vous répond",
+      "menu": "Menu",
+      "fermer_le_menu": "Fermer le menu"
+    },
+    "tiroir_panier": {
+      "decouvrir_les_doudous": "Découvrir les doudous",
+      "pour_aller_avec": "Pour aller avec",
+      "ajouter": "Ajouter",
+      "paiement_securise_retours_sous_14": "Paiement sécurisé · Retours sous 14 jours",
+      "fermer_le_panier": "Fermer le panier"
+    },
+    "meta": {
+      "page_n": ", page {{ p1 }}",
+      "titre_accueil": "Calinuage, peluches toutes douces et premiers doudous",
+      "description_accueil": "Offrir une peluche toute douce, un doudou brodé au prénom ou un cadeau de naissance : Calinuage choisit chaque premier ami. Livraison offerte."
+    },
+    "js": {
+      "epuise": "Épuisé",
+      "ajout_echec": "Ce doudou n’a pas pu être ajouté. Réessayez dans un instant.",
+      "panier_muet": "Le panier ne répond pas. Réessayez dans un instant.",
+      "quantite_echec": "La quantité n’a pas pu être modifiée.",
+      "lien_copie": "Lien copié"
+    }
   }
 }

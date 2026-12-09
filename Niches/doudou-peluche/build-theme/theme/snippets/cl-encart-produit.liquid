@@ -28,7 +28,7 @@
       {%- endif -%}
     </span>
     <span class="cl-encart-prod-corps">
-      <span class="cl-encart-prod-pastille">Le modèle dont parle ce guide</span>
+      <span class="cl-encart-prod-pastille">{{ 'cl.encart_produit.le_modele_dont_parle_ce' | t }}</span>
       <span class="cl-encart-prod-t">{{ p.title }}</span>
       {% render 'cl-etoiles', produit: p, variante: 'carte' %}
       {%- if benefices != blank -%}
@@ -37,8 +37,8 @@
       </span>
       {%- endif -%}
       <span class="cl-encart-prod-pied">
-        <span class="cl-encart-prod-prix">{{ p.price | money_without_currency }} €</span>
-        <span class="cl-encart-prod-cta">Voir la fiche <span aria-hidden="true">→</span></span>
+        <span class="cl-encart-prod-prix">{{ p.price | money }}</span>
+        <span class="cl-encart-prod-cta">{{ 'cl.encart_produit.voir_la_fiche' | t }} <span aria-hidden="true">→</span></span>
       </span>
     </span>
   </a>

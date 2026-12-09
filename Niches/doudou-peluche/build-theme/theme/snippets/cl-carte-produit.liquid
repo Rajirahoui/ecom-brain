@@ -22,7 +22,7 @@
       {% render 'cl-illus', animal: m.animal.value, forme: forme %}
     {%- endif -%}
     {%- if perso -%}
-      <span style="position: absolute; top: 12px; left: 12px; background: #ffffff; font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; color: #3D6A8E">Brodé au prénom</span>
+      <span style="position: absolute; top: 12px; left: 12px; background: #ffffff; font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; color: #3D6A8E">{{ 'cl.carte_produit.brode_au_prenom' | t }}</span>
     {%- endif -%}
   </a>
   <div style="display: flex; justify-content: space-between; gap: 8px; align-items: flex-start">
@@ -31,15 +31,15 @@
       {% render 'cl-etoiles', produit: produit, variante: 'carte' %}
       {%- if m.trait != blank -%}<span class="trait" style="font-size: 13px">{{ m.trait.value | escape }}</span>{%- endif -%}
       {%- if coloris != blank -%}<span style="font-size: 13px; opacity: .75">{{ coloris }}</span>{%- endif -%}
-      <span style="font-weight: 800">{% if produit.price_varies %}Dès {% endif %}{{ produit.price_min | money }}</span>
+      <span style="font-weight: 800">{% if produit.price_varies %}{{ 'cl.carte_produit.des' | t }} {% endif %}{{ produit.price_min | money }}</span>
     </div>
     {%- if perso -%}
-      <a href="{{ produit.url }}" aria-label="Personnaliser {{ produit.title | escape }}" style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: #3D6A8E; color: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></a>
+      <a href="{{ produit.url }}" aria-label="{{ 'cl.carte_produit.personnaliser_aria' | t: p1: produit.title }}" style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: #3D6A8E; color: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></a>
     {%- elsif variante.available -%}
       <form method="post" action="{{ routes.cart_add_url }}" data-cl="ajout-rapide" style="flex: none">
         <input type="hidden" name="id" value="{{ variante.id }}">
         <input type="hidden" name="quantity" value="1">
-        <button type="submit" aria-label="Ajouter {{ produit.title | escape }} au panier" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #3D6A8E; color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+        <button type="submit" aria-label="{{ 'cl.carte_produit.ajouter_aria' | t: p1: produit.title }}" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #3D6A8E; color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
       </form>
     {%- endif -%}
   </div>

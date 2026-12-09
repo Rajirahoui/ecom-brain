@@ -17,12 +17,19 @@
   endif
   # Même périmètre que la remise automatique « 1 + 1 » (collections doudou et peluche) : ailleurs, les 5 € seraient promis sans être appliqués.
   assign remise = false
+  assign le_meme = 'cl.formule.le_meme' | t
+  assign le_meme_maj = 'cl.formule.le_meme_maj' | t
   # Doudou brodé : le 2e partirait sans prénom.
   if produit.tags contains 'format:perso'
     assign produit_brode = true
   endif
-  assign titre2 = 'Votre 2e ' | append: article
-  assign titre3 = 'Votre 3e ' | append: article
+  if article == 'doudou'
+    assign titre2 = 'cl.formule.votre_2e_doudou' | t
+    assign titre3 = 'cl.formule.votre_3e_doudou' | t
+  else
+    assign titre2 = 'cl.formule.votre_2e_peluche' | t
+    assign titre3 = 'cl.formule.votre_3e_peluche' | t
+  endif
   for c in produit.collections
     if c.handle == 'doudou' or c.handle == 'peluche'
       assign remise = true
@@ -30,21 +37,21 @@
     endif
   endfor
 -%}
-{%- if produit.available and remise and produit_brode != true -%}
+{%- if produit.available and remise and produit_brode != true and cart.currency.iso_code == 'EUR' -%}
 <fieldset class="clf" data-clf data-formulaire="{{ formulaire }}" data-moi="{{ m.pastille | default: produit.title | split: ',' | first | escape }}"{% if m.pastille != blank %} data-moi-fixe{% endif %}>
-  <legend>Formule</legend>
+  <legend>{{ 'cl.formule.formule' | t }}</legend>
   <script type="application/json" data-clf-prix>{ {%- for x in produit.variants -%}"{{ x.id }}": {{ x.price }}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%} }</script>
 
   <label class="clf-c" data-on>
     <input type="radio" class="visually-hidden" name="clf-{{ formulaire }}" value="1" checked>
     <span class="clf-r" aria-hidden="true"></span>
     <span class="clf-v">{%- if produit.featured_image -%}{{ produit.featured_image | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 52, height: 52, loading: 'lazy', alt: '' }}{%- endif -%}</span>
-    <span class="clf-t"><strong>1 {{ article }}</strong><span>Le câlin à l'unité</span></span>
+    <span class="clf-t"><strong>1 {{ article }}</strong><span>{{ 'cl.formule.le_calin_a_l_unite' | t }}</span></span>
     <span class="clf-p"><strong data-clf="p1">{{ variante.price | money }}</strong></span>
   </label>
 
   <div class="clf-c clf-cc">
-    <span class="clf-tag">5 € DE MOINS SUR LE 2E</span>
+    <span class="clf-tag">{{ 'cl.formule.5_de_moins_sur_le' | t }}</span>
     <label class="clf-l1">
       <input type="radio" class="visually-hidden" name="clf-{{ formulaire }}" value="2">
       <span class="clf-r" aria-hidden="true"></span>
@@ -52,7 +59,7 @@
         {%- if produit.featured_image -%}{{ produit.featured_image | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 46, height: 46, loading: 'lazy', alt: '' }}{%- endif -%}
         <img data-clf="v2" src="{{ produit.featured_image | image_url: width: 112, height: 112, crop: 'center' }}" width="46" height="46" loading="lazy" alt="">
       </span>
-      <span class="clf-t"><strong>1 + 1</strong><span data-clf="duo">{{ m.pastille | default: 'Le même' | escape }} + {{ m.pastille | default: 'le même' | escape }}, des jumeaux</span></span>
+      <span class="clf-t"><strong>1 + 1</strong><span data-clf="duo">{%- assign cl_p1 = m.pastille | default: le_meme_maj | escape -%}{%- assign cl_p2 = m.pastille | default: le_meme | escape -%}{{ 'cl.formule.des_jumeaux' | t: p1: cl_p1, p2: cl_p2 }}</span></span>
       <span class="clf-p"><strong data-clf="total"></strong><span data-clf="p2"></span></span>
     </label>
     <div class="clf-l2" data-clf-l2="2" hidden>
@@ -60,7 +67,7 @@
     </div>
   </div>
   <div class="clf-c clf-cc">
-    <span class="clf-tag">15 € DE MOINS SUR LE TRIO</span>
+    <span class="clf-tag">{{ 'cl.formule.15_de_moins_sur_le' | t }}</span>
     <label class="clf-l1">
       <input type="radio" class="visually-hidden" name="clf-{{ formulaire }}" value="3">
       <span class="clf-r" aria-hidden="true"></span>
@@ -69,8 +76,8 @@
         <img data-clf="v3a" src="{{ produit.featured_image | image_url: width: 112, height: 112, crop: 'center' }}" width="42" height="42" loading="lazy" alt="">
         <img data-clf="v3b" src="{{ produit.featured_image | image_url: width: 112, height: 112, crop: 'center' }}" width="42" height="42" loading="lazy" alt="">
       </span>
-      <span class="clf-t"><strong>1 + 1 + 1</strong><span data-clf="trio">{{ m.pastille | default: 'Le même' | escape }} + {{ m.pastille | default: 'le même' | escape }} + {{ m.pastille | default: 'le même' | escape }}, des triplés</span></span>
-      <span class="clf-p"><strong data-clf="total3"></strong><span data-clf="p3">15 € de moins</span></span>
+      <span class="clf-t"><strong>1 + 1 + 1</strong><span data-clf="trio">{%- assign cl_p1 = m.pastille | default: le_meme_maj | escape -%}{%- assign cl_p2 = m.pastille | default: le_meme | escape -%}{%- assign cl_p3 = m.pastille | default: le_meme | escape -%}{{ 'cl.formule.des_triples' | t: p1: cl_p1, p2: cl_p2, p3: cl_p3 }}</span></span>
+      <span class="clf-p"><strong data-clf="total3"></strong><span data-clf="p3">{{ 'cl.formule.15_de_moins' | t }}</span></span>
     </label>
     <div class="clf-l2" data-clf-l2="3" hidden>
       {%- render 'cl-formule-rang', produit: produit, variante: variante, rang: 't2', formulaire: formulaire, titre: titre2 -%}
@@ -134,7 +141,9 @@
     /* Le compteur porte display:flex en ligne : l'attribut hidden ne le masque pas, et vider display le casse. */
     var affichageCompteur = compteur ? compteur.style.display : '';
     var bouton = form.querySelector('[data-cl="ajouter"]'), prixHaut = document.querySelector('[data-cl="prix"]');
-    var euros = function (c) { return (c / 100).toFixed(2).replace('.', ',') + ' €'; };
+    var T = { meme: {{ 'cl.formule.le_meme' | t | json }}, p2: {{ 'cl.formule.js_le_2e_a' | t | json }}, jumeaux: {{ 'cl.formule.js_des_jumeaux' | t | json }},
+      triples: {{ 'cl.formule.js_des_triples' | t | json }}, ajouter: {{ 'cl.produit.ajouter_au_panier' | t | json }}, ajouterN: {{ 'cl.formule.js_ajouter_les_n' | t | json }} };
+    var euros = function (c) { return (c / 100).toFixed(2).replace('.', ',') + ' ' + {{ cart.currency.symbol | json }}; };
     /* Une pastille cochée par rangée : 'duo' pour le 1 + 1, 't2' et 't3' pour le trio. */
     var choisi = {}, extra = [];
 
@@ -143,7 +152,7 @@
     /* Rangée vide (fiche sans soeur ni variante) : l'article en plus est la variante de la fiche. */
     function prix(rang) { return choisi[rang] ? +choisi[rang].dataset.prix : p1(); }
     function ident(rang) { return choisi[rang] ? choisi[rang].dataset.id : champId.value; }
-    function nom(rang) { return choisi[rang] ? choisi[rang].dataset.nom : 'le même'; }
+    function nom(rang) { return choisi[rang] ? choisi[rang].dataset.nom : T.meme; }
     function jumeau(rang) { return !choisi[rang] || choisi[rang].hasAttribute('data-meme'); }
     function texte(cle, valeur) { var e = bloc.querySelector('[data-clf="' + cle + '"]'); if (e) e.textContent = valeur; }
     function image(cle, src) { var e = bloc.querySelector('[data-clf="' + cle + '"]'); if (e && src) e.src = src; }
@@ -176,16 +185,16 @@
       var p2 = Math.max(0, prix('duo') - 500);
       texte('p1', euros(p1()));
       texte('total', euros(p1() + p2));
-      texte('p2', 'le 2e à ' + euros(p2));
-      texte('duo', moi() + ' + ' + nom('duo') + (jumeau('duo') ? ', des jumeaux' : ''));
+      texte('p2', T.p2.replace('{p}', euros(p2)));
+      texte('duo', moi() + ' + ' + nom('duo') + (jumeau('duo') ? T.jumeaux : ''));
       image('v2', choisi.duo ? choisi.duo.dataset.img : null);
       texte('total3', euros(totalTrio()));
-      texte('trio', moi() + ' + ' + nom('t2') + ' + ' + nom('t3') + (jumeau('t2') && jumeau('t3') ? ', des triplés' : ''));
+      texte('trio', moi() + ' + ' + nom('t2') + ' + ' + nom('t3') + (jumeau('t2') && jumeau('t3') ? T.triples : ''));
       image('v3a', choisi.t2 ? choisi.t2.dataset.img : null);
       image('v3b', choisi.t3 ? choisi.t3.dataset.img : null);
       var m = mode();
       if (prixHaut) prixHaut.textContent = euros(m === '3' ? totalTrio() : m === '2' ? totalDuo() : p1());
-      if (bouton && !bouton.disabled) bouton.textContent = m === '1' ? 'Ajouter au panier' : 'Ajouter les ' + m + ' au panier';
+      if (bouton && !bouton.disabled) bouton.textContent = m === '1' ? T.ajouter : T.ajouterN.replace('{n}', m);
     }
 
     /* Le formulaire envoie items[0] à items[2] dès qu'on quitte la formule simple : le script du panier le poste tel quel. */

@@ -7,11 +7,11 @@
   <form role="search" action="{{ routes.search_url }}" method="get" style="display: flex; align-items: center; gap: 10px; background: #ffffff; border: 2px solid #E3DDD2; border-radius: 999px; padding: 0 18px; min-height: 56px; max-width: 640px">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D6A8E" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
     <input type="hidden" name="type" value="product,article">
-    <input type="search" name="q" aria-label="Rechercher" value="{{ terme | escape }}" placeholder="Un doudou, un coffret…" style="border: 0; outline: 0; font-family: inherit; font-size: 17px; flex: 1; background: transparent; color: #273444">
+    <input type="search" name="q" aria-label="{{ 'cl.recherche.rechercher' | t }}" value="{{ terme | escape }}" placeholder="{{ 'cl.recherche.un_doudou_un_coffret' | t }}" style="border: 0; outline: 0; font-family: inherit; font-size: 17px; flex: 1; background: transparent; color: #273444">
   </form>
-  <h1 class="serif h1 h1s" style="font-weight: 600">{% if terme != blank %}Résultats pour « {{ terme | escape }} »{% else %}Que cherchez-vous ?{% endif %}</h1>
+  <h1 class="serif h1 h1s" style="font-weight: 600">{% if terme != blank %}{{ 'cl.recherche.resultats_pour' | t: p1: terme }}{% else %}{{ 'cl.recherche.que_cherchez_vous' | t }}{% endif %}</h1>
   {%- if search.performed and search.results_count > 0 -%}
-    <nav class="chiprow" aria-label="Types de résultats"><a class="chip" href="#res-doudous">Doudous ({{ produits.size }})</a><a class="chip" href="#res-conseils">Conseils ({{ articles.size }})</a></nav>
+    <nav class="chiprow" aria-label="{{ 'cl.recherche.types_de_resultats' | t }}"><a class="chip" href="#res-doudous">{{ 'cl.recherche.doudous' | t: p1: produits.size }}</a><a class="chip" href="#res-conseils">{{ 'cl.recherche.conseils' | t: p1: articles.size }}</a></nav>
   {%- endif -%}
 </section>
 
@@ -19,22 +19,22 @@
   {%- if search.performed == false or search.results_count == 0 -%}
     <div class="card" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 40px; display: flex; flex-direction: column; gap: 16px; align-items: center; text-align: center">
       <svg width="110" viewBox="0 0 180 120" aria-hidden="true"><path d="M30 104h118a24 24 0 0 0 2-47.9A38 38 0 0 0 82 40a30 30 0 0 0-52 16A24 24 0 0 0 30 104z" fill="#EAF3FA"></path><circle cx="74" cy="78" r="5" fill="#273444"></circle><circle cx="106" cy="78" r="5" fill="#273444"></circle></svg>
-      <strong class="serif" style="font-size: 26px; font-weight: 600">{% if search.performed %}Aucun résultat pour « {{ terme | escape }} »{% else %}Tapez un mot pour chercher{% endif %}</strong>
-      <span>Essayez un autre mot, ou l'une de ces pistes :</span>
+      <strong class="serif" style="font-size: 26px; font-weight: 600">{% if search.performed %}{{ 'cl.recherche.aucun_resultat' | t: p1: terme }}{% else %}{{ 'cl.recherche.tapez_un_mot' | t }}{% endif %}</strong>
+      <span>{{ 'cl.recherche.essayez_un_autre_mot_ou' | t }}</span>
       <div class="chiprow" style="justify-content: center">
-        {%- assign pistes = 'Doudou lapin,Ours,Personnalisé,Coffret' | split: ',' -%}
+        {%- assign pistes = 'cl.recherche.pistes' | t | split: ',' -%}
         {%- for p in pistes -%}<a class="chip" href="{{ routes.search_url }}?q={{ p | url_encode }}&type=product,article">{{ p }}</a>{%- endfor -%}
       </div>
-      <a class="btn" href="{{ routes.collections_url }}/doudou" style="background: #3D6A8E; color: #ffffff">Voir tous les doudous</a>
+      <a class="btn" href="{{ routes.collections_url }}/doudou" style="background: #3D6A8E; color: #ffffff">{{ 'cl.recherche.voir_tous_les_doudous' | t }}</a>
     </div>
   {%- else -%}
     {%- if produits.size > 0 -%}
-      <div id="res-doudous" style="scroll-margin-top: 100px"><h2 class="serif h2" style="font-weight: 600; margin-bottom: 20px">Doudous</h2>
+      <div id="res-doudous" style="scroll-margin-top: 100px"><h2 class="serif h2" style="font-weight: 600; margin-bottom: 20px">{{ 'cl.recherche.doudous_2' | t }}</h2>
         <div class="g4">{%- for produit in produits -%}{% render 'cl-carte-produit', produit: produit %}{%- endfor -%}</div>
       </div>
     {%- endif -%}
     {%- if articles.size > 0 -%}
-      <div id="res-conseils" style="scroll-margin-top: 100px"><h2 class="serif h2" style="font-weight: 600; margin-bottom: 20px">Conseils</h2>
+      <div id="res-conseils" style="scroll-margin-top: 100px"><h2 class="serif h2" style="font-weight: 600; margin-bottom: 20px">{{ 'cl.recherche.conseils_2' | t }}</h2>
         <div class="g3">{%- for a in articles -%}{% render 'cl-carte-article', article: a %}{%- endfor -%}</div>
       </div>
     {%- endif -%}

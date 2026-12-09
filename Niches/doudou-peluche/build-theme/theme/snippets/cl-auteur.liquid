@@ -26,11 +26,11 @@
   <span class="cl-auteur-mono" aria-hidden="true">{{ initiales }}</span>
   {%- endif -%}
   <div class="cl-auteur-txt">
-    <span class="cl-auteur-kicker">Rédigé par</span>
+    <span class="cl-auteur-kicker">{{ 'cl.auteur.redige_par' | t }}</span>
     <span class="cl-auteur-nom">{{ nom }}</span>
     {%- if nom contains 'Raji' -%}
-    <span class="cl-auteur-role">Fondateur de Calinuage</span>
-    <p class="cl-auteur-bio">Je choisis un par un les doudous et les peluches que nous vendons, et je publie la matière, les dimensions et le prix tels que le fournisseur nous les donne. Quand une information manque, nous l'écrivons aussi.</p>
+    <span class="cl-auteur-role">{{ 'cl.auteur.fondateur_de_calinuage' | t }}</span>
+    <p class="cl-auteur-bio">{{ 'cl.auteur.je_choisis_un_par_un' | t }}</p>
     {%- endif -%}
   </div>
 </div>

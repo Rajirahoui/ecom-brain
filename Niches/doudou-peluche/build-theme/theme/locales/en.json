@@ -1,0 +1,411 @@
+{
+  "password_page": {
+    "merci": "Thank you, see you very soon."
+  },
+  "panier": {
+    "titre": "Your cart",
+    "vide": "Your cart is empty",
+    "livraison_offerte": "Free shipping on your whole order",
+    "commander": "Checkout",
+    "sous_total": "Subtotal",
+    "retirer": "Remove"
+  },
+  "gift_cards": {
+    "titre": "Your gift card",
+    "solde": "Available balance",
+    "code": "Your code",
+    "expiree": "This gift card has expired.",
+    "boutique": "Go to the shop"
+  },
+  "cl": {
+    "theme": {
+      "aller_au_contenu": "Skip to content"
+    },
+    "404": {
+      "voir_les_doudous": "See the comforters",
+      "retour_a_l_accueil": "Back to home"
+    },
+    "article": {
+      "par_publie_le": "By {{ p1 }} · Published on",
+      "ce_guide_a_servi_passez": "Did this guide help? Pass it on to someone who needs it.",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook",
+      "e_mail": "Email",
+      "copier_le_lien": "Copy link",
+      "a_voir_dans_la_boutique": "See in the shop",
+      "la_collection": "The collection",
+      "une_fiche": "A product page",
+      "a_lire_aussi": "Also worth reading",
+      "mis_a_jour_le": "Updated on",
+      "min_de_lecture": "{{ p1 }} min read"
+    },
+    "blog": {
+      "tous": "All",
+      "nos_premiers_conseils_arrivent_bientot": "Our first tips are coming soon.",
+      "themes": "Topics",
+      "pages": "Pages"
+    },
+    "coffret": {
+      "dans_votre_coffret": "In your gift box",
+      "livraison_offerte": "Free shipping"
+    },
+    "collection": {
+      "choix": "{{ p1 }} choices",
+      "trier_par": "Sort by",
+      "aucun_doudou_pour_ce_choix": "No comforter for this choice",
+      "voir_tous_les_doudous": "See all comforters",
+      "voir": "See {{ p1 }}",
+      "voir_toutes_les_peluches": "See all plush toys",
+      "filtrer_et_trier": "Filter and sort",
+      "effacer": "Clear",
+      "a_decouvrir_aussi": "You might also like",
+      "nos_univers": "Our worlds",
+      "cadeau_de_naissance": "Newborn gift",
+      "categories": "Categories",
+      "pages": "Pages",
+      "fermer": "Close",
+      "collections_liees": "Related collections",
+      "tris": "created-descending|New in,price-ascending|Price: low to high,price-descending|Price: high to low",
+      "nouveautes": "New in",
+      "coffrets_bientot": "Our gift boxes are coming soon",
+      "elles_arrivent_bientot": "They are coming soon"
+    },
+    "entete": {
+      "ouvrir_le_menu": "Open menu",
+      "accueil": "{{ p1 }}, home",
+      "menu_principal": "Main menu",
+      "afficher_le_menu": "Show the {{ p1 }} menu",
+      "rechercher": "Search",
+      "panier_article": "Cart, {{ p1 }} item",
+      "accueil_aria": "{{ p1 }}, home",
+      "afficher_menu_aria": "Show the {{ p1 }} menu"
+    },
+    "moments": {
+      "decouvrir": "Discover"
+    },
+    "motdepasse": {
+      "votre_e_mail": "Your email",
+      "me_prevenir": "Notify me",
+      "un_seul_e_mail_a": "One email when we open. Unsubscribe in one click.",
+      "vous_etes_la_boutique_entrer": "Are you the shop owner? Enter with the password",
+      "mot_de_passe": "Password",
+      "entrer": "Enter"
+    },
+    "page_aide": {
+      "contact": "Contact us",
+      "ecrivez_nous": "Write to us",
+      "une_vraie_personne_vous_repond": "A real person replies by email.",
+      "message_envoye": "Message sent",
+      "merci_nous_vous_repondons_par": "Thank you, we will reply by email.",
+      "votre_prenom": "Your first name",
+      "votre_e_mail": "Your email",
+      "numero_de_commande_si_vous": "Order number (if you have one)",
+      "votre_message": "Your message",
+      "envoyer": "Send",
+      "rubriques_d_aide": "Help topics",
+      "rubriques": "livraison|Shipping|Free on all orders|M3 7h11v9H3zM14 10h4l3 3v3h-7~~retours|Returns|14 days to change your mind|M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4~~paiement|Payment|Secure, paid in one go|M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z~~doudous|Our plush toys|Size, gifts, dispatch|M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"
+    },
+    "page_securite": {
+      "notre_regle": "Our rule",
+      "ce_que_veulent_dire_les": "What the standards mean",
+      "ce_et_en_71_en": "CE and EN 71, in plain words",
+      "le_sommeil_des_tout_petits": "Little ones and sleep",
+      "vous_voulez_voir_un_certificat": "Want to see a certificate?",
+      "donnez_nous_le_nom_du": "Tell us the name of the comforter and we will send you the manufacturer's document.",
+      "demander_un_certificat": "Request a certificate"
+    },
+    "panier": {
+      "decouvrir_les_doudous": "Discover the comforters",
+      "recapitulatif": "Summary",
+      "remise": "Discount",
+      "livraison": "Shipping",
+      "offerte": "Free",
+      "total_ttc": "Total incl. tax",
+      "c_est_un_cadeau_ajouter": "It's a gift: add a card with my message",
+      "votre_message_120_caracteres": "Your message (120 characters)",
+      "bienvenue_au_monde_petit_nuage": "Welcome to the world, little cloud.",
+      "paiement_retours": "Secure payment · Returns within 14 days",
+      "livraison_delai": "Delivery: {{ p1 }}"
+    },
+    "pied": {
+      "raji_rahoui_entrepreneur_individuel_ei": "Raji Rahoui, sole trader (EI) ·",
+      "siren_109_561_860": "SIREN : 109 561 860",
+      "178_chemin_des_postes_59120": "178 Chemin des Postes, 59120 Loos, France",
+      "contact_calinuage_com": "contact@calinuage.com",
+      "service_client_ouvert_du_lundi": "Customer service open Monday to Friday, 9 am to 6 pm (Paris time)",
+      "calinuage_sur_tiktok": "Calinuage on TikTok"
+    },
+    "plan_du_site": {
+      "conseils": "Tips",
+      "aide_et_commande": "Help and orders",
+      "questions_frequentes": "Frequently asked questions",
+      "livraison": "Shipping",
+      "retours_et_remboursements": "Returns and refunds",
+      "suivi_de_commande": "Order tracking",
+      "contact": "Contact us",
+      "informations": "Information",
+      "a_propos": "About us",
+      "mentions_legales": "Legal notice",
+      "conditions_generales_de_vente": "Terms of sale",
+      "conditions_generales_d_utilisation": "Terms of use",
+      "politique_de_confidentialite": "Privacy policy",
+      "sous": "All the pages of the shop: collections, plush toys, tips and information."
+    },
+    "produit_perso": {
+      "apercu_de_la_broderie": "Embroidery preview",
+      "apercu_indicatif_la_broderie_reelle": "Preview for guidance only: the actual embroidery follows the manufacturer's design.",
+      "ttc_livraison_offerte": "Incl. tax · Free shipping",
+      "qui_est": "Who is {{ p1 }}?",
+      "1_l_animal": "1. The animal",
+      "son_prenom": "Their first name",
+      "jusqu_a_lettres_nous_brodons": "Up to {{ p1 }} letters. We embroider exactly what you write, so check the spelling.",
+      "l_ecriture": "The lettering",
+      "douce": "Soft",
+      "ronde": "Rounded",
+      "capitales": "Capitals",
+      "la_couleur_du_fil": "Thread colour:",
+      "bleu_nuit": "Midnight blue",
+      "fil": "{{ p1 }} thread",
+      "brode_pour_votre_enfant": "Embroidered for your child:",
+      "ce_doudou_ne_peut_etre": "this comforter cannot be returned or exchanged, as it is a personalised item (Art. L221-28 of the French Consumer Code). A manufacturing defect is still covered.",
+      "attention": "Warning:",
+      "fabricant": "Manufacturer:",
+      "responsable_dans_l_ue": "EU responsible person:",
+      "reference": "Reference:",
+      "ecrivez_son_prenom_pour_continuer": "Write their first name to continue",
+      "brode_puis_livre": "Embroidered, then delivered: {{ p1 }}",
+      "livraison_offerte_paiement_securise": "Free shipping · Secure payment",
+      "choisir_l_animal": "Choose the animal",
+      "par_exemple_lea": "For example: Léa",
+      "parent": "Personalised comforter",
+      "fils": "Midnight blue:#273444,Calinuage blue:#3D6A8E,Pink:#D98C8C,Cream:#CDB898"
+    },
+    "produit": {
+      "ttc_livraison_offerte": "Incl. tax · Free shipping",
+      "qui_est": "Who is {{ p1 }}?",
+      "prevu_en_double_maison_et": "Made to be had in twos, for home and daycare",
+      "attention": "Warning:",
+      "fabricant": "Manufacturer:",
+      "responsable_dans_l_ue": "EU responsible person:",
+      "reference": "Reference:",
+      "prenom_a_broder": "First name to embroider",
+      "jusqu_a_12_lettres_nous": "Up to 12 letters. We embroider exactly what you write, so check the spelling.",
+      "brode_pour_votre_enfant": "Embroidered for your child:",
+      "ce_doudou_ne_peut_etre": "this comforter cannot be returned or exchanged, as it is a personalised item (Art. L221-28 of the French Consumer Code). A manufacturing defect is still covered.",
+      "quantite": "Quantity",
+      "expediee_sous_24_a_48": "Dispatched within 24 to 48 hours.",
+      "retours": "Returns",
+      "sous_14_jours": "within 14 days",
+      "paiement": "Payment",
+      "securise": "secure",
+      "voir_la_collection": "See the {{ p1 }} collection →",
+      "prevu_en_double": "Made to be had in twos",
+      "un_pour_la_maison_son": "One for home, its twin for daycare",
+      "le_jour_ou_il_se": "The day it goes missing, or wash day, its twin steps in.",
+      "le_prendre_en_double": "Get it in twos",
+      "pourquoi_il_va_l_adorer": "Why they will love it",
+      "questions_frequentes": "Frequently asked questions",
+      "on_vous_repond": "We answer you",
+      "ecrivez_le_prenom_a_broder": "Write the first name to embroider",
+      "par_exemple_lea": "For example: Léa",
+      "retirer_un": "Remove one",
+      "ajouter_un": "Add one",
+      "ajouter_au_panier": "Add to cart",
+      "epuise": "Sold out",
+      "livraison_suivi": "Free shipping, with a tracking number sent as soon as it ships.",
+      "delai_estime": "Estimated delivery time for this model: {{ p1 }}.",
+      "livraison_offerte": "Free shipping",
+      "doudous": "Comforters",
+      "peluches": "Plush toys",
+      "rassure_bras": "In their arms, everything feels less scary",
+      "rassure_lui": "Held close to him, the night feels less scary",
+      "rassure_elle": "Held close to her, the night feels less scary",
+      "marqueur_jumelle": "Her twin sister"
+    },
+    "recherche": {
+      "doudous": "Comforters ({{ p1 }})",
+      "conseils": "Tips ({{ p1 }})",
+      "essayez_un_autre_mot_ou": "Try another word, or one of these ideas:",
+      "voir_tous_les_doudous": "See all comforters",
+      "doudous_2": "Comforters",
+      "conseils_2": "Tips",
+      "rechercher": "Search",
+      "un_doudou_un_coffret": "A comforter, a gift box…",
+      "types_de_resultats": "Result types",
+      "resultats_pour": "Results for “{{ p1 }}”",
+      "que_cherchez_vous": "What are you looking for?",
+      "aucun_resultat": "No results for “{{ p1 }}”",
+      "tapez_un_mot": "Type a word to search",
+      "pistes": "Bunny comforter,Bear,Personalised,Gift box"
+    },
+    "accordeons_produit": {
+      "description": "About this item",
+      "matiere_et_dimensions": "Material and dimensions",
+      "entretien": "Care",
+      "fabricant_et_responsable_dans_l": "Manufacturer and EU responsible person",
+      "fabricant": "Manufacturer: {{ p1 }}.",
+      "responsable_ue": "EU responsible person: {{ p1 }}.",
+      "reference": "Model reference: {{ p1 }}.",
+      "broderie_livraison_retours": "Embroidery, shipping and returns",
+      "livraison_retours": "Shipping and returns",
+      "delai": "Delivery time: {{ p1 }}.",
+      "livraison_offerte": "Free shipping.",
+      "perso_l221": "Personalised item: no returns or exchanges (Art. L221-28 of the French Consumer Code); a manufacturing defect is still covered.",
+      "retours_14": "Returns within 14 days."
+    },
+    "auteur": {
+      "redige_par": "Written by",
+      "fondateur_de_calinuage": "Founder of Calinuage",
+      "je_choisis_un_par_un": "I choose every comforter and plush toy we sell one by one, and I publish the material, dimensions and price exactly as the supplier gives them to us. When a detail is missing, we say so too."
+    },
+    "avis_vedette": {
+      "sur_5": "{{ p1 }} out of 5",
+      "acheteur": "Buyer",
+      "avis_traduit": "translated review",
+      "notes_lire": "{{ p1 }} ratings, read the reviews",
+      "pays": "FR:in France|BE:in Belgium|CH:in Switzerland|CA:in Canada|US:in the USA|GB:in the United Kingdom|IE:in Ireland|ES:in Spain|PT:in Portugal|IT:in Italy|DE:in Germany|NL:in the Netherlands|PL:in Poland|CZ:in Czechia|HU:in Hungary|EE:in Estonia|BG:in Bulgaria|UA:in Ukraine|RU:in Russia|IL:in Israel|SA:in Saudi Arabia|MA:in Morocco|KR:in South Korea|JP:in Japan|AU:in Australia|NZ:in New Zealand|BR:in Brazil|MX:in Mexico|CL:in Chile|PE:in Peru|CO:in Colombia|AR:in Argentina|PY:in Paraguay"
+    },
+    "avis": {
+      "ils_l_ont_recu": "They received it",
+      "ce_qu_en_disent_ceux": "What those who received it say",
+      "sur_5": "out of 5",
+      "notes": "{{ p1 }} ratings",
+      "avis_des_parents": "Parent reviews",
+      "vient_d_arriver_chez_nous": "{{ p1 }} has just arrived with us. The first reviews will appear here after the first deliveries, exactly as they are sent to us.",
+      "et_ecrits": "and {{ p1 }} written reviews",
+      "chez_fournisseur": ", from our supplier",
+      "origine": "Reviews from buyers of the same listing at our supplier, imported as they are, without editing.",
+      "traduits_fournisseur": "Automatically translated by the supplier.",
+      "traduit": "Translated from the original review.",
+      "une_et_deux": "1 and 2",
+      "n_etoiles": "{{ p1 }} stars"
+    },
+    "cadeaux_inclus": {
+      "inclus_avec_votre_peluche": "Included with your plush toy",
+      "offert": "Free",
+      "le_guide_des_7_premiers": "The First 7 Days guide",
+      "12_pages": "12 pages",
+      "des_2_peluches": "From 2 plush toys",
+      "un_bon_de_5": "A €5 voucher",
+      "livraison_offerte": "Free shipping",
+      "guide_et_bon_envoyes_par": "Guide and voucher sent by email with your order. The voucher, from 2 plush toys, can be used on your next order.",
+      "couverture_du_guide_les_7": "Cover of The First 7 Days guide"
+    },
+    "cadeaux_panier": {
+      "inclus_avec_votre_peluche": "Included with your plush toy",
+      "le_guide_des_7_premiers": "The First 7 Days guide",
+      "12_pages": "12 pages",
+      "offert": "Free",
+      "un_bon_de_5": "A €5 voucher",
+      "sur_votre_prochaine_commande": "on your next order",
+      "des_2_peluches": "From 2 plush toys",
+      "couverture_du_guide_les_7": "Cover of The First 7 Days guide",
+      "guide_envoye": "The guide is sent to you by email, with your order.",
+      "les_deux_envoyes": "Both are sent to you by email, with your order.",
+      "guide_et_bon": "The guide is sent to you by email, with your order. The voucher goes out from 2 plush toys."
+    },
+    "carte_article": {
+      "min": "{{ p1 }} · {{ p2 }} min"
+    },
+    "carte_produit": {
+      "brode_au_prenom": "Embroidered with a name",
+      "personnaliser": "Personalise {{ p1 }}",
+      "ajouter_au_panier": "Add {{ p1 }} to cart",
+      "des": "From",
+      "personnaliser_aria": "Personalise {{ p1 }}",
+      "ajouter_aria": "Add {{ p1 }} to cart"
+    },
+    "chips_filtres": {
+      "tous": "All"
+    },
+    "encart_produit": {
+      "le_modele_dont_parle_ce": "The model this guide talks about",
+      "voir_la_fiche": "See the product page"
+    },
+    "etoiles": {
+      "avis_fournisseur": "{{ p1 }} supplier reviews",
+      "sur_5": "{{ p1 }} out of 5"
+    },
+    "fil_ariane": {
+      "accueil": "Home",
+      "fil_d_ariane": "Breadcrumb"
+    },
+    "formule_rang": {
+      "meme": "same"
+    },
+    "formule": {
+      "formule": "Bundle",
+      "le_calin_a_l_unite": "One cuddle at a time",
+      "5_de_moins_sur_le": "€5 OFF THE 2ND",
+      "des_jumeaux": "{{ p1 }} + {{ p2 }}, twins",
+      "15_de_moins_sur_le": "€15 OFF THE TRIO",
+      "des_triples": "{{ p1 }} + {{ p2 }} + {{ p3 }}, triplets",
+      "15_de_moins": "€15 off",
+      "votre_2e_peluche": "Your 2nd plush toy",
+      "votre_3e_peluche": "Your 3rd plush toy",
+      "votre_2e_doudou": "Your 2nd comforter",
+      "votre_3e_doudou": "Your 3rd comforter",
+      "le_meme": "the same",
+      "le_meme_maj": "The same",
+      "js_le_2e_a": "the 2nd for {p}",
+      "js_des_jumeaux": ", twins",
+      "js_des_triples": ", triplets",
+      "js_ajouter_les_n": "Add all {n} to cart"
+    },
+    "galerie": {
+      "voir_l_image": "See image {{ p1 }}"
+    },
+    "options": {
+      "deux_doudous_identiques": "Two identical comforters",
+      "un_doudou": "One comforter",
+      "formule": "Bundle",
+      "coloris": "colour",
+      "imprime": "print"
+    },
+    "panier_ligne": {
+      "retirer_un": "Remove one",
+      "ajouter_un": "Add one"
+    },
+    "panneau_recherche": {
+      "recherches_frequentes": "Popular searches",
+      "voir_tous_les_resultats": "See all results",
+      "rechercher": "Search",
+      "un_doudou_un_coffret": "A comforter, a gift box…"
+    },
+    "resume_ia": {
+      "resumer_ce_guide_avec": "Summarise this guide with",
+      "chatgpt": "ChatGPT",
+      "claude": "Claude",
+      "perplexity": "Perplexity",
+      "grok": "Grok"
+    },
+    "tiroir_menu": {
+      "voir_tout": "See all: {{ p1 }}",
+      "aide_et_contact": "Help and contact",
+      "livraison_offerte": "Free shipping",
+      "retours_sous_14_jours": "Returns within 14 days",
+      "une_vraie_personne_vous_repond": "A real person replies",
+      "menu": "Menu",
+      "fermer_le_menu": "Close menu"
+    },
+    "tiroir_panier": {
+      "decouvrir_les_doudous": "Discover the comforters",
+      "pour_aller_avec": "To go with it",
+      "ajouter": "Add",
+      "paiement_securise_retours_sous_14": "Secure payment · Returns within 14 days",
+      "fermer_le_panier": "Close cart"
+    },
+    "meta": {
+      "page_n": ", page {{ p1 }}",
+      "titre_accueil": "Calinuage | Plush Toys and Baby Comforters",
+      "description_accueil": "Calinuage: soft plush toys, baby comforters embroidered with a name and newborn gifts, each one chosen with care. Free shipping."
+    },
+    "js": {
+      "epuise": "Sold out",
+      "ajout_echec": "This comforter couldn’t be added. Please try again in a moment.",
+      "panier_muet": "The cart isn’t responding. Please try again in a moment.",
+      "quantite_echec": "The quantity couldn’t be changed.",
+      "lien_copie": "Link copied"
+    }
+  }
+}

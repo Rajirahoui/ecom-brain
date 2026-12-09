@@ -13,9 +13,9 @@
     {%- endfor -%}
     <div style="display: flex; gap: 14px; align-items: center; margin-top: 6px">
       <div style="display: flex; align-items: center; border: 2px solid #E3DDD2; border-radius: 999px; background: #ffffff">
-        <button type="button" aria-label="Retirer un" data-cl-qte="{{ item.quantity | minus: 1 }}" style="width: 38px; height: 38px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: #273444">−</button>
+        <button type="button" aria-label="{{ 'cl.panier_ligne.retirer_un' | t }}" data-cl-qte="{{ item.quantity | minus: 1 }}" style="width: 38px; height: 38px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: #273444">−</button>
         <span style="min-width: 22px; text-align: center; font-weight: 800">{{ item.quantity }}</span>
-        <button type="button" aria-label="Ajouter un" data-cl-qte="{{ item.quantity | plus: 1 }}" style="width: 38px; height: 38px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: #273444">+</button>
+        <button type="button" aria-label="{{ 'cl.panier_ligne.ajouter_un' | t }}" data-cl-qte="{{ item.quantity | plus: 1 }}" style="width: 38px; height: 38px; border: 0; background: transparent; font-size: 20px; cursor: pointer; color: #273444">+</button>
       </div>
       <button type="button" data-cl-qte="0" style="background: transparent; border: 0; font-family: inherit; font-size: 14px; font-weight: 800; color: #3D6A8E; cursor: pointer; text-decoration: underline; padding: 0">{{ 'panier.retirer' | t }}</button>
     </div>

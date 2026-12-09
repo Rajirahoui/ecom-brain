@@ -7,10 +7,10 @@
         <h2 class="serif h2" style="font-weight: 600">{{ section.settings.titre | escape }}</h2>
         <p style="margin: 0; font-size: 18px">{{ section.settings.texte | escape }}</p>
         <div style="background: #ffffff; border-radius: 20px; padding: 16px 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">
-          <strong>Dans votre coffret</strong>
+          <strong>{{ 'cl.coffret.dans_votre_coffret' | t }}</strong>
           {%- assign contenu = section.settings.contenu | newline_to_br | split: '<br />' -%}
           {%- for ligne in contenu -%}{%- assign l = ligne | strip -%}{%- if l != blank -%}<span>{{ l | escape }}</span>{%- endif -%}{%- endfor -%}
-          <span style="font-weight: 800; color: #3D6A8E">Livraison offerte</span>
+          <span style="font-weight: 800; color: #3D6A8E">{{ 'cl.coffret.livraison_offerte' | t }}</span>
         </div>
         <a class="btn" href="{{ section.settings.lien | default: '/collections/coffret-naissance' }}" style="align-self: flex-start; background: #3D6A8E; color: #ffffff">{{ section.settings.bouton | escape }}</a>
       </div>

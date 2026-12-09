@@ -24,41 +24,43 @@
   {%- capture nom -%}font-size: 12.5px; font-weight: 800; text-align: center; line-height: 1.3; min-height: 33px{%- endcapture -%}
   {%- capture valeur -%}font-size: 12px; text-align: center; color: #6B7684{%- endcapture -%}
   <div style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 22px; padding: 18px 14px 16px; display: flex; flex-direction: column; gap: 14px">
-    <p style="margin: 0; text-align: center; font-size: 12.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase">Inclus avec votre peluche</p>
+    <p style="margin: 0; text-align: center; font-size: 12.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase">{{ 'cl.cadeaux_inclus.inclus_avec_votre_peluche' | t }}</p>
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px">
 
       <a href="/pages/guide-7-premiers-jours" style="{{ tuile }}; text-decoration: none; color: inherit">
         <span style="{{ vignette }}">
-          <span style="{{ pastille }}">Offert</span>
-          <img src="{{ 'guide-couverture.png' | asset_url }}" alt="Couverture du guide Les 7 premiers jours" width="86" height="130" loading="lazy" decoding="async" style="width: 86%; height: auto; display: block; border-radius: 4px; border: 1px solid #E3DDD2; box-shadow: 0 3px 10px rgba(39, 52, 68, .22)">
+          <span style="{{ pastille }}">{{ 'cl.cadeaux_inclus.offert' | t }}</span>
+          <img src="{{ 'guide-couverture.png' | asset_url }}" alt="{{ 'cl.cadeaux_inclus.couverture_du_guide_les_7' | t }}" width="86" height="130" loading="lazy" decoding="async" style="width: 86%; height: auto; display: block; border-radius: 4px; border: 1px solid #E3DDD2; box-shadow: 0 3px 10px rgba(39, 52, 68, .22)">
         </span>
-        <span style="{{ nom }}">Le guide des 7 premiers jours</span>
-        <span style="{{ valeur }}">12 pages</span>
+        <span style="{{ nom }}">{{ 'cl.cadeaux_inclus.le_guide_des_7_premiers' | t }}</span>
+        <span style="{{ valeur }}">{{ 'cl.cadeaux_inclus.12_pages' | t }}</span>
       </a>
 
       {%- comment -%} Raji, 07/12 : le bon part dès 2 peluches dans la commande (formule, quantité, peu importe).
         À une peluche la tuile reste, grisée, et le dit en toutes lettres. Même règle que les e-mails et le panier. {%- endcomment -%}
+      {%- if cart.currency.iso_code == 'EUR' -%}
       <span style="{{ tuile }}" data-cl-bon data-off>
         <span style="{{ vignette }}">
-          <span class="cl-bon-on" style="{{ pastille }}">Offert</span>
-          <span class="cl-bon-off" style="{{ pastille }}; background: #6B7684; text-transform: none; letter-spacing: 0; white-space: nowrap; padding: 4px 7px; z-index: 1">Dès 2 peluches</span>
+          <span class="cl-bon-on" style="{{ pastille }}">{{ 'cl.cadeaux_inclus.offert' | t }}</span>
+          <span class="cl-bon-off" style="{{ pastille }}; background: #6B7684; text-transform: none; letter-spacing: 0; white-space: nowrap; padding: 4px 7px; z-index: 1">{{ 'cl.cadeaux_inclus.des_2_peluches' | t }}</span>
           <img class="cl-bon-v" src="{{ 'cl-cadeau-bon.jpg' | asset_url }}" alt="" width="400" height="400" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block; transition: filter .2s ease, opacity .2s ease">
         </span>
-        <span class="cl-bon-t" style="{{ nom }}">Un bon de 5 €</span>
-        <span class="cl-bon-t" style="{{ valeur }}"><s>5,00 €</s></span>
+        <span class="cl-bon-t" style="{{ nom }}">{{ 'cl.cadeaux_inclus.un_bon_de_5' | t }}</span>
+        <span class="cl-bon-t" style="{{ valeur }}"><s>{{ 500 | money }}</s></span>
       </span>
+      {%- endif -%}
 
       <span style="{{ tuile }}">
         <span style="{{ vignette }}">
-          <span style="{{ pastille }}">Offert</span>
+          <span style="{{ pastille }}">{{ 'cl.cadeaux_inclus.offert' | t }}</span>
           <img src="{{ 'cl-cadeau-colis.jpg' | asset_url }}" alt="" width="400" height="400" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block">
         </span>
-        <span style="{{ nom }}">Livraison offerte</span>
+        <span style="{{ nom }}">{{ 'cl.cadeaux_inclus.livraison_offerte' | t }}</span>
         {%- if settings.delai_livraison != blank -%}<span style="{{ valeur }}">{{ settings.delai_livraison | escape }}</span>{%- endif -%}
       </span>
 
     </div>
-    <p style="margin: 0; font-size: 11.5px; text-align: center; color: #6B7684; line-height: 1.4">Guide et bon envoyés par e-mail avec votre commande. Le bon, dès 2 peluches, est à valoir sur la suivante.</p>
+    <p style="margin: 0; font-size: 11.5px; text-align: center; color: #6B7684; line-height: 1.4">{{ 'cl.cadeaux_inclus.guide_et_bon_envoyes_par' | t }}</p>
   </div>
   <style>
     [data-cl-bon][data-off] .cl-bon-v{filter:grayscale(1);opacity:.45}

@@ -4,12 +4,14 @@
   Paramètres : produit, variante (sélectionnée), formulaire (id du formulaire d'ajout).
 {%- endcomment -%}
 {%- for option in produit.options_with_values -%}
-  {%- if option.values.size > 1 or option.name == 'Formule' -%}
-    {%- assign nom_option = option.name | downcase -%}
+  {%- assign nom_formule = 'cl.options.formule' | t -%}{%- if option.values.size > 1 or option.name == nom_formule -%}
+    {%- assign nom_option = option.name | downcase -%}{%- assign nom_formule_bas = nom_formule | downcase -%}
     {%- liquid
       # Coloris ou imprimé : la photo de la variante dans la pastille, si chaque valeur a la sienne (23/10).
       assign en_pastilles = false
-      if nom_option == 'coloris' or nom_option == 'imprimé'
+      assign o_coloris = 'cl.options.coloris' | t | downcase
+      assign o_imprime = 'cl.options.imprime' | t | downcase
+      if nom_option == o_coloris or nom_option == o_imprime
         assign en_pastilles = true
       endif
       assign avec_photos = en_pastilles
@@ -33,7 +35,7 @@
     -%}
     <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px" data-cl-option-groupe="{{ forloop.index0 }}">
       <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">{{ option.name | escape }}{% if en_pastilles %} : <span data-cl-option-libelle>{{ option.selected_value | escape }}</span>{% endif %}</legend>
-      {%- if en_pastilles and avec_photos or nom_option == 'coloris' -%}
+      {%- if en_pastilles and avec_photos or nom_option == o_coloris -%}
         <div style="display: flex; gap: 12px; flex-wrap: wrap">
           {%- for valeur in option.values -%}
             {%- capture teinte -%}{% render 'cl-teinte', nom: valeur %}{%- endcapture -%}
@@ -45,7 +47,7 @@
             </label>
           {%- endfor -%}
         </div>
-      {%- elsif nom_option == 'formule' -%}
+      {%- elsif nom_option == nom_formule_bas -%}
         {%- for valeur in option.values -%}
           {%- liquid
             assign prix_formule = ''
@@ -59,7 +61,7 @@
           <label class="cl-formule opt">
             <input type="radio" class="visually-hidden" form="{{ formulaire }}" name="option-{{ option.position }}" value="{{ valeur | escape }}" data-cl-option="{{ forloop.parentloop.index0 }}" {% if valeur == option.selected_value %}checked{% endif %}>
             <span class="cl-rond" aria-hidden="true"></span>
-            <span style="flex: 1; display: flex; flex-direction: column"><strong style="font-size: 16px">{{ valeur | escape }}</strong>{% if valeur contains 'double' %}<span style="font-size: 14px; opacity: .8">Deux doudous identiques</span>{% else %}<span style="font-size: 14px; opacity: .8">Un doudou</span>{% endif %}</span>
+            <span style="flex: 1; display: flex; flex-direction: column"><strong style="font-size: 16px">{{ valeur | escape }}</strong>{% if valeur contains 'double' %}<span style="font-size: 14px; opacity: .8">{{ 'cl.options.deux_doudous_identiques' | t }}</span>{% else %}<span style="font-size: 14px; opacity: .8">{{ 'cl.options.un_doudou' | t }}</span>{% endif %}</span>
             <strong style="font-size: 17px" data-cl-prix-formule="{{ valeur | escape }}">{{ prix_formule }}</strong>
           </label>
         {%- endfor -%}

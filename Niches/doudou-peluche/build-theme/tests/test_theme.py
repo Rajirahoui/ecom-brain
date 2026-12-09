@@ -13,6 +13,20 @@ def fichiers_theme():
     return [p for p in THEME.rglob("*") if p.is_file() and p.suffix in {".liquid", ".json", ".css", ".js"}]
 
 
+def lu(rel):
+    """Le fichier avec chaque {{ 'cl.x' | t }} remplacé par son texte français : les contrôles de copy restent sur la phrase."""
+    import json
+    fr = json.loads((THEME / "locales/fr.default.json").read_text())
+    def valeur(m):
+        v = fr
+        for k in m.group(1).split("."):
+            v = v[k]
+        return v
+    s = (THEME / rel).read_text()
+    s = re.sub(r"\{\{\s*'(cl\.[a-z0-9_.]+)'\s*\|\s*t\b[^}]*\}\}", valeur, s)
+    return re.sub(r"'(cl\.[a-z0-9_.]+)'\s*\|\s*t\b", valeur, s)
+
+
 def test_fichiers_obligatoires():
     manquants = [f for f in OBLIGATOIRES if not (THEME / f).exists()]
     assert manquants == [], manquants
@@ -95,7 +109,7 @@ def test_accueil_sans_crochet_ni_tiret():
     assert not re.search(r"\[[A-ZÉa-zé]", tout), re.findall(r"\[[^\]]*\]", tout)[:5]
 
 def test_fiche_affiche_fabricant_avant_achat():
-    s = (THEME / "sections/cl-produit.liquid").read_text()
+    s = lu("sections/cl-produit.liquid")
     i_fab = s.find("cal.fabricant"); i_btn = s.find("data-cl-ajout")
     assert 0 <= i_fab < i_btn, (i_fab, i_btn)
     i_avert = s.find("m.avertissement")
@@ -104,7 +118,7 @@ def test_fiche_affiche_fabricant_avant_achat():
 
 def test_puce_rassurance_remplace_livraison():
     """Raji, 24/10 : la puce livraison/retours devient une puce émotion ; jamais « nuit » hors peluche (règle de couchage)."""
-    s = (THEME / "sections/cl-produit.liquid").read_text()
+    s = lu("sections/cl-produit.liquid")
     assert "Livraison offerte, retours 14 jours" not in s
     assert "la nuit fait moins peur" in s and "Dans ses bras, tout fait moins peur" in s
     assert "product.type == 'Peluche'" in s and "Sa jumelle" in s  # elle sur les fiches au féminin
@@ -117,7 +131,7 @@ def test_puce_rassurance_remplace_livraison():
 
 
 def test_perso_proprietes_et_mention_L221_28():
-    s = (THEME / "sections/cl-produit-perso.liquid").read_text()
+    s = lu("sections/cl-produit-perso.liquid")
     for prop in ('name="properties[Prénom]"', 'name="properties[Écriture]"', 'name="properties[Fil]"'):
         assert prop in s, prop
     assert "L221-28" in s and s.find("L221-28") < s.find("data-cl-ajout")
@@ -192,15 +206,15 @@ def test_prenom_ne_casse_pas_les_touches_mortes():
 
 def test_age_et_fabricant_seulement_si_renseignes():
     """I-2 : l'encart « Attention » et « indiqués ci-dessous » ne s'affichent que si la donnée existe."""
-    s = (THEME / "sections/cl-produit.liquid").read_text()
+    s = lu("sections/cl-produit.liquid")
     avant = s[:s.find("<strong>Attention :</strong>")]
     assert avant.rfind("m.avertissement != blank") > avant.rfind("endif"), "cl-produit"
     for f in ("sections/cl-produit-perso.liquid",):
-        s = (THEME / f).read_text()
+        s = lu(f)
         i = s.find("<strong>Attention :</strong>")
         avant = s[:i]
         assert avant.rfind("m.avertissement != blank") > avant.rfind("endif"), f
-    s = (THEME / "sections/cl-produit.liquid").read_text()
+    s = lu("sections/cl-produit.liquid")
     i = s.find("indiqués ci-dessous")
     assert i == -1 or s[:i].rfind("fabricant != blank") > s[:i].rfind("endif"), "phrase « ci-dessous » sans fabricant"
 
@@ -242,7 +256,7 @@ def test_galerie_telephone_en_rail_plein_ecran():
     assert "scrollTo" in js and "'scroll'" in js
 
 def test_fiche_lie_ses_soeurs_par_de_vrais_liens():
-    s = (THEME / "sections/cl-produit.liquid").read_text()
+    s = lu("sections/cl-produit.liquid")
     i = s.find("m.fratrie != blank")
     assert 0 <= i < s.find("render 'cl-options'"), "pastilles de fratrie avant les options"
     assert '<a href="{{ s.url }}"' in s and 'aria-current="page"' in s
@@ -257,10 +271,10 @@ def test_theme_live_lit_les_menus_publics():
     assert f["sections"]["pied"]["settings"]["menu"] == "footer"
 
 def test_fiche_standard_porte_le_prenom_des_doudous_brodes():
-    prod = (THEME / "sections/cl-produit.liquid").read_text()
+    prod = lu("sections/cl-produit.liquid")
     i = prod.index('name="properties[Prénom]"') - 800
     assert 'name="properties[Prénom]"' in prod[i:i + 1500] and "required" in prod[i:i + 1500] and "L221-28" in prod[i:i + 2500]
-    formule = (THEME / "snippets/cl-formule.liquid").read_text()
+    formule = lu("snippets/cl-formule.liquid")
     assert "format:perso" in formule and "produit_brode != true" in formule
 
 
@@ -269,7 +283,7 @@ def test_doudou_brode_jamais_au_panier_sans_prenom_ni_promesse_de_retour():
     import re
     carte = (THEME / "snippets/cl-carte-produit.liquid").read_text()
     assert "produit.tags contains 'format:perso'" in carte
-    prod = (THEME / "sections/cl-produit.liquid").read_text()
+    prod = lu("sections/cl-produit.liquid")
     assert "assign brode = true" in prod and "perso: brode" in prod
     for promesse in ("retours 14 jours", "Retours sous 14 jours"):
         for m in re.finditer(promesse, prod):
@@ -288,11 +302,11 @@ def test_formule_trio_ne_promet_que_ce_que_la_remise_applique():
     """02/11 : la carte 1 + 1 + 1 est adossée à la règle auto « 15 € de moins sur le trio », mesurée au
     panier réel (74,70 devient 59,70, y compris en triplés fusionnés en une ligne). Les 15 € s'annoncent
     sur le trio entier, et les pastilles ne proposent que des articles couverts par la remise."""
-    f = (THEME / "snippets/cl-formule.liquid").read_text()
+    f = lu("snippets/cl-formule.liquid")
     assert 'value="3"' in f and "15 € DE MOINS SUR LE TRIO" in f
     assert "prix('t2') + prix('t3') - 1500" in f, "le total du trio doit retirer les 15 € de la règle"
     assert f.count("render 'cl-formule-rang'") == 3, "une rangée pour le duo, deux pour le trio"
-    rang = (THEME / "snippets/cl-formule-rang.liquid").read_text()
+    rang = lu("snippets/cl-formule-rang.liquid")
     assert "c.handle == 'doudou' or c.handle == 'peluche'" in rang, "périmètre de la remise"
     assert "s.tags contains 'format:perso'" in rang, "un 2e brodé partirait sans prénom"
 
@@ -300,12 +314,12 @@ def test_formule_trio_ne_promet_que_ce_que_la_remise_applique():
 def test_la_bande_des_cadeaux_ne_s_affiche_que_la_ou_les_cadeaux_partent():
     """03/11 : guide et bon partent avec les peluches seulement, comme les deux blocs d'e-mail.
     La tuile du guide pointe une page qui doit exister, et son image doit être dans le thème."""
-    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    bande = lu("snippets/cl-cadeaux-inclus.liquid")
     assert "produit.type contains 'Peluche'" in bande, "même périmètre que les blocs d'e-mail"
     assert "/pages/guide-7-premiers-jours" in bande
     nom = re.search(r"'([^']+\.png)' \| asset_url", bande).group(1)
     assert (THEME / "assets" / nom).exists(), nom
-    produit = (THEME / "sections/cl-produit.liquid").read_text()
+    produit = lu("sections/cl-produit.liquid")
     assert "render 'cl-cadeaux-inclus'" in produit, "la bande doit être rendue par la fiche"
     assert "cl-guide-offert" not in produit, "la bande remplace la carte, elle ne s'y ajoute pas"
     assert bande.count(">Offert<") == 3 and "#2A6E52" in bande, "trois pastilles vertes"
@@ -314,7 +328,7 @@ def test_la_bande_des_cadeaux_ne_s_affiche_que_la_ou_les_cadeaux_partent():
 def test_le_panier_rappelle_les_cadeaux_quand_il_contient_une_peluche():
     """03/11 : la promesse de la fiche doit se retrouver au panier, au même périmètre, sans
     répéter la livraison que les deux vues annoncent déjà dans leur bandeau bleu."""
-    rappel = (THEME / "snippets/cl-cadeaux-panier.liquid").read_text()
+    rappel = lu("snippets/cl-cadeaux-panier.liquid")
     assert "item.product.type contains 'Peluche'" in rappel, "même périmètre que la bande"
     client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", rappel, flags=re.S)
     assert "Livraison offerte" not in client, "le bandeau bleu le dit déjà"
@@ -327,12 +341,12 @@ def test_le_bon_ne_vaut_qu_a_partir_de_deux_peluches():
     """Raji, 07/12 : le bon de 5 € part dès 2 peluches dans la commande, quelle que soit la façon
     (formule 1 + 1, trio, quantité 2). À une peluche la tuile reste visible, grisée, et le dit en
     toutes lettres : la couleur seule ne suffit pas."""
-    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    bande = lu("snippets/cl-cadeaux-inclus.liquid")
     assert "data-cl-bon data-off" in bande, "à l'affichage la quantité vaut 1 : tuile éteinte d'emblée"
     assert "Dès 2 peluches" in bande
     assert "grayscale" in bande, "photo en gris tant que le bon ne vaut pas"
     assert '[data-cl="quantite"]' in bande and ".clf input" in bande, "la quantité ET la formule comptent"
-    rappel = (THEME / "snippets/cl-cadeaux-panier.liquid").read_text()
+    rappel = lu("snippets/cl-cadeaux-panier.liquid")
     assert "plus: item.quantity" in rappel, "le panier compte les peluches, pas les lignes"
     assert "nb_peluches >= 2" in rappel
     assert "Dès 2 peluches" in rappel
@@ -341,17 +355,17 @@ def test_le_bon_ne_vaut_qu_a_partir_de_deux_peluches():
 def test_la_bande_ne_barre_que_de_vrais_montants():
     """Un barré n'existe que s'il est un prix pratiqué. Le guide n'a jamais été vendu, la livraison
     est offerte à tout le monde : seul le bon porte sa valeur."""
-    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    bande = lu("snippets/cl-cadeaux-inclus.liquid")
     client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", bande, flags=re.S)
     assert client.count("<s>") == 1, "un seul montant barré, celui du bon"
-    assert "5,00 €" in client
+    assert "{{ 500 | money }}" in client, "le bon vaut 5 €, dans la devise du panier"
     for invente in ("de cadeaux offerts", "Valeur", "valeur :", "14,90"):
         assert invente not in client, invente
 
 
 def test_la_bande_ne_promet_rien_sur_le_colis():
     """Zéro commande reçue : rien ne s'affirme sur ce que contient le carton (design du 01/11)."""
-    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    bande = lu("snippets/cl-cadeaux-inclus.liquid")
     client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", bande, flags=re.S)
     for interdit in ("dans le colis", "dans votre colis", "glissé", "imprimé"):
         assert interdit not in client, interdit
@@ -359,12 +373,188 @@ def test_la_bande_ne_promet_rien_sur_le_colis():
 
 def test_le_delai_de_livraison_vient_du_reglage():
     """Un délai écrit en dur sur la fiche finit par contredire le réglage de boutique."""
-    bande = (THEME / "snippets/cl-cadeaux-inclus.liquid").read_text()
+    bande = lu("snippets/cl-cadeaux-inclus.liquid")
     assert "settings.delai_livraison" in bande
     client = re.sub(r"\{%-?\s*comment.*?endcomment\s*-?%\}", "", bande, flags=re.S)
     # « 7 premiers jours » est un titre, pas un délai : on cherche un nombre collé au mot.
     assert re.search(r"\d+\s*(à\s*\d+\s*)?jours?\b", client.replace("7 premiers jours", "")) is None
 
+
+
+# ---- i18n (lot 1 marchés, 08/12/2026) -------------------------------------------------------
+import json  # noqa: E402
+
+FICHIERS_I18N = lambda: sorted([*THEME.glob("sections/cl-*.liquid"), *THEME.glob("snippets/cl-*.liquid"),
+                                THEME / "layout/theme.liquid"])
+_BLOCS_MUETS = re.compile(r"{%-?\s*(comment|doc|schema|style|javascript)\s*-?%}.*?{%-?\s*end\1\s*-?%}|<!--.*?-->|<style\b.*?</style>",
+                          re.S | re.I)
+_SCRIPT = re.compile(r"<script\b[^>]*>(.*?)</script>", re.S | re.I)
+_LIQUID = re.compile(r"{{.*?}}|{%.*?%}", re.S)
+_LETTRES = re.compile(r"[A-Za-zÀ-ÿ]{2,}")
+TOLERES = {"Calinuage"}
+
+
+_COMMENTAIRE_JS = re.compile(r"/\*.*?\*/|(?<![:'\"\\])//[^\n]*", re.S)
+
+
+def _blanc(m):
+    return "\n" * m.group(0).count("\n") or " "
+
+
+def _sans_muets(texte):
+    return _BLOCS_MUETS.sub(_blanc, texte)
+
+
+def _js_sans_commentaires(js):
+    return _COMMENTAIRE_JS.sub(_blanc, js)
+
+
+_CSS = re.compile(r"\s*[a-z-]+\s*:\s*[^;:]+(;\s*[a-z-]+\s*:\s*[^;:]+)*;?\s*")
+_LITTERAL_LIQUID = re.compile(r"'([^']*)'|\"([^\"]*)\"")
+TOLERES_LIQUID = {"Raji R."}
+_LIQUID_COMMENTAIRE = re.compile(r"^\s*#.*$", re.M)
+_LIQUID_BLOC_COMMENTAIRE = re.compile(r"^\s*comment\b.*?^\s*endcomment\b", re.M | re.S)
+
+
+def _lisible(fragment):
+    if _CSS.fullmatch(_LIQUID.sub(" ", fragment)):
+        return ""
+    reste = _LIQUID.sub(" ", fragment)
+    for t in TOLERES:
+        reste = reste.replace(t, " ")
+    return " ".join(reste.split()) if _LETTRES.search(reste) else ""
+
+
+def textes_en_dur():
+    """Texte visible écrit en dur : nœuds texte, attributs lus par l'humain, chaînes accentuées des scripts."""
+    out = []
+    for f in FICHIERS_I18N():
+        brut = _sans_muets(f.read_text())
+        scripts = _SCRIPT.findall(brut)
+        html = _SCRIPT.sub(" ", brut)
+        sans_liquid = _LIQUID.sub("\x00", html)  # une balise Liquid ne coupe pas un nœud texte
+        for m in re.finditer(r">([^<>]+)<", sans_liquid):
+            for morceau in m.group(1).split("\x00"):  # une balise Liquid sépare deux textes
+                t = _lisible(morceau)
+                if t:
+                    out.append(f"{f.relative_to(THEME)}: {t[:60]}")
+        for m in re.finditer(r'\b(aria-label|placeholder|alt|title|data-label)="([^"]*)"', html):
+            t = _lisible(m.group(2))
+            if t:
+                out.append(f"{f.relative_to(THEME)} @{m.group(1)}: {t[:60]}")
+        for js in map(_js_sans_commentaires, scripts):
+            for m in re.finditer(r"(['\"])((?:(?!\1).)*[À-ÿ€](?:(?!\1).)*)\1", js):
+                out.append(f"{f.relative_to(THEME)} <script>: {m.group(2)[:60]}")
+        for m in _LIQUID.finditer(_SCRIPT.sub(" ", brut)):
+            code = _LIQUID_COMMENTAIRE.sub("", _LIQUID_BLOC_COMMENTAIRE.sub("", m.group(0)))
+            if re.match(r"{%-?\s*when\b", code):
+                continue  # valeurs comparées d'un case, jamais affichées
+            for lit in _LITTERAL_LIQUID.finditer(code):
+                if code[max(0, lit.start() - 1)] == "[":
+                    continue  # identifiant interne : form['Prénom'], cart.attributes['Carte cadeau']
+                t = lit.group(1) if lit.group(1) is not None else lit.group(2)
+                if (re.search(r"[A-Za-zÀ-ÿ]{2,}", t) and re.search(r"[A-Za-zÀ-ÿ][\s,|][A-Za-zÀ-ÿ]|[À-ÿ]|\s$", t)
+                        and "%" not in t and t not in TOLERES_LIQUID and not re.fullmatch(r"[a-z0-9_:\-]+", t)):
+                    out.append(f"{f.relative_to(THEME)} liquid: {t[:60]}")
+    js = THEME / "assets/calinuage.js"
+    for m in re.finditer(r"(['\"])((?:(?!\1).)*[À-ÿ€](?:(?!\1).)*)\1", _js_sans_commentaires(js.read_text())):
+        out.append(f"assets/calinuage.js: {m.group(2)[:60]}")
+    return out
+
+
+def euros_en_dur():
+    out = []
+    for f in FICHIERS_I18N():
+        texte = _SCRIPT.sub(lambda m: _js_sans_commentaires(m.group(0)), _sans_muets(f.read_text()))
+        texte = _LIQUID.sub(lambda m: "\n" * m.group(0).count("\n"), texte)
+        for i, ligne in enumerate(texte.splitlines(), 1):
+            if "€" in ligne:
+                out.append(f"{f.relative_to(THEME)}:{i}")
+    return out
+
+
+def aplatir(d, prefixe=""):
+    out = {}
+    for k, v in d.items():
+        cle = f"{prefixe}{k}"
+        out.update(aplatir(v, cle + ".") if isinstance(v, dict) else {cle: v})
+    return out
+
+
+def _locale(nom):
+    return json.loads(re.sub(r"^\s*/\*.*?\*/", "", (THEME / "locales" / nom).read_text(), flags=re.S))
+
+
+def test_zero_texte_fr_en_dur():
+    t = textes_en_dur()
+    assert t == [], f"{len(t)} chaînes : " + " | ".join(t[:25])
+
+
+def test_zero_euro_en_dur():
+    assert euros_en_dur() == [], euros_en_dur()
+
+
+def test_offres_euros_masquees_hors_eur():
+    for f in ("snippets/cl-formule.liquid", "snippets/cl-cadeaux-inclus.liquid", "snippets/cl-cadeaux-panier.liquid"):
+        assert "cart.currency.iso_code == 'EUR'" in (THEME / f).read_text(), f
+
+
+def test_quatre_locales_memes_cles():
+    ref = set(aplatir(_locale("fr.default.json")))
+    assert any(k.startswith("cl.") for k in ref), "aucune clé cl.* en français"
+    for l in ("de.json", "nl.json", "en.json"):
+        manquent = ref - set(aplatir(_locale(l)))
+        assert not manquent, f"{l} : {sorted(manquent)[:10]}"
+
+
+def test_aucune_mention_3_plus():
+    for l in ("de.json", "nl.json", "en.json"):
+        t = (THEME / "locales" / l).read_text().lower()
+        assert not re.search(r"3\s*\+|ab 3 jahren|vanaf 3 jaar|3 years", t), l
+
+
+def test_locales_sans_cadratin():
+    for l in ("fr.default.json", "de.json", "nl.json", "en.json"):
+        assert "—" not in (THEME / "locales" / l).read_text(), l
+
+
+
+_VARIABLES = re.compile(r"{{\s*\w+\s*}}|{[pn]}")
+_LISTES = {  # clé → (séparateur d'entrées, séparateur de champs, champs qui ne se traduisent pas)
+    "cl.collection.tris": (",", "|", (0,)),
+    "cl.page_aide.rubriques": ("~~", "|", (0, 3)),
+    "cl.produit_perso.fils": (",", ":", (1,)),
+    "cl.avis_vedette.pays": ("|", ":", (0,)),
+    "cl.recherche.pistes": (",", None, ()),
+}
+
+
+def test_locales_memes_variables_et_listes():
+    """Une variable perdue ou une liste décalée casse la page dans une langue sans casser le français."""
+    fr = aplatir(_locale("fr.default.json"))
+    fautes = []
+    for langue in ("de", "nl", "en"):
+        autre = aplatir(_locale(f"{langue}.json"))
+        for cle, v in fr.items():
+            w = autre.get(cle, "")
+            if sorted(_VARIABLES.findall(v)) != sorted(_VARIABLES.findall(w)):
+                fautes.append(f"{langue} {cle} : variables")
+            if cle in _LISTES:
+                entre, champ, fixes = _LISTES[cle]
+                a, b = v.split(entre), w.split(entre)
+                if len(a) != len(b):
+                    fautes.append(f"{langue} {cle} : {len(b)} entrées au lieu de {len(a)}")
+                    continue
+                for x, y in zip(a, b):
+                    if champ and [x.split(champ)[i] for i in fixes] != [y.split(champ)[i] for i in fixes if i < len(y.split(champ))]:
+                        fautes.append(f"{langue} {cle} : {y[:40]}")
+        for cle, terme in (("cl.options.formule", "Formule"), ("cl.options.coloris", "coloris"),
+                           ("cl.options.imprime", "imprimé"), ("cl.produit.marqueur_jumelle", "Sa jumelle")):
+            sys.path.insert(0, str(THEME.parent / "i18n"))
+            from glossaire import GLOSSAIRE
+            if autre.get(cle) != GLOSSAIRE[terme][langue]:
+                fautes.append(f"{langue} {cle} ≠ glossaire")
+    assert fautes == [], fautes[:15]
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

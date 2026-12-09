@@ -6,7 +6,8 @@
     assign titre = titre | append: ' : ' | append: etiquettes
   endif
   if current_page != 1
-    assign titre = titre | append: ', page ' | append: current_page
+    assign page_n = 'cl.meta.page_n' | t: p1: current_page
+    assign titre = titre | append: page_n
   endif
   unless page_title contains shop.name or page_title contains ' | '
     assign titre = titre | append: ' | ' | append: shop.name
@@ -18,10 +19,10 @@
   endcomment
   if request.page_type == 'index'
     if page_title == shop.name
-      assign titre = 'Calinuage, peluches toutes douces et premiers doudous'
+      assign titre = 'cl.meta.titre_accueil' | t
     endif
     if page_description == blank
-      assign description = 'Offrir une peluche toute douce, un doudou brodé au prénom ou un cadeau de naissance : Calinuage choisit chaque premier ami. Livraison offerte.'
+      assign description = 'cl.meta.description_accueil' | t
     endif
   endif
 -%}

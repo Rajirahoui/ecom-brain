@@ -13,30 +13,30 @@
 <div style="display: flex; flex-direction: column; gap: 10px">
   {%- if produit.description != blank -%}
     <details class="cl-faq" open style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
-      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Description<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{{ 'cl.accordeons_produit.description' | t }}<span class="cl-plus" aria-hidden="true">+</span></summary>
       <div class="cl-texte-seo" style="font-size: 15px">{{ produit.description }}</div>
     </details>
   {%- endif -%}
   {%- if produit.metafields.cal.matiere != blank or produit.metafields.cal.dimensions != blank -%}
     <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
-      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Matière et dimensions<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{{ 'cl.accordeons_produit.matiere_et_dimensions' | t }}<span class="cl-plus" aria-hidden="true">+</span></summary>
       <p style="margin: 0 0 16px; font-size: 15px">{% if matiere != blank %}{{ matiere | escape }}{% endif %}{% if matiere != blank and dimensions != blank %}<br>{% endif %}{% if dimensions != blank %}{{ dimensions | escape }}{% endif %}</p>
     </details>
   {%- endif -%}
   {%- if produit.metafields.cal.entretien != blank -%}
     <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
-      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Entretien<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{{ 'cl.accordeons_produit.entretien' | t }}<span class="cl-plus" aria-hidden="true">+</span></summary>
       <p style="margin: 0 0 16px; font-size: 15px">{{ entretien | escape }}</p>
     </details>
   {%- endif -%}
   {%- if produit.metafields.cal.fabricant != blank -%}
     <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
-      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">Fabricant et responsable dans l'UE<span class="cl-plus" aria-hidden="true">+</span></summary>
-      <p style="margin: 0 0 16px; font-size: 15px">Fabricant : {{ fabricant | escape }}.{% if settings.responsable_ue != blank %} Responsable dans l'UE : {{ settings.responsable_ue | escape }}.{% endif %}{% if reference != blank %} Référence du modèle : {{ reference | escape }}.{% endif %}</p>
+      <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{{ 'cl.accordeons_produit.fabricant_et_responsable_dans_l' | t }}<span class="cl-plus" aria-hidden="true">+</span></summary>
+      <p style="margin: 0 0 16px; font-size: 15px">{{ 'cl.accordeons_produit.fabricant' | t: p1: fabricant }}{% if settings.responsable_ue != blank %} {{ 'cl.accordeons_produit.responsable_ue' | t: p1: settings.responsable_ue }}{% endif %}{% if reference != blank %} {{ 'cl.accordeons_produit.reference' | t: p1: reference }}{% endif %}</p>
     </details>
   {%- endif -%}
   <details class="cl-faq" style="background: #ffffff; border: 1px solid #E3DDD2; border-radius: 18px; padding: 2px 20px">
-    <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{% if perso %}Broderie, livraison et retours{% else %}Livraison et retours{% endif %}<span class="cl-plus" aria-hidden="true">+</span></summary>
-    <p style="margin: 0 0 16px; font-size: 15px">{% if settings.delai_livraison != blank %}Délai : {{ settings.delai_livraison | escape }}. {% endif %}Livraison offerte. {% if perso %}Article personnalisé : ni repris ni échangé (art. L221-28) ; un défaut de fabrication reste pris en charge.{% else %}Retours sous 14 jours.{% endif %}</p>
+    <summary style="min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 16px; font-weight: 800; color: #273444; cursor: pointer">{% if perso %}{{ 'cl.accordeons_produit.broderie_livraison_retours' | t }}{% else %}{{ 'cl.accordeons_produit.livraison_retours' | t }}{% endif %}<span class="cl-plus" aria-hidden="true">+</span></summary>
+    <p style="margin: 0 0 16px; font-size: 15px">{% if settings.delai_livraison != blank %}{{ 'cl.accordeons_produit.delai' | t: p1: settings.delai_livraison }} {% endif %}{{ 'cl.accordeons_produit.livraison_offerte' | t }} {% if perso %}{{ 'cl.accordeons_produit.perso_l221' | t }}{% else %}{{ 'cl.accordeons_produit.retours_14' | t }}{% endif %}</p>
   </details>
 </div>

@@ -13,22 +13,22 @@
         {%- else -%}
           {%- if form.errors -%}<p role="alert" style="margin: 0 0 10px; font-weight: 800">{{ form.errors | default_errors }}</p>{%- endif -%}
           <div style="display: flex; gap: 10px; flex-wrap: wrap; max-width: 520px">
-            <label for="mail" class="visually-hidden">Votre e-mail</label>
-            <input id="mail" type="email" name="contact[email]" required autocomplete="email" placeholder="Votre e-mail" style="flex: 1 1 240px; font-family: inherit; font-size: 16px; padding: 0 18px; min-height: 54px; border-radius: 999px; border: 2px solid #ffffff; background: #ffffff">
-            <button class="btn" type="submit" style="background: #3D6A8E; color: #ffffff">Me prévenir</button>
+            <label for="mail" class="visually-hidden">{{ 'cl.motdepasse.votre_e_mail' | t }}</label>
+            <input id="mail" type="email" name="contact[email]" required autocomplete="email" placeholder="{{ 'cl.motdepasse.votre_e_mail' | t }}" style="flex: 1 1 240px; font-family: inherit; font-size: 16px; padding: 0 18px; min-height: 54px; border-radius: 999px; border: 2px solid #ffffff; background: #ffffff">
+            <button class="btn" type="submit" style="background: #3D6A8E; color: #ffffff">{{ 'cl.motdepasse.me_prevenir' | t }}</button>
           </div>
-          <span style="display: block; margin-top: 8px; font-size: 13px; opacity: .7">Un seul e-mail à l'ouverture. Désinscription en un clic.</span>
+          <span style="display: block; margin-top: 8px; font-size: 13px; opacity: .7">{{ 'cl.motdepasse.un_seul_e_mail_a' | t }}</span>
         {%- endif -%}
       {%- endform -%}
 
       <details>
-        <summary style="font-size: 14px; font-weight: 800; color: #3D6A8E; text-decoration: underline; cursor: pointer">Vous êtes la boutique ? Entrer avec le mot de passe</summary>
+        <summary style="font-size: 14px; font-weight: 800; color: #3D6A8E; text-decoration: underline; cursor: pointer">{{ 'cl.motdepasse.vous_etes_la_boutique_entrer' | t }}</summary>
         {%- form 'storefront_password' -%}
           {%- if form.errors -%}<p role="alert" style="margin: 10px 0 0; font-weight: 800">{{ form.errors | default_errors }}</p>{%- endif -%}
           <div style="display: flex; gap: 10px; max-width: 420px; margin-top: 12px">
-            <label for="mdp" class="visually-hidden">Mot de passe</label>
-            <input id="mdp" type="password" name="password" autocomplete="current-password" placeholder="Mot de passe" style="flex: 1; font-family: inherit; font-size: 16px; padding: 0 18px; min-height: 48px; border-radius: 999px; border: 2px solid #E3DDD2">
-            <button class="btn" type="submit" style="background: #273444; color: #ffffff; min-height: 48px">Entrer</button>
+            <label for="mdp" class="visually-hidden">{{ 'cl.motdepasse.mot_de_passe' | t }}</label>
+            <input id="mdp" type="password" name="password" autocomplete="current-password" placeholder="{{ 'cl.motdepasse.mot_de_passe' | t }}" style="flex: 1; font-family: inherit; font-size: 16px; padding: 0 18px; min-height: 48px; border-radius: 999px; border: 2px solid #E3DDD2">
+            <button class="btn" type="submit" style="background: #273444; color: #ffffff; min-height: 48px">{{ 'cl.motdepasse.entrer' | t }}</button>
           </div>
         {%- endform -%}
       </details>

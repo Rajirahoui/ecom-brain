@@ -15,7 +15,7 @@
     <h1 class="serif h1 h1s" style="font-weight: 600">{{ article.title | escape }}</h1>
     {%- assign jour_pub = article.published_at | date: '%Y-%m-%d' -%}
     {%- assign jour_maj = article.updated_at | date: '%Y-%m-%d' -%}
-    <span style="font-size: 15px; opacity: .75">Par {{ article.author | escape }} · Publié le <time datetime="{{ jour_pub }}">{{ article.published_at | date: '%d/%m/%Y' }}</time>{% if jour_maj != jour_pub %} · Mis à jour le <time datetime="{{ jour_maj }}">{{ article.updated_at | date: '%d/%m/%Y' }}</time>{% endif %} · {{ minutes }} min de lecture</span>
+    <span style="font-size: 15px; opacity: .75">{%- assign cl_p1 = article.author | escape -%}{{ 'cl.article.par_publie_le' | t: p1: cl_p1 }} <time datetime="{{ jour_pub }}">{{ article.published_at | date: '%d/%m/%Y' }}</time>{% if jour_maj != jour_pub %} · {{ 'cl.article.mis_a_jour_le' | t }} <time datetime="{{ jour_maj }}">{{ article.updated_at | date: '%d/%m/%Y' }}</time>{% endif %} · {{ 'cl.article.min_de_lecture' | t: p1: minutes }}</span>
   </header>
   {%- if article.image -%}
     <div class="wrap" style="padding-top: 32px"><div class="card" style="aspect-ratio: 16 / 7">{{ article.image | image_url: width: 1600 | image_tag: class: 'photo', loading: 'eager', fetchpriority: 'high', widths: '600, 1000, 1600', sizes: '100vw', alt: article.image.alt | default: article.title }}</div></div>
@@ -27,12 +27,12 @@
 
   <div class="prose" style="padding: 0 20px">
     <div class="cl-partage">
-      <span class="cl-partage-t">Ce guide a servi ? Passez-le à quelqu'un que ça concerne.</span>
+      <span class="cl-partage-t">{{ 'cl.article.ce_guide_a_servi_passez' | t }}</span>
       <div class="cl-partage-l">
-        <a href="https://wa.me/?text={{ article.title | url_encode }}%20{{ shop.url }}{{ article.url }}" target="_blank" rel="noopener nofollow">WhatsApp</a>
-        <a href="https://www.facebook.com/sharer/sharer.php?u={{ shop.url }}{{ article.url }}" target="_blank" rel="noopener nofollow">Facebook</a>
-        <a href="mailto:?subject={{ article.title | url_encode }}&body={{ shop.url }}{{ article.url }}">E-mail</a>
-        <button type="button" class="cl-copier" data-url="{{ shop.url }}{{ article.url }}">Copier le lien</button>
+        <a href="https://wa.me/?text={{ article.title | url_encode }}%20{{ shop.url }}{{ article.url }}" target="_blank" rel="noopener nofollow">{{ 'cl.article.whatsapp' | t }}</a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u={{ shop.url }}{{ article.url }}" target="_blank" rel="noopener nofollow">{{ 'cl.article.facebook' | t }}</a>
+        <a href="mailto:?subject={{ article.title | url_encode }}&body={{ shop.url }}{{ article.url }}">{{ 'cl.article.e_mail' | t }}</a>
+        <button type="button" class="cl-copier" data-url="{{ shop.url }}{{ article.url }}">{{ 'cl.article.copier_le_lien' | t }}</button>
       </div>
     </div>
   </div>
@@ -44,17 +44,17 @@
       {%- comment -%} Titre fixe : les titres de collection portent des virgules et des mots-clés,
          les injecter dans une phrase donne « Les doudou bébé, tous nos doudous dont parle ce guide ». {%- endcomment -%}
       {%- assign coll_court = coll.title | split: ',' | first -%}
-      <h2 class="serif" style="font-weight: 600; font-size: 26px; margin: 0 0 16px">À voir dans la boutique</h2>
+      <h2 class="serif" style="font-weight: 600; font-size: 26px; margin: 0 0 16px">{{ 'cl.article.a_voir_dans_la_boutique' | t }}</h2>
       <div class="cl-maillage-g">
         <a href="{{ coll.url }}" class="cl-maillage-c">
-          <span class="cl-maillage-k">La collection</span>
+          <span class="cl-maillage-k">{{ 'cl.article.la_collection' | t }}</span>
           <span class="cl-maillage-t">{{ coll_court }}</span>
         </a>
         {%- for p in coll.products limit: 2 -%}
         <a href="{{ p.url }}" class="cl-maillage-c">
-          <span class="cl-maillage-k">Une fiche</span>
+          <span class="cl-maillage-k">{{ 'cl.article.une_fiche' | t }}</span>
           <span class="cl-maillage-t">{{ p.title }}</span>
-          <span class="cl-maillage-p">{{ p.price | money_without_currency }} €</span>
+          <span class="cl-maillage-p">{{ p.price | money }}</span>
         </a>
         {%- endfor -%}
       </div>
@@ -73,7 +73,7 @@
     {%- endfor -%}
   {%- endcapture -%}
   {%- if n > 0 -%}
-    <h2 class="serif h2" style="font-weight: 600; margin-bottom: 28px">À lire aussi</h2>
+    <h2 class="serif h2" style="font-weight: 600; margin-bottom: 28px">{{ 'cl.article.a_lire_aussi' | t }}</h2>
     <div class="g3">{{ cartes }}</div>
   {%- endif -%}
 </section>

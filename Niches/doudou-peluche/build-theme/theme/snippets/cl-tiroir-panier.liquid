@@ -9,7 +9,7 @@
         <div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center; padding-top: 24px">
           <svg width="110" viewBox="0 0 180 120" aria-hidden="true"><path d="M30 104h118a24 24 0 0 0 2-47.9A38 38 0 0 0 82 40a30 30 0 0 0-52 16A24 24 0 0 0 30 104z" fill="#EAF3FA"></path><circle cx="74" cy="78" r="5" fill="#273444"></circle><circle cx="106" cy="78" r="5" fill="#273444"></circle></svg>
           <strong class="serif" style="font-size: 22px; font-weight: 600">{{ 'panier.vide' | t }}</strong>
-          <a class="btn" href="{{ routes.collections_url }}/doudou" style="background: #3D6A8E; color: #ffffff">Découvrir les doudous</a>
+          <a class="btn" href="{{ routes.collections_url }}/doudou" style="background: #3D6A8E; color: #ffffff">{{ 'cl.tiroir_panier.decouvrir_les_doudous' | t }}</a>
         </div>
       {%- else -%}
         <div style="background: #EAF3FA; border-radius: 16px; padding: 12px 16px; font-weight: 800; font-size: 14px; color: #3D6A8E">{{ 'panier.livraison_offerte' | t }}</div>
@@ -22,12 +22,12 @@
           {%- assign deja = cart.items | where: 'product_id', suggestion.id -%}
           {%- if deja.size == 0 -%}
             <div style="border: 2px dashed #CFE3F2; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
-              <strong style="font-size: 15px">Pour aller avec</strong>
+              <strong style="font-size: 15px">{{ 'cl.tiroir_panier.pour_aller_avec' | t }}</strong>
               <form method="post" action="{{ routes.cart_add_url }}" data-cl-ajout style="display: flex; gap: 12px; align-items: center">
                 <input type="hidden" name="id" value="{{ suggestion.selected_or_first_available_variant.id }}">
                 <span style="width: 52px; height: 52px; border-radius: 12px; overflow: hidden; background: #CFE3F2; flex: none">{%- if suggestion.featured_media -%}{{ suggestion.featured_media | image_url: width: 120 | image_tag: class: 'photo', loading: 'lazy', alt: suggestion.title }}{%- endif -%}</span>
                 <span style="flex: 1; display: flex; flex-direction: column; font-size: 14px"><strong>{{ suggestion.title | escape }}</strong><span>{{ suggestion.price | money }}</span></span>
-                <button type="submit" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #273444; background: #ffffff; font-family: inherit; font-weight: 800; cursor: pointer; color: #273444">Ajouter</button>
+                <button type="submit" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #273444; background: #ffffff; font-family: inherit; font-weight: 800; cursor: pointer; color: #273444">{{ 'cl.tiroir_panier.ajouter' | t }}</button>
               </form>
             </div>
           {%- endif -%}
@@ -39,7 +39,7 @@
       <form action="{{ routes.cart_url }}" method="post">
         <button type="submit" name="checkout" class="btn" style="background: #3D6A8E; color: #ffffff; width: 100%" {% if cart.item_count == 0 %}disabled{% endif %}>{{ 'panier.commander' | t }}</button>
       </form>
-      <span style="font-size: 13px; text-align: center; opacity: .75">Paiement sécurisé · Retours sous 14 jours</span>
+      <span style="font-size: 13px; text-align: center; opacity: .75">{{ 'cl.tiroir_panier.paiement_securise_retours_sous_14' | t }}</span>
     </div>
   </div>
 {%- endcapture -%}
@@ -49,7 +49,7 @@
 {%- else -%}
   <div class="mveil" data-cl="panier-voile"></div>
   <aside id="tiroir-panier" class="cl-tiroir" role="dialog" aria-modal="true" aria-label="{{ 'panier.titre' | t }}" data-cl="panier-tiroir">
-    <div style="display: flex; justify-content: space-between; align-items: center; padding: 22px 24px; border-bottom: 1px solid #E3DDD2"><strong class="serif" style="font-size: 24px; font-weight: 600">{{ 'panier.titre' | t }}</strong><button type="button" aria-label="Fermer le panier" data-cl="panier-fermer" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 26px; cursor: pointer; color: #273444">×</button></div>
+    <div style="display: flex; justify-content: space-between; align-items: center; padding: 22px 24px; border-bottom: 1px solid #E3DDD2"><strong class="serif" style="font-size: 24px; font-weight: 600">{{ 'panier.titre' | t }}</strong><button type="button" aria-label="{{ 'cl.tiroir_panier.fermer_le_panier' | t }}" data-cl="panier-fermer" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 26px; cursor: pointer; color: #273444">×</button></div>
     <p role="alert" data-cl="panier-erreur" style="margin: 12px 24px 0; padding: 12px 16px; border-radius: 14px; background: #FFF7E8; border: 2px solid #F2C14E; font-size: 14px; font-weight: 700"></p>
     {{ contenu }}
   </aside>

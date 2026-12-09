@@ -30,14 +30,14 @@
 <header data-cl="entete" style="background: #FBF8F2; position: sticky; top: 0; z-index: 40; border-bottom: 1px solid #E3DDD2">
   <div class="wrap hdr-in">
     <div style="display: flex; align-items: center; gap: 4px">
-      <button type="button" class="burger" aria-label="Ouvrir le menu" aria-controls="menu-mobile" aria-expanded="false" data-cl="burger" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; align-items: center; justify-content: center; cursor: pointer">{% render 'cl-icone', nom: 'burger' %}</button>
-      <a href="{{ routes.root_url }}" class="hdr-logo" style="display: flex; align-items: center; gap: 10px" aria-label="{{ shop.name | escape }}, accueil">{% render 'cl-icone', nom: 'logo' %}<span class="serif logo-t" style="font-size: 28px; font-weight: 600">{{ shop.name }}</span></a>
+      <button type="button" class="burger" aria-label="{{ 'cl.entete.ouvrir_le_menu' | t }}" aria-controls="menu-mobile" aria-expanded="false" data-cl="burger" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; align-items: center; justify-content: center; cursor: pointer">{% render 'cl-icone', nom: 'burger' %}</button>
+      <a href="{{ routes.root_url }}" class="hdr-logo" style="display: flex; align-items: center; gap: 10px" aria-label="{{ 'cl.entete.accueil_aria' | t: p1: shop.name }}">{% render 'cl-icone', nom: 'logo' %}<span class="serif logo-t" style="font-size: 28px; font-weight: 600">{{ shop.name }}</span></a>
     </div>
-    <nav class="navd" aria-label="Menu principal">
+    <nav class="navd" aria-label="{{ 'cl.entete.menu_principal' | t }}">
       <ul class="navl">
         {%- for link in liens -%}
           {%- if link.links.size > 0 -%}
-            <li class="navdd"><a href="{{ link.url }}" data-cl="lien-mega" data-mega="mega-{{ link.handle }}">{{ link.title | escape }}</a><button type="button" class="navchev" aria-label="Afficher le menu {{ link.title | escape }}" aria-controls="mega-{{ link.handle }}" aria-expanded="false" data-cl="chevron">{% render 'cl-icone', nom: 'chevron' %}</button></li>
+            <li class="navdd"><a href="{{ link.url }}" data-cl="lien-mega" data-mega="mega-{{ link.handle }}">{{ link.title | escape }}</a><button type="button" class="navchev" aria-label="{{ 'cl.entete.afficher_menu_aria' | t: p1: link.title }}" aria-controls="mega-{{ link.handle }}" aria-expanded="false" data-cl="chevron">{% render 'cl-icone', nom: 'chevron' %}</button></li>
           {%- else -%}
             <li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>
           {%- endif -%}
@@ -45,8 +45,8 @@
       </ul>
     </nav>
     <div style="display: flex; gap: 2px; align-items: center">
-      <button type="button" aria-label="Rechercher" aria-controls="panneau-recherche" aria-expanded="false" data-cl="loupe" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer">{% render 'cl-icone', nom: 'recherche' %}</button>
-      <a href="{{ routes.cart_url }}" aria-label="Panier, {{ cart.item_count }} article" data-cl="panier-ouvrir" style="width: 44px; height: 44px; color: #273444; display: flex; align-items: center; justify-content: center; position: relative">{% render 'cl-icone', nom: 'panier' %}
+      <button type="button" aria-label="{{ 'cl.entete.rechercher' | t }}" aria-controls="panneau-recherche" aria-expanded="false" data-cl="loupe" style="width: 44px; height: 44px; border: 0; background: transparent; color: #273444; display: flex; align-items: center; justify-content: center; cursor: pointer">{% render 'cl-icone', nom: 'recherche' %}</button>
+      <a href="{{ routes.cart_url }}" aria-label="{{ 'cl.entete.panier_article' | t: p1: cart.item_count }}" data-cl="panier-ouvrir" style="width: 44px; height: 44px; color: #273444; display: flex; align-items: center; justify-content: center; position: relative">{% render 'cl-icone', nom: 'panier' %}
         <span data-cl="compteur" style="position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; border-radius: 999px; background: #3D6A8E; color: #ffffff; font-size: 11px; font-weight: 800; align-items: center; justify-content: center; display: {% if cart.item_count > 0 %}flex{% else %}none{% endif %}">{{ cart.item_count }}</span>
       </a>
     </div>

@@ -1,0 +1,411 @@
+{
+  "password_page": {
+    "merci": "Bedankt, tot snel."
+  },
+  "panier": {
+    "titre": "Je winkelwagen",
+    "vide": "Je winkelwagen is leeg",
+    "livraison_offerte": "Gratis verzending op de hele bestelling",
+    "commander": "Afrekenen",
+    "sous_total": "Subtotaal",
+    "retirer": "Verwijderen"
+  },
+  "gift_cards": {
+    "titre": "Je cadeaubon",
+    "solde": "Beschikbaar saldo",
+    "code": "Je code",
+    "expiree": "Deze cadeaubon is verlopen.",
+    "boutique": "Naar de winkel"
+  },
+  "cl": {
+    "theme": {
+      "aller_au_contenu": "Naar de inhoud"
+    },
+    "404": {
+      "voir_les_doudous": "Bekijk de knuffeldoekjes",
+      "retour_a_l_accueil": "Terug naar de startpagina"
+    },
+    "article": {
+      "par_publie_le": "Door {{ p1 }} · Gepubliceerd op",
+      "ce_guide_a_servi_passez": "Heeft deze gids je geholpen? Geef hem door aan iemand die er iets aan heeft.",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook",
+      "e_mail": "E-mail",
+      "copier_le_lien": "Link kopiëren",
+      "a_voir_dans_la_boutique": "Te zien in de winkel",
+      "la_collection": "De collectie",
+      "une_fiche": "Een productpagina",
+      "a_lire_aussi": "Lees ook",
+      "mis_a_jour_le": "Bijgewerkt op",
+      "min_de_lecture": "{{ p1 }} min leestijd"
+    },
+    "blog": {
+      "tous": "Alles",
+      "nos_premiers_conseils_arrivent_bientot": "Onze eerste tips komen eraan.",
+      "themes": "Thema's",
+      "pages": "Pagina's"
+    },
+    "coffret": {
+      "dans_votre_coffret": "In je cadeauset",
+      "livraison_offerte": "Gratis verzending"
+    },
+    "collection": {
+      "choix": "{{ p1 }} keuzes",
+      "trier_par": "Sorteren op",
+      "aucun_doudou_pour_ce_choix": "Geen knuffeldoekje voor deze keuze",
+      "voir_tous_les_doudous": "Bekijk alle knuffeldoekjes",
+      "voir": "Bekijk {{ p1 }}",
+      "voir_toutes_les_peluches": "Bekijk alle knuffels",
+      "filtrer_et_trier": "Filteren en sorteren",
+      "effacer": "Wissen",
+      "a_decouvrir_aussi": "Ook ontdekken",
+      "nos_univers": "Onze werelden",
+      "cadeau_de_naissance": "Kraamcadeau",
+      "categories": "Categorieën",
+      "pages": "Pagina's",
+      "fermer": "Sluiten",
+      "collections_liees": "Gerelateerde collecties",
+      "tris": "created-descending|Nieuw binnen,price-ascending|Prijs oplopend,price-descending|Prijs aflopend",
+      "nouveautes": "Nieuw binnen",
+      "coffrets_bientot": "Onze cadeausets komen eraan",
+      "elles_arrivent_bientot": "Ze komen eraan"
+    },
+    "entete": {
+      "ouvrir_le_menu": "Menu openen",
+      "accueil": "{{ p1 }}, startpagina",
+      "menu_principal": "Hoofdmenu",
+      "afficher_le_menu": "Menu {{ p1 }} tonen",
+      "rechercher": "Zoeken",
+      "panier_article": "Winkelwagen, {{ p1 }} artikel",
+      "accueil_aria": "{{ p1 }}, startpagina",
+      "afficher_menu_aria": "Menu {{ p1 }} tonen"
+    },
+    "moments": {
+      "decouvrir": "Ontdekken"
+    },
+    "motdepasse": {
+      "votre_e_mail": "Je e-mailadres",
+      "me_prevenir": "Houd me op de hoogte",
+      "un_seul_e_mail_a": "Eén enkele e-mail bij de opening. Afmelden met één klik.",
+      "vous_etes_la_boutique_entrer": "Ben je de winkel? Ga naar binnen met het wachtwoord",
+      "mot_de_passe": "Wachtwoord",
+      "entrer": "Binnengaan"
+    },
+    "page_aide": {
+      "contact": "Contact",
+      "ecrivez_nous": "Schrijf ons",
+      "une_vraie_personne_vous_repond": "Een echt persoon antwoordt je per e-mail.",
+      "message_envoye": "Bericht verzonden",
+      "merci_nous_vous_repondons_par": "Bedankt, we antwoorden je per e-mail.",
+      "votre_prenom": "Je voornaam",
+      "votre_e_mail": "Je e-mailadres",
+      "numero_de_commande_si_vous": "Bestelnummer (als je er een hebt)",
+      "votre_message": "Je bericht",
+      "envoyer": "Versturen",
+      "rubriques_d_aide": "Hulponderwerpen",
+      "rubriques": "livraison|Verzending|Gratis, op alle bestellingen|M3 7h11v9H3zM14 10h4l3 3v3h-7~~retours|Retourneren|14 dagen bedenktijd|M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4~~paiement|Betaling|Veilig, in één keer|M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z~~doudous|Onze knuffels|Formaat, cadeau, verzending|M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"
+    },
+    "page_securite": {
+      "notre_regle": "Onze regel",
+      "ce_que_veulent_dire_les": "Wat de normen betekenen",
+      "ce_et_en_71_en": "CE en EN 71, in gewone taal",
+      "le_sommeil_des_tout_petits": "De slaap van de allerkleinsten",
+      "vous_voulez_voir_un_certificat": "Wil je een certificaat zien?",
+      "donnez_nous_le_nom_du": "Geef ons de naam van het knuffeldoekje: wij sturen je het document van de fabrikant.",
+      "demander_un_certificat": "Certificaat aanvragen"
+    },
+    "panier": {
+      "decouvrir_les_doudous": "Ontdek de knuffeldoekjes",
+      "recapitulatif": "Overzicht",
+      "remise": "Korting",
+      "livraison": "Verzending",
+      "offerte": "Gratis",
+      "total_ttc": "Totaal incl. btw",
+      "c_est_un_cadeau_ajouter": "Het is een cadeau: voeg een kaartje met mijn boodschap toe",
+      "votre_message_120_caracteres": "Je bericht (120 tekens)",
+      "bienvenue_au_monde_petit_nuage": "Welkom op de wereld, kleine wolk.",
+      "paiement_retours": "Veilig betalen · Retourneren binnen 14 dagen",
+      "livraison_delai": "Levering: {{ p1 }}"
+    },
+    "pied": {
+      "raji_rahoui_entrepreneur_individuel_ei": "Raji Rahoui, eenmanszaak (EI) ·",
+      "siren_109_561_860": "SIREN: 109 561 860",
+      "178_chemin_des_postes_59120": "178 Chemin des Postes, 59120 Loos, Frankrijk",
+      "contact_calinuage_com": "contact@calinuage.com",
+      "service_client_ouvert_du_lundi": "Klantenservice open van maandag tot vrijdag, van 9 tot 18 uur (Parijse tijd)",
+      "calinuage_sur_tiktok": "Calinuage op TikTok"
+    },
+    "plan_du_site": {
+      "conseils": "Tips",
+      "aide_et_commande": "Hulp en bestelling",
+      "questions_frequentes": "Veelgestelde vragen",
+      "livraison": "Verzending",
+      "retours_et_remboursements": "Retourneren en terugbetalingen",
+      "suivi_de_commande": "Bestelling volgen",
+      "contact": "Contact",
+      "informations": "Informatie",
+      "a_propos": "Over ons",
+      "mentions_legales": "Juridische vermeldingen",
+      "conditions_generales_de_vente": "Algemene verkoopvoorwaarden",
+      "conditions_generales_d_utilisation": "Algemene gebruiksvoorwaarden",
+      "politique_de_confidentialite": "Privacybeleid",
+      "sous": "Alle pagina's van de winkel: collecties, knuffels, tips en informatie."
+    },
+    "produit_perso": {
+      "apercu_de_la_broderie": "Voorbeeld van het borduurwerk",
+      "apercu_indicatif_la_broderie_reelle": "Indicatief voorbeeld: het echte borduurwerk volgt het model van de fabrikant.",
+      "ttc_livraison_offerte": "Incl. btw · Gratis verzending",
+      "qui_est": "Wie is {{ p1 }}?",
+      "1_l_animal": "1. Het dier",
+      "son_prenom": "Zijn of haar voornaam",
+      "jusqu_a_lettres_nous_brodons": "Tot {{ p1 }} letters. We borduren precies wat je schrijft: controleer de spelling.",
+      "l_ecriture": "Het lettertype",
+      "douce": "Zacht",
+      "ronde": "Rond",
+      "capitales": "Hoofdletters",
+      "la_couleur_du_fil": "De kleur van de draad:",
+      "bleu_nuit": "Nachtblauw",
+      "fil": "Draad {{ p1 }}",
+      "brode_pour_votre_enfant": "Geborduurd voor je kind:",
+      "ce_doudou_ne_peut_etre": "dit knuffeldoekje kan niet worden teruggenomen of omgeruild, want het is een gepersonaliseerd artikel (art. L221-28 van het Franse consumentenwetboek). Een fabricagefout wordt wel opgelost.",
+      "attention": "Let op:",
+      "fabricant": "Fabrikant:",
+      "responsable_dans_l_ue": "Verantwoordelijke in de EU:",
+      "reference": "Referentie:",
+      "ecrivez_son_prenom_pour_continuer": "Schrijf de voornaam om verder te gaan",
+      "brode_puis_livre": "Geborduurd en daarna geleverd: {{ p1 }}",
+      "livraison_offerte_paiement_securise": "Gratis verzending · Veilig betalen",
+      "choisir_l_animal": "Kies het dier",
+      "par_exemple_lea": "Bijvoorbeeld: Lea",
+      "parent": "Gepersonaliseerd knuffeldoekje",
+      "fils": "Nachtblauw:#273444,Calinuage-blauw:#3D6A8E,Roze:#D98C8C,Crème:#CDB898"
+    },
+    "produit": {
+      "ttc_livraison_offerte": "Incl. btw · Gratis verzending",
+      "qui_est": "Wie is {{ p1 }}?",
+      "prevu_en_double_maison_et": "Bedoeld als duo, voor thuis en de crèche",
+      "attention": "Let op:",
+      "fabricant": "Fabrikant:",
+      "responsable_dans_l_ue": "Verantwoordelijke in de EU:",
+      "reference": "Referentie:",
+      "prenom_a_broder": "Voornaam om te borduren",
+      "jusqu_a_12_lettres_nous": "Tot 12 letters. We borduren precies wat je schrijft: controleer de spelling.",
+      "brode_pour_votre_enfant": "Geborduurd voor je kind:",
+      "ce_doudou_ne_peut_etre": "dit knuffeldoekje kan niet worden teruggenomen of omgeruild, want het is een gepersonaliseerd artikel (art. L221-28 van het Franse consumentenwetboek). Een fabricagefout wordt wel opgelost.",
+      "quantite": "Aantal",
+      "expediee_sous_24_a_48": "Verzonden binnen 24 tot 48 uur.",
+      "retours": "Retourneren",
+      "sous_14_jours": "binnen 14 dagen",
+      "paiement": "Betaling",
+      "securise": "veilig",
+      "voir_la_collection": "Bekijk de collectie {{ p1 }} →",
+      "prevu_en_double": "Bedoeld als duo",
+      "un_pour_la_maison_son": "Eén voor thuis, zijn tweeling voor de crèche",
+      "le_jour_ou_il_se": "Op de dag dat hij zoekraakt, of op wasdag, neemt zijn tweeling het over.",
+      "le_prendre_en_double": "Neem er twee",
+      "pourquoi_il_va_l_adorer": "Waarom hij er dol op wordt",
+      "questions_frequentes": "Veelgestelde vragen",
+      "on_vous_repond": "Wij antwoorden je",
+      "ecrivez_le_prenom_a_broder": "Schrijf de voornaam om te borduren",
+      "par_exemple_lea": "Bijvoorbeeld: Lea",
+      "retirer_un": "Eén minder",
+      "ajouter_un": "Eén erbij",
+      "ajouter_au_panier": "In winkelwagen",
+      "epuise": "Uitverkocht",
+      "livraison_suivi": "Gratis verzending, met trackingnummer dat we sturen zodra het pakket onderweg is.",
+      "delai_estime": "Geschatte levertijd voor dit model: {{ p1 }}.",
+      "livraison_offerte": "Gratis verzending",
+      "doudous": "Knuffeldoekjes",
+      "peluches": "Knuffels",
+      "rassure_bras": "In zijn armen is alles minder eng",
+      "rassure_lui": "Tegen hem aan is de nacht minder eng",
+      "rassure_elle": "Tegen haar aan is de nacht minder eng",
+      "marqueur_jumelle": "Haar tweelingzus"
+    },
+    "recherche": {
+      "doudous": "Knuffeldoekjes ({{ p1 }})",
+      "conseils": "Tips ({{ p1 }})",
+      "essayez_un_autre_mot_ou": "Probeer een ander woord, of een van deze suggesties:",
+      "voir_tous_les_doudous": "Bekijk alle knuffeldoekjes",
+      "doudous_2": "Knuffeldoekjes",
+      "conseils_2": "Tips",
+      "rechercher": "Zoeken",
+      "un_doudou_un_coffret": "Een knuffeldoekje, een cadeauset…",
+      "types_de_resultats": "Soorten resultaten",
+      "resultats_pour": "Resultaten voor “{{ p1 }}”",
+      "que_cherchez_vous": "Wat zoek je?",
+      "aucun_resultat": "Geen resultaten voor “{{ p1 }}”",
+      "tapez_un_mot": "Typ een woord om te zoeken",
+      "pistes": "Konijnenknuffeldoekje,Beer,Gepersonaliseerd,Cadeauset"
+    },
+    "accordeons_produit": {
+      "description": "Beschrijving",
+      "matiere_et_dimensions": "Materiaal en afmetingen",
+      "entretien": "Onderhoud",
+      "fabricant_et_responsable_dans_l": "Fabrikant en verantwoordelijke in de EU",
+      "fabricant": "Fabrikant: {{ p1 }}.",
+      "responsable_ue": "Verantwoordelijke in de EU: {{ p1 }}.",
+      "reference": "Modelreferentie: {{ p1 }}.",
+      "broderie_livraison_retours": "Borduurwerk, verzending en retourneren",
+      "livraison_retours": "Verzending en retourneren",
+      "delai": "Levertijd: {{ p1 }}.",
+      "livraison_offerte": "Gratis verzending.",
+      "perso_l221": "Gepersonaliseerd artikel: niet teruggenomen of omgeruild (art. L221-28 van het Franse consumentenwetboek); een fabricagefout wordt wel opgelost.",
+      "retours_14": "Retourneren binnen 14 dagen."
+    },
+    "auteur": {
+      "redige_par": "Geschreven door",
+      "fondateur_de_calinuage": "Oprichter van Calinuage",
+      "je_choisis_un_par_un": "Ik kies de knuffeldoekjes en knuffels die we verkopen één voor één, en ik publiceer het materiaal, de afmetingen en de prijs zoals de leverancier ze ons geeft. Als er informatie ontbreekt, schrijven we dat ook op."
+    },
+    "avis_vedette": {
+      "sur_5": "{{ p1 }} op 5",
+      "acheteur": "Koper",
+      "avis_traduit": "vertaalde review",
+      "notes_lire": "{{ p1 }} beoordelingen, lees de reviews",
+      "pays": "FR:in Frankrijk|BE:in België|CH:in Zwitserland|CA:in Canada|US:in de Verenigde Staten|GB:in het Verenigd Koninkrijk|IE:in Ierland|ES:in Spanje|PT:in Portugal|IT:in Italië|DE:in Duitsland|NL:in Nederland|PL:in Polen|CZ:in Tsjechië|HU:in Hongarije|EE:in Estland|BG:in Bulgarije|UA:in Oekraïne|RU:in Rusland|IL:in Israël|SA:in Saoedi-Arabië|MA:in Marokko|KR:in Zuid-Korea|JP:in Japan|AU:in Australië|NZ:in Nieuw-Zeeland|BR:in Brazilië|MX:in Mexico|CL:in Chili|PE:in Peru|CO:in Colombia|AR:in Argentinië|PY:in Paraguay"
+    },
+    "avis": {
+      "ils_l_ont_recu": "Zij hebben het ontvangen",
+      "ce_qu_en_disent_ceux": "Wat zij zeggen die het hebben ontvangen",
+      "sur_5": "op 5",
+      "notes": "{{ p1 }} beoordelingen",
+      "avis_des_parents": "Reviews van ouders",
+      "vient_d_arriver_chez_nous": "{{ p1 }} is net bij ons aangekomen. De eerste reviews verschijnen hier na de eerste leveringen, precies zoals ze ons worden gestuurd.",
+      "et_ecrits": "en {{ p1 }} geschreven reviews",
+      "chez_fournisseur": ", bij onze leverancier",
+      "origine": "Reviews van kopers van dezelfde advertentie bij onze leverancier, ongewijzigd overgenomen.",
+      "traduits_fournisseur": "Automatisch vertaald door de leverancier.",
+      "traduit": "Vertaald uit de oorspronkelijke review.",
+      "une_et_deux": "1 en 2",
+      "n_etoiles": "{{ p1 }} sterren"
+    },
+    "cadeaux_inclus": {
+      "inclus_avec_votre_peluche": "Inbegrepen bij je knuffel",
+      "offert": "Gratis",
+      "le_guide_des_7_premiers": "De gids voor de eerste 7 dagen",
+      "12_pages": "12 pagina's",
+      "des_2_peluches": "Vanaf 2 knuffels",
+      "un_bon_de_5": "Een tegoedbon van € 5",
+      "livraison_offerte": "Gratis verzending",
+      "guide_et_bon_envoyes_par": "Gids en tegoedbon worden met je bestelling per e-mail verstuurd. De bon, vanaf 2 knuffels, geldt voor de volgende bestelling.",
+      "couverture_du_guide_les_7": "Omslag van de gids De eerste 7 dagen"
+    },
+    "cadeaux_panier": {
+      "inclus_avec_votre_peluche": "Inbegrepen bij je knuffel",
+      "le_guide_des_7_premiers": "De gids voor de eerste 7 dagen",
+      "12_pages": "12 pagina's",
+      "offert": "Gratis",
+      "un_bon_de_5": "Een tegoedbon van € 5",
+      "sur_votre_prochaine_commande": "op je volgende bestelling",
+      "des_2_peluches": "Vanaf 2 knuffels",
+      "couverture_du_guide_les_7": "Omslag van de gids De eerste 7 dagen",
+      "guide_envoye": "De gids wordt met je bestelling per e-mail naar je verstuurd.",
+      "les_deux_envoyes": "Beide worden met je bestelling per e-mail naar je verstuurd.",
+      "guide_et_bon": "De gids wordt met je bestelling per e-mail naar je verstuurd. De bon volgt vanaf 2 knuffels."
+    },
+    "carte_article": {
+      "min": "{{ p1 }} · {{ p2 }} min"
+    },
+    "carte_produit": {
+      "brode_au_prenom": "Met geborduurde naam",
+      "personnaliser": "{{ p1 }} personaliseren",
+      "ajouter_au_panier": "{{ p1 }} in winkelwagen",
+      "des": "Vanaf",
+      "personnaliser_aria": "{{ p1 }} personaliseren",
+      "ajouter_aria": "{{ p1 }} in winkelwagen"
+    },
+    "chips_filtres": {
+      "tous": "Alles"
+    },
+    "encart_produit": {
+      "le_modele_dont_parle_ce": "Het model waar deze gids over gaat",
+      "voir_la_fiche": "Bekijk de productpagina"
+    },
+    "etoiles": {
+      "avis_fournisseur": "{{ p1 }} reviews van de leverancier",
+      "sur_5": "{{ p1 }} op 5"
+    },
+    "fil_ariane": {
+      "accueil": "Startpagina",
+      "fil_d_ariane": "Kruimelpad"
+    },
+    "formule_rang": {
+      "meme": "dezelfde"
+    },
+    "formule": {
+      "formule": "Pakket",
+      "le_calin_a_l_unite": "Eén knuffel",
+      "5_de_moins_sur_le": "€ 5 KORTING OP DE 2E",
+      "des_jumeaux": "{{ p1 }} + {{ p2 }}, een tweeling",
+      "15_de_moins_sur_le": "€ 15 KORTING OP HET TRIO",
+      "des_triples": "{{ p1 }} + {{ p2 }} + {{ p3 }}, een drieling",
+      "15_de_moins": "€ 15 korting",
+      "votre_2e_peluche": "Je 2e knuffel",
+      "votre_3e_peluche": "Je 3e knuffel",
+      "votre_2e_doudou": "Je 2e knuffeldoekje",
+      "votre_3e_doudou": "Je 3e knuffeldoekje",
+      "le_meme": "dezelfde",
+      "le_meme_maj": "Dezelfde",
+      "js_le_2e_a": "de 2e voor {p}",
+      "js_des_jumeaux": ", een tweeling",
+      "js_des_triples": ", een drieling",
+      "js_ajouter_les_n": "Alle {n} in winkelwagen"
+    },
+    "galerie": {
+      "voir_l_image": "Bekijk afbeelding {{ p1 }}"
+    },
+    "options": {
+      "deux_doudous_identiques": "Twee identieke knuffeldoekjes",
+      "un_doudou": "Eén knuffeldoekje",
+      "formule": "Pakket",
+      "coloris": "kleur",
+      "imprime": "print"
+    },
+    "panier_ligne": {
+      "retirer_un": "Eén minder",
+      "ajouter_un": "Eén erbij"
+    },
+    "panneau_recherche": {
+      "recherches_frequentes": "Veelgezochte termen",
+      "voir_tous_les_resultats": "Bekijk alle resultaten",
+      "rechercher": "Zoeken",
+      "un_doudou_un_coffret": "Een knuffeldoekje, een cadeauset…"
+    },
+    "resume_ia": {
+      "resumer_ce_guide_avec": "Vat deze gids samen met",
+      "chatgpt": "ChatGPT",
+      "claude": "Claude",
+      "perplexity": "Perplexity",
+      "grok": "Grok"
+    },
+    "tiroir_menu": {
+      "voir_tout": "Bekijk alles: {{ p1 }}",
+      "aide_et_contact": "Hulp en contact",
+      "livraison_offerte": "Gratis verzending",
+      "retours_sous_14_jours": "Retourneren binnen 14 dagen",
+      "une_vraie_personne_vous_repond": "Een echt persoon antwoordt je",
+      "menu": "Menu",
+      "fermer_le_menu": "Menu sluiten"
+    },
+    "tiroir_panier": {
+      "decouvrir_les_doudous": "Ontdek de knuffeldoekjes",
+      "pour_aller_avec": "Past hierbij",
+      "ajouter": "Toevoegen",
+      "paiement_securise_retours_sous_14": "Veilig betalen · Retourneren binnen 14 dagen",
+      "fermer_le_panier": "Winkelwagen sluiten"
+    },
+    "meta": {
+      "page_n": ", pagina {{ p1 }}",
+      "titre_accueil": "Calinuage | Knuffel, knuffeldoekje en kraamcadeau",
+      "description_accueil": "Zachte knuffels, knuffeldoekjes met geborduurde naam en kraamcadeaus: Calinuage kiest elke eerste vriend uit. Gratis verzending."
+    },
+    "js": {
+      "epuise": "Uitverkocht",
+      "ajout_echec": "Dit knuffeldoekje kon niet worden toegevoegd. Probeer het zo opnieuw.",
+      "panier_muet": "De winkelwagen reageert niet. Probeer het zo opnieuw.",
+      "quantite_echec": "Het aantal kon niet worden aangepast.",
+      "lien_copie": "Link gekopieerd"
+    }
+  }
+}

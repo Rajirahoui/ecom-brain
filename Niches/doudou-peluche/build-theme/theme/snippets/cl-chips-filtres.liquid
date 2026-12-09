@@ -4,7 +4,7 @@
     <div style="display: flex; flex-direction: column; gap: 10px">
       <strong style="font-size: 15px">{{ filtre.label | escape }}</strong>
       <div class="chiprow">
-        <a class="chip" href="{{ filtre.url_to_remove }}" aria-pressed="{% if filtre.active_values.size == 0 %}true{% else %}false{% endif %}">Tous</a>
+        <a class="chip" href="{{ filtre.url_to_remove }}" aria-pressed="{% if filtre.active_values.size == 0 %}true{% else %}false{% endif %}">{{ 'cl.chips_filtres.tous' | t }}</a>
         {%- for valeur in filtre.values -%}
           {%- if valeur.count > 0 or valeur.active -%}
             <a class="chip" href="{% if valeur.active %}{{ valeur.url_to_remove }}{% else %}{{ valeur.url_to_add }}{% endif %}" aria-pressed="{{ valeur.active }}">

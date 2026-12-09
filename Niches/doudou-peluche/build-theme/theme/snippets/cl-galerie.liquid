@@ -24,7 +24,7 @@
     <div class="cl-compteur" aria-hidden="true"><span data-cl="galerie-compteur">1</span> / {{ images.size }}</div>
     <div class="thumbs">
       {%- for media in images limit: 8 -%}
-        <button type="button" class="opt" data-cl-vignette="{{ media.id }}" aria-label="Voir l'image {{ forloop.index }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" style="aspect-ratio: 1 / 1; border-radius: 18px; border: 3px solid {% if forloop.first %}#3D6A8E{% else %}transparent{% endif %}; background: #EAF3FA; cursor: pointer; padding: 0; overflow: hidden">
+        <button type="button" class="opt" data-cl-vignette="{{ media.id }}" aria-label="{{ 'cl.galerie.voir_l_image' | t: p1: forloop.index }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" style="aspect-ratio: 1 / 1; border-radius: 18px; border: 3px solid {% if forloop.first %}#3D6A8E{% else %}transparent{% endif %}; background: #EAF3FA; cursor: pointer; padding: 0; overflow: hidden">
           {{ media | image_url: width: 200 | image_tag: class: 'photo', loading: 'lazy', alt: '' }}
         </button>
       {%- endfor -%}

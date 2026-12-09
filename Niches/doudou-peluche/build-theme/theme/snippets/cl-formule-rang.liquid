@@ -34,7 +34,7 @@
       <button type="button" class="clf-a" role="radio" aria-checked="{{ meme }}" data-id="{{ sv.id }}" data-prix="{{ sv.price }}" data-nom="{{ s.metafields.cal.pastille | default: s.title | escape }}" data-img="{{ s.featured_image | image_url: width: 112, height: 112, crop: 'center' }}"{% if meme %} data-meme{% endif %}>
         <span class="clf-ai">{%- if s.featured_image -%}{{ s.featured_image | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 46, height: 46, loading: 'lazy', alt: '' }}{%- endif -%}</span>
         <span>{{ s.metafields.cal.pastille | default: s.title | escape }}</span>
-        {%- if meme -%}<em>même</em>{%- endif -%}
+        {%- if meme -%}<em>{{ 'cl.formule_rang.meme' | t }}</em>{%- endif -%}
       </button>
     {%- endif -%}
   {%- else -%}
@@ -42,11 +42,11 @@
       {%- if x.available -%}
         {%- assign meme = false -%}{%- if x.id == variante.id -%}{%- assign meme = true -%}{%- endif -%}
         {%- assign img = x.featured_image | default: produit.featured_image -%}
-        {%- assign nom = x.title -%}{%- if produit.variants.size == 1 -%}{%- assign nom = 'le même' -%}{%- endif -%}
+        {%- assign nom = x.title -%}{%- if produit.variants.size == 1 -%}{%- assign nom = 'cl.formule.le_meme' | t -%}{%- endif -%}
         <button type="button" class="clf-a" role="radio" aria-checked="{{ meme }}" data-id="{{ x.id }}" data-prix="{{ x.price }}" data-nom="{{ nom | escape }}" data-img="{{ img | image_url: width: 112, height: 112, crop: 'center' }}"{% if meme %} data-meme{% endif %}>
           <span class="clf-ai">{%- if img -%}{{ img | image_url: width: 112, height: 112, crop: 'center' | image_tag: width: 46, height: 46, loading: 'lazy', alt: '' }}{%- endif -%}</span>
           <span>{{ nom | capitalize | escape }}</span>
-          {%- if meme and produit.variants.size > 1 -%}<em>même</em>{%- endif -%}
+          {%- if meme and produit.variants.size > 1 -%}<em>{{ 'cl.formule_rang.meme' | t }}</em>{%- endif -%}
         </button>
       {%- endif -%}
     {%- endfor -%}

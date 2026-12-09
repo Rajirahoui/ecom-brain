@@ -6,7 +6,7 @@
   assign perso_coll = collections[section.settings.collection_perso]
 -%}
 
-<div class="wrap" style="padding-top: 20px">{% render 'cl-fil-ariane', courant: product.title, parent_titre: 'Doudou personnalisé', parent_url: '/collections/doudou-personnalise' %}</div>
+{%- assign parent_perso = 'cl.produit_perso.parent' | t -%}<div class="wrap" style="padding-top: 20px">{% render 'cl-fil-ariane', courant: product.title, parent_titre: parent_perso, parent_url: '/collections/doudou-personnalise' %}</div>
 
 <section class="wrap pdp" style="padding-top: 24px; padding-bottom: 72px" data-cl="fiche" data-cl-perso data-formulaire="{{ formulaire }}">
   <div class="gal" style="display: flex; flex-direction: column; gap: 14px; position: sticky; top: 100px">
@@ -14,9 +14,9 @@
       <svg class="cloud" style="position: absolute; top: 22px; right: 22px; opacity: .9" width="96" height="38" viewBox="0 0 180 70" aria-hidden="true"><path d="M30 66h118a22 22 0 0 0 2-43.9A34 34 0 0 0 86 10a26 26 0 0 0-46 14A21 21 0 0 0 30 66z" fill="#ffffff"></path></svg>
       {%- capture teinte -%}{% render 'cl-teinte', nom: v.option1 %}{%- endcapture -%}
       <div style="width: 100%; display: flex; justify-content: center" data-cl="apercu-svg">{% render 'cl-illus', animal: m.animal.value, forme: 'plat', teinte: teinte, prenom: section.settings.texte_apercu %}</div>
-      <span style="position: absolute; bottom: 16px; left: 16px; background: #ffffff; font-size: 13px; font-weight: 800; padding: 6px 12px; border-radius: 999px">Aperçu de la broderie</span>
+      <span style="position: absolute; bottom: 16px; left: 16px; background: #ffffff; font-size: 13px; font-weight: 800; padding: 6px 12px; border-radius: 999px">{{ 'cl.produit_perso.apercu_de_la_broderie' | t }}</span>
     </div>
-    <p style="margin: 0; font-size: 13px; opacity: .7">Aperçu indicatif : la broderie réelle suit le modèle du fabricant.</p>
+    <p style="margin: 0; font-size: 13px; opacity: .7">{{ 'cl.produit_perso.apercu_indicatif_la_broderie_reelle' | t }}</p>
     {%- assign images = product.media | where: 'media_type', 'image' -%}
     {%- if images.size > 0 -%}
       <div class="thumbs">
@@ -29,14 +29,14 @@
 
   <div style="display: flex; flex-direction: column; gap: 20px">
     <h1 class="serif clp-titre" style="line-height: 1.12; margin: 0; font-weight: 600">{{ product.title | escape | replace: ' cm', '&nbsp;cm' | replace: ' x ', '&nbsp;x&nbsp;' }}</h1>
-    <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span class="serif" style="font-size: 32px; font-weight: 600" data-cl="prix">{{ v.price | money }}</span><span style="font-size: 14px; font-weight: 700; opacity: .75">TTC · Livraison offerte</span></div>
+    <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span class="serif" style="font-size: 32px; font-weight: 600" data-cl="prix">{{ v.price | money }}</span><span style="font-size: 14px; font-weight: 700; opacity: .75">{{ 'cl.produit_perso.ttc_livraison_offerte' | t }}</span></div>
     {%- if m.trait != blank -%}
-      <div style="display: flex; gap: 14px; align-items: center; background: #EAF3FA; border-radius: 20px; padding: 14px 18px"><span style="display: flex; flex-direction: column; line-height: 1.4"><strong class="serif" style="font-size: 18px; font-weight: 600">Qui est {{ prenom_doudou | escape }} ?</strong><span style="font-size: 15px">{{ m.trait.value | escape }}</span></span></div>
+      <div style="display: flex; gap: 14px; align-items: center; background: #EAF3FA; border-radius: 20px; padding: 14px 18px"><span style="display: flex; flex-direction: column; line-height: 1.4"><strong class="serif" style="font-size: 18px; font-weight: 600">{%- assign cl_p1 = prenom_doudou | escape -%}{{ 'cl.produit_perso.qui_est' | t: p1: cl_p1 }}</strong><span style="font-size: 15px">{{ m.trait.value | escape }}</span></span></div>
     {%- endif -%}
 
     {%- if perso_coll.products.size > 1 -%}
-      <div style="display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 15px">1. L'animal</strong>
-        <nav class="chiprow" aria-label="Choisir l'animal">
+      <div style="display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 15px">{{ 'cl.produit_perso.1_l_animal' | t }}</strong>
+        <nav class="chiprow" aria-label="{{ 'cl.produit_perso.choisir_l_animal' | t }}">
           {%- for autre in perso_coll.products limit: 12 -%}
             <a class="chip" href="{{ autre.url }}" aria-pressed="{% if autre.id == product.id %}true{% else %}false{% endif %}">{{ autre.metafields.cal.animal.value | default: autre.title | escape }}</a>
           {%- endfor -%}
@@ -46,46 +46,46 @@
 
     {% render 'cl-options', produit: product, variante: v, formulaire: formulaire %}
 
-    <div class="field"><label for="prenom-{{ section.id }}">Son prénom</label>
-      <input id="prenom-{{ section.id }}" form="{{ formulaire }}" name="properties[Prénom]" maxlength="{{ section.settings.lettres_max }}" required autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Par exemple : Léa" data-cl="prenom">
-      <span style="font-weight: 600; font-size: 13px; opacity: .75">Jusqu'à {{ section.settings.lettres_max }} lettres. Nous brodons exactement ce que vous écrivez : vérifiez l'orthographe.</span>
+    <div class="field"><label for="prenom-{{ section.id }}">{{ 'cl.produit_perso.son_prenom' | t }}</label>
+      <input id="prenom-{{ section.id }}" form="{{ formulaire }}" name="properties[Prénom]" maxlength="{{ section.settings.lettres_max }}" required autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="{{ 'cl.produit_perso.par_exemple_lea' | t }}" data-cl="prenom">
+      <span style="font-weight: 600; font-size: 13px; opacity: .75">{{ 'cl.produit_perso.jusqu_a_lettres_nous_brodons' | t: p1: section.settings.lettres_max }}</span>
     </div>
 
     <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
-      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">L'écriture</legend>
+      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">{{ 'cl.produit_perso.l_ecriture' | t }}</legend>
       <div class="chiprow">
-        <label class="chip cl-puce" style="font-family: 'Fraunces', Georgia, serif"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="properties[Écriture]" value="Douce" data-cl-police="'Fraunces', Georgia, serif" data-cl-casse="none" checked>Douce</label>
-        <label class="chip cl-puce" style="font-family: 'Nunito', sans-serif"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="properties[Écriture]" value="Ronde" data-cl-police="'Nunito', sans-serif" data-cl-casse="none">Ronde</label>
-        <label class="chip cl-puce" style="font-family: 'Nunito', sans-serif; text-transform: uppercase"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="properties[Écriture]" value="Capitales" data-cl-police="'Nunito', sans-serif" data-cl-casse="uppercase">Capitales</label>
+        <label class="chip cl-puce" style="font-family: 'Fraunces', Georgia, serif"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="properties[Écriture]" value="Douce" data-cl-police="'Fraunces', Georgia, serif" data-cl-casse="none" checked>{{ 'cl.produit_perso.douce' | t }}</label>
+        <label class="chip cl-puce" style="font-family: 'Nunito', sans-serif"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="properties[Écriture]" value="Ronde" data-cl-police="'Nunito', sans-serif" data-cl-casse="none">{{ 'cl.produit_perso.ronde' | t }}</label>
+        <label class="chip cl-puce" style="font-family: 'Nunito', sans-serif; text-transform: uppercase"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="properties[Écriture]" value="Capitales" data-cl-police="'Nunito', sans-serif" data-cl-casse="uppercase">{{ 'cl.produit_perso.capitales' | t }}</label>
       </div>
     </fieldset>
 
     <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
-      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">La couleur du fil : <span data-cl="fil-libelle">Bleu nuit</span></legend>
+      <legend style="font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px">{{ 'cl.produit_perso.la_couleur_du_fil' | t }} <span data-cl="fil-libelle">{{ 'cl.produit_perso.bleu_nuit' | t }}</span></legend>
       <div style="display: flex; gap: 12px">
-        {%- assign fils = 'Bleu nuit:#273444,Bleu Calinuage:#3D6A8E,Rose:#D98C8C,Crème:#CDB898' | split: ',' -%}
+        {%- assign fils = 'cl.produit_perso.fils' | t | split: ',' -%}
         {%- for f in fils -%}
           {%- assign fp = f | split: ':' -%}
-          <label class="cl-pastille" title="{{ fp[0] }}" style="--teinte: {{ fp[1] }}"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="properties[Fil]" value="{{ fp[0] }}" data-cl-fil="{{ fp[1] }}" {% if forloop.first %}checked{% endif %}><span class="visually-hidden">Fil {{ fp[0] }}</span></label>
+          <label class="cl-pastille" title="{{ fp[0] }}" style="--teinte: {{ fp[1] }}"><input type="radio" class="visually-hidden" form="{{ formulaire }}" name="properties[Fil]" value="{{ fp[0] }}" data-cl-fil="{{ fp[1] }}" {% if forloop.first %}checked{% endif %}><span class="visually-hidden">{{ 'cl.produit_perso.fil' | t: p1: fp[0] }}</span></label>
         {%- endfor -%}
       </div>
     </fieldset>
 
-    <div style="background: #FFF7E8; border: 2px solid #F2C14E; border-radius: 18px; padding: 14px 18px; font-size: 14px; line-height: 1.5"><strong>Brodé pour votre enfant :</strong> ce doudou ne peut être ni repris ni échangé, c'est un article personnalisé (Code de la consommation, art. L221-28). Un défaut de fabrication reste pris en charge.</div>
+    <div style="background: #FFF7E8; border: 2px solid #F2C14E; border-radius: 18px; padding: 14px 18px; font-size: 14px; line-height: 1.5"><strong>{{ 'cl.produit_perso.brode_pour_votre_enfant' | t }}</strong> {{ 'cl.produit_perso.ce_doudou_ne_peut_etre' | t }}</div>
 
     {%- if m.avertissement != blank or m.fabricant != blank or settings.responsable_ue != blank or m.reference_modele != blank -%}
-    <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px">{% if m.avertissement != blank %}<strong>Attention :</strong> {{ m.avertissement.value | escape }}{% endif %}{% if m.fabricant != blank %} <strong>Fabricant :</strong> {{ m.fabricant.value | escape }}.{% endif %}{% if settings.responsable_ue != blank %} <strong>Responsable dans l'UE :</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>Référence :</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
+    <p style="margin: 0; font-size: 14px; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 16px; padding: 12px 16px">{% if m.avertissement != blank %}<strong>{{ 'cl.produit_perso.attention' | t }}</strong> {{ m.avertissement.value | escape }}{% endif %}{% if m.fabricant != blank %} <strong>{{ 'cl.produit_perso.fabricant' | t }}</strong> {{ m.fabricant.value | escape }}.{% endif %}{% if settings.responsable_ue != blank %} <strong>{{ 'cl.produit_perso.responsable_dans_l_ue' | t }}</strong> {{ settings.responsable_ue | escape }}.{% endif %}{% if m.reference_modele != blank %} <strong>{{ 'cl.produit_perso.reference' | t }}</strong> {{ m.reference_modele.value | escape }}.{% endif %}</p>
     {%- endif -%}
 
     <form id="{{ formulaire }}" method="post" action="{{ routes.cart_add_url }}" data-cl-ajout style="display: flex; flex-direction: column">
       <input type="hidden" name="id" value="{{ v.id }}" data-cl="variante-id">
       <input type="hidden" name="quantity" value="1">
-      <button type="submit" class="btn" data-cl="ajouter" disabled data-texte-pret="Ajouter au panier" data-texte-vide="Écrivez son prénom pour continuer" style="background: #3D6A8E; color: #ffffff">Écrivez son prénom pour continuer</button>
+      <button type="submit" class="btn" data-cl="ajouter" disabled data-texte-pret="Ajouter au panier" data-texte-vide="Écrivez son prénom pour continuer" style="background: #3D6A8E; color: #ffffff">{{ 'cl.produit_perso.ecrivez_son_prenom_pour_continuer' | t }}</button>
     </form>
 
     <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700">
-      {%- if settings.delai_livraison != blank -%}<span>Brodé puis livré : {{ settings.delai_livraison | escape }}</span>{%- endif -%}
-      <span>Livraison offerte · Paiement sécurisé</span>
+      {%- if settings.delai_livraison != blank -%}<span>{%- assign cl_p1 = settings.delai_livraison | escape -%}{{ 'cl.produit_perso.brode_puis_livre' | t: p1: cl_p1 }}</span>{%- endif -%}
+      <span>{{ 'cl.produit_perso.livraison_offerte_paiement_securise' | t }}</span>
     </div>
 
     {% render 'cl-accordeons-produit', produit: product, perso: true %}

@@ -1,0 +1,411 @@
+{
+  "password_page": {
+    "merci": "Danke, bis bald."
+  },
+  "panier": {
+    "titre": "Ihr Warenkorb",
+    "vide": "Ihr Warenkorb ist leer",
+    "livraison_offerte": "Kostenloser Versand für die gesamte Bestellung",
+    "commander": "Zur Kasse",
+    "sous_total": "Zwischensumme",
+    "retirer": "Entfernen"
+  },
+  "gift_cards": {
+    "titre": "Ihre Geschenkkarte",
+    "solde": "Verfügbares Guthaben",
+    "code": "Ihr Code",
+    "expiree": "Diese Geschenkkarte ist abgelaufen.",
+    "boutique": "Zum Shop"
+  },
+  "cl": {
+    "theme": {
+      "aller_au_contenu": "Zum Inhalt springen"
+    },
+    "404": {
+      "voir_les_doudous": "Schnuffeltücher ansehen",
+      "retour_a_l_accueil": "Zurück zur Startseite"
+    },
+    "article": {
+      "par_publie_le": "Von {{ p1 }} · Veröffentlicht am",
+      "ce_guide_a_servi_passez": "Hat Ihnen dieser Ratgeber geholfen? Geben Sie ihn an jemanden weiter, den er betrifft.",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook",
+      "e_mail": "E-Mail",
+      "copier_le_lien": "Link kopieren",
+      "a_voir_dans_la_boutique": "Im Shop entdecken",
+      "la_collection": "Die Kollektion",
+      "une_fiche": "Ein Produkt",
+      "a_lire_aussi": "Auch interessant",
+      "mis_a_jour_le": "Aktualisiert am",
+      "min_de_lecture": "{{ p1 }} Min. Lesezeit"
+    },
+    "blog": {
+      "tous": "Alle",
+      "nos_premiers_conseils_arrivent_bientot": "Unsere ersten Ratgeber kommen bald.",
+      "themes": "Themen",
+      "pages": "Seiten"
+    },
+    "coffret": {
+      "dans_votre_coffret": "In Ihrem Geschenkset",
+      "livraison_offerte": "Kostenloser Versand"
+    },
+    "collection": {
+      "choix": "{{ p1 }} Artikel",
+      "trier_par": "Sortieren nach",
+      "aucun_doudou_pour_ce_choix": "Kein Schnuffeltuch für diese Auswahl",
+      "voir_tous_les_doudous": "Alle Schnuffeltücher ansehen",
+      "voir": "{{ p1 }} ansehen",
+      "voir_toutes_les_peluches": "Alle Kuscheltiere ansehen",
+      "filtrer_et_trier": "Filtern und sortieren",
+      "effacer": "Zurücksetzen",
+      "a_decouvrir_aussi": "Auch entdecken",
+      "nos_univers": "Unsere Welten",
+      "cadeau_de_naissance": "Geschenk zur Geburt",
+      "categories": "Kategorien",
+      "pages": "Seiten",
+      "fermer": "Schließen",
+      "collections_liees": "Verwandte Kollektionen",
+      "tris": "created-descending|Neuheiten,price-ascending|Preis aufsteigend,price-descending|Preis absteigend",
+      "nouveautes": "Neuheiten",
+      "coffrets_bientot": "Unsere Geschenksets kommen bald",
+      "elles_arrivent_bientot": "Sie kommen bald"
+    },
+    "entete": {
+      "ouvrir_le_menu": "Menü öffnen",
+      "accueil": "{{ p1 }}, Startseite",
+      "menu_principal": "Hauptmenü",
+      "afficher_le_menu": "Menü {{ p1 }} anzeigen",
+      "rechercher": "Suchen",
+      "panier_article": "Warenkorb, {{ p1 }} Artikel",
+      "accueil_aria": "{{ p1 }}, Startseite",
+      "afficher_menu_aria": "Menü {{ p1 }} anzeigen"
+    },
+    "moments": {
+      "decouvrir": "Entdecken"
+    },
+    "motdepasse": {
+      "votre_e_mail": "Ihre E-Mail-Adresse",
+      "me_prevenir": "Benachrichtigen Sie mich",
+      "un_seul_e_mail_a": "Nur eine E-Mail zur Eröffnung. Abmeldung mit einem Klick.",
+      "vous_etes_la_boutique_entrer": "Sie gehören zum Shop? Mit Passwort eintreten",
+      "mot_de_passe": "Passwort",
+      "entrer": "Eintreten"
+    },
+    "page_aide": {
+      "contact": "Kontakt",
+      "ecrivez_nous": "Schreiben Sie uns",
+      "une_vraie_personne_vous_repond": "Ein echter Mensch antwortet Ihnen per E-Mail.",
+      "message_envoye": "Nachricht gesendet",
+      "merci_nous_vous_repondons_par": "Danke, wir antworten Ihnen per E-Mail.",
+      "votre_prenom": "Ihr Vorname",
+      "votre_e_mail": "Ihre E-Mail-Adresse",
+      "numero_de_commande_si_vous": "Bestellnummer (falls vorhanden)",
+      "votre_message": "Ihre Nachricht",
+      "envoyer": "Senden",
+      "rubriques_d_aide": "Hilfethemen",
+      "rubriques": "livraison|Versand|Kostenlos, bei jeder Bestellung|M3 7h11v9H3zM14 10h4l3 3v3h-7~~retours|Rückgabe|14 Tage Zeit, es sich anders zu überlegen|M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4~~paiement|Zahlung|Sicher, in einer Zahlung|M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5z~~doudous|Unsere Kuscheltiere|Größe, Geschenk, Versand|M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"
+    },
+    "page_securite": {
+      "notre_regle": "Unsere Regel",
+      "ce_que_veulent_dire_les": "Was die Normen bedeuten",
+      "ce_et_en_71_en": "CE und EN 71, einfach erklärt",
+      "le_sommeil_des_tout_petits": "Der Schlaf der Kleinsten",
+      "vous_voulez_voir_un_certificat": "Möchten Sie ein Zertifikat sehen?",
+      "donnez_nous_le_nom_du": "Nennen Sie uns den Namen des Schnuffeltuchs: Wir senden Ihnen das Dokument des Herstellers.",
+      "demander_un_certificat": "Zertifikat anfordern"
+    },
+    "panier": {
+      "decouvrir_les_doudous": "Schnuffeltücher entdecken",
+      "recapitulatif": "Zusammenfassung",
+      "remise": "Rabatt",
+      "livraison": "Versand",
+      "offerte": "Kostenlos",
+      "total_ttc": "Gesamtsumme inkl. MwSt.",
+      "c_est_un_cadeau_ajouter": "Es ist ein Geschenk: Karte mit meiner Nachricht hinzufügen",
+      "votre_message_120_caracteres": "Ihre Nachricht (120 Zeichen)",
+      "bienvenue_au_monde_petit_nuage": "Willkommen auf der Welt, kleines Wölkchen.",
+      "paiement_retours": "Sichere Zahlung · Rückgabe innerhalb von 14 Tagen",
+      "livraison_delai": "Lieferung: {{ p1 }}"
+    },
+    "pied": {
+      "raji_rahoui_entrepreneur_individuel_ei": "Raji Rahoui, Einzelunternehmer (EI) ·",
+      "siren_109_561_860": "SIREN: 109 561 860",
+      "178_chemin_des_postes_59120": "178 Chemin des Postes, 59120 Loos, Frankreich",
+      "contact_calinuage_com": "contact@calinuage.com",
+      "service_client_ouvert_du_lundi": "Kundenservice von Montag bis Freitag, 9 bis 18 Uhr (Pariser Zeit)",
+      "calinuage_sur_tiktok": "Calinuage auf TikTok"
+    },
+    "plan_du_site": {
+      "conseils": "Ratgeber",
+      "aide_et_commande": "Hilfe und Bestellung",
+      "questions_frequentes": "Häufige Fragen",
+      "livraison": "Versand",
+      "retours_et_remboursements": "Rückgabe und Erstattung",
+      "suivi_de_commande": "Sendungsverfolgung",
+      "contact": "Kontakt",
+      "informations": "Informationen",
+      "a_propos": "Über uns",
+      "mentions_legales": "Impressum",
+      "conditions_generales_de_vente": "Allgemeine Geschäftsbedingungen",
+      "conditions_generales_d_utilisation": "Nutzungsbedingungen",
+      "politique_de_confidentialite": "Datenschutzerklärung",
+      "sous": "Alle Seiten des Shops: Kollektionen, Kuscheltiere, Ratgeber und Informationen."
+    },
+    "produit_perso": {
+      "apercu_de_la_broderie": "Vorschau der Stickerei",
+      "apercu_indicatif_la_broderie_reelle": "Unverbindliche Vorschau: Die tatsächliche Stickerei folgt dem Muster des Herstellers.",
+      "ttc_livraison_offerte": "Inkl. MwSt. · Kostenloser Versand",
+      "qui_est": "Wer ist {{ p1 }}?",
+      "1_l_animal": "1. Das Tier",
+      "son_prenom": "Sein oder ihr Vorname",
+      "jusqu_a_lettres_nous_brodons": "Bis zu {{ p1 }} Buchstaben. Wir sticken genau das, was Sie schreiben: Bitte prüfen Sie die Schreibweise.",
+      "l_ecriture": "Die Schrift",
+      "douce": "Weich",
+      "ronde": "Rund",
+      "capitales": "Großbuchstaben",
+      "la_couleur_du_fil": "Die Garnfarbe:",
+      "bleu_nuit": "Nachtblau",
+      "fil": "Garn {{ p1 }}",
+      "brode_pour_votre_enfant": "Für Ihr Kind gestickt:",
+      "ce_doudou_ne_peut_etre": "Dieses Schnuffeltuch kann weder zurückgegeben noch umgetauscht werden, da es ein personalisierter Artikel ist (Art. L221-28 des französischen Verbraucherschutzgesetzes). Ein Herstellungsfehler wird weiterhin übernommen.",
+      "attention": "Achtung:",
+      "fabricant": "Hersteller:",
+      "responsable_dans_l_ue": "Verantwortlicher in der EU:",
+      "reference": "Referenz:",
+      "ecrivez_son_prenom_pour_continuer": "Schreiben Sie den Vornamen, um fortzufahren",
+      "brode_puis_livre": "Gestickt und geliefert: {{ p1 }}",
+      "livraison_offerte_paiement_securise": "Kostenloser Versand · Sichere Zahlung",
+      "choisir_l_animal": "Tier auswählen",
+      "par_exemple_lea": "Zum Beispiel: Léa",
+      "parent": "Personalisiertes Schnuffeltuch",
+      "fils": "Nachtblau:#273444,Calinuage-Blau:#3D6A8E,Rosa:#D98C8C,Creme:#CDB898"
+    },
+    "produit": {
+      "ttc_livraison_offerte": "Inkl. MwSt. · Kostenloser Versand",
+      "qui_est": "Wer ist {{ p1 }}?",
+      "prevu_en_double_maison_et": "Als Doppelpack gedacht, für zu Hause und die Krippe",
+      "attention": "Achtung:",
+      "fabricant": "Hersteller:",
+      "responsable_dans_l_ue": "Verantwortlicher in der EU:",
+      "reference": "Referenz:",
+      "prenom_a_broder": "Vorname zum Sticken",
+      "jusqu_a_12_lettres_nous": "Bis zu 12 Buchstaben. Wir sticken genau das, was Sie schreiben: Bitte prüfen Sie die Schreibweise.",
+      "brode_pour_votre_enfant": "Für Ihr Kind gestickt:",
+      "ce_doudou_ne_peut_etre": "Dieses Schnuffeltuch kann weder zurückgegeben noch umgetauscht werden, da es ein personalisierter Artikel ist (Art. L221-28 des französischen Verbraucherschutzgesetzes). Ein Herstellungsfehler wird weiterhin übernommen.",
+      "quantite": "Menge",
+      "expediee_sous_24_a_48": "Versand innerhalb von 24 bis 48 Std.",
+      "retours": "Rückgabe",
+      "sous_14_jours": "innerhalb von 14 Tagen",
+      "paiement": "Zahlung",
+      "securise": "sicher",
+      "voir_la_collection": "Kollektion {{ p1 }} ansehen →",
+      "prevu_en_double": "Als Doppelpack gedacht",
+      "un_pour_la_maison_son": "Eines für zu Hause, sein Zwilling für die Krippe",
+      "le_jour_ou_il_se": "Wenn es verloren geht oder am Waschtag, springt sein Zwilling ein.",
+      "le_prendre_en_double": "Doppelt nehmen",
+      "pourquoi_il_va_l_adorer": "Warum Ihr Kind es lieben wird",
+      "questions_frequentes": "Häufige Fragen",
+      "on_vous_repond": "Wir antworten Ihnen",
+      "ecrivez_le_prenom_a_broder": "Schreiben Sie den Vornamen zum Sticken",
+      "par_exemple_lea": "Zum Beispiel: Léa",
+      "retirer_un": "Eines entfernen",
+      "ajouter_un": "Eines hinzufügen",
+      "ajouter_au_panier": "In den Warenkorb",
+      "epuise": "Ausverkauft",
+      "livraison_suivi": "Kostenloser Versand, mit Sendungsnummer ab Versand.",
+      "delai_estime": "Geschätzte Lieferzeit für dieses Modell: {{ p1 }}.",
+      "livraison_offerte": "Kostenloser Versand",
+      "doudous": "Schnuffeltücher",
+      "peluches": "Kuscheltiere",
+      "rassure_bras": "In seinen Armen ist alles weniger beängstigend",
+      "rassure_lui": "An ihn gekuschelt ist die Nacht weniger beängstigend",
+      "rassure_elle": "An sie gekuschelt ist die Nacht weniger beängstigend",
+      "marqueur_jumelle": "Ihre Zwillingsschwester"
+    },
+    "recherche": {
+      "doudous": "Schnuffeltücher ({{ p1 }})",
+      "conseils": "Ratgeber ({{ p1 }})",
+      "essayez_un_autre_mot_ou": "Versuchen Sie ein anderes Wort oder einen dieser Vorschläge:",
+      "voir_tous_les_doudous": "Alle Schnuffeltücher ansehen",
+      "doudous_2": "Schnuffeltücher",
+      "conseils_2": "Ratgeber",
+      "rechercher": "Suchen",
+      "un_doudou_un_coffret": "Ein Schnuffeltuch, ein Geschenkset…",
+      "types_de_resultats": "Ergebnistypen",
+      "resultats_pour": "Ergebnisse für „{{ p1 }}“",
+      "que_cherchez_vous": "Wonach suchen Sie?",
+      "aucun_resultat": "Keine Ergebnisse für „{{ p1 }}“",
+      "tapez_un_mot": "Geben Sie ein Wort ein, um zu suchen",
+      "pistes": "Schnuffeltuch Hase,Bär,Personalisiert,Geschenkset"
+    },
+    "accordeons_produit": {
+      "description": "Beschreibung",
+      "matiere_et_dimensions": "Material und Maße",
+      "entretien": "Pflege",
+      "fabricant_et_responsable_dans_l": "Hersteller und Verantwortlicher in der EU",
+      "fabricant": "Hersteller: {{ p1 }}.",
+      "responsable_ue": "Verantwortlicher in der EU: {{ p1 }}.",
+      "reference": "Modellreferenz: {{ p1 }}.",
+      "broderie_livraison_retours": "Stickerei, Versand und Rückgabe",
+      "livraison_retours": "Versand und Rückgabe",
+      "delai": "Lieferzeit: {{ p1 }}.",
+      "livraison_offerte": "Kostenloser Versand.",
+      "perso_l221": "Personalisierter Artikel: weder zurückgenommen noch umgetauscht (Art. L221-28); ein Herstellungsfehler wird weiterhin übernommen.",
+      "retours_14": "Rückgabe innerhalb von 14 Tagen."
+    },
+    "auteur": {
+      "redige_par": "Verfasst von",
+      "fondateur_de_calinuage": "Gründer von Calinuage",
+      "je_choisis_un_par_un": "Ich wähle die Schnuffeltücher und Kuscheltiere, die wir verkaufen, einzeln aus und veröffentliche Material, Maße und Preis so, wie der Lieferant sie uns nennt. Fehlt eine Angabe, schreiben wir auch das."
+    },
+    "avis_vedette": {
+      "sur_5": "{{ p1 }} von 5",
+      "acheteur": "Käufer",
+      "avis_traduit": "übersetzte Bewertung",
+      "notes_lire": "{{ p1 }} Bewertungen, Bewertungen lesen",
+      "pays": "FR:in Frankreich|BE:in Belgien|CH:in der Schweiz|CA:in Kanada|US:in den USA|GB:im Vereinigten Königreich|IE:in Irland|ES:in Spanien|PT:in Portugal|IT:in Italien|DE:in Deutschland|NL:in den Niederlanden|PL:in Polen|CZ:in Tschechien|HU:in Ungarn|EE:in Estland|BG:in Bulgarien|UA:in der Ukraine|RU:in Russland|IL:in Israel|SA:in Saudi-Arabien|MA:in Marokko|KR:in Südkorea|JP:in Japan|AU:in Australien|NZ:in Neuseeland|BR:in Brasilien|MX:in Mexiko|CL:in Chile|PE:in Peru|CO:in Kolumbien|AR:in Argentinien|PY:in Paraguay"
+    },
+    "avis": {
+      "ils_l_ont_recu": "Sie haben es erhalten",
+      "ce_qu_en_disent_ceux": "Was diejenigen sagen, die es erhalten haben",
+      "sur_5": "von 5",
+      "notes": "{{ p1 }} Bewertungen",
+      "avis_des_parents": "Bewertungen von Eltern",
+      "vient_d_arriver_chez_nous": "{{ p1 }} ist gerade bei uns angekommen. Die ersten Bewertungen erscheinen hier nach den ersten Lieferungen, so wie sie uns zugesandt werden.",
+      "et_ecrits": "und {{ p1 }} schriftliche Bewertungen",
+      "chez_fournisseur": ", bei unserem Lieferanten",
+      "origine": "Bewertungen von Käufern desselben Angebots bei unserem Lieferanten, unverändert und ohne Bearbeitung übernommen.",
+      "traduits_fournisseur": "Automatisch vom Lieferanten übersetzt.",
+      "traduit": "Übersetzt aus der ursprünglichen Bewertung.",
+      "une_et_deux": "1 und 2",
+      "n_etoiles": "{{ p1 }} Sterne"
+    },
+    "cadeaux_inclus": {
+      "inclus_avec_votre_peluche": "Inklusive zu Ihrem Kuscheltier",
+      "offert": "Geschenkt",
+      "le_guide_des_7_premiers": "Der Ratgeber für die ersten 7 Tage",
+      "12_pages": "12 Seiten",
+      "des_2_peluches": "Ab 2 Kuscheltieren",
+      "un_bon_de_5": "Ein Gutschein über 5 €",
+      "livraison_offerte": "Kostenloser Versand",
+      "guide_et_bon_envoyes_par": "Ratgeber und Gutschein werden mit Ihrer Bestellung per E-Mail gesendet. Der Gutschein, ab 2 Kuscheltieren, gilt für die nächste Bestellung.",
+      "couverture_du_guide_les_7": "Titelseite des Ratgebers Die ersten 7 Tage"
+    },
+    "cadeaux_panier": {
+      "inclus_avec_votre_peluche": "Inklusive zu Ihrem Kuscheltier",
+      "le_guide_des_7_premiers": "Der Ratgeber für die ersten 7 Tage",
+      "12_pages": "12 Seiten",
+      "offert": "Geschenkt",
+      "un_bon_de_5": "Ein Gutschein über 5 €",
+      "sur_votre_prochaine_commande": "auf Ihre nächste Bestellung",
+      "des_2_peluches": "Ab 2 Kuscheltieren",
+      "couverture_du_guide_les_7": "Titelseite des Ratgebers Die ersten 7 Tage",
+      "guide_envoye": "Der Ratgeber wird Ihnen mit Ihrer Bestellung per E-Mail gesendet.",
+      "les_deux_envoyes": "Beides wird Ihnen mit Ihrer Bestellung per E-Mail gesendet.",
+      "guide_et_bon": "Der Ratgeber wird Ihnen mit Ihrer Bestellung per E-Mail gesendet. Der Gutschein gibt es ab 2 Kuscheltieren."
+    },
+    "carte_article": {
+      "min": "{{ p1 }} · {{ p2 }} Min."
+    },
+    "carte_produit": {
+      "brode_au_prenom": "Mit Namen bestickt",
+      "personnaliser": "{{ p1 }} personalisieren",
+      "ajouter_au_panier": "{{ p1 }} in den Warenkorb legen",
+      "des": "Ab",
+      "personnaliser_aria": "{{ p1 }} personalisieren",
+      "ajouter_aria": "{{ p1 }} in den Warenkorb legen"
+    },
+    "chips_filtres": {
+      "tous": "Alle"
+    },
+    "encart_produit": {
+      "le_modele_dont_parle_ce": "Das Modell, von dem dieser Ratgeber spricht",
+      "voir_la_fiche": "Produkt ansehen"
+    },
+    "etoiles": {
+      "avis_fournisseur": "{{ p1 }} Lieferantenbewertungen",
+      "sur_5": "{{ p1 }} von 5"
+    },
+    "fil_ariane": {
+      "accueil": "Startseite",
+      "fil_d_ariane": "Brotkrumennavigation"
+    },
+    "formule_rang": {
+      "meme": "gleiches"
+    },
+    "formule": {
+      "formule": "Paket",
+      "le_calin_a_l_unite": "Das Kuscheln einzeln",
+      "5_de_moins_sur_le": "5 € WENIGER AUF DAS 2.",
+      "des_jumeaux": "{{ p1 }} + {{ p2 }}, Zwillinge",
+      "15_de_moins_sur_le": "15 € WENIGER AUF DAS TRIO",
+      "des_triples": "{{ p1 }} + {{ p2 }} + {{ p3 }}, Drillinge",
+      "15_de_moins": "15 € weniger",
+      "votre_2e_peluche": "Ihr 2. Kuscheltier",
+      "votre_3e_peluche": "Ihr 3. Kuscheltier",
+      "votre_2e_doudou": "Ihr 2. Schnuffeltuch",
+      "votre_3e_doudou": "Ihr 3. Schnuffeltuch",
+      "le_meme": "das gleiche",
+      "le_meme_maj": "Das gleiche",
+      "js_le_2e_a": "das 2. für {p}",
+      "js_des_jumeaux": ", Zwillinge",
+      "js_des_triples": ", Drillinge",
+      "js_ajouter_les_n": "Alle {n} in den Warenkorb"
+    },
+    "galerie": {
+      "voir_l_image": "Bild {{ p1 }} ansehen"
+    },
+    "options": {
+      "deux_doudous_identiques": "Zwei identische Schnuffeltücher",
+      "un_doudou": "Ein Schnuffeltuch",
+      "formule": "Paket",
+      "coloris": "Farbe",
+      "imprime": "Muster"
+    },
+    "panier_ligne": {
+      "retirer_un": "Eines entfernen",
+      "ajouter_un": "Eines hinzufügen"
+    },
+    "panneau_recherche": {
+      "recherches_frequentes": "Häufige Suchanfragen",
+      "voir_tous_les_resultats": "Alle Ergebnisse ansehen",
+      "rechercher": "Suchen",
+      "un_doudou_un_coffret": "Ein Schnuffeltuch, ein Geschenkset…"
+    },
+    "resume_ia": {
+      "resumer_ce_guide_avec": "Diesen Ratgeber zusammenfassen mit",
+      "chatgpt": "ChatGPT",
+      "claude": "Claude",
+      "perplexity": "Perplexity",
+      "grok": "Grok"
+    },
+    "tiroir_menu": {
+      "voir_tout": "Alles ansehen: {{ p1 }}",
+      "aide_et_contact": "Hilfe und Kontakt",
+      "livraison_offerte": "Kostenloser Versand",
+      "retours_sous_14_jours": "Rückgabe innerhalb von 14 Tagen",
+      "une_vraie_personne_vous_repond": "Ein echter Mensch antwortet Ihnen",
+      "menu": "Menü",
+      "fermer_le_menu": "Menü schließen"
+    },
+    "tiroir_panier": {
+      "decouvrir_les_doudous": "Schnuffeltücher entdecken",
+      "pour_aller_avec": "Dazu passt",
+      "ajouter": "Hinzufügen",
+      "paiement_securise_retours_sous_14": "Sichere Zahlung · Rückgabe innerhalb von 14 Tagen",
+      "fermer_le_panier": "Warenkorb schließen"
+    },
+    "meta": {
+      "page_n": ", Seite {{ p1 }}",
+      "titre_accueil": "Calinuage: Kuscheltier & Schnuffeltuch, Geschenk zur Geburt",
+      "description_accueil": "Kuscheltier, Schnuffeltuch mit Namensstickerei oder Geschenk zur Geburt: Calinuage wählt jeden ersten Freund aus. Kostenloser Versand."
+    },
+    "js": {
+      "epuise": "Ausverkauft",
+      "ajout_echec": "Dieses Schnuffeltuch konnte nicht hinzugefügt werden. Versuchen Sie es gleich noch einmal.",
+      "panier_muet": "Der Warenkorb antwortet nicht. Versuchen Sie es gleich noch einmal.",
+      "quantite_echec": "Die Menge konnte nicht geändert werden.",
+      "lien_copie": "Link kopiert"
+    }
+  }
+}

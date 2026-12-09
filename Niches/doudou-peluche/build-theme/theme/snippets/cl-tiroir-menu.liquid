@@ -18,17 +18,17 @@
   assign premier_deplie = true
 -%}
 <div class="mveil" data-cl="voile"></div>
-<nav id="menu-mobile" class="mdrawer" data-cl="tiroir" aria-label="Menu">
+<nav id="menu-mobile" class="mdrawer" data-cl="tiroir" aria-label="{{ 'cl.tiroir_menu.menu' | t }}">
   <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 12px 10px 22px; border-bottom: 1px solid #E3DDD2">
     <span style="display: flex; align-items: center; gap: 8px">{% render 'cl-icone', nom: 'logo' %}<span class="serif" style="font-size: 24px; font-weight: 600">{{ shop.name }}</span></span>
-    <button type="button" aria-label="Fermer le menu" data-cl="fermer" style="width: 48px; height: 48px; border: 0; background: transparent; font-size: 30px; color: #273444; cursor: pointer">×</button>
+    <button type="button" aria-label="{{ 'cl.tiroir_menu.fermer_le_menu' | t }}" data-cl="fermer" style="width: 48px; height: 48px; border: 0; background: transparent; font-size: 30px; color: #273444; cursor: pointer">×</button>
   </div>
   <ul class="mul">
     {%- for link in liens -%}
       {%- if link.links.size > 0 -%}
         <li><button type="button" class="mlink" aria-controls="sous-{{ link.handle }}" aria-expanded="{{ premier_deplie }}" data-cl="sous">{{ link.title | escape }}<span data-cl="signe" style="font-size: 24px; color: #3D6A8E">{% if premier_deplie %}−{% else %}+{% endif %}</span></button>
           <ul id="sous-{{ link.handle }}" class="msubl{% if premier_deplie %} on{% endif %}">
-            <li><a class="msub" href="{{ link.url }}">Voir tout : {{ link.title | escape }}</a></li>
+            <li><a class="msub" href="{{ link.url }}">{%- assign cl_p1 = link.title | escape -%}{{ 'cl.tiroir_menu.voir_tout' | t: p1: cl_p1 }}</a></li>
             {%- for sous_link in link.links -%}
               {%- if sous_link.links.size > 0 -%}
                 <li><p class="msubt">{{ sous_link.title | escape }}</p></li>
@@ -47,10 +47,10 @@
         {%- unless deja contains cle -%}<li><a class="mlink" href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endunless -%}
       {%- endif -%}
     {%- endfor -%}
-    {%- if lien_aide != blank -%}<li><a class="mlink" href="{{ lien_aide }}">Aide et contact</a></li>{%- endif -%}
+    {%- if lien_aide != blank -%}<li><a class="mlink" href="{{ lien_aide }}">{{ 'cl.tiroir_menu.aide_et_contact' | t }}</a></li>{%- endif -%}
   </ul>
   {{ carte }}
   <div style="padding: 20px 22px 28px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 700">
-    <span>Livraison offerte</span><span>Retours sous 14 jours</span><span>Une vraie personne vous répond</span>
+    <span>{{ 'cl.tiroir_menu.livraison_offerte' | t }}</span><span>{{ 'cl.tiroir_menu.retours_sous_14_jours' | t }}</span><span>{{ 'cl.tiroir_menu.une_vraie_personne_vous_repond' | t }}</span>
   </div>
 </nav>

@@ -2,8 +2,8 @@
 {%- paginate blog.articles by 12 -%}
   {%- if blog.all_tags.size > 0 -%}
     <section class="wrap" style="padding-top: 28px; padding-bottom: 12px">
-      <nav class="chiprow" aria-label="Thèmes">
-        <a class="chip" href="{{ blog.url }}" aria-pressed="{% if current_tags %}false{% else %}true{% endif %}">Tous</a>
+      <nav class="chiprow" aria-label="{{ 'cl.blog.themes' | t }}">
+        <a class="chip" href="{{ blog.url }}" aria-pressed="{% if current_tags %}false{% else %}true{% endif %}">{{ 'cl.blog.tous' | t }}</a>
         {%- for tag in blog.all_tags -%}
           <a class="chip" href="{{ blog.url }}/tagged/{{ tag | handleize }}" aria-pressed="{% if current_tags contains tag %}true{% else %}false{% endif %}">{{ tag | escape }}</a>
         {%- endfor -%}
@@ -12,7 +12,7 @@
   {%- endif -%}
   <section class="wrap" style="padding-top: 20px; padding-bottom: 88px">
     {%- if blog.articles.size == 0 -%}
-      <p style="font-size: 18px">Nos premiers conseils arrivent bientôt.</p>
+      <p style="font-size: 18px">{{ 'cl.blog.nos_premiers_conseils_arrivent_bientot' | t }}</p>
     {%- else -%}
       <div class="g3">
         {%- for article in blog.articles -%}
@@ -20,7 +20,7 @@
         {%- endfor -%}
       </div>
       {%- if paginate.pages > 1 -%}
-        <nav aria-label="Pages" class="chiprow" style="justify-content: center; margin-top: 28px">
+        <nav aria-label="{{ 'cl.blog.pages' | t }}" class="chiprow" style="justify-content: center; margin-top: 28px">
           {%- for part in paginate.parts -%}{%- if part.is_link -%}<a class="chip" href="{{ part.url }}">{{ part.title }}</a>{%- else -%}<span class="chip" aria-current="page" aria-pressed="true">{{ part.title }}</span>{%- endif -%}{%- endfor -%}
         </nav>
       {%- endif -%}

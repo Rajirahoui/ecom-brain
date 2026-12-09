@@ -43,7 +43,7 @@
   endif
 -%}
 <span class="cl-etoiles cl-etoiles-{{ cl_v }}" style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;{% if cl_v == 'fiche' %} margin-bottom: -12px; color: #273444;{% endif %} font-size: {% if cl_v == 'carte' %}13px{% else %}14px{% endif %}">
-  <span style="display: flex; gap: 1px" role="img" aria-label="{{ cl_txt }} sur 5">
+  <span style="display: flex; gap: 1px" role="img" aria-label="{{ 'cl.etoiles.sur_5' | t: p1: cl_txt }}">
     {%- for i in (1..5) -%}
       {%- if i <= cl_pleines -%}<svg width="{{ cl_t }}" height="{{ cl_t }}" viewBox="0 0 24 24" fill="#F2B441" stroke="#B97A0B" stroke-width="1.2" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
       {%- else -%}<svg width="{{ cl_t }}" height="{{ cl_t }}" viewBox="0 0 24 24" fill="none" stroke="#B97A0B" stroke-width="1.4" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>{%- endif -%}
@@ -51,9 +51,9 @@
   </span>
   <strong>{{ cl_txt }}/5</strong>
   {%- if cl_v == 'fiche' -%}
-    <a href="#avis" style="text-decoration: underline; white-space: nowrap">{{ cl_aff }} avis fournisseur</a>
+    <a href="#avis" style="text-decoration: underline; white-space: nowrap">{{ 'cl.etoiles.avis_fournisseur' | t: p1: cl_aff }}</a>
   {%- else -%}
-    <span style="white-space: nowrap; opacity: .8">{{ cl_aff }} avis fournisseur</span>
+    <span style="white-space: nowrap; opacity: .8">{{ 'cl.etoiles.avis_fournisseur' | t: p1: cl_aff }}</span>
   {%- endif -%}
 </span>
 {%- endif -%}

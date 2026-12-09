@@ -1,6 +1,6 @@
 {%- comment -%} Fil d'Ariane visible + BreadcrumbList. Paramètres : courant (libellé), parent_titre et parent_url (facultatifs). {%- endcomment -%}
-<nav class="cl-ariane" aria-label="Fil d'Ariane" style="font-size: 14px; font-weight: 700; color: #3D6A8E">
-  <a href="{{ routes.root_url }}">Accueil</a>
+<nav class="cl-ariane" aria-label="{{ 'cl.fil_ariane.fil_d_ariane' | t }}" style="font-size: 14px; font-weight: 700; color: #3D6A8E">
+  <a href="{{ routes.root_url }}">{{ 'cl.fil_ariane.accueil' | t }}</a>
   {%- if parent_url != blank %} / <a href="{{ parent_url }}">{{ parent_titre | escape }}</a>{%- endif %} / {{ courant | escape }}
 </nav>
 <script type="application/ld+json">

@@ -24,13 +24,13 @@
 <section id="avis" style="background: #FBF8F2">
   <div class="wrap" style="padding-top: 72px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 26px">
     <div style="display: flex; flex-direction: column; gap: 8px">
-      <p class="kick" style="margin: 0; color: #3D6A8E">Ils l'ont reçu</p>
-      <h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">Ce qu'en disent ceux qui l'ont reçu</h2>
+      <p class="kick" style="margin: 0; color: #3D6A8E">{{ 'cl.avis.ils_l_ont_recu' | t }}</p>
+      <h2 class="serif" style="font-size: 38px; line-height: 1.12; margin: 0; font-weight: 600">{{ 'cl.avis.ce_qu_en_disent_ceux' | t }}</h2>
     </div>
 
     <div class="cl-avis-tete card" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: center; background: #EAF3FA; padding: 24px 28px">
       <div style="display: flex; flex-direction: column; gap: 8px">
-        <div style="display: flex; align-items: baseline; gap: 10px"><span class="serif" style="font-size: 52px; line-height: 1; font-weight: 600">{{ cl_note | replace: '.', ',' }}</span><span style="font-size: 17px">sur 5</span></div>
+        <div style="display: flex; align-items: baseline; gap: 10px"><span class="serif" style="font-size: 52px; line-height: 1; font-weight: 600">{{ cl_note | replace: '.', ',' }}</span><span style="font-size: 17px">{{ 'cl.avis.sur_5' | t }}</span></div>
         <div style="display: flex; gap: 3px">
           {%- assign cl_pleines = cl_note | round -%}
           {%- for i in (1..5) -%}
@@ -38,16 +38,16 @@
             {%- else -%}<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#B97A0B" stroke-width="1.4" aria-hidden="true">{{ cl_etoile }}</svg>{%- endif -%}
           {%- endfor -%}
         </div>
-        <div style="font-size: 15px"><strong>{{ cl_n }} notes</strong>{% if cl_a.ecrits %} et {{ cl_a.ecrits }} avis écrits{% endif %}, chez notre fournisseur</div>
+        <div style="font-size: 15px"><strong>{{ 'cl.avis.notes' | t: p1: cl_n }}</strong>{% if cl_a.ecrits %} {{ 'cl.avis.et_ecrits' | t: p1: cl_a.ecrits }}{% endif %}{{ 'cl.avis.chez_fournisseur' | t }}</div>
       </div>
       <div style="display: flex; flex-direction: column; gap: 7px">
         {%- for ligne in cl_a.ventilation -%}
           {%- liquid
             assign cl_part = ligne[1] | times: 100.0 | divided_by: cl_n
             if ligne[0] == '12'
-              assign cl_lib = '1 et 2'
+              assign cl_lib = 'cl.avis.une_et_deux' | t
             else
-              assign cl_lib = ligne[0] | append: ' étoiles'
+              assign cl_lib = 'cl.avis.n_etoiles' | t: p1: ligne[0]
             endif
           -%}
           <div style="display: flex; align-items: center; gap: 10px; font-size: 14px">
@@ -78,7 +78,7 @@
       {%- endfor -%}
     </div>
 
-    <p style="font-size: 14px; line-height: 1.5; margin: 0; opacity: .8">Avis d'acheteurs de la même annonce chez notre fournisseur, importés tels quels, sans retouche.{% if cl_traduit %} Traduits automatiquement par le fournisseur.{% endif %}</p>
+    <p style="font-size: 14px; line-height: 1.5; margin: 0; opacity: .8">{{ 'cl.avis.origine' | t }}{% if cl_traduit %} {{ 'cl.avis.traduits_fournisseur' | t }}{% endif %}{% if request.locale.iso_code != 'fr' %} {{ 'cl.avis.traduit' | t }}{% endif %}</p>
   </div>
 </section>
 <style>
@@ -93,8 +93,8 @@
 {%- else -%}
 <section class="wrap" style="padding-top: 56px; padding-bottom: 96px">
   <div class="card reveal" style="background: #ffffff; border: 1px solid #E3DDD2; padding: 40px; display: flex; flex-direction: column; gap: 12px">
-    <h2 class="serif" style="font-size: 32px; margin: 0; font-weight: 600">Avis des parents</h2>
-    <p style="margin: 0; font-size: 17px">{{ prenom | escape }} vient d'arriver chez nous. Les premiers avis apparaîtront ici après les premières livraisons, tels qu'ils nous sont envoyés.</p>
+    <h2 class="serif" style="font-size: 32px; margin: 0; font-weight: 600">{{ 'cl.avis.avis_des_parents' | t }}</h2>
+    <p style="margin: 0; font-size: 17px">{%- assign cl_p1 = prenom | escape -%}{{ 'cl.avis.vient_d_arriver_chez_nous' | t: p1: cl_p1 }}</p>
   </div>
 </section>
 {%- endif -%}
