@@ -10,6 +10,8 @@ en faire apparaitre d'autres, et ecrit paa.json dans le repertoire courant.
 Usage :
     python3 _Scripts/paa_google.py "mon chat s'ennuie" "déménagement chat"
     python3 _Scripts/paa_google.py --sortie /chemin/paa.json "requête"
+    python3 _Scripts/paa_google.py "de:geschenk zur geburt" "nl:kraamcadeau" "au:baby shower gift ideas"
+    (préfixe de marché : fr, de, nl, au ; la clé du résultat reste la requête sans préfixe)
 
 Espacer les requetes (8 s ici), rester sous une dizaine par session : Google soft-banne vite.
 Quand il a serre, la recherche rend /sorry/index et l'accueil pose un cookie
@@ -34,6 +36,9 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 PORT = 9423
 PAUSE = 25
 PAUSE_CAPTCHA = 300
+# marché -> (domaine Google, hl, gl)
+MARCHES = {"fr": ("www.google.fr", "fr", "fr"), "de": ("www.google.de", "de", "de"),
+           "nl": ("www.google.nl", "nl", "nl"), "au": ("www.google.com.au", "en", "au")}
 
 
 class ChromeVisible:
@@ -80,23 +85,25 @@ class ChromeVisible:
 
 def consentement(c):
     c.js("(function(){var b=document.querySelector('#L2AGLb')||[...document.querySelectorAll('button')]"
-         ".find(x=>/Tout accepter|Accepter tout|J'accepte/i.test(x.textContent)); if(b){b.click();}})()")
+         ".find(x=>/Tout accepter|Accepter tout|J'accepte|Alle akzeptieren|Alles accepteren|Accept all/i"
+         ".test(x.textContent)); if(b){b.click();}})()")
 
 
-def chauffe(c):
+def chauffe(c, marche="fr"):
     """Ouvre l'accueil et accepte le consentement avant toute recherche.
 
     Attaquer directement /search? sur un profil neuf se fait captcher a la premiere
     requete (constate le 2026-09-25). Passer par l'accueil fait passer les premieres.
     """
-    c.cmd("Page.navigate", url="https://www.google.fr/")
+    domaine, hl, gl = MARCHES[marche]
+    c.cmd("Page.navigate", url=f"https://{domaine}/?hl={hl}&gl={gl}")
     time.sleep(6)
     consentement(c)
     time.sleep(3)
     return c.js("location.href")
 
 
-def chercher(c, requete):
+def chercher(c, requete, marche="fr"):
     """Tape la requete dans le champ de la page courante plutot que de recharger une URL.
 
     Une session qui reste sur la meme page et enchaine les recherches par le champ passe
@@ -115,15 +122,17 @@ def chercher(c, requete):
       f.submit();
       return true;
     })(%s)""" % json.dumps(requete)
-    if c.js(js):
+    # Hors France, le champ ne porterait pas gl : on navigue avec hl et gl explicites.
+    if marche == "fr" and c.js(js):
         return True
-    c.cmd("Page.navigate",
-          url="https://www.google.fr/search?q=" + urllib.parse.quote(requete) + "&hl=fr&gl=fr")
+    domaine, hl, gl = MARCHES[marche]
+    c.cmd("Page.navigate", url=f"https://{domaine}/search?q=" + urllib.parse.quote(requete)
+          + f"&hl={hl}&gl={gl}")
     return False
 
 
-def recolter(c, requete):
-    chercher(c, requete)
+def recolter(c, requete, marche="fr"):
+    chercher(c, requete, marche)
     time.sleep(6)
     consentement(c)
     time.sleep(2.5)
@@ -183,15 +192,19 @@ def main(argv):
     resultats = {}
     try:
         c.cmd("Page.enable")
-        print("chauffe :", chauffe(c))
-        for n, q in enumerate(requetes):
-            r = recolter(c, q)
+        marche_courant = None
+        for n, brute in enumerate(requetes):
+            marche, _, q = brute.partition(":") if brute.split(":", 1)[0] in MARCHES else ("fr", "", brute)
+            if marche != marche_courant:
+                print("chauffe :", chauffe(c, marche))
+                marche_courant = marche
+            r = recolter(c, q, marche)
             if "erreur" in r:
                 # Un captcha ne tue plus la session : on laisse retomber, on retente une
                 # fois la meme requete, puis on passe a la suivante sans tout abandonner.
                 print(f"{q} : captcha, pause de {PAUSE_CAPTCHA} s")
                 time.sleep(PAUSE_CAPTCHA)
-                r = recolter(c, q)
+                r = recolter(c, q, marche)
             resultats[q] = r
             if "erreur" in r:
                 print(f"{q} : captcha encore, on passe")
@@ -204,7 +217,8 @@ def main(argv):
             if n < len(requetes) - 1:
                 time.sleep(PAUSE)
     except Exception as exc:
-        for q in requetes:
+        for brute in requetes:
+            q = brute.split(":", 1)[1] if brute.split(":", 1)[0] in MARCHES else brute
             resultats.setdefault(q, {"q": q, "erreur": f"exception: {exc}"})
         print("exception :", exc)
     finally:
