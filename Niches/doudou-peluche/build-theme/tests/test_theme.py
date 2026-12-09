@@ -640,10 +640,10 @@ def test_accueil_montre_le_blog_de_sa_langue():
 
 
 def test_liens_du_corps_gardent_la_langue():
-    """Un lien /collections/x du corps lu sur /de-lu doit mener à /de-lu ; la carte produit, déjà localisée, n'est pas repréfixée."""
+    """Shopify préfixe lui-même les liens de article.content (/fr-be/...) : les repréfixer donnait /fr-be/fr-be/ (09/12)."""
     a = (THEME / "sections/cl-article.liquid").read_text()
-    assert "assign racine_href = 'href=\"' | append: routes.root_url | append: '/' | replace: '//', '/'" in a
-    assert "article.content | replace: 'href=\"/', racine_href | replace: '[[PRODUIT]]', encart_produit" in a
+    assert "racine_href" not in a
+    assert "{{ article.content | replace: '[[PRODUIT]]', encart_produit }}" in a
 
 
 
