@@ -1,0 +1,24 @@
+{
+ "blog": "ratgeber",
+ "blog_titre": "Ratgeber",
+ "auteur": "Raji R.",
+ "articles": [
+  {
+   "handle": "geschenk-zur-geburt-ideen",
+   "titre": "Geschenk zur Geburt: Ideen, die wirklich gebraucht werden",
+   "format": "long",
+   "tags": [
+    "Geschenk",
+    "Geburt",
+    "Ideen"
+   ],
+   "title_tag": "Geschenk zur Geburt: Ideen, die wirklich bleiben | Calinuage",
+   "description_tag": "Ein gutes Geschenk zur Geburt wird auch Monate später noch benutzt. Welche Ideen helfen, was doppelt kommt und wie man nach der Nähe zur Familie wählt.",
+   "resume": "Ein gutes Geschenk zur Geburt wird im Alltag benutzt, nicht ins Regal gestellt. Welche Ideen wirklich helfen, was doppelt kommt und wie man klug auswählt.",
+   "image": "une-cadeau-naissance-original.png",
+   "alt": "Zwei weiße Teddybären, einer im Babybett, einer auf einem hellblauen Kinderrucksack",
+   "produit_encart": "doudou-oie-personnalise-creme",
+   "collection": "cadeau-naissance"
+  }
+ ]
+}

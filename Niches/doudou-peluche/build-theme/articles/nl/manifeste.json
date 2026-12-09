@@ -1,0 +1,24 @@
+{
+ "blog": "advies",
+ "blog_titre": "Advies",
+ "auteur": "Raji R.",
+ "articles": [
+  {
+   "handle": "kraamcadeau-ideeen",
+   "titre": "Kraamcadeau: ideeën die echt gebruikt worden",
+   "format": "long",
+   "tags": [
+    "Kraamcadeau",
+    "Geboorte",
+    "Ideeën"
+   ],
+   "title_tag": "Kraamcadeau: ideeën die echt gebruikt worden | Calinuage",
+   "description_tag": "Een goed kraamcadeau wordt maanden later nog gebruikt. Welke ideeën echt helpen, wat dubbel binnenkomt en hoe je kiest voor een jongetje of een meisje.",
+   "resume": "Een goed kraamcadeau belandt in het dagelijks gebruik, niet op de plank. Welke ideeën echt helpen, wat dubbel binnenkomt en hoe je slim kiest voor de baby.",
+   "image": "une-idee-cadeau-naissance.png",
+   "alt": "Gehaakte bruine beer en rode babyschoentjes op een houten krukje",
+   "produit_encart": "doudou-plat-lapin-tetes-d-ours",
+   "collection": "cadeau-naissance"
+  }
+ ]
+}

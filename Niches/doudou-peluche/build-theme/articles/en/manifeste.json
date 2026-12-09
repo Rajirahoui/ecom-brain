@@ -1,0 +1,24 @@
+{
+ "blog": "guides",
+ "blog_titre": "Guides",
+ "auteur": "Raji R.",
+ "articles": [
+  {
+   "handle": "baby-shower-gift-ideas",
+   "titre": "Baby shower gift ideas that actually get used",
+   "format": "long",
+   "tags": [
+    "Baby shower",
+    "Gift ideas",
+    "Newborn"
+   ],
+   "title_tag": "Baby Shower Gift Ideas That Actually Get Used | Calinuage",
+   "description_tag": "Good baby shower gifts are still in daily use months later. Ideas that help new parents, what always doubles up, and how to choose by how close you are.",
+   "resume": "A good baby shower gift ends up in daily use, not on a shelf. Ideas that genuinely help new parents, what always doubles up, and how to choose with care.",
+   "image": "une-que-mettre-dans-une-liste-de-naissance.png",
+   "alt": "Small brown leather baby shoes on a blue checked baby blanket",
+   "produit_encart": "doudou-oie-personnalise-fleuri",
+   "collection": "cadeau-naissance"
+  }
+ ]
+}
