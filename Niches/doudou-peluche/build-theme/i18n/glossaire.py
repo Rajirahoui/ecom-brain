@@ -11,7 +11,7 @@ GLOSSAIRE = {
     "cadeau de naissance": {"de": "Geschenk zur Geburt", "nl": "kraamcadeau", "en": "newborn gift"},
     "dès la naissance": {"de": "Ab Geburt", "nl": "Vanaf de geboorte", "en": "From birth"},
     "livraison offerte": {"de": "Kostenloser Versand", "nl": "Gratis verzending", "en": "Free shipping"},
-    "6 à 10 jours ouvrés": {"de": "6 bis 10 Werktage", "nl": "6 tot 10 werkdagen", "en": "6 to 10 business days"},
+    "6 à 10 jours ouvrés": {"de": "6 bis 10 Werktage", "nl": "6 tot 10 werkdagen", "en": "8 to 15 business days"},  # en = /en-au seul : délai Australie (Raji, 09/12)
     "personnalisé": {"de": "personalisiert", "nl": "gepersonaliseerd", "en": "personalised"},
     "lange": {"de": "Mulltuch", "nl": "hydrofiele doek", "en": "muslin wrap"},
     "gaze de coton": {"de": "Baumwollmusselin", "nl": "katoenen hydrofiel", "en": "cotton muslin"},

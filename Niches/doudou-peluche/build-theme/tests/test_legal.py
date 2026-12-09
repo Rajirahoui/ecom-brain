@@ -198,6 +198,17 @@ def test_titres_cgv_n_avalent_pas_leur_paragraphe():
     assert "<h2>5-1 . Passation de la commande</h2>" in t and "<p>Il appartient au Client" in t
 
 
+def test_textes_annoncent_les_six_pays_et_le_delai_australie():
+    """09/12 : BE, LU, DE, NL ouverts et AU au feu vert ; les pages disaient « France métropolitaine » seule."""
+    t = legal.textes()
+    for k in ["SHIPPING_POLICY", "livraison"]:
+        assert "pays suivants : France métropolitaine, Belgique, Luxembourg, Allemagne, Pays-Bas et Australie." in t[k], k
+        assert "offerte en France métropolitaine," not in t[k], k
+        assert "<strong>Australie</strong> : 8 à 15 jours ouvrés" in t[k], k
+    assert "livrés en France métropolitaine.</p>" not in t["cgv"]
+    assert "Belgique, Luxembourg, Allemagne, Pays-Bas et Australie" in t["cgv"]
+    assert "dollars australiens (AUD)" in t["cgv"]
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

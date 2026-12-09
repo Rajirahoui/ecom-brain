@@ -18,7 +18,7 @@ PAGES = {
     },
     "livraison": {
         "title": "Livraison : délais et suivi de colis | Calinuage",
-        "desc": "Connaître les délais de livraison en France métropolitaine et suivre votre colis Calinuage, de la préparation à la remise.",
+        "desc": "Connaître les délais de livraison et suivre votre colis Calinuage, de la préparation à la remise.",
     },
     "retours": {
         "title": "Retours et rétractation sous 14 jours | Calinuage",

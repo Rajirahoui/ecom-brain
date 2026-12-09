@@ -6,7 +6,15 @@ date: 2026-12-09
 
 # Australie, port et délai (relevé du 09/12/2026)
 
-**AU_OUVRABLE = faux.** Le marché Australie reste en brouillon (`gid://shopify/Market/120507400523`).
+**AU_OUVRABLE = vrai depuis le 09/12, décision de Raji : 8 à 15 jours ouvrés vers l'Australie.** Marché `gid://shopify/Market/120507400523` passé ACTIVE, sous-dossier /en-au, anglais publié.
+
+Ce qui a changé le 09/12 :
+- Option Standard de chaque marché : acheminement affiché au paiement aligné sur la page livraison, 5 à 8 jours ouvrés en Europe (il disait 3 à 5, plus court que le réel) et 7 à 13 vers l'Australie (`donnees/marches.py`, `ACHEMINEMENT`).
+- Pages livraison et CGV, politique d'expédition : les six pays desservis, la ligne Australie (8 à 15 jours ouvrés) et les prix en AUD pour l'Australie (`donnees/legal.py`, `MARCHES_LIVRAISON`, `MARCHES_CGV`). Ces pages disaient encore « France métropolitaine » seule.
+- Anglais (servi seulement sur /en-au) : « 8 to 15 business days » partout où le français dit 6 à 10 (`i18n/glossaire.py`).
+- Reste à faire : une commande test vers l'Australie pour confirmer le délai réel.
+
+Avant le 09/12 : **AU_OUVRABLE = faux**, marché laissé en brouillon.
 
 Le site annonce « livrée en 6 à 10 jours ouvrés » (`build-theme/donnees/legal.py`). Raji a décidé le 08/12 d'annoncer les mêmes délais partout. Vers l'Australie, AliExpress estime 4 à 11 jours ouvrés à compter du jour de la commande fournisseur, et jusqu'à 13 pour l'oie personnalisée. Sur les 10 références, aucune ne tient le haut de la fourchette. Annoncer 6 à 10 jours vers l'Australie serait un délai non tenu (gate HALAL, délai annoncé et respecté).
 

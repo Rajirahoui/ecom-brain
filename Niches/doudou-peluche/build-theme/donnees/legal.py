@@ -57,6 +57,21 @@ DELAIS = [("1 à 3 jours ouvrés", "1 à 2 jours ouvrés"), ("3 à 17 jours ouvr
           ("4 à 20 jours ouvrés", "6 à 10 jours ouvrés")]
 DELAI_CGU = [("au plus tard 3 jours ouvrés", "au plus tard 2 jours ouvrés")]
 
+# Marchés ouverts le 09/12 (design du 08/12) : BE, LU, DE, NL au délai de la France ; AU à 8 à 15 jours ouvrés,
+# relevé AliExpress du 09/12 (4 à 11 jours, 13 pour l'oie) et décision de Raji du 09/12.
+PAYS = "France métropolitaine, Belgique, Luxembourg, Allemagne, Pays-Bas et Australie"
+MARCHES_LIVRAISON = [
+    ("Calinuage livre dans les pays suivants : France métropolitaine.", f"Calinuage livre dans les pays suivants : {PAYS}."),
+    ("<strong>Total</strong> : 6 à 10 jours ouvrés à compter de votre paiement.",
+     "<strong>Total</strong> : 6 à 10 jours ouvrés à compter de votre paiement.<br><strong>Australie</strong> : 8 à 15 jours "
+     "ouvrés à compter de votre paiement (préparation 1 à 2 jours ouvrés, acheminement 7 à 13 jours ouvrés)."),
+    ("La livraison est offerte en France métropolitaine, quel que soit", "La livraison est offerte dans tous ces pays, quel que soit")]
+MARCHES_CGV = [
+    ("Les prix sont exprimés en Euros, TTC.", "Les prix sont exprimés en Euros, TTC, et en dollars australiens (AUD) pour une "
+     "livraison en Australie."),
+    ("Les Produits commandés par le Client seront livrés en France métropolitaine.",
+     f"Les Produits commandés par le Client seront livrés dans les pays suivants : {PAYS}.")]
+
 # Pas de Track123 sur Calinuage (/apps/track123 rend 404) : le suivi passe par l'e-mail d'expédition et l'espace client.
 BOUTON_SUIVI = ('<a href="/apps/track123" style="display:inline-block;background:#B4532A;color:#FDFBF7;padding:14px 24px;'
                 'border-radius:12px;font-weight:700;text-decoration:none;">Suivre ma commande</a>')
@@ -116,13 +131,13 @@ def textes():
         "CONTACT_INFORMATION": _global(pol["CONTACT_INFORMATION"]),
         "LEGAL_NOTICE": _global(pol["LEGAL_NOTICE"]),
         "TERMS_OF_SERVICE": remplacer(_global(pol["TERMS_OF_SERVICE"]),
-                                      PRODUITS + L221_28_CGV + (SANS_EXTENSION_CGV if JOURS == 14 else [])),
+                                      PRODUITS + L221_28_CGV + MARCHES_CGV + (SANS_EXTENSION_CGV if JOURS == 14 else [])),
         "REFUND_POLICY": remplacer(_global(pol["REFUND_POLICY"]),
                                    L221_28_RETOURS + (SANS_EXTENSION_RETOURS if JOURS == 14 else [])),
-        "SHIPPING_POLICY": remplacer(_global(pol["SHIPPING_POLICY"]), PREPARATION + DELAIS),
+        "SHIPPING_POLICY": remplacer(_global(pol["SHIPPING_POLICY"]), PREPARATION + DELAIS + MARCHES_LIVRAISON),
         "PRIVACY_POLICY": remplacer(src["calinuage_privacy"], PRIVACY),
         "cgu": remplacer(_global(pg["cgu"]), DELAI_CGU),
-        "livraison": remplacer(_global(pg["livraison"]), PREPARATION + DELAIS + SUIVI_LIVRAISON),
+        "livraison": remplacer(_global(pg["livraison"]), PREPARATION + DELAIS + MARCHES_LIVRAISON + SUIVI_LIVRAISON),
         "suivi-de-commande": remplacer(_global(pg["suivi-de-commande"]), SUIVI_PAGE),
         "plan-du-site": "",
     }

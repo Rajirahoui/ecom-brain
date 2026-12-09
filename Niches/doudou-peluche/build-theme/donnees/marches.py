@@ -26,7 +26,17 @@ MARCHES = [
     {"handle": "nl", "nom": "Pays-Bas", "pays": "NL", "devise": "EUR", "langues": ["nl"], "suffixe": "nl"},
     {"handle": "au", "nom": "Australie", "pays": "AU", "devise": "AUD", "langues": ["en"], "suffixe": "au"},
 ]
-BROUILLON = {"au"}
+BROUILLON = set()  # AU ouverte le 09/12 par Raji, à 8 à 15 jours ouvrés (note « Australie, port et délai »)
+# Acheminement en jours ouvrés, affiché au paiement ; la préparation (1 à 2 jours) s'y ajoute, comme sur la page livraison.
+ACHEMINEMENT = {"au": (7, 13)}
+
+
+def acheminement(handle):
+    return ACHEMINEMENT.get(handle, (5, 8))
+
+
+def transit_en_secondes(jours):
+    return tuple(j * 86400 for j in jours)
 
 Q_FRANCE = """{ market(id: "%s") { id name handle status delivery { shipping { isEnabled
   optionDefinitions(first: 10) { nodes { __typename ... on DeliveryFlatRateOptionDefinition { id name description
@@ -81,7 +91,9 @@ def langues_a_publier():
     return sorted({l for p in presences() if p["handle"] not in BROUILLON for l in [p["langue_defaut"], *p["autres"]]} - {"fr"})
 
 
-Q_WEB = """{ markets(first: 20) { nodes { id handle webPresences(first: 5) { nodes { id subfolderSuffix } } } }
+Q_WEB = """{ markets(first: 20) { nodes { id handle status webPresences(first: 5) { nodes { id subfolderSuffix } }
+  delivery { shipping { optionDefinitions(first: 5) { nodes { ... on DeliveryFlatRateOptionDefinition { id name
+  rateGroups(first: 5) { nodes { id rate { transitTimeMinSeconds transitTimeMaxSeconds } } } } } } } } } }
   shopLocales { locale published } }"""
 
 
@@ -99,6 +111,25 @@ def main_web(ecrire):
     etat = graphql(env, Q_WEB)["data"]
     publiees = {l["locale"] for l in etat["shopLocales"] if l["published"]}
     marches = {m["handle"]: m for m in etat["markets"]["nodes"]}
+    for h, m in marches.items():
+        mini, maxi = transit_en_secondes(acheminement(h))
+        maj = [{"flatRate": {"id": d["id"], "rateGroupsToUpdate": [
+                    {"id": g["id"], "rate": {"transitTimeMinSeconds": mini, "transitTimeMaxSeconds": maxi}}
+                    for g in d["rateGroups"]["nodes"]
+                    if (g["rate"]["transitTimeMinSeconds"], g["rate"]["transitTimeMaxSeconds"]) != (mini, maxi)]}}
+               for d in ((m.get("delivery") or {}).get("shipping") or {}).get("optionDefinitions", {}).get("nodes", [])
+               if d.get("name") == "Standard"]
+        maj = [x for x in maj if x["flatRate"]["rateGroupsToUpdate"]]
+        activer = m["status"] == "DRAFT" and h not in BROUILLON and any(x["handle"] == h for x in MARCHES)
+        if not maj and not activer:
+            continue
+        print(("" if ecrire else "simulation : ") + h, "acheminement", acheminement(h) if maj else "inchangé", "ACTIVE" if activer else "")
+        if ecrire:
+            i = {"delivery": {"shipping": {"optionDefinitionsToUpdate": maj}}} if maj else {}
+            if activer:
+                i["status"] = "ACTIVE"
+            _ok(graphql(env, """mutation($id: ID!, $i: MarketUpdateInput!) { marketUpdate(id: $id, input: $i) {
+              market { id status } userErrors { field message } } }""", {"id": m["id"], "i": i}), f"marché {h}")
     for l in langues_a_publier():
         if l in publiees:
             continue

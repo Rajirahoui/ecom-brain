@@ -18,9 +18,8 @@ def test_cinq_marches_dont_au_en_aud():
     assert all(m["currencySettings"]["baseCurrency"] == "EUR" for m in e if m["handle"] != "au")
 
 
-def test_au_cree_en_brouillon_les_autres_actifs():
+def test_marches_crees_actifs_hors_brouillon():
     st = {m["handle"]: m["status"] for m in marches.entrees_creation(FRANCE, {"fr"})}
-    assert st.pop("au") == "DRAFT"
     assert set(st.values()) == {"ACTIVE"}
 
 
@@ -61,8 +60,17 @@ def test_presences_web():
                  ("nl", "nl", ()), ("au", "en", ())}
 
 
-def test_langues_a_publier_sans_l_anglais_tant_que_l_australie_est_en_brouillon():
-    assert marches.langues_a_publier() == ["de", "nl"]
+def test_australie_ouverte_le_09_12_anglais_publie():
+    """Raji, 09/12 : AU ouverte à 8 à 15 jours ouvrés."""
+    assert marches.BROUILLON == set()
+    assert marches.langues_a_publier() == ["de", "en", "nl"]
+
+
+def test_acheminement_annonce_par_marche():
+    """Le paiement affiche l'acheminement : 5 à 8 jours ouvrés (page livraison), 7 à 13 vers l'Australie (+ 1 à 2 de préparation)."""
+    assert marches.acheminement("au") == (7, 13)
+    assert all(marches.acheminement(h) == (5, 8) for h in ["fr", "be", "lu", "de", "nl"])
+    assert marches.transit_en_secondes((5, 8)) == (5 * 86400, 8 * 86400)
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

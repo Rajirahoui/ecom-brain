@@ -135,6 +135,15 @@ def test_handle_identique_a_l_original_non_envoye():
     e = enregistrer.entrees(src, {"en": {"Contact": "Contact", "Aide": "Contact"}}, {}, "en")
     assert handles(e) == ["contact-2"], handles(e)
 
+
+def test_anglais_australien_au_delai_australie():
+    """L'anglais ne sert que /en-au : délai de l'Australie (Raji, 09/12), jamais celui de l'Europe."""
+    import json
+    from glossaire import GLOSSAIRE
+    assert GLOSSAIRE["6 à 10 jours ouvrés"]["en"] == "8 to 15 business days"
+    mem = json.loads((Path(__file__).resolve().parents[1] / "i18n" / "memoire" / "en.json").read_text())
+    assert not [k for k, v in mem.items() if "6 to 10" in v]
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0
