@@ -619,17 +619,37 @@ def test_reglages_texte_traduisibles():
     assert fautes == [], fautes
 
 
-def test_articles_francais_hors_des_autres_langues():
-    """Les articles restent en français (lot 2 = articles natifs) : ni cartes sur l'accueil traduit, ni index."""
-    assert "request.locale.iso_code == 'fr'" in (THEME / "sections/cl-guides.liquid").read_text()
+BLOGS_PAR_LANGUE = {"ratgeber": "de", "advies": "nl", "guides": "en"}
+
+
+def test_blog_indexe_seulement_dans_sa_langue():
+    """Lot 2 : un blog par langue ; servi dans une autre langue (racine comprise), il sort de l'index."""
     meta = (THEME / "snippets/cl-meta.liquid").read_text()
-    assert re.search(r"request\.page_type == 'article'.*?request\.locale\.iso_code != 'fr'.*?noindex", meta, re.S), "noindex des articles hors fr"
+    for handle, langue in BLOGS_PAR_LANGUE.items():
+        assert re.search(rf"when '{handle}'.*?assign langue_blog = '{langue}'", meta, re.S), handle
+    assert re.search(r"assign langue_blog = 'fr'", meta)
+    assert re.search(r"request\.page_type == 'article' or request\.page_type == 'blog'.*?"
+                     r"request\.locale\.iso_code != langue_blog.*?noindex", meta, re.S)
+
+
+def test_accueil_montre_le_blog_de_sa_langue():
+    g = (THEME / "sections/cl-guides.liquid").read_text()
+    for handle, langue in BLOGS_PAR_LANGUE.items():
+        assert re.search(rf"when '{langue}'.*?blogs\['{handle}'\]", g, re.S), handle
+    assert "request.locale.iso_code == 'fr'" not in g
+
+
+def test_liens_du_corps_gardent_la_langue():
+    """Un lien /collections/x du corps lu sur /de-lu doit mener à /de-lu ; la carte produit, déjà localisée, n'est pas repréfixée."""
+    a = (THEME / "sections/cl-article.liquid").read_text()
+    assert "assign racine_href = 'href=\"' | append: routes.root_url | append: '/' | replace: '//', '/'" in a
+    assert "article.content | replace: 'href=\"/', racine_href | replace: '[[PRODUIT]]', encart_produit" in a
 
 
 
 def test_liens_internes_gardent_la_langue():
     """09/12 : un chemin en dur renvoie le visiteur de /de-de vers la racine française."""
-    fautes = [f"{f.name}: {m.group(0)}" for f in FICHIERS_I18N() for m in re.finditer(r'href="/(?!/)[^"]*"', f.read_text())]
+    fautes = [f"{f.name}: {m.group(0)}" for f in FICHIERS_I18N() for m in re.finditer(r'href="/(?!/)[^"\']*"', f.read_text())]
     fautes += [f"{n}: chemin sans routes.root_url" for n, motif in [("cl-panneau-recherche.liquid", r'href="{{ routes\.root_url \| append: p\[1\]'),
                                                                      ("cl-tiroir-menu.liquid", r'href="{{ routes\.root_url \| append: lien_aide')]
                if not re.search(motif, (THEME / "snippets" / n).read_text())]

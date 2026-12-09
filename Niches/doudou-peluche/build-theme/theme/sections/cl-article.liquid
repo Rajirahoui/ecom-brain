@@ -7,6 +7,8 @@
 {%- endcomment -%}
 {%- capture encart_produit -%}{%- render 'cl-encart-produit', handle: article.metafields.cal.produit_encart -%}{%- endcapture -%}
 {%- assign coll = collections[article.metafields.cal.collection] -%}
+{%- comment -%} Liens du corps écrits /collections/x : préfixés par la langue servie, avant la carte produit déjà localisée. {%- endcomment -%}
+{%- assign racine_href = 'href="' | append: routes.root_url | append: '/' | replace: '//', '/' -%}
 <div class="cl-progress" aria-hidden="true"><div class="cl-progress-bar"></div></div>
 <div class="wrap" style="padding-top: 20px">{% render 'cl-fil-ariane', courant: article.title, parent_titre: blog.title, parent_url: blog.url %}</div>
 <article style="padding-bottom: 72px">
@@ -20,7 +22,7 @@
   {%- if article.image -%}
     <div class="wrap" style="padding-top: 32px"><div class="card" style="aspect-ratio: 16 / 7">{{ article.image | image_url: width: 1600 | image_tag: class: 'photo', loading: 'eager', fetchpriority: 'high', widths: '600, 1000, 1600', sizes: '100vw', alt: article.image.alt | default: article.title }}</div></div>
   {%- endif -%}
-  <div class="prose cl-texte-seo" style="padding: 0 20px">{{ article.content | replace: '[[PRODUIT]]', encart_produit }}</div>
+  <div class="prose cl-texte-seo" style="padding: 0 20px">{{ article.content | replace: 'href="/', racine_href | replace: '[[PRODUIT]]', encart_produit }}</div>
 
   {%- comment -%} Rendu ici pour rester lisible sans JS ; le script le remonte avant le sommaire. {%- endcomment -%}
   <div class="prose" style="padding: 0 20px">{%- render 'cl-resume-ia' -%}</div>

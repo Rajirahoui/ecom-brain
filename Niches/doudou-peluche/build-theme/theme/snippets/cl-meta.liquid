@@ -39,10 +39,18 @@
 {%- if page.handle == 'guide-7-premiers-jours' -%}
   <meta name="robots" content="noindex, follow">
 {%- endif -%}
-{%- comment -%} Articles en français seulement : hors index dans les autres langues jusqu'aux articles natifs du lot 2. {%- endcomment -%}
-{%- if request.page_type == 'article' or request.page_type == 'blog' -%}{%- if request.locale.iso_code != 'fr' -%}
+{%- comment -%} Un blog par langue (lot 2, 09/12) : servi dans une autre langue, racine comprise, il sort de l'index. {%- endcomment -%}
+{%- if request.page_type == 'article' or request.page_type == 'blog' -%}
+  {%- case blog.handle -%}
+    {%- when 'ratgeber' -%}{%- assign langue_blog = 'de' -%}
+    {%- when 'advies' -%}{%- assign langue_blog = 'nl' -%}
+    {%- when 'guides' -%}{%- assign langue_blog = 'en' -%}
+    {%- else -%}{%- assign langue_blog = 'fr' -%}
+  {%- endcase -%}
+  {%- if request.locale.iso_code != langue_blog -%}
   <meta name="robots" content="noindex, follow">
-{%- endif -%}{%- endif -%}
+  {%- endif -%}
+{%- endif -%}
 <meta property="og:site_name" content="{{ shop.name }}">
 <meta property="og:url" content="{{ canonical_url }}">
 <meta property="og:title" content="{{ titre | escape }}">

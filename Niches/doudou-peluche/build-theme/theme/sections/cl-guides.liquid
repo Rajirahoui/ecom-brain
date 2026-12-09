@@ -1,6 +1,11 @@
-{%- assign blog = blogs[section.settings.blog] | default: blogs['conseils'] -%}
-{%- comment -%} Articles en français seulement : le lot 2 écrit des articles natifs par langue (design du 08/12). {%- endcomment -%}
-{%- if blog.articles.size > 0 and request.locale.iso_code == 'fr' -%}
+{%- comment -%} Un blog par langue (lot 2, 09/12) : l'accueil traduit montre les articles écrits dans sa langue. {%- endcomment -%}
+{%- case request.locale.iso_code -%}
+  {%- when 'de' -%}{%- assign blog = blogs['ratgeber'] -%}
+  {%- when 'nl' -%}{%- assign blog = blogs['advies'] -%}
+  {%- when 'en' -%}{%- assign blog = blogs['guides'] -%}
+  {%- else -%}{%- assign blog = blogs[section.settings.blog] | default: blogs['conseils'] -%}
+{%- endcase -%}
+{%- if blog.articles.size > 0 -%}
   <section class="wrap" style="padding-top: 72px; padding-bottom: 32px">
     <div class="reveal" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 32px">
       <div><p class="kick" style="color: #3D6A8E">{{ section.settings.kick | escape }}</p><h2 class="serif h2" style="font-weight: 600">{{ section.settings.titre | escape }}</h2></div>
