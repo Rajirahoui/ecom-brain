@@ -12,7 +12,7 @@
       <div class="chiprow">
         {%- for puce in puces -%}
           {%- assign p = puce | split: '::' -%}
-          {%- if p[0] != blank and p[1] != blank -%}<a class="chip" href="{{ p[1] }}">{{ p[0] | escape }}</a>{%- endif -%}
+          {%- if p[0] != blank and p[1] != blank -%}<a class="chip" href="{{ routes.root_url | append: p[1] | replace: '//', '/' }}">{{ p[0] | escape }}</a>{%- endif -%}
         {%- endfor -%}
       </div>
     </div>

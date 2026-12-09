@@ -2,7 +2,10 @@
   "sections": {
     "principal": {
       "type": "cl-page-aide",
-      "settings": {},
+      "settings": {
+        "titre": "On vous répond",
+        "sous": "Livraison, retours, paiement : tout est ici. Une autre question ? Écrivez-nous, une vraie personne vous répond."
+      },
       "blocks": {
         "q1": {
           "type": "question",

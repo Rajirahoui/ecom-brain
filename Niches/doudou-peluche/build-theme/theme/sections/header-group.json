@@ -4,12 +4,19 @@
   "sections": {
     "annonce": {
       "type": "cl-annonce",
-      "settings": {}
+      "settings": {
+        "texte_ordinateur": "Livraison offerte · Retours sous 14 jours · Des peluches qui font fondre",
+        "texte_mobile": "Livraison offerte · Retours sous 14 jours"
+      }
     },
     "entete": {
       "type": "cl-entete",
       "settings": {
-        "menu": "menu-v2"
+        "menu": "menu-v2",
+        "puce_1": "Doudou lapin::/collections/doudou-lapin",
+        "puce_2": "Ours en peluche::/collections/ours-en-peluche",
+        "puce_3": "Cadeau de naissance::/collections/cadeau-naissance",
+        "puce_4": "Coffret naissance::/collections/coffret-naissance"
       },
       "blocks": {
         "coffret": {

@@ -39,6 +39,10 @@
 {%- if page.handle == 'guide-7-premiers-jours' -%}
   <meta name="robots" content="noindex, follow">
 {%- endif -%}
+{%- comment -%} Articles en français seulement : hors index dans les autres langues jusqu'aux articles natifs du lot 2. {%- endcomment -%}
+{%- if request.page_type == 'article' or request.page_type == 'blog' -%}{%- if request.locale.iso_code != 'fr' -%}
+  <meta name="robots" content="noindex, follow">
+{%- endif -%}{%- endif -%}
 <meta property="og:site_name" content="{{ shop.name }}">
 <meta property="og:url" content="{{ canonical_url }}">
 <meta property="og:title" content="{{ titre | escape }}">

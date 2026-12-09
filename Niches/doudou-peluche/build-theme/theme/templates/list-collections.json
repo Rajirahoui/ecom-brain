@@ -1,4 +1,13 @@
 {
-  "sections": { "liste": { "type": "cl-liste-collections", "settings": {} } },
-  "order": ["liste"]
+  "sections": {
+    "liste": {
+      "type": "cl-liste-collections",
+      "settings": {
+        "titre": "Toutes nos collections"
+      }
+    }
+  },
+  "order": [
+    "liste"
+  ]
 }

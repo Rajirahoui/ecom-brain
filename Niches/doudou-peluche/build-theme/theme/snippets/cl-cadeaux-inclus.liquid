@@ -27,7 +27,7 @@
     <p style="margin: 0; text-align: center; font-size: 12.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase">{{ 'cl.cadeaux_inclus.inclus_avec_votre_peluche' | t }}</p>
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px">
 
-      <a href="/pages/guide-7-premiers-jours" style="{{ tuile }}; text-decoration: none; color: inherit">
+      <a href="{{ routes.root_url | append: '/pages/guide-7-premiers-jours' | replace: '//', '/' }}" style="{{ tuile }}; text-decoration: none; color: inherit">
         <span style="{{ vignette }}">
           <span style="{{ pastille }}">{{ 'cl.cadeaux_inclus.offert' | t }}</span>
           <img src="{{ 'guide-couverture.png' | asset_url }}" alt="{{ 'cl.cadeaux_inclus.couverture_du_guide_les_7' | t }}" width="86" height="130" loading="lazy" decoding="async" style="width: 86%; height: auto; display: block; border-radius: 4px; border: 1px solid #E3DDD2; box-shadow: 0 3px 10px rgba(39, 52, 68, .22)">

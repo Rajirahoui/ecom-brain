@@ -2,7 +2,10 @@
   "sections": {
     "principal": {
       "type": "cl-404",
-      "settings": {}
+      "settings": {
+        "titre": "Cette page s'est envolée",
+        "texte": "Elle n'existe plus, ou l'adresse a changé. Les doudous, eux, sont toujours là."
+      }
     }
   },
   "order": [

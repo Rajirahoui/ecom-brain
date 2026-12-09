@@ -80,7 +80,7 @@
     <form id="{{ formulaire }}" method="post" action="{{ routes.cart_add_url }}" data-cl-ajout style="display: flex; flex-direction: column">
       <input type="hidden" name="id" value="{{ v.id }}" data-cl="variante-id">
       <input type="hidden" name="quantity" value="1">
-      <button type="submit" class="btn" data-cl="ajouter" disabled data-texte-pret="Ajouter au panier" data-texte-vide="Écrivez son prénom pour continuer" style="background: #3D6A8E; color: #ffffff">{{ 'cl.produit_perso.ecrivez_son_prenom_pour_continuer' | t }}</button>
+      <button type="submit" class="btn" data-cl="ajouter" disabled data-texte-pret="{{ 'cl.produit.ajouter_au_panier' | t }}" data-texte-vide="{{ 'cl.produit_perso.ecrivez_son_prenom_pour_continuer' | t }}" style="background: #3D6A8E; color: #ffffff">{{ 'cl.produit_perso.ecrivez_son_prenom_pour_continuer' | t }}</button>
     </form>
 
     <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700">

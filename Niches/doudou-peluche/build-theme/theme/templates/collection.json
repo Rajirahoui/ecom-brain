@@ -7,7 +7,9 @@
         "coffret_image": "shopify://shop_images/cal-trio-naissance.png",
         "coffret_titre": "Le trio naissance, à offrir",
         "coffret_texte": "Une peluche kawaii au choix, un doudou plat lapin et un lange, tous deux imprimés d'ours. Livré en trois colis, sans boîte cadeau.",
-        "coffret_bouton": "Voir le trio naissance"
+        "coffret_bouton": "Voir le trio naissance",
+        "idees_collection": "cadeau-naissance",
+        "idees_titre": "Nos idées de cadeau de naissance"
       },
       "blocks": {
         "idee-coffret": {

@@ -5,7 +5,9 @@
     "pied": {
       "type": "cl-pied",
       "settings": {
-        "menu": "footer"
+        "menu": "footer",
+        "accroche": "Des peluches toutes douces, pour les câlins qui comptent.",
+        "mentions": "Prix TTC. Livraison offerte. Retours 14 jours."
       }
     }
   },

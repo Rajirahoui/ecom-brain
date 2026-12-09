@@ -4,7 +4,16 @@
       "type": "cl-page-securite",
       "settings": {
         "lien_contact": "/pages/aide#contact",
-        "image": "shopify://shop_images/cal-chambre.jpg"
+        "image": "shopify://shop_images/cal-chambre.jpg",
+        "kick": "Notre engagement",
+        "titre": "Chaque doudou porte sa preuve",
+        "sous": "Avant d'être en ligne, chaque doudou doit avoir ses papiers. Vous les retrouvez sur sa fiche.",
+        "regle_titre": "Pas de certificat, pas de mise en ligne",
+        "regle_texte": "Un doudou entre chez Calinuage seulement si son fabricant nous a transmis un rapport de test lisible : nom du laboratoire, numéro et date. Une promesse ne suffit pas.",
+        "regles": "Un rapport de test par modèle, pas un certificat général\nTesté pour tous les âges, dès la naissance\nLa matière et l'entretien donnés par le fabricant, mot pour mot",
+        "sommeil_titre": "Dès la naissance, et l'avis de votre pédiatre",
+        "sommeil_texte": "Une peluche se fait pour tous les âges : nous refusons tout doudou marqué « 3 ans et plus » ou « dès 10 mois ». Pour le coucher des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre.",
+        "conseils": "Gardez son étiquette cousue : elle porte la référence du fabricant\nLavez-le selon la consigne du fabricant\nContrôlez les coutures de temps en temps"
       },
       "blocks": {
         "norme-1": {

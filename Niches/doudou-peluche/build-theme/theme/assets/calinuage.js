@@ -141,8 +141,8 @@
     Cl.toutes('[data-cl="ajouter"]', fiche.parentNode).forEach(function (b) {
       b.disabled = !(dispo && prenomOk);
       if (!dispo) b.textContent = CL_T.epuise;
-      else if (champ) b.textContent = prenomOk ? (b.dataset.textePret || 'Ajouter au panier') : (b.dataset.texteVide || 'Ajouter au panier');
-      else b.textContent = 'Ajouter au panier';
+      else if (champ) b.textContent = prenomOk ? (b.dataset.textePret || CL_T.ajouter) : (b.dataset.texteVide || CL_T.ajouter);
+      else b.textContent = CL_T.ajouter;
     });
   };
 

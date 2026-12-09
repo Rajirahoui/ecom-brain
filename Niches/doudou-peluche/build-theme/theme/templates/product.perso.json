@@ -4,7 +4,9 @@
       "type": "cl-produit-perso",
       "settings": {
         "lettres_max": 12,
-        "collection_perso": "doudou-personnalise"
+        "collection_perso": "doudou-personnalise",
+        "accroche": "Un doudou plat tout doux, brodé au prénom de bébé. Le cadeau qui n'appartient qu'à lui.",
+        "texte_apercu": "Son prénom"
       }
     }
   },

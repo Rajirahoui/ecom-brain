@@ -47,7 +47,7 @@
         {%- unless deja contains cle -%}<li><a class="mlink" href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endunless -%}
       {%- endif -%}
     {%- endfor -%}
-    {%- if lien_aide != blank -%}<li><a class="mlink" href="{{ lien_aide }}">{{ 'cl.tiroir_menu.aide_et_contact' | t }}</a></li>{%- endif -%}
+    {%- if lien_aide != blank -%}<li><a class="mlink" href="{{ routes.root_url | append: lien_aide | replace: '//', '/' }}">{{ 'cl.tiroir_menu.aide_et_contact' | t }}</a></li>{%- endif -%}
   </ul>
   {{ carte }}
   {% render 'cl-pays-devise', id: 'pays-tiroir' %}

@@ -438,7 +438,7 @@ def textes_en_dur():
                 t = _lisible(morceau)
                 if t:
                     out.append(f"{f.relative_to(THEME)}: {t[:60]}")
-        for m in re.finditer(r'\b(aria-label|placeholder|alt|title|data-label)="([^"]*)"', html):
+        for m in re.finditer(r'\b(aria-label|placeholder|alt|title|data-label|data-texte[\w-]*)="([^"]*)"', html):
             t = _lisible(m.group(2))
             if t:
                 out.append(f"{f.relative_to(THEME)} @{m.group(1)}: {t[:60]}")
@@ -456,8 +456,10 @@ def textes_en_dur():
                 if (re.search(r"[A-Za-zÀ-ÿ]{2,}", t) and re.search(r"[A-Za-zÀ-ÿ][\s,|][A-Za-zÀ-ÿ]|[À-ÿ]|\s$", t)
                         and "%" not in t and t not in TOLERES_LIQUID and not re.fullmatch(r"[a-z0-9_:\-]+", t)):
                     out.append(f"{f.relative_to(THEME)} liquid: {t[:60]}")
-    js = THEME / "assets/calinuage.js"
-    for m in re.finditer(r"(['\"])((?:(?!\1).)*[À-ÿ€](?:(?!\1).)*)\1", _js_sans_commentaires(js.read_text())):
+    js = _js_sans_commentaires((THEME / "assets/calinuage.js").read_text())
+    for m in re.finditer(r"(['\"])((?:(?!\1).)*[À-ÿ€](?:(?!\1).)*)\1", js):
+        out.append(f"assets/calinuage.js: {m.group(2)[:60]}")
+    for m in re.finditer(r"(['\"])([A-ZÀ-Ý][a-zà-ÿ]+(?: [a-zà-ÿ'’]+)+)\1", js):  # 09/12 : « Ajouter au panier » sans accent
         out.append(f"assets/calinuage.js: {m.group(2)[:60]}")
     return out
 
@@ -588,6 +590,50 @@ def test_aucun_defaut_ni_deux_points_a_la_francaise():
                    and re.search(r"[A-ZÀ-ÿ ]", m.group(1))]  # un code en minuscules ('fiche') n'est pas du texte
         fautes += [f"{f.name}: espace avant deux-points" for m in re.finditer(r"(}}|%}) : <", s)]
     assert fautes == [], fautes
+
+
+_TEXTES = {"text", "textarea", "richtext", "inline_richtext"}
+
+
+def _schema(type_section):
+    m = re.search(r"{%-?\s*schema\s*-?%}(.*?){%-?\s*endschema", (THEME / f"sections/{type_section}.liquid").read_text(), re.S)
+    return json.loads(m.group(1))
+
+
+def test_reglages_texte_traduisibles():
+    """09/12 : un défaut de schéma n'est pas traduisible ; une instance qui s'y fie reste en français sur /de-de."""
+    fautes = []
+    for f in [*THEME.glob("templates/*.json"), *THEME.glob("sections/*-group.json")]:
+        for nom, inst in json.loads(f.read_text()).get("sections", {}).items():
+            if not inst["type"].startswith("cl-"):
+                continue
+            sch = _schema(inst["type"])
+            reglages = [(r, inst.get("settings", {})) for r in sch.get("settings", [])]
+            for b in inst.get("blocks", {}).values():
+                bs = next((x for x in sch.get("blocks", []) if x.get("type") == b["type"]), {})
+                reglages += [(r, b.get("settings", {})) for r in bs.get("settings", [])]
+            fautes += [f"{f.name} {nom}.{r['id']}" for r, valeurs in reglages
+                       if r.get("type") in _TEXTES and "default" in r and r["id"] not in valeurs
+                       and not str(r["default"]).startswith("/")]  # un chemin n'est pas du texte
+    assert fautes == [], fautes
+
+
+def test_articles_francais_hors_des_autres_langues():
+    """Les articles restent en français (lot 2 = articles natifs) : ni cartes sur l'accueil traduit, ni index."""
+    assert "request.locale.iso_code == 'fr'" in (THEME / "sections/cl-guides.liquid").read_text()
+    meta = (THEME / "snippets/cl-meta.liquid").read_text()
+    assert re.search(r"request\.page_type == 'article'.*?request\.locale\.iso_code != 'fr'.*?noindex", meta, re.S), "noindex des articles hors fr"
+
+
+
+def test_liens_internes_gardent_la_langue():
+    """09/12 : un chemin en dur renvoie le visiteur de /de-de vers la racine française."""
+    fautes = [f"{f.name}: {m.group(0)}" for f in FICHIERS_I18N() for m in re.finditer(r'href="/(?!/)[^"]*"', f.read_text())]
+    fautes += [f"{n}: chemin sans routes.root_url" for n, motif in [("cl-panneau-recherche.liquid", r'href="{{ routes\.root_url \| append: p\[1\]'),
+                                                                     ("cl-tiroir-menu.liquid", r'href="{{ routes\.root_url \| append: lien_aide')]
+               if not re.search(motif, (THEME / "snippets" / n).read_text())]
+    assert fautes == [], fautes
+
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

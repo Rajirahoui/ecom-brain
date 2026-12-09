@@ -31,22 +31,22 @@
     <div class="cl-ps-bloc">
       <h2 class="serif" style="font-size: 22px; font-weight: 600; margin: 0 0 8px">{{ 'cl.plan_du_site.aide_et_commande' | t }}</h2>
       <ul>
-        <li><a href="/pages/aide">{{ 'cl.plan_du_site.questions_frequentes' | t }}</a></li>
-        <li><a href="/pages/livraison">{{ 'cl.plan_du_site.livraison' | t }}</a></li>
-        <li><a href="/pages/retours">{{ 'cl.plan_du_site.retours_et_remboursements' | t }}</a></li>
-        <li><a href="/pages/suivi-de-commande">{{ 'cl.plan_du_site.suivi_de_commande' | t }}</a></li>
-        <li><a href="/pages/aide#contact">{{ 'cl.plan_du_site.contact' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/aide' | replace: '//', '/' }}">{{ 'cl.plan_du_site.questions_frequentes' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/livraison' | replace: '//', '/' }}">{{ 'cl.plan_du_site.livraison' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/retours' | replace: '//', '/' }}">{{ 'cl.plan_du_site.retours_et_remboursements' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/suivi-de-commande' | replace: '//', '/' }}">{{ 'cl.plan_du_site.suivi_de_commande' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/aide#contact' | replace: '//', '/' }}">{{ 'cl.plan_du_site.contact' | t }}</a></li>
       </ul>
     </div>
 
     <div class="cl-ps-bloc">
       <h2 class="serif" style="font-size: 22px; font-weight: 600; margin: 0 0 8px">{{ 'cl.plan_du_site.informations' | t }}</h2>
       <ul>
-        <li><a href="/pages/a-propos">{{ 'cl.plan_du_site.a_propos' | t }}</a></li>
-        <li><a href="/pages/mentions-legales">{{ 'cl.plan_du_site.mentions_legales' | t }}</a></li>
-        <li><a href="/pages/cgv">{{ 'cl.plan_du_site.conditions_generales_de_vente' | t }}</a></li>
-        <li><a href="/pages/cgu">{{ 'cl.plan_du_site.conditions_generales_d_utilisation' | t }}</a></li>
-        <li><a href="/pages/confidentialite">{{ 'cl.plan_du_site.politique_de_confidentialite' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/a-propos' | replace: '//', '/' }}">{{ 'cl.plan_du_site.a_propos' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/mentions-legales' | replace: '//', '/' }}">{{ 'cl.plan_du_site.mentions_legales' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/cgv' | replace: '//', '/' }}">{{ 'cl.plan_du_site.conditions_generales_de_vente' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/cgu' | replace: '//', '/' }}">{{ 'cl.plan_du_site.conditions_generales_d_utilisation' | t }}</a></li>
+        <li><a href="{{ routes.root_url | append: '/pages/confidentialite' | replace: '//', '/' }}">{{ 'cl.plan_du_site.politique_de_confidentialite' | t }}</a></li>
       </ul>
     </div>
   </div>

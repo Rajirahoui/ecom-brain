@@ -2,7 +2,11 @@
   "sections": {
     "principal": {
       "type": "cl-blog",
-      "settings": {}
+      "settings": {
+        "kick": "Conseils de parents",
+        "titre": "Nos conseils tout doux",
+        "sous": "Bien choisir, endormir, laver, offrir : des réponses simples, écrites pour les parents."
+      }
     }
   },
   "order": [

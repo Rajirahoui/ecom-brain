@@ -13,7 +13,7 @@
     {% render 'cl-meta' %}
     {{ 'calinuage.css' | asset_url | stylesheet_tag }}
     {{ content_for_header }}
-    <script>window.CL_T = { epuise: {{ 'cl.js.epuise' | t | json }}, ajout_echec: {{ 'cl.js.ajout_echec' | t | json }}, panier_muet: {{ 'cl.js.panier_muet' | t | json }}, quantite_echec: {{ 'cl.js.quantite_echec' | t | json }}, lien_copie: {{ 'cl.js.lien_copie' | t | json }} };</script>
+    <script>window.CL_T = { epuise: {{ 'cl.js.epuise' | t | json }}, ajout_echec: {{ 'cl.js.ajout_echec' | t | json }}, panier_muet: {{ 'cl.js.panier_muet' | t | json }}, quantite_echec: {{ 'cl.js.quantite_echec' | t | json }}, lien_copie: {{ 'cl.js.lien_copie' | t | json }}, ajouter: {{ 'cl.produit.ajouter_au_panier' | t | json }} };</script>
 </head>
   <body class="cn{% if template.name == 'product' or template.name == 'cart' %} has-sticky{% endif %}">
     <a class="visually-hidden" href="#contenu">{{ 'cl.theme.aller_au_contenu' | t }}</a>
