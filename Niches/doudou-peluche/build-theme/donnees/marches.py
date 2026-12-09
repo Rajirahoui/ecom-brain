@@ -70,6 +70,60 @@ def entrees_creation(france, existants):
             for m in MARCHES if m["handle"] not in existants]
 
 
+def presences():
+    """Un sous-dossier par marché : /<langue>-<suffixe> ; la 1re langue du marché par défaut, les autres en bascule."""
+    return [{"handle": m["handle"], "suffixe": m["suffixe"], "langue_defaut": m["langues"][0], "autres": m["langues"][1:]}
+            for m in MARCHES]
+
+
+def langues_a_publier():
+    """Langues des marchés ouverts : l'anglais attend que l'Australie sorte du brouillon."""
+    return sorted({l for p in presences() if p["handle"] not in BROUILLON for l in [p["langue_defaut"], *p["autres"]]} - {"fr"})
+
+
+Q_WEB = """{ markets(first: 20) { nodes { id handle webPresences(first: 5) { nodes { id subfolderSuffix } } } }
+  shopLocales { locale published } }"""
+
+
+def _ok(r, nom):
+    p = next(iter((r.get("data") or {}).values()), None) or {}
+    if r.get("errors") or p.get("userErrors"):
+        sys.exit(f"Échec {nom} : {r.get('errors') or p.get('userErrors')}")
+    return p
+
+
+def main_web(ecrire):
+    """Publie les langues, crée les sous-dossiers et les rattache aux marchés ouverts. Relançable."""
+    env = charger_env("~/.shopify-calinuage.env")
+    verifier_boutique(env, BOUTIQUE)
+    etat = graphql(env, Q_WEB)["data"]
+    publiees = {l["locale"] for l in etat["shopLocales"] if l["published"]}
+    marches = {m["handle"]: m for m in etat["markets"]["nodes"]}
+    for l in langues_a_publier():
+        if l in publiees:
+            continue
+        print(("publie" if ecrire else "simulation : publier"), l)
+        if ecrire:
+            _ok(graphql(env, """mutation($l: String!) { shopLocaleUpdate(locale: $l, shopLocale: {published: true}) {
+              shopLocale { locale published } userErrors { field message } } }""", {"l": l}), f"publication {l}")
+    for p in presences():
+        if p["handle"] in BROUILLON:
+            print("brouillon, sous-dossier différé :", p["handle"])
+            continue
+        m = marches[p["handle"]]
+        if any(w["subfolderSuffix"] == p["suffixe"] for w in m["webPresences"]["nodes"]):
+            continue
+        print(("crée" if ecrire else "simulation : créer"), f"/{p['langue_defaut']}-{p['suffixe']}", p["autres"])
+        if not ecrire:
+            continue
+        w = _ok(graphql(env, """mutation($i: WebPresenceCreateInput!) { webPresenceCreate(input: $i) {
+          webPresence { id } userErrors { field message } } }""", {"i": {"defaultLocale": p["langue_defaut"],
+          "alternateLocales": p["autres"], "subfolderSuffix": p["suffixe"]}}), f"présence {p['handle']}")
+        _ok(graphql(env, """mutation($id: ID!, $i: MarketUpdateInput!) { marketUpdate(id: $id, input: $i) {
+          market { id } userErrors { field message } } }""", {"id": m["id"], "i": {"webPresencesToAdd": [w["webPresence"]["id"]]}}),
+            f"rattachement {p['handle']}")
+
+
 def main(ecrire):
     env = charger_env("~/.shopify-calinuage.env")
     verifier_boutique(env, BOUTIQUE)
@@ -93,4 +147,4 @@ def main(ecrire):
 
 
 if __name__ == "__main__":
-    main("--ecrire" in sys.argv)
+    (main_web if "--web" in sys.argv else main)("--ecrire" in sys.argv)

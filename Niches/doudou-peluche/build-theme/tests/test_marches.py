@@ -54,6 +54,16 @@ def test_relance_ne_recree_rien():
     assert marches.entrees_creation(FRANCE, TOUS) == []
 
 
+
+def test_presences_web():
+    p = {(x["suffixe"], x["langue_defaut"], tuple(x["autres"])) for x in marches.presences()}
+    assert p == {("be", "fr", ("nl",)), ("lu", "fr", ("de",)), ("de", "de", ()),
+                 ("nl", "nl", ()), ("au", "en", ())}
+
+
+def test_langues_a_publier_sans_l_anglais_tant_que_l_australie_est_en_brouillon():
+    assert marches.langues_a_publier() == ["de", "nl"]
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

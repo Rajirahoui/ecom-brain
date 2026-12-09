@@ -39572,9 +39572,58 @@
   "handle": "13887887081803"
  },
  {
+  "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=210815746379",
+  "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
+  "contenu": [
+   {
+    "key": "section.404.json.principal.titre:r9isigyiymr6",
+    "value": "Cette page s'est envolée",
+    "digest": "fc88e95385bbd0eda5526e7fa444de644d40639964bb3197c15c5404ece6877e"
+   },
+   {
+    "key": "section.404.json.principal.texte:r9isigr01dys",
+    "value": "Elle n'existe plus, ou l'adresse a changé. Les doudous, eux, sont toujours là.",
+    "digest": "fdeeec89bd746ee03122a962ee9215dca3f6f9482558ebbf13d75329d875d8d1"
+   }
+  ],
+  "handle": "404?theme_id=210815746379"
+ },
+ {
+  "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/blog?theme_id=210815746379",
+  "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
+  "contenu": [
+   {
+    "key": "section.blog.json.principal.kick:27rk0vug7aufk",
+    "value": "Conseils de parents",
+    "digest": "4b27f880b5279fe468e4118022fd0d15bb48dfb572b4c111794e566d0a3deaa4"
+   },
+   {
+    "key": "section.blog.json.principal.titre:31kcanww933vo",
+    "value": "Nos conseils tout doux",
+    "digest": "6348bb2336678357de6d7001b8056e7c5da49c5de04104f812c6a1de0c8f581d"
+   },
+   {
+    "key": "section.blog.json.principal.sous:27rk0vulhwda8",
+    "value": "Bien choisir, endormir, laver, offrir : des réponses simples, écrites pour les parents.",
+    "digest": "377347c8346f8455d55b4a6c34684c564748a4e0cfe32de1d2bc85ff086bd8e3"
+   }
+  ],
+  "handle": "blog?theme_id=210815746379"
+ },
+ {
   "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/collection?theme_id=210815746379",
   "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
   "contenu": [
+   {
+    "key": "section.collection.json.principal.idees_collection:2sfazdm75lv3x",
+    "value": "cadeau-naissance",
+    "digest": "019288138b47917a2367282282707f9cbc01333b6fe0ff777468b77c0dfd166e"
+   },
+   {
+    "key": "section.collection.json.principal.idees_titre:23ykq6vp49x79",
+    "value": "Nos idées de cadeau de naissance",
+    "digest": "ffe90dfc560da3691eb1860f3e0cf87ccdd01ffea5b7d1e00aedff80895f06f1"
+   },
    {
     "key": "section.collection.json.principal.coffret_titre:1v13pp8fry4h0",
     "value": "Le trio naissance, à offrir",
@@ -40006,9 +40055,31 @@
   "handle": "index?theme_id=210815746379"
  },
  {
+  "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/list-collections?theme_id=210815746379",
+  "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
+  "contenu": [
+   {
+    "key": "section.list-collections.json.liste.titre:1l44f3h22ajel",
+    "value": "Toutes nos collections",
+    "digest": "960f26b3bcccb98dedfb924f5de4cdc1b3b349bc109bd1f758b24b060e86a90d"
+   }
+  ],
+  "handle": "list-collections?theme_id=210815746379"
+ },
+ {
   "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/page.aide?theme_id=210815746379",
   "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
   "contenu": [
+   {
+    "key": "section.page.aide.json.principal.titre:11fo3yt39phxy",
+    "value": "On vous répond",
+    "digest": "bbf946de9811d456333de2b09a3f02f3695b5aadb87621d832ee1cc9a2e668a0"
+   },
+   {
+    "key": "section.page.aide.json.principal.sous:3osg39opz92pe",
+    "value": "Livraison, retours, paiement : tout est ici. Une autre question ? Écrivez-nous, une vraie personne vous répond.",
+    "digest": "97c637dee54e706a86e631a25f525c0705a6b787a73daf0d21d1c98cec8a08ae"
+   },
    {
     "key": "section.page.aide.json.principal.q1.question:2patakputxbrx",
     "value": "La livraison est-elle payante ?",
@@ -40097,6 +40168,51 @@
   "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
   "contenu": [
    {
+    "key": "section.page.securite.json.principal.kick:44q0cih358w1",
+    "value": "Notre engagement",
+    "digest": "a4a3de2e61f984c28dcee254f02e786248af09074ae16e1ab5cc54e0130688c5"
+   },
+   {
+    "key": "section.page.securite.json.principal.titre:3sbubgeits591",
+    "value": "Chaque doudou porte sa preuve",
+    "digest": "9f453a1bcd30d93b017b9eb280c693a06c16479f6dc8afb53427529f87a70822"
+   },
+   {
+    "key": "section.page.securite.json.principal.sous:44q0ci1u41ld",
+    "value": "Avant d'être en ligne, chaque doudou doit avoir ses papiers. Vous les retrouvez sur sa fiche.",
+    "digest": "cc04122dac46993cc78c66037060d910019c07937205febcbc8cba83b2662b1b"
+   },
+   {
+    "key": "section.page.securite.json.principal.regle_titre:wi7blvht96pf",
+    "value": "Pas de certificat, pas de mise en ligne",
+    "digest": "fa9c980210f637a7d6c37034ffdf6e25afef643626878bd92cffa5cc594beddf"
+   },
+   {
+    "key": "section.page.securite.json.principal.regle_texte:wi7blvaabxx1",
+    "value": "Un doudou entre chez Calinuage seulement si son fabricant nous a transmis un rapport de test lisible : nom du laboratoire, numéro et date. Une promesse ne suffit pas.",
+    "digest": "dfdc453d504d3cad5b90cfa146adf86ed61129a6073a4c7d553b23fd0ceff76e"
+   },
+   {
+    "key": "section.page.securite.json.principal.regles:e2bl8jt09udd",
+    "value": "Un rapport de test par modèle, pas un certificat général\nTesté pour tous les âges, dès la naissance\nLa matière et l'entretien donnés par le fabricant, mot pour mot",
+    "digest": "fa9ba5b78a74f96412f3fae04f8622845d20b673a6e61bb6b8e1e8abe1ec131e"
+   },
+   {
+    "key": "section.page.securite.json.principal.sommeil_titre:1vl7xwxqzth2u",
+    "value": "Dès la naissance, et l'avis de votre pédiatre",
+    "digest": "938aca856495030f36e68d7c7c7a27dce64cfa23b708e2808f4b7453bf46a1ac"
+   },
+   {
+    "key": "section.page.securite.json.principal.sommeil_texte:1vl7xwxohhjw0",
+    "value": "Une peluche se fait pour tous les âges : nous refusons tout doudou marqué « 3 ans et plus » ou « dès 10 mois ». Pour le coucher des tout-petits, suivez les recommandations officielles et les conseils de votre pédiatre.",
+    "digest": "529b715f6fb7575027a309adadc346fad84fb31e30778c07253c297bf51fc6fd"
+   },
+   {
+    "key": "section.page.securite.json.principal.conseils:13xb977bg7pxl",
+    "value": "Gardez son étiquette cousue : elle porte la référence du fabricant\nLavez-le selon la consigne du fabricant\nContrôlez les coutures de temps en temps",
+    "digest": "2ef0228502e2a889f9e603e329d9bda29e87bc270e1ac3273e7ace82254b6985"
+   },
+   {
     "key": "section.page.securite.json.principal.norme-1.code:30uubxp76w2wq",
     "value": "CE",
     "digest": "d68956cd067ac773650ef6f94387fd88662528204b65eae20165055281041e0b"
@@ -40180,6 +40296,23 @@
   "handle": "page.securite?theme_id=210815746379"
  },
  {
+  "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/password?theme_id=210815746379",
+  "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
+  "contenu": [
+   {
+    "key": "section.password.json.attente.titre:1shikn7df97ec",
+    "value": "Calinuage ouvre bientôt.",
+    "digest": "44763b5d493daf4cd7a698d6b7450eba1ea78c6ea4baa7be8074448704935079"
+   },
+   {
+    "key": "section.password.json.attente.texte:1shikn7awu7hu",
+    "value": "Des peluches si douces qu'on ne peut plus les lâcher. Laissez votre e-mail : nous vous écrivons le jour de l'ouverture.",
+    "digest": "f2d74c2330e35b313dda36c8e69af5280b05370e79496a14236975836e6b03e4"
+   }
+  ],
+  "handle": "password?theme_id=210815746379"
+ },
+ {
   "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=210815746379",
   "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
   "contenu": [
@@ -40227,9 +40360,73 @@
   "handle": "product?theme_id=210815746379"
  },
  {
+  "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/product.perso?theme_id=210815746379",
+  "type": "ONLINE_STORE_THEME_JSON_TEMPLATE",
+  "contenu": [
+   {
+    "key": "section.product.perso.json.principal.accroche:2gcab7km63j80",
+    "value": "Un doudou plat tout doux, brodé au prénom de bébé. Le cadeau qui n'appartient qu'à lui.",
+    "digest": "b2b6cc9fe6fb4e94cd70941fe0fe21b41a45b5a285d8691956c1c2c2bef3bdd8"
+   },
+   {
+    "key": "section.product.perso.json.principal.texte_apercu:1hgb4n56x7bit",
+    "value": "Son prénom",
+    "digest": "3ed066abdfe552c0ff5e32d818223aa1f3c0a18c4036f68e595e7473bd2993d1"
+   }
+  ],
+  "handle": "product.perso?theme_id=210815746379"
+ },
+ {
+  "resourceId": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=210815746379",
+  "type": "ONLINE_STORE_THEME_SECTION_GROUP",
+  "contenu": [
+   {
+    "key": "section.sections/footer-group.json.pied.accroche:1a7ltd89nj5ru",
+    "value": "Des peluches toutes douces, pour les câlins qui comptent.",
+    "digest": "2a0bd2c40e4bf576bf4edf0774ea7c66f197a2d09636b70ec26259c03631c660"
+   },
+   {
+    "key": "section.sections/footer-group.json.pied.mentions:1a7nnz77o69dt",
+    "value": "Prix TTC. Livraison offerte. Retours 14 jours.",
+    "digest": "3e272d5c9207df8ddee9a2d334dbaa03c65e2f9db264bef6bdf23d39abe409cc"
+   }
+  ],
+  "handle": "footer-group?theme_id=210815746379"
+ },
+ {
   "resourceId": "gid://shopify/OnlineStoreThemeSectionGroup/header-group?theme_id=210815746379",
   "type": "ONLINE_STORE_THEME_SECTION_GROUP",
   "contenu": [
+   {
+    "key": "section.sections/header-group.json.annonce.texte_ordinateur:mwghde978siq",
+    "value": "Livraison offerte · Retours sous 14 jours · Des peluches qui font fondre",
+    "digest": "6a64db8a723ab8b6bef2b677c8725376ab91dec99da6f13aff5f338253722591"
+   },
+   {
+    "key": "section.sections/header-group.json.annonce.texte_mobile:86lhp8kw3y2z",
+    "value": "Livraison offerte · Retours sous 14 jours",
+    "digest": "d5783b8ff08eeaf3250c396ae34b93eabac698beed07cbafc612d357e910e082"
+   },
+   {
+    "key": "section.sections/header-group.json.entete.puce_1:29gr42tbsoa7g",
+    "value": "Doudou lapin::/collections/doudou-lapin",
+    "digest": "6ef1b878b14068bbc4518f8824b937c32ff0cf316b84f464c0f8aee10a1cb3f3"
+   },
+   {
+    "key": "section.sections/header-group.json.entete.puce_2:29gr42tbso65r",
+    "value": "Ours en peluche::/collections/ours-en-peluche",
+    "digest": "7c7bed0d6f6c41bda0f6c1710adc73ba5166ef8d900a6956a36b96553d4ba6f0"
+   },
+   {
+    "key": "section.sections/header-group.json.entete.puce_3:29gr42tbso8mm",
+    "value": "Cadeau de naissance::/collections/cadeau-naissance",
+    "digest": "871bfd9ba4a48a8f56074e6fc70b35ce3db3b67e38b2e6c014b07b8e72f9df34"
+   },
+   {
+    "key": "section.sections/header-group.json.entete.puce_4:29gr42tbsob3d",
+    "value": "Coffret naissance::/collections/coffret-naissance",
+    "digest": "d92437c11f849c5656852a8e00ebaa5725c730a7622031890a1201867c67a7ce"
+   },
    {
     "key": "section.sections/header-group.json.entete.coffret.titre:2caoc14xkvhij",
     "value": "Le trio naissance, à offrir",
