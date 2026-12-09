@@ -407,6 +407,10 @@
       "panier_muet": "The cart isn’t responding. Please try again in a moment.",
       "quantite_echec": "The quantity couldn’t be changed.",
       "lien_copie": "Link copied"
+    },
+    "pays": {
+      "titre": "Country & currency",
+      "langue": "Language"
     }
   }
 }

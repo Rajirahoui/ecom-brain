@@ -565,6 +565,18 @@ def test_prix_ecrits_comme_dans_chaque_langue():
         assert "| money }}" not in s and "'cl.theme.prix' | t" in s, f
     assert aplatir(_locale("fr.default.json"))["cl.theme.prix"] == "{{ p1 }} {{ p2 }}"
 
+
+def test_selecteur_dans_tiroir_et_pied():
+    for f in ("snippets/cl-tiroir-menu.liquid", "sections/cl-pied.liquid"):
+        assert "render 'cl-pays-devise'" in (THEME / f).read_text(), f
+
+
+def test_selecteur_formulaire_localization():
+    s = (THEME / "snippets/cl-pays-devise.liquid").read_text()
+    assert "form 'localization'" in s and "localization.available_countries" in s
+    assert "localization.available_languages" in s   # bascule de langue si le pays en a deux
+    assert 'type="submit" name="country_code"' in s, "sans JS : un bouton natif par pays"
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     echecs = 0

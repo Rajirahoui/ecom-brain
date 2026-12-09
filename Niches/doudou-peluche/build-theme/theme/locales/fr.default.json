@@ -407,6 +407,10 @@
       "panier_muet": "Le panier ne répond pas. Réessayez dans un instant.",
       "quantite_echec": "La quantité n’a pas pu être modifiée.",
       "lien_copie": "Lien copié"
+    },
+    "pays": {
+      "titre": "Pays & devise",
+      "langue": "Langue"
     }
   }
 }

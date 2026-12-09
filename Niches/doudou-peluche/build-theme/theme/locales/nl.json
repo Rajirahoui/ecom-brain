@@ -407,6 +407,10 @@
       "panier_muet": "De winkelwagen reageert niet. Probeer het zo opnieuw.",
       "quantite_echec": "Het aantal kon niet worden aangepast.",
       "lien_copie": "Link gekopieerd"
+    },
+    "pays": {
+      "titre": "Land & valuta",
+      "langue": "Taal"
     }
   }
 }

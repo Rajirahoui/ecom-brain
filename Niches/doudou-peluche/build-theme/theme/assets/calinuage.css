@@ -324,3 +324,19 @@ form:has(.cl-cadeau input:checked) .cl-message{display:flex}
 @media (prefers-reduced-motion: reduce){.cl-progress-bar{transition:none}}
 /* La carte produit est un lien qui enveloppe tout : le soulignement des liens du corps ne la concerne pas. */
 .cl-texte-seo .cl-encart-prod a{text-decoration:none;color:inherit;font-weight:inherit}
+/* Pays & devise (09/12) */
+.cl-pd{padding:18px 22px 8px}
+.cl-pd-t{margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.cl-pd-l{list-style:none;margin:0;padding:0}
+.cl-pd-b{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:0;border:0;background:none;font:inherit;font-size:16px;font-weight:700;color:inherit;cursor:pointer;text-align:left}
+.cl-pd-b img{width:24px;height:18px;border-radius:3px;object-fit:cover;flex-shrink:0}
+.cl-pd-n{flex:1;min-width:0}
+.cl-pd-d{font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;background:#EFEAE1;color:#273444;white-space:nowrap}
+.cl-pd-b[aria-current] .cl-pd-d{background:#273444;color:#fff}
+.cl-pd-langues{display:flex;gap:8px;padding:0 0 10px 36px}
+.cl-pd-lg{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #E3DDD2;background:none;font:inherit;font-size:14px;font-weight:700;color:inherit;cursor:pointer}
+.cl-pd-lg[aria-current]{background:#273444;color:#fff;border-color:#273444}
+.cl-pd--sombre .cl-pd{padding:0}
+.cl-pd--sombre .cl-pd-d{background:rgba(255,255,255,.16);color:#fff}
+.cl-pd--sombre .cl-pd-b[aria-current] .cl-pd-d,.cl-pd--sombre .cl-pd-lg[aria-current]{background:#fff;color:#273444;border-color:#fff}
+.cl-pd--sombre .cl-pd-lg{border-color:rgba(255,255,255,.4)}

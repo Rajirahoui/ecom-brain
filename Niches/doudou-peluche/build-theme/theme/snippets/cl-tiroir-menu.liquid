@@ -50,6 +50,7 @@
     {%- if lien_aide != blank -%}<li><a class="mlink" href="{{ lien_aide }}">{{ 'cl.tiroir_menu.aide_et_contact' | t }}</a></li>{%- endif -%}
   </ul>
   {{ carte }}
+  {% render 'cl-pays-devise', id: 'pays-tiroir' %}
   <div style="padding: 20px 22px 28px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 700">
     <span>{{ 'cl.tiroir_menu.livraison_offerte' | t }}</span><span>{{ 'cl.tiroir_menu.retours_sous_14_jours' | t }}</span><span>{{ 'cl.tiroir_menu.une_vraie_personne_vous_repond' | t }}</span>
   </div>

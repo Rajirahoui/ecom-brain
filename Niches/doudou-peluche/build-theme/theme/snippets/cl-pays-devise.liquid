@@ -1,0 +1,31 @@
+{%- comment -%}
+  Sélecteur « Pays & devise » sur le modèle de maison-aubeval.com (capture de Raji, 08/12) :
+  drapeau, nom du pays, pastille devise grise, pays actif en noir. Un bouton submit par pays, sans JS.
+  Sous le pays actif, la bascule de langue quand le pays en a deux (Belgique fr/nl, Luxembourg fr/de).
+  Paramètre : id (unique par page). Sur fond bleu nuit, l'envelopper dans .cl-pd--sombre.
+{%- endcomment -%}
+{%- if localization.available_countries.size > 1 -%}
+  {%- form 'localization', id: id, class: 'cl-pd' -%}
+    <p class="cl-pd-t">{{ 'cl.pays.titre' | t }}</p>
+    <ul class="cl-pd-l">
+      {%- for country in localization.available_countries -%}
+        {%- assign actif = false -%}
+        {%- if country.iso_code == localization.country.iso_code -%}{%- assign actif = true -%}{%- endif -%}
+        <li>
+          <button type="submit" name="country_code" value="{{ country.iso_code }}" class="cl-pd-b"{% if actif %} aria-current="true"{% endif %}>
+            <img src="https://cdn.shopify.com/static/images/flags/{{ country.iso_code | downcase }}.svg" alt="" width="24" height="18" loading="lazy">
+            <span class="cl-pd-n">{{ country.name }}</span>
+            <span class="cl-pd-d">{{ country.currency.iso_code }} {{ country.currency.symbol }}</span>
+          </button>
+          {%- if actif and localization.available_languages.size > 1 -%}
+            <div class="cl-pd-langues" role="group" aria-label="{{ 'cl.pays.langue' | t }}">
+              {%- for language in localization.available_languages -%}
+                <button type="submit" name="language_code" value="{{ language.iso_code }}" class="cl-pd-lg"{% if language.iso_code == localization.language.iso_code %} aria-current="true"{% endif %}>{{ language.endonym_name | capitalize }}</button>
+              {%- endfor -%}
+            </div>
+          {%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  {%- endform -%}
+{%- endif -%}

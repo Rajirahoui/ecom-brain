@@ -407,6 +407,10 @@
       "panier_muet": "Der Warenkorb antwortet nicht. Versuchen Sie es gleich noch einmal.",
       "quantite_echec": "Die Menge konnte nicht geändert werden.",
       "lien_copie": "Link kopiert"
+    },
+    "pays": {
+      "titre": "Land & Währung",
+      "langue": "Sprache"
     }
   }
 }
