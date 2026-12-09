@@ -10,6 +10,7 @@ Une fiche qui porte `publier_le` (date ISO future) est PROGRAMMÉE, pas publiée
 Usage : python3 outils/envoyer_articles.py --brouillon        # écrit sans publier, programme ceux qui ont une date
         python3 outils/envoyer_articles.py --publier          # écrit et publie
         python3 outils/envoyer_articles.py --publier --un laver-un-doudou
+        python3 outils/envoyer_articles.py --publier --langue de   # article natif, blog ratgeber
 Le gate doit passer avant : ce script le relance et refuse de partir s'il échoue.
 """
 import argparse
@@ -23,16 +24,16 @@ ICI = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ICI))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from boutique import charger_env, graphql, verifier_boutique  # noqa: E402
-from gate_articles import H2_PAA, sections_h2, texte  # noqa: E402
+from gate_articles import H2_PAA, LANGUES, chemins, sections_h2, texte  # noqa: E402
 
 ENV = "~/.shopify-calinuage.env"
 DOMAINE = "016bth-kb.myshopify.com"
 
 
-def faq_du_corps(html):
+def faq_du_corps(html, h2_paa=H2_PAA):
     """[{q, a}] : les H3 de la section PAA et le paragraphe qui suit chacun."""
     for titre, corps in sections_h2(html):
-        if H2_PAA in titre:
+        if h2_paa in titre:
             paires = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", corps, flags=re.S)
             return [{"q": texte(q), "a": texte(a)} for q, a in paires]
     return []
@@ -58,11 +59,24 @@ def televerser(env, chemin):
     return cible["resourceUrl"]
 
 
-def article_ids(env, blog_handle):
-    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ id
-      articles(first:50){ nodes{ id handle isPublished } } } } }"""
-    blog = graphql(env, requete, {"q": f"handle:{blog_handle}"})["data"]["blogs"]["nodes"][0]
-    return blog["id"], {a["handle"]: a for a in blog["articles"]["nodes"]}
+def article_ids(env, blog_handle, blog_titre=None):
+    """(id du blog, {handle: article}). Le blog est créé s'il manque et qu'un titre est donné."""
+    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ id handle
+      articles(first:250){ nodes{ id handle isPublished } } } } }"""
+    noeuds = graphql(env, requete, {"q": f"handle:{blog_handle}"})["data"]["blogs"]["nodes"]
+    # La recherche est floue : seul un handle exact compte.
+    blog = next((b for b in noeuds if b["handle"] == blog_handle), None)
+    if blog:
+        return blog["id"], {a["handle"]: a for a in blog["articles"]["nodes"]}
+    if not blog_titre:
+        raise RuntimeError(f"blog {blog_handle} absent et aucun blog_titre pour le créer")
+    r = graphql(env, """mutation($b:BlogCreateInput!){ blogCreate(blog:$b){
+      blog{ id handle } userErrors{ field message } } }""",
+                {"b": {"title": blog_titre, "handle": blog_handle}})["data"]["blogCreate"]
+    if r["userErrors"] or r["blog"]["handle"] != blog_handle:
+        raise RuntimeError(f"blogCreate {blog_handle} : {r['userErrors'] or r['blog']}")
+    print(f"blog {blog_handle} créé")
+    return r["blog"]["id"], {}
 
 
 def entree_creation(blog_id, fiche, auteur):
@@ -96,7 +110,7 @@ def creer_vide(env, blog_id, fiche, auteur):
     return r["article"]
 
 
-def envoyer(env, fiche, auteur, article, publier, forcer=False):
+def envoyer(env, fiche, auteur, article, publier, forcer=False, langue="fr"):
     """Pousse le corps local sur la boutique.
 
     Un article DEJA PUBLIE n'est pas touche sans `--forcer` : Raji corrige dans
@@ -105,8 +119,8 @@ def envoyer(env, fiche, auteur, article, publier, forcer=False):
     """
     if article["isPublished"] and not forcer:
         return None, 0
-    html = (ICI / "articles" / f"{fiche['handle']}.html").read_text()
-    faq = faq_du_corps(html)
+    html = (chemins(langue)[1] / f"{fiche['handle']}.html").read_text()
+    faq = faq_du_corps(html, LANGUES[langue]["h2_paa"])
     if len(faq) < 4:
         raise RuntimeError(f"{fiche['handle']} : {len(faq)} questions extraites du corps")
     entree = {
@@ -168,13 +182,15 @@ def main():
     ap.add_argument("--forcer", action="store_true",
                     help="ecrase le corps d'un article deja publie")
     ap.add_argument("--autotest", action="store_true")
+    ap.add_argument("--langue", choices=sorted(LANGUES), default="fr")
     args = ap.parse_args()
     if args.autotest:
         return autotest()
     if args.publier == args.brouillon:
         ap.error("choisir --publier ou --brouillon")
 
-    gate = subprocess.run([sys.executable, str(ICI / "outils" / "gate_articles.py")],
+    gate = subprocess.run([sys.executable, str(ICI / "outils" / "gate_articles.py"),
+                           "--langue", args.langue],
                           capture_output=True, text=True)
     if gate.returncode:
         # stderr aussi : un gate qui plante n'ecrit rien sur stdout, et l'operateur
@@ -185,10 +201,10 @@ def main():
         print("Gate en échec : rien n'est envoyé.")
         return 1
 
-    manifeste = json.loads((ICI / "articles" / "manifeste.json").read_text())
+    manifeste = json.loads(chemins(args.langue)[0].read_text())
     env = charger_env(ENV)
     verifier_boutique(env, DOMAINE)
-    blog_id, existants = article_ids(env, manifeste["blog"])
+    blog_id, existants = article_ids(env, manifeste["blog"], manifeste.get("blog_titre"))
 
     for fiche in manifeste["articles"]:
         if args.un and fiche["handle"] != args.un:
@@ -198,7 +214,7 @@ def main():
             article = creer_vide(env, blog_id, fiche, manifeste["auteur"])
             print(f"{fiche['handle']:28} créé en brouillon")
         rendu, n = envoyer(env, fiche, manifeste["auteur"], article, args.publier,
-                           args.forcer)
+                           args.forcer, args.langue)
         if rendu is None:
             print(f"{fiche['handle']:28} déjà publié, non touché (--forcer pour écraser)")
             continue

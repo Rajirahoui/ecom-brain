@@ -13,6 +13,7 @@ import argparse
 import datetime
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -37,6 +38,44 @@ FOURCHETTES = {"court": (700, 900), "long": (1200, 1700)}
 SECTIONS_HORS_FORMAT_COURT = ["En résumé", "Pour qui est ce guide"]
 H2_DU_SQUELETTE = 2  # la H2 de FAQ et la H2 commerciale, hors du compte des H2 de fond
 
+# Articles natifs du lot 2 (09/12) : un blog par langue, mêmes règles que le français,
+# plus strictes sur les chiffres (aucun montant, aucune part, aucune durée chiffrée :
+# l'article sert trois devises et aucune source n'est vérifiable dans la langue).
+LANGUES = {
+    "fr": {"dossier": "articles", "h2_paa": H2_PAA, "mots_bannis": MOTS_BANNIS,
+           "pivot": PIVOT_INTERDIT, "liens_externes": LIENS_EXTERNES_AUTORISES, "prefixe": ""},
+    "de": {"dossier": "articles/de", "h2_paa": "Die Fragen, die Google stellt",
+           "mots_bannis": ["revolutionär", "unglaublich", "nr. 1", "handgemacht", "bio",
+                           "hypoallergen", "das beste kuscheltier", "unverzichtbar"],
+           "pivot": ["ab geburt", "zertifikat", "zertifiziert", "en 71", "ce-kennzeichnung",
+                     "ce-zeichen", "nicht geeignet für kinder unter"],
+           "liens_externes": [], "prefixe": "/de-de"},
+    "nl": {"dossier": "articles/nl", "h2_paa": "De vragen die Google stelt",
+           "mots_bannis": ["revolutionair", "ongelooflijk", "nr. 1", "handgemaakt", "biologisch",
+                           "hypoallergeen", "de beste knuffel", "onmisbaar"],
+           "pivot": ["vanaf de geboorte", "vanaf geboorte", "certificaat", "gecertificeerd",
+                     "en 71", "ce-markering", "niet geschikt voor kinderen jonger"],
+           "liens_externes": [], "prefixe": "/nl-nl"},
+    "en": {"dossier": "articles/en", "h2_paa": "The questions Google asks",
+           "mots_bannis": ["revolutionary", "incredible", "no. 1", "number one", "handmade",
+                           "organic", "hypoallergenic", "the best comforter", "must-have"],
+           "pivot": ["from birth", "certificate", "certified", "en 71", "ce mark", "accc",
+                     "not suitable for children under"],
+           "liens_externes": [], "prefixe": "/en-au"},
+}
+# Hors français : tout montant, toute part, tout nombre suivi d'une durée.
+CHIFFRES_HORS_FR = re.compile(
+    r"[€$]\s*\d[\d.,]*|\d[\d.,]*\s*(?:€|\$|euros?\b|aud\b)"
+    r"|\d[\d.,]*\s*%"
+    r"|\d+\s*(?:monat(?:e|en)?|wochen?|stunden?|jahr(?:e|en)?|maand(?:en)?|weken|week|uur"
+    r"|jaar|months?|weeks?|hours?|years?)\b", re.I)
+
+
+def chemins(langue):
+    """(manifeste, dossier des corps) d'une langue."""
+    dossier = ICI / LANGUES[langue]["dossier"]
+    return dossier / "manifeste.json", dossier
+
 
 def nombre(n):
     """1200 -> « 1 200 » : le motif du refus reste lisible et testable."""
@@ -58,9 +97,9 @@ def sections_h2(html):
     return list(zip(bouts[1::2], bouts[2::2]))
 
 
-def questions_paa(html):
+def questions_paa(html, langue="fr"):
     for titre, corps in sections_h2(html):
-        if H2_PAA in titre:
+        if LANGUES[langue]["h2_paa"] in titre:
             return [texte(q) for q in re.findall(r"<h3>(.*?)</h3>", corps)]
     return []
 
@@ -73,7 +112,8 @@ def paa_connues():
     return vues
 
 
-def controler_corps(html, refus, forme="long"):
+def controler_corps(html, refus, forme="long", langue="fr"):
+    regles = LANGUES[langue]
     lo, hi = FOURCHETTES[forme]
     n = mots(html)
     if not lo <= n <= hi:
@@ -122,16 +162,23 @@ def controler_corps(html, refus, forme="long"):
             refus.append(f"puce de plus d'une ligne : « {texte(puce)[:60]}… »")
 
     bas = texte(html).lower()
-    for mot in MOTS_BANNIS:
+    for mot in regles["mots_bannis"]:
         if mot in bas:
             refus.append(f"mot banni : {mot}")
-    for mot in PIVOT_INTERDIT:
+    for mot in regles["pivot"]:
         if mot in bas:
             refus.append(f"mention interdite depuis le pivot du 20/10 : {mot}")
 
     for lien in re.findall(r'href="(https?://[^"]+)"', html):
-        if not any(lien.startswith(ok) for ok in LIENS_EXTERNES_AUTORISES):
+        if not any(lien.startswith(ok) for ok in regles["liens_externes"]):
             refus.append(f"lien externe hors liste : {lien}")
+
+    if not any(regles["h2_paa"] in titre for titre, _ in sections_h2(html)):
+        refus.append(f"H2 de FAQ absente : « {regles['h2_paa']} »")
+    if langue != "fr":
+        # Les questions de Google, reprises verbatim, n'affirment rien : seules les réponses comptent.
+        for m in CHIFFRES_HORS_FR.finditer(texte(sans_questions_paa(html, langue))):
+            refus.append(f"chiffre interdit hors français : « {m.group(0)} »")
 
 
 def controler_carte(fiche, html, refus):
@@ -176,7 +223,7 @@ def nomme_un_organisme(phrase, sources):
     return any(re.search(rf"\b{re.escape(s)}\b", phrase, re.I) for s in sources)
 
 
-def sans_questions_paa(html):
+def sans_questions_paa(html, langue="fr"):
     """Retire les <h3> de la section FAQ : ce sont les mots de Google, pas les nôtres.
 
     Une question posée par Google et reprise verbatim n'affirme rien ; la réponse qui
@@ -185,7 +232,7 @@ def sans_questions_paa(html):
     def nettoyer(m):
         return m.group(0).split("</h2>")[0] + "</h2>" + re.sub(
             r"<h3>.*?</h3>", " ", m.group(0).split("</h2>", 1)[1], flags=re.S)
-    motif = rf"<h2>[^<]*{re.escape(H2_PAA)}[^<]*</h2>.*?(?=<h2>|$)"
+    motif = rf"<h2>[^<]*{re.escape(LANGUES[langue]['h2_paa'])}[^<]*</h2>.*?(?=<h2>|$)"
     return re.sub(motif, nettoyer, html, flags=re.S)
 
 
@@ -265,8 +312,8 @@ def controler_fiche(fiche, refus):
         # hors ligne on ne sait pas si l'article est déjà paru.
 
 
-def controler_faq(html, refus, connues, forme="long"):
-    questions = questions_paa(html)
+def controler_faq(html, refus, connues, forme="long", langue="fr"):
+    questions = questions_paa(html, langue)
     if forme == "court":
         if not 4 <= len(questions) <= 5:
             refus.append(f"{len(questions)} questions PAA, attendu 4 à 5")
@@ -309,7 +356,7 @@ def controler_prix(manifeste, refus_par_handle):
 def controler_liens_guides(manifeste, refus_par_handle):
     """Un guide ne lie qu'un guide déjà lisible le jour de sa propre parution : sinon 404."""
     env = charger_env(ENV)
-    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:50){
+    requete = """query($q:String!){ blogs(first:1, query:$q){ nodes{ articles(first:250){
       nodes{ handle isPublished publishedAt } } } } }"""
     noeuds = graphql(env, requete, {"q": "handle:conseils"})["data"]["blogs"]["nodes"][0]
     etat = {a["handle"]: a["publishedAt"] for a in noeuds["articles"]["nodes"]}
@@ -334,6 +381,28 @@ def controler_liens_guides(manifeste, refus_par_handle):
             elif prevue > ma_date:
                 refus_par_handle[source].append(
                     f"lien vers {cible}, publié le {prevue[:10]}, après ce guide : 404 pour le lecteur")
+
+
+def liens_relatifs(html):
+    return set(re.findall(r'href="(/(?!/)[^"#?]*)"', html))
+
+
+def statut_servi(url):
+    """Code HTTP de la page servie, sans suivre de redirection ni envoyer d'Accept-Language
+    (avec, Shopify redirige vers la langue du visiteur et masque le vrai statut)."""
+    return subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}", url],
+                          capture_output=True, text=True).stdout
+
+
+def controler_liens_servis(langue, liens, refus_par_handle):
+    """Un lien interne d'un article natif doit répondre 200 dans sa langue : un 301 trahit
+    un handle non traduit, que Google suivrait vers une autre URL."""
+    prefixe = LANGUES[langue]["prefixe"]
+    for handle, cibles in liens.items():
+        for lien in sorted(cibles):
+            code = statut_servi(f"https://calinuage.com{prefixe}{lien}")
+            if code != "200":
+                refus_par_handle[handle].append(f"lien {prefixe}{lien} servi en {code}, attendu 200")
 
 
 def controler_liens(tous, refus_par_handle):
@@ -512,16 +581,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hors-ligne", action="store_true")
     ap.add_argument("--negatif", action="store_true")
+    ap.add_argument("--langue", choices=sorted(LANGUES), default="fr")
     args = ap.parse_args()
     if args.negatif:
         return negatif()
 
-    manifeste = json.loads((ICI / "articles" / "manifeste.json").read_text())
+    langue = args.langue
+    fichier_manifeste, dossier = chemins(langue)
+    manifeste = json.loads(fichier_manifeste.read_text())
     connues = paa_connues()
     refus_par_handle, liens = {}, {}
     for fiche in manifeste["articles"]:
         handle = fiche["handle"]
-        chemin = ICI / "articles" / f"{handle}.html"
+        chemin = dossier / f"{handle}.html"
         if not chemin.exists():
             # Un corps absent est un refus, pas une exception : sinon le gate s'arrete
             # au premier manquant et ne dit rien des autres articles.
@@ -531,24 +603,29 @@ def main():
         html = chemin.read_text()
         forme = fiche.get("format", "long")
         refus = []
-        controler_corps(html, refus, forme)
-        controler_statistiques(html, fiche, refus)
+        controler_corps(html, refus, forme, langue)
+        if langue == "fr":
+            controler_statistiques(html, fiche, refus)
         controler_fiche(fiche, refus)
-        controler_faq(html, refus, connues, forme)
+        controler_faq(html, refus, connues, forme, langue)
         controler_carte(fiche, html, refus)
         refus_par_handle[handle] = refus
-        liens[handle] = liens_internes(html)
+        liens[handle] = liens_internes(html) if langue == "fr" else liens_relatifs(html)
 
     if manifeste["auteur"] != "Raji R.":
         refus_par_handle.setdefault("manifeste", []).append("auteur attendu « Raji R. »")
-    if not args.hors_ligne:
+    if args.hors_ligne:
+        pass
+    elif langue == "fr":
         controler_liens(liens, refus_par_handle)
         controler_liens_guides(manifeste, refus_par_handle)
         controler_prix(manifeste, refus_par_handle)
+    else:
+        controler_liens_servis(langue, liens, refus_par_handle)
 
     total = 0
     for handle, refus in refus_par_handle.items():
-        html = (ICI / "articles" / f"{handle}.html")
+        html = dossier / f"{handle}.html"
         n = mots(html.read_text()) if html.exists() else 0
         print(f"{handle:28} {n:5} mots  {'OK' if not refus else str(len(refus)) + ' REFUS'}")
         for r in refus:
