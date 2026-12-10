@@ -63,3 +63,7 @@ Niches/*/assets/carrousels/*/_travail/*.png.log
 
 # Fichiers verrou de Word/Office (fichier ouvert) : jamais synchronisés
 ~$*
+
+# Journaux de génération (Codex, ffmpeg, scripts) : bruit technique, jamais versionnés (nettoyage du 2026-12-10)
+*.log
+*.out
