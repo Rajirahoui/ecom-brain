@@ -2,7 +2,7 @@
 type: methode
 title: Optimisations GEO — être cité par les moteurs génératifs
 cerveau: INTENTION
-updated: 2026-08-15
+updated: 2026-12-10
 tags: [geo, citations-ia, schema-org, llms-txt]
 ---
 
@@ -17,6 +17,8 @@ tags: [geo, citations-ia, schema-org, llms-txt]
 
 > [!note] Statut de cette méthode
 > Le fonctionnement interne des moteurs génératifs n'est pas public. Ce qui suit est un **modèle de travail** fondé sur des mécanismes observables (récupération de passages, puis réécriture par un modèle) et sur des exigences vérifiables (balisage, accès crawler, cohérence factuelle). À réévaluer à chaque relevé — ce n'est pas une loi.
+>
+> **Pour Google, la règle officielle prime** : [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Regles_Google_IA_Recherche|Règles Google IA]] (sources lues le 2026-12-10). Google y déclare que GEO/AEO = SEO, et que `llms.txt` et le découpage en petits blocs ne servent à rien chez lui. Les §2 et §5 ci-dessous restent valables comme bonne écriture et pour les autres moteurs, pas comme exigence Google.
 
 ---
 
@@ -37,7 +39,7 @@ Conséquence pratique : **une page peut être excellente en SEO et inutilisable 
 
 ## 2. Passages autoportants — l'unité de travail
 
-Un passage citable, c'est **40 à 90 mots qui répondent complètement à une question sans avoir besoin du reste de la page**.
+Un passage citable, c'est **40 à 90 mots qui répondent complètement à une question sans avoir besoin du reste de la page**. Repère d'écriture, pas une norme : Google dit n'avoir **aucune longueur idéale** et ne demande pas de découper le contenu.
 
 **Test de l'extraction :** copier le passage seul dans un document vierge. S'il perd son sens — pronoms sans antécédent, « comme vu plus haut », « notre produit », « cette matière » — il n'est pas autoportant. Réécrire.
 
@@ -99,7 +101,7 @@ Le balisage ne fait pas ranker à lui seul : il **désambiguïse**. Il dit à la
 
 ## 5. llms.txt et accessibilité aux crawlers IA
 
-**`llms.txt`** — fichier markdown à la racine du domaine listant les pages de référence du site avec une ligne de description chacune. C'est une **convention proposée, dont l'adoption n'est pas garantie** : coût de production faible, à maintenir à jour, à ne pas surestimer. On le pose, on ne construit pas de stratégie dessus.
+**`llms.txt`** — fichier markdown à la racine du domaine listant les pages de référence du site avec une ligne de description chacune. C'est une **convention proposée, dont l'adoption n'est pas garantie** : coût de production faible, à maintenir à jour, à ne pas surestimer. On le pose, on ne construit pas de stratégie dessus. **Google Search ne l'utilise pas** (guide officiel mis à jour le 2026-12-02) : il ne sert éventuellement qu'aux autres moteurs.
 
 **`robots.txt`** — décision explicite pour chaque agent. Bloquer un agent d'index, c'est renoncer à être cité par la surface correspondante ; autoriser un agent d'entraînement est une décision distincte.
 
@@ -181,7 +183,7 @@ Interdit : comparer avec un concurrent inventé ; remplir une colonne concurrent
 
 ## 9. Mesurer la citabilité
 
-Il n'existe pas de console officielle des citations IA. La mesure est donc **manuelle, échantillonnée et datée**.
+**Côté Google**, une console officielle existe depuis le 2026-08-31 : rapport de performances IA générative, part d'impressions et Insights dans Search Console — mode d'emploi dans [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Regles_Google_IA_Recherche|Règles Google IA]] § 4. **Pour les autres moteurs**, il n'existe toujours pas de console : la mesure y reste **manuelle, échantillonnée et datée**.
 
 Protocole :
 
@@ -217,7 +219,7 @@ Outillage complémentaire : MCP `ubersuggest` (`brand_visibility_overview`, `bra
 **Accès machine**
 - [ ] Le contenu critique est présent dans le HTML servi, sans dépendance à une application JS.
 - [ ] `robots.txt` écrit à partir de la documentation officielle en vigueur ; décision explicite par agent, notée avec sa raison.
-- [ ] `llms.txt` présent et à jour (effort minimal, pas de dépendance stratégique).
+- [ ] `llms.txt` : optionnel, sans effet sur Google ; à poser seulement pour les autres moteurs, jamais bloquant.
 - [ ] Sitemap propre, aucune page utile en `noindex`, temps de réponse serveur sain.
 
 **Entité**
@@ -233,7 +235,7 @@ Outillage complémentaire : MCP `ubersuggest` (`brand_visibility_overview`, `bra
 1. **Fabriquer de la preuve pour devenir citable** — la faute centrale du GEO (§8).
 2. **Écrire pour le moteur au détriment du lecteur** : une page hachée en blocs sans lien logique devient illisible pour l'humain, donc invendeuse.
 3. **Traiter GEO comme un canal séparé du SEO.** Même page, même passe, mêmes données ; ce sont deux exigences sur un seul contenu.
-4. **Miser sur `llms.txt`** comme si c'était un standard établi.
+4. **Miser sur `llms.txt`** comme si c'était un standard établi — Google Search ne le lit pas.
 5. **Écrire un `robots.txt` de mémoire** et bloquer par erreur un agent utile — ou n'en bloquer aucun en croyant l'avoir fait.
 6. **Publier une donnée « en ordre de grandeur »** faute d'avoir vérifié.
 7. **Extrapoler d'un seul relevé** de citation, alors que les réponses varient à chaque exécution.
@@ -247,6 +249,7 @@ Outillage complémentaire : MCP `ubersuggest` (`brand_visibility_overview`, `bra
 - [ ] Chaque page cible de la carte de mots-clés a été relue au test de l'extraction et corrigée si besoin.
 - [ ] Toutes les données publiées sont adossées à une pièce (fournisseur, transporteur, CGV) — liste des pièces jointe à l'audit.
 - [ ] Zéro avis, note, chiffre, urgence ou comparatif fabriqué : vérifié page par page et dans le JSON-LD.
-- [ ] Le `robots.txt` et le `llms.txt` sont écrits, datés, et la décision par agent est justifiée en une ligne.
+- [ ] Le `robots.txt` est écrit, daté, et la décision par agent est justifiée en une ligne (`llms.txt` optionnel).
+- [ ] La checklist « Google IA » de [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Regles_Google_IA_Recherche|Règles Google IA]] § 6 est cochée.
 - [ ] La liste de prompts de mesure est figée et le premier relevé est consigné dans le wiki avec sa date.
 - [ ] `Niches/<niche>/GEO — Audit citabilité.md` écrit ; le volet SEO/GEO du SHIP GATE est prêt à être remis.

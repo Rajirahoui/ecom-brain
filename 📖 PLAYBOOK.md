@@ -107,6 +107,7 @@ Règle full-auto : Claude exécute tout. Une seule étape manuelle incompressibl
 
 - Skills : `claude-seo:seo-ecommerce` (schema produit, shopping) · `claude-seo:seo-schema` · `meta-tags-optimizer` · `keyword-research` (validation) · `marketing-skills:ai-seo` (citations IA) · `claude-seo:seo-technical`.
 - Titres/meta/alt/schema JSON-LD sur chaque page. Maillage collections ↔ produits.
+- IA de Google (Aperçus IA, Mode IA) : checklist de `01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Regles_Google_IA_Recherche` § 6. Pour Google, GEO = SEO : pas de `llms.txt` ni de balisage « spécial IA » à prévoir.
 - **Sortie :** checklist SEO du SHIP GATE pré-validée.
 
 ### 7b — Merchant Center (si canal Google)
