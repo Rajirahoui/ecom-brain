@@ -1,6 +1,0 @@
---- lancement 2026-11-02 00:21 : 524 mots du quotidien (mots composés attachés et avec tirets), 100 fichiers de base, onze Chrome (retour à deux au premier frein) ---
---- reprise 2026-11-02 00:43 : vingt Chrome demandés par Raji, mémoire surveillée et Chrome orphelins nettoyés après chaque lot (76 fichiers de base déjà lus sur 100) ---
-TRI : 29 domaines à trier sur les produits de leur plan du site -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 16)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
-30 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 16)/_donnees/candidats.json
---- reprise 2026-11-02 01:05 après le tri (23 gardés, 6 écartés), contrôle des pubs à vingt Chrome ---
-33 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 16)/_donnees/candidats.json

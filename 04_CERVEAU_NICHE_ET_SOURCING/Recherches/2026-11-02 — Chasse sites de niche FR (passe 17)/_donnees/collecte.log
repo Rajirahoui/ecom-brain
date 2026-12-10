@@ -1,7 +1,0 @@
---- lancement 2026-11-02 01:11 : 424 mots simples en six langues (français, anglais, allemand, néerlandais, espagnol, italien), 100 fichiers de base, vingt Chrome (mémoire surveillée, retour à deux au premier frein) ---
---- reprise 2026-11-02 01:39 : mots déjà cherchés, 83 fichiers de base lus sur 100, 10 624 domaines à trier ; un seul Chrome à vingt onglets (menus cachés coupés), la session précédente s'était arrêtée ---
-TRI : 10624 domaines à trier sur les produits de leur plan du site -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 17)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
-PLANS NON LUS : 573 sur 10624 (Shopify freine). Ils sont notés « sans plan : non lu » dans a_trier.txt : garde-les, leur catalogue sera lu au jugement.
-37 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 17)/_donnees/candidats.json
---- reprise 2026-11-02 07:58 : tri appliqué (6 651 gardés, 3 973 écartés, jugés par lots pendant la lecture des plans), contrôle des pubs dans un seul Chrome à vingt onglets ---
-123 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 17)/_donnees/candidats.json

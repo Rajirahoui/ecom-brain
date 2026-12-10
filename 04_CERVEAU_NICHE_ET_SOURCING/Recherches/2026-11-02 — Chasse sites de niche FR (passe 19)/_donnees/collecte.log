@@ -1,5 +1,0 @@
---- lancement 2026-11-02 15:13 : 312 mots simples en six langues (outillage, son, papeterie, jeux, puériculture, sport, plein air), 100 fichiers de base, un seul Chrome à onglets ---
-TRI : 4079 domaines à trier sur les produits de leur plan du site -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 19)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
-38 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 19)/_donnees/candidats.json
---- reprise 2026-11-02 17:16 : tri appliqué (jugé par lots pendant la lecture des plans), contrôle des pubs ---
-49 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Chasse sites de niche FR (passe 19)/_donnees/candidats.json

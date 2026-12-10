@@ -170,7 +170,7 @@ Ce qui **n'est pas** une valeur de passage et vaut sans nombre : l'ordre des ges
 
 - Dédup **titre normalisé + durée** (aucune clé unique ne survit à un re-upload). Le corpus ancien se double lui-même : les entrées 001-008 et 217-224 sont identiques.
 - Import dans `raw/transcripts/` de ce qui manque (210 présents sur 338), au format de nommage du vault actuel, frontmatter riche conservé.
-- Purge du doublon de synchronisation `01_.../Referencement_Semantique/Mots_Cles_SEO_GEO 2.md`.
+- Purge du doublon de synchronisation `01_.../Referencement_Semantique/Mots_Cles_SEO_GEO 2.md` (fait le 2026-12-10).
 - Aucun ingest wiki déclenché par ce chantier : les transcripts sont de la matière brute immuable.
 
 ## 8. Hors périmètre

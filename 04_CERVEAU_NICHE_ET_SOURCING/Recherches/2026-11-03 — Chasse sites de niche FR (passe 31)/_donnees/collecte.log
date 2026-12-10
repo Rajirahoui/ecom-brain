@@ -1,7 +1,0 @@
---- lancement 2026-11-03 15:44 : 236 mots composés en français (mobilier et déco par style, éclairage, café et thé, jardin, animaux, santé et confort, chauffage et climat, sécurité, personnalisé, bagagerie, camping et survie, accessoires auto), 100 fichiers de base, un seul Chrome à onglets ---
-TRI : 3 domaines à trier sur les produits de leur plan du site -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-03 — Chasse sites de niche FR (passe 31)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
-31 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-03 — Chasse sites de niche FR (passe 31)/_donnees/candidats.json
-sortie 6
---- reprise 2026-11-03 16:26 : tri fait (2 gardés, 1 écarté), vérification des pubs, 0 fichier de base ---
-32 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-03 — Chasse sites de niche FR (passe 31)/_donnees/candidats.json
-sortie 0

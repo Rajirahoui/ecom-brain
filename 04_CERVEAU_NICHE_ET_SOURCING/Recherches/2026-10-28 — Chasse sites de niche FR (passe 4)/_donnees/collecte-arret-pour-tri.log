@@ -1,2 +1,0 @@
-TRI : 1591 domaines à trier sur leur nom -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-28 — Chasse sites de niche FR (passe 4)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
-36 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-28 — Chasse sites de niche FR (passe 4)/_donnees/candidats.json

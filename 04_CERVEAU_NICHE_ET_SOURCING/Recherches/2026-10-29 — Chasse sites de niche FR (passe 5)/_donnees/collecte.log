@@ -1,5 +1,0 @@
---- reprise 2026-10-29 21:08 ---
-TRI : 1250 domaines à trier sur les produits de leur plan du site -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-29 — Chasse sites de niche FR (passe 5)/_donnees/a_trier.txt. Écris ceux qui ne sont pas des sites de niche dans un fichier, lance `passe.py tri --ecarter <fichier>`, puis relance la collecte.
-28 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-29 — Chasse sites de niche FR (passe 5)/_donnees/candidats.json
---- reprise 2026-10-30 00:17 après tri ---
-72 candidats validés à juger -> 04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-10-29 — Chasse sites de niche FR (passe 5)/_donnees/candidats.json

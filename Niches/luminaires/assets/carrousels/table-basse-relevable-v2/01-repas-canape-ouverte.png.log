@@ -1,7 +1,0 @@
-18:34:10 page prete : https://chatgpt.com/
-18:34:14 outil Creer une image selectionne
-18:34:15 jointes : 01-repas-canape-ouverte.png
-18:34:23 ERREUR locator.click: Target page, context or browser has been closed
-Call log:
-  - waiting for locator('#prompt-textarea, div.ProseMirror[contenteditable="true"]').first()
-
