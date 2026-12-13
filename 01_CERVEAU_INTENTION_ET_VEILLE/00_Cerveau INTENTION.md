@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau INTENTION & VEILLE — capter la demande qui existe déjà
 cerveau: INTENTION
-updated: 2026-08-27
+updated: 2026-12-10
 tags: [seo, geo, google-ads, veille-serp]
 aliases:
   - INTENTION
@@ -37,6 +37,7 @@ Règle d'ordre : **la passe SEO se fait avant le gate, jamais après le live.** 
 |---|---|---|---|
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO\|Mots-clés SEO & GEO]] | méthode | trouver, classer par intention, arbitrer et mapper les mots-clés sur les pages ; éviter la cannibalisation collection/produit ; bâtir le silo | dès l'étape 2, puis à chaque nouvelle page |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Optimisations_GEO\|Optimisations GEO]] | méthode | être cité par les moteurs génératifs (ChatGPT, Perplexity, Claude, AI Overviews) : passages extractibles, données vérifiables, schema, accès crawlers, signaux d'entité | étape 7, et à chaque page de contenu |
+| [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Regles_Google_IA_Recherche\|Règles Google IA]] | référence | **source primaire Google** sur les Aperçus IA et le Mode IA : éligibilité, ce que Google déclare inutile (`llms.txt`, chunking), réglage IA de Search Console, rapports de performances IA, commerce agentique. Tranche quand une autre source contredit Google | étape 7a (checklist), étape 10 (mesure), passe trimestrielle |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite\|Netlinking & autorité]] | méthode | l'off-site : unité de comptage du profil de liens, verdict de battabilité d'un concurrent, statut de l'acquisition de liens (axe 3), hygiène d'empreinte entre stores | à la première veille concurrentielle, puis à chaque passe trimestrielle |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit\|Google Merchant Center]] | méthode | **condition d'existence de toute l'acquisition Google** : ordre de mise en place, pages exigées, règle du délai décomposé, champs du flux, motifs de refus et de suspension, fiches gratuites | étapes 6-7 (pendant le build), **avant** toute campagne |
 | [[01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Structures_Campagnes_Google\|Structures de campagnes Google]] | méthode | ouvrir le compte de la régie, choisir Search / Shopping / PMax, structurer le compte, correspondance des mots-clés, budget de test, mesure sous consentement — **s'arrête à la première dépense** | étape 9, jamais avant le SHIP GATE |
