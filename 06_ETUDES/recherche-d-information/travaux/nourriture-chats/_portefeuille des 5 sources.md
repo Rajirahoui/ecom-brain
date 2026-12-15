@@ -1,0 +1,37 @@
+# Portefeuille des 5 sources — nourriture pour chats en Belgique (2026)
+
+Recherche faite le 2026-12-15 dans le Chrome de Raji (profil « Default », bases HELMo connectées). Notes complètes et texte copié de chaque source : `_notes-sources/`. Captures : `annexes/`.
+
+| # | Source | Type (hiérarchie du cours) | Analyse | Ce qu'elle apporte |
+|---|---|---|---|---|
+| 1 | Euromonitor International, *Cat food in Belgium*, Passport, juin 2026 | base de données de l'école (3) | micro externe | taille du marché (612 M€ en 2026), segments, marques et entreprises leaders, circuits (spécialistes, e-commerce), prévisions 2031 |
+| 2 | Statbel, Enquête sur le budget des ménages 2024, publiée le 17-09-2025 | statistique officielle (1) | macro (démographie, économie) + demande | 28 % des ménages ont un chat (Wallonie 35 %, Flandre 25 %, Bruxelles 21 %) ; 98,04 € par ménage et par an pour « nourriture et médicaments pour chats » |
+| 3 | FEDIAF, *Annual report 2026* (Facts & Figures), juin 2026, données 2024 | fédération professionnelle (4) | micro externe + cadre européen | 3 128 000 chats en Belgique ; 33 % des ménages avec au moins un chat ; repères européens |
+| 4 | SPF Santé publique, FAQ règlement (CE) n° 767/2009, version avril 2026 | institution publique (2) | macro (légal) | règles de vente et d'étiquetage : langues par région, numéro de contact, allégations santé prouvées |
+| 5 | Menniti et al., *Veterinary Record*, 199(2), mai 2026 (texte complet lu sur PubMed Central) | recherche scientifique, revue à comité de lecture (5) | micro externe (offre) | 918 aliments pour chats relevés dans 13 magasins belges : 35 fabricants, 50 marques, 68 % humides, 14 % pour chats stérilisés ou d'intérieur ; conflits d'intérêts déclarés |
+
+**Règle de Raji (15-12) : aucune source qui n'est pas sûre à 100 %.** Les 5 sources sont lues en entier et vérifiables. La source 5 a failli sortir (résumé seul chez l'éditeur) ; elle reste parce que le texte complet est en libre accès sur PubMed Central.
+
+## Recoupements utiles pour le critère « exactitude »
+- Humide d'abord : Euromonitor (58 051 t humides contre 41 023 t secs en 2026) et Menniti et al. (68 % des produits en rayon sont humides) vont dans le même sens.
+- Chats stérilisés : Euromonitor cite des variantes « sterilised » ; Menniti et al. comptent 14 % de produits pour chats castrés, stérilisés ou d'intérieur.
+- Possession d'un chat : Statbel 28 % (enquête 2024) contre FEDIAF 33 % (données 2024). Écart de 5 points, méthodes différentes : enquête auprès de 5 696 ménages (la page de Statbel dit « près de 5.500 ») contre données des fabricants revues par un cabinet.
+- Dépense : Statbel 98,04 € par ménage et par an × 5 160 486 ménages ≈ 506 M€ (mon calcul, pas un chiffre de Statbel) (2024, nourriture ET médicaments). Euromonitor : 612 M€ (ventes au détail 2026, estimation). Même ordre de grandeur.
+- Inflation : Euromonitor écrit en avril 2026 « inflation moderating at approximately 2% ». Statbel, 27-11-2026 : inflation de 5,09 % en novembre 2026. Le contexte du rapport a vieilli.
+- Euromonitor déclare que ses rapports sont rédigés avec l'aide de l'IA puis relus par ses experts (« Country Reports Disclaimer »).
+
+Vérification complète, auteurs compris : `_verification des 5 sources.md`.
+
+## Références APA 7 (brouillon, à vérifier avant la bibliographie)
+- Euromonitor International. (2026, 15 juin). *Cat food in Belgium* [Rapport]. Passport. https://www.portal.euromonitor.com/?U8nyd6oQZmcIk7iYejJjGR1ThY0c8hvV9IueAlb%2fcAr4t9v1F5NDAg%3d%3d
+- FEDIAF. (2026). *Annual report 2026*. https://europeanpetfood.org/wp-content/uploads/2026/06/FEDIAF_Annual-Report_2026_WEBv1.1.pdf
+- Menniti, M. F., Dewulf, A., Poblanno, F., Witzel-Rollins, A., Verbrugghe, A., & Hesta, M. (2026). An investigation of feeding instructions on cat food labels in Belgium and comparison with European industry energy intake recommendations. *Veterinary Record, 199*(2), e87‑e97. https://doi.org/10.1002/vetr.70802
+- SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement. (2026). *Les questions fréquemment posées au sujet de la mise en application du règlement 767/2009 du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux (avril 2026)*. https://www.health.belgium.be/fr/outils/faq-mise-marche-lutilisation-aliments-animaux
+- Statbel. (2025, 17 septembre). *Le logement, premier poste de dépenses des Belges*. https://statbel.fgov.be/fr/themes/menages/budget-des-menages
+
+## Pistes ouvertes puis écartées (pour la partie 2)
+- Statista : Chrome de Raji non connecté (compte HELMo « Academic » requis). Ses chiffres Market Insights sont des estimations modélisées.
+- AFSCA, « Alimentation animale : aperçu général » : page générale sur l'élevage, sans date, rien de propre aux chats.
+- Statbel, indice des prix par groupe de produits : la catégorie mélange aliments et accessoires pour tous les animaux.
+- Wallonie, stérilisation obligatoire des chats : une seule Région, lien indirect avec le marché.
+- Recherche Google Scholar « cat owners Belgium feeding pet food survey » depuis 2022 : la plupart des études portent sur le Royaume-Uni, le Portugal, la Turquie ou la France.

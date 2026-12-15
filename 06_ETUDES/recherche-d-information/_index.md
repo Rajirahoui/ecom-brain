@@ -4,9 +4,9 @@ title: Recherche d'information
 cerveau: ETUDES
 matiere: recherche-d-information
 prof: Géraldine Senterre (cours « Technique d'apprentissage — Recherche documentaire », 8 h)
-examen: travail à déposer sur la plateforme (recherche documentaire selon la méthode) · bibliographie APA 7 parfaite = prérequis, sinon 1/20 · **à déposer le vendredi 18 décembre 2026** (consigne donnée en classe le 2026-12-02)
+examen: rapport de méthode sur Learn (sujet de Raji = la nourriture pour chats en Belgique en 2026) · bibliographie APA 7 exacte + 5 sources justifiées = conditions de réussite · **vendredi 18 décembre 2026 à minuit** (consigne écrite reçue le 2026-12-15)
 created: 2026-10-23
-updated: 2026-11-08
+updated: 2026-12-16
 tags: [etudes, recherche-d-information]
 ---
 
@@ -33,6 +33,18 @@ Le cours apprend à **faire une recherche documentaire** (« c'est ça le taff �
 
 **Remise : vendredi 18 décembre 2026, sur la plateforme** (cours du 2026-12-02, `raw/cours/recherche-d-information/2026-12-02-consigne-travail-et-exercice-memoire-partie-1.md`). Ce que la prof vérifie, dans cet ordre : la bibliographie d'abord (APA 7 exacte à 100 %, seule sur sa page, ordre alphabétique, pas de numérotation, interligne identique, retrait à partir de la 2e ligne, l'IA citée), puis la justification de chaque source par les critères de qualité. Bibliographie fausse ou sources non justifiées = échec ; les deux bonnes = au moins 10/20. Garder les 5 meilleures sources sur une dizaine. Annexes après la bibliographie : capture de la première page de chaque source, déclaration d'utilisation de l'IA et les prompts. Environ une page et demie de rapport.
 
+**Consigne écrite (reçue le 2026-12-15, elle remplace la consigne orale)** : `raw/cours/recherche-d-information/2026-12-15-consignes-travail-recherche-documentaire-janvier-2027.pdf`. Slides des séances 5 (l'IA), 6 (APA 7 et ZoteroBib) et 7-8 (synthèse) dans le même dossier.
+- **Rapport de méthode, pas une analyse du marché.** La prof écrit : « vous ne répondez pas à la question de recherche et vous ne faites pas d'analyse du marché ».
+- **Page de garde** : nom, classe, année académique, cursus, campus, logo HELMo, « session de janvier 2027 ».
+- **Déclaration d'utilisation de l'IA** sur une page à part, dans l'intro ou la partie 1. Elle donne l'outil, gratuit ou payant, les dates, les étapes, ce qui a été vérifié, et les numéros d'annexe des prompts.
+- **7 pages maximum**, sans compter la page de garde, la bibliographie et les annexes.
+- **Partie 1, Préparer (2-3 pages)** : nature du travail, choix du sujet, définitions citées, brainstorming, mind map, question de recherche en une phrase, tableau de concepts et mots-clés.
+- **Partie 2, Réaliser (2-3 pages)** : types de sources, outils et mots-clés avec le pourquoi, puis **5 sources de qualité** pour l'analyse macro et micro externe.
+- **Tableau par source** : Critère | Ce que j'ai vérifié | Mon appréciation. Les 7 lignes sont fiabilité, crédibilité de l'auteur, validité, objectivité, exactitude, actualité et pertinence. Sous chaque tableau : une cote /10 et une limite (modèle Insee 8/10, slide 14 des séances 7-8).
+- **Bibliographie** : APA 7, une page, ordre alphabétique, IA comprise.
+- **Annexes** : 1-5 = les sources lisibles directement (capture, pas un lien). 6 et suivantes = les prompts mot pour mot.
+- **Hors cadre** : le travail n'est pas corrigé. Pas de mail, pas de pages en plus, pas de délai.
+
 ## Travaux
 
 | Date | Travail | Fichier | Statut |
@@ -43,6 +55,7 @@ Le cours apprend à **faire une recherche documentaire** (« c'est ça le taff �
 | 2026-11-08 | **Consigne reçue** : le marché du déodorant **en Belgique en 2026**, avec les bases payantes de l'école. Extraits copiés mot pour mot, source sous chacun, classés par indicateurs du cours de marketing (ch. 3) : Passport (rapport « Deodorants in Belgium », juin 2026), Statista (Market Insights Belgique, en €), Belga.press (9 articles 2026), LSA (accroches seules) | `travaux/ML8 - Tahraoui - Reda - Extraits et sources marche du deodorant Belgique 2026.docx` | fait par Claude · ⚠️ LSA : articles « Réservé aux abonnés » avec le compte de Raji, seul le début est lisible · Statista (40,5 % en ligne) contredit Passport (9 %) : signalé dans le fichier |
 | 2026-11-08 | **Version à remettre**, refaite avec la méthode du cours (chapitre 02) : nature du travail, définitions sourcées (Académie française, Statista), brainstorming, mind map QQOQCP, c'est / ce n'est pas, question de recherche (modèle de la prof) découpée en 9 sous-questions, catégories de sources, tableau de concepts FR/EN/NL, requêtes + bruit/silence. Extraits mot pour mot classés par indicateurs du chapitre 3 de marketing (définir le marché, taille, structure de l'offre, parts de marché, accessibilité, prix, quantifier/qualifier la demande, macro). Évaluation : pertinence + 6 critères par source, sources écartées, SIFT sur Passport vs Statista. Bibliographie APA 7 (15 références) | `travaux/ML8 - Tahraoui - Reda - Recherche documentaire marche du deodorant Belgique 2026.docx` | fait par Claude · toutes les citations Passport et Belga revérifiées le 08-11 · ajout : règlement (UE) 2026/909 (EUR-Lex, aluminium) et Le Soir/AFP 29/04 (CMR) · ⚠️ remplace le fichier « Extraits et sources … » du même jour · ⚠️ date de remise inconnue |
 | 2026-11-08 | Aide personnelle (**ne pas rendre**) : les 15 sources du devoir en français simple, une fiche chacune (qui, quand, où la retrouver, fiable ?, ce qu'elle dit, partie du devoir), classées en 5 groupes + tableau « je cherche… je vais voir… » | `travaux/POUR MOI - Mes sources en clair (ne pas rendre).docx` | fait par Claude à la demande de Raji |
+| 2026-12-15 | **Le vrai devoir** : rapport de méthode « la nourriture pour chats en Belgique en 2026 », sujet choisi par Raji le 15-12. La piste crème anti-acné du 02-12 est abandonnée et le déodorant est l'exemple de la prof | `travaux/nourriture-chats/ML8 - Tahraoui - Reda - Recherche documentaire nourriture pour chats Belgique 2026.docx` + `.pdf` (même nom) | **rapport rédigé le 15-12** par Claude (« fais comme la prof le demande ») : page de garde, déclaration IA sur une page à part, partie 1 et partie 2 = **7 pages de contenu pile**, bibliographie APA 7 sur 1 page (7 références), annexes 1-5 (captures des sources) et 6-9 (les 12 prompts de Raji mot pour mot, jeton masqué) · Belga Press et LSA aussi interrogés le 15-12 (bruit, rien retenu) · générateur : `travaux/nourriture-chats/_source-rapport/rapport.js` · ⚠️ **avant le dépôt du 18-12 à minuit**, Raji doit ouvrir et relire lui-même les 5 sources (annexes 1-5) : la déclaration IA l'affirme · 5 sources : `_portefeuille des 5 sources.md`, vérification : `_verification des 5 sources.md` |
 
 ## Points faibles
 
