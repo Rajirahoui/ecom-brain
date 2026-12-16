@@ -37,15 +37,14 @@ Hypothèses : client en France (TVA 20 % incluse dans le prix affiché, régime 
 Grille Qamar (061) : 1,3 top · 1,4-1,5 ça va · 1,5-1,6 élevé · ~2 trop haut, sauf si la preuve scale à ce niveau. ✅ Taxe UE de 3 €/colis **incluse** dans les 10,30 € (confirmé par Raji le 21/11).
 
 ### Tildane — chaussettes de travail, Allemagne (coût donné par Raji le 2026-12-16)
-Coût produit **6,30 € la paire, livraison comprise**. TVA belge 21 % incluse dans le prix, frais de paiement estimés comme pour l'ardoise.
+Coût produit : **6,30 € la première paire, livraison comprise, puis +1 € par paire en plus dans la même commande**. TVA belge 21 % incluse dans le prix, frais de paiement estimés comme pour l'ardoise (~0,26 € + 1,3 %).
 
 | Pack | Prix TTC | Coût produit | Marge = **CPA max** | **ROAS de rentabilité** |
 |---|---|---|---|---|
-| 1 paire | 24,90 € | 6,30 € | ~13,66 € | **1,82** |
-| 2 paires | 39,90 € | 12,60 € | ~19,53 € | **2,04** |
-| 3 + 3 gratis (6 paires) | 39,90 € | 37,80 € | **−5,67 €** | **aucun** : perte à chaque vente, même sans pub |
-
-À trancher par Raji : prix du pack 3 + 3 (le même que 2 paires le 2026-12-16).
+| 1 paire | 24,90 € | 6,30 € | ~13,70 € | **1,82** |
+| 2 paires | 39,90 € | 7,30 € | ~24,90 € | **1,60** |
+| 3 + 3 gratis (6 paires) | 39,90 € | 11,30 € | ~20,90 € | **1,91** |
+| Mix des 4 premières commandes réelles (12-12 → 16-12) | 36,15 € (panier moyen) | — | ~20,10 € | **1,80** |
 
 ### Tracking Tildane — vérifié le 2026-11-21 (Gestionnaire d'évènements)
 Pixel « Tildane Pixel » 1112450508168555, propriétaire BM Tildane, créé par Red Pro le 11/11, partagé avec le compte pub 979626014755647, catégorie aucune. Intégrations : **API Conversions • Pixel Meta** via l'app Shopify « Facebook & Instagram » (partage Maximum, vidéo 057). Diagnostics : aucun problème. Domaine tildane.com : **non vérifié** dans le BM. Correspondance automatique avancée sur le site : **désactivée**. Bannière cookies Shopify active (consentement requis BE/FR) : le pixel navigateur ne part qu'après acceptation.
