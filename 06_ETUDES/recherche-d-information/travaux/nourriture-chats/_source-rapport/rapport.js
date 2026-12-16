@@ -319,12 +319,12 @@ const biblio = [
   pageBreak(),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 240 }, children: [new TextRun({ text: "Bibliographie", bold: true, size: 28, font: FONT })] }),
   ref("Anthropic. (2026). ", { t: "Claude", i: true }, " [Grand modèle de langage]. https://claude.ai/"),
-  ref("Euromonitor International. (2026, 15 juin). ", { t: "Cat food in Belgium", i: true }, " [Rapport]. Passport. ", { t: "https://www.portal.euromonitor.com/?U8nyd6oQZmcIk7iYejJjGR1ThY0c8hvV9IueAlb%2fcAr4t9v1F5NDAg%3d%3d", raw: true }),
-  ref("Eurostat. (2026). ", { t: "Indice des prix à la consommation harmonisé (IPCH) - ECOICOP ver.2 - indices et taux de variation, données mensuelles", i: true }, " (prc_hicp_minr) [Jeu de données]. Consulté le 16 décembre 2026, sur https://doi.org/10.2908/prc_hicp_minr"),
+  ref("Euromonitor International. (2026, 15 juin). ", { t: "Cat food in Belgium", i: true }, ". Passport. ", { t: "https://www.portal.euromonitor.com/?U8nyd6oQZmcIk7iYejJjGR1ThY0c8hvV9IueAlb%2fcAr4t9v1F5NDAg%3d%3d", raw: true }),
+  ref("Eurostat. (2026). ", { t: "Indice des prix à la consommation harmonisé (IPCH) - ECOICOP ver.2 - indices et taux de variation, données mensuelles", i: true }, " (prc_hicp_minr) [Jeu de données]. https://doi.org/10.2908/prc_hicp_minr"),
   ref("Menniti, M. F., Dewulf, A., Poblanno, F., Witzel-Rollins, A., Verbrugghe, A., & Hesta, M. (2026). An investigation of feeding instructions on cat food labels in Belgium and comparison with European industry energy intake recommendations. ", { t: "Veterinary Record, 199", i: true }, "(2), e87–e97. https://doi.org/10.1002/vetr.70802"),
-  ref("SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement. (2026). ", { t: "Les questions fréquemment posées au sujet de la mise en application du règlement 767/2009 du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux (avril 2026)", i: true }, ". https://www.health.belgium.be/fr/outils/faq-mise-marche-lutilisation-aliments-animaux"),
+  ref("SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement. (2026). ", { t: "Les questions fréquemment posées au sujet de la mise en application du règlement 767/2009 du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux (avril 2026)", i: true }, ". https://www.health.belgium.be/sites/default/files/media/files/2026-06/2026-06_faq-r767-2009_fr-clean_0.pdf"),
   ref("Statbel. (2025, 17 septembre). ", { t: "Le logement, premier poste de dépenses des Belges", i: true }, ". https://statbel.fgov.be/fr/themes/menages/budget-des-menages"),
-  ref("Statbel. (2026). ", { t: "Indice par groupe de produits", i: true }, " [Jeu de données]. Consulté le 16 décembre 2026, sur https://statbel.fgov.be/fr/open-data/indice-par-groupe-de-produits"),
+  ref("Statbel. (2026). ", { t: "Indice par groupe de produits", i: true }, " [Jeu de données]. https://statbel.fgov.be/fr/open-data/indice-par-groupe-de-produits"),
   ref("Union européenne. (2009). ", { t: "Règlement (CE) n° 767/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux, modifiant le règlement (CE) n° 1831/2003 du Parlement européen et du Conseil et abrogeant la directive 79/373/CEE du Conseil, la directive 80/511/CEE de la Commission, les directives 82/471/CEE, 83/228/CEE, 93/74/CEE, 93/113/CE et 96/25/CE du Conseil, ainsi que la décision 2004/217/CE de la Commission", i: true }, ". EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32009R0767"),
 ];
 
@@ -337,8 +337,7 @@ const annexTitleBreak = (t) => new Paragraph({ heading: HeadingLevel.HEADING_2, 
 const annexRef = (...parts) => new Paragraph({ spacing: { after: 120 }, children: runs(parts, 20) });
 
 const annexes = [
-  pageBreak(),
-  H1("Annexes"),
+  new Paragraph({ heading: HeadingLevel.HEADING_1, pageBreakBefore: true, children: [new TextRun(nb("Annexes"))] }),
   annexTitle("Annexe 1. Source 1 : Euromonitor International (2026)"),
   annexRef({ t: "Cat food in Belgium", i: true }, ", rapport consulté dans Passport le 15 décembre 2026. Capture de la première page du rapport, qui est trop long pour être reproduit en entier."),
   imgPara(A("annexe-1-euromonitor-cat-food-in-belgium.png"), PX, null, "Annexe 1"),

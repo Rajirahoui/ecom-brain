@@ -29,15 +29,15 @@ Vérification complète, auteurs compris : `_verification des 5 sources.md`.
 - Appréciations réécrites sur le modèle de la prof (S7-8 slide 14) : « Bon : … pourquoi », « Bon, mais … », « Non : … ». Plus de « moyen ».
 - Cotes finales : Euromonitor 8, Statbel **8** (était 9 : trois réserves, validité, actualité, pertinence), Eurostat 8, SPF 8, Menniti 8. Aucune cote montée.
 - Tableau Eurostat : les valeurs d'indice sont retirées du rapport (commentaire de chiffres interdit) ; elles restent ici et dans la vérification.
-- Références : « Consulté le 16 décembre 2026, sur URL » (forme de l'Abrégé APA de l'UCLouvain, cité en S5 slide 36) ; Statbel 2026 en [Jeu de données] ; règlement 767/2009 avec son titre officiel complet et le lien vers le texte d'origine (CELEX 32009R0767, définitions de l'article 3 identiques dans la version consolidée).
+- Références (revues le 16-12 au matin sur les modèles de la prof) : pas de « Consulté le » (ses modèles n'en mettent jamais, et le guide HETS qu'elle cite le réserve aux documents sans date) ; pas de [Rapport] pour Euromonitor (modèle « rapport » du guide HETS) ; lien direct vers le PDF pour la FAQ du SPF (guide HETS : « adresse URL du document = PDF ») ; Statbel 2026 en [Jeu de données] ; règlement 767/2009 avec son titre officiel complet et le lien vers le texte d'origine (CELEX 32009R0767, définitions de l'article 3 identiques dans la version consolidée).
 
 ## Références APA 7 (telles que dans le rapport du 16-12)
-- Euromonitor International. (2026, 15 juin). *Cat food in Belgium* [Rapport]. Passport. https://www.portal.euromonitor.com/?U8nyd6oQZmcIk7iYejJjGR1ThY0c8hvV9IueAlb%2fcAr4t9v1F5NDAg%3d%3d
-- Eurostat. (2026). *Indice des prix à la consommation harmonisé (IPCH) - ECOICOP ver.2 - indices et taux de variation, données mensuelles* (prc_hicp_minr) [Jeu de données]. Consulté le 16 décembre 2026, sur https://doi.org/10.2908/prc_hicp_minr
+- Euromonitor International. (2026, 15 juin). *Cat food in Belgium*. Passport. https://www.portal.euromonitor.com/?U8nyd6oQZmcIk7iYejJjGR1ThY0c8hvV9IueAlb%2fcAr4t9v1F5NDAg%3d%3d
+- Eurostat. (2026). *Indice des prix à la consommation harmonisé (IPCH) - ECOICOP ver.2 - indices et taux de variation, données mensuelles* (prc_hicp_minr) [Jeu de données]. https://doi.org/10.2908/prc_hicp_minr
 - Menniti, M. F., Dewulf, A., Poblanno, F., Witzel-Rollins, A., Verbrugghe, A., & Hesta, M. (2026). An investigation of feeding instructions on cat food labels in Belgium and comparison with European industry energy intake recommendations. *Veterinary Record, 199*(2), e87‑e97. https://doi.org/10.1002/vetr.70802
-- SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement. (2026). *Les questions fréquemment posées au sujet de la mise en application du règlement 767/2009 du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux (avril 2026)*. https://www.health.belgium.be/fr/outils/faq-mise-marche-lutilisation-aliments-animaux
+- SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement. (2026). *Les questions fréquemment posées au sujet de la mise en application du règlement 767/2009 du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux (avril 2026)*. https://www.health.belgium.be/sites/default/files/media/files/2026-06/2026-06_faq-r767-2009_fr-clean_0.pdf
 - Statbel. (2025, 17 septembre). *Le logement, premier poste de dépenses des Belges*. https://statbel.fgov.be/fr/themes/menages/budget-des-menages
-- Statbel. (2026). *Indice par groupe de produits* [Jeu de données]. Consulté le 16 décembre 2026, sur https://statbel.fgov.be/fr/open-data/indice-par-groupe-de-produits
+- Statbel. (2026). *Indice par groupe de produits* [Jeu de données]. https://statbel.fgov.be/fr/open-data/indice-par-groupe-de-produits
 
 ## Pistes ouvertes puis écartées (pour la partie 2)
 - Statista : Chrome de Raji non connecté (compte HELMo « Academic » requis). Ses chiffres Market Insights sont des estimations modélisées.
