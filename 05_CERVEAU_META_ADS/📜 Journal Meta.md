@@ -345,3 +345,12 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - Record de la niche mis à jour : `Niches/jouet-interactif-chien/_index.md`, statut « abandonnée », avec la raison.
 - Recherche du produit de janvier : la machine Early (coachs TrendTrack, Meta, AliExpress) tourne sur le PC Windows. Les navigateurs playwright-meta, fb et ae, la clé API TrendTrack et `~/.claude/early-travail/` y sont, pas sur le Mac. La boucle est en pause depuis le 17-11 sur ordre de Raji. La file `Campagnes/_Recherche-produit/_outils-early/pipeline-early.json` compte 79 « valide » et 38 « a-trancher-raji », tous validés du 13 au 15-11. Leur fenêtre Early (1re pub entre J-90 et J-30) a bougé de 3 semaines : il faut les relire sur la Bibliothèque Meta avant de s'en servir. Critère ajouté pour janvier : pas de produit « cadeau » ni saisonnier Q4.
 - **Perte finale selon Raji : 267 €.** Coût produit corrigé par Raji : le pack à 59,90 € (2 ardoises, #1007) lui coûte 15 €, pas 9 €. Coût des 5 commandes : 4 × 9 € + 15 € = 51 €. Mon calcul donnait environ −194 € (pub hors TVA) et environ −278 € avec 21 % de TVA sur 372,33 €. On retient le chiffre de Raji.
+
+## [2026-12-16 ~18h45] Chaussettes de travail (Tildane, Allemagne) : lecture du testing pour le coach (Mac, lecture seule)
+- Campagne « CBO – Testing – Chaussettes de travail » (`120252423717150737`), 50 €/j, lancée le 12-12, 8 ensembles × 3 pubs. B002 « Vidéo UGC atelier » désactivé.
+- Cumul 12-12 → 16-12 ~18h40 (Meta) : 223,88 € dépensés, CPM 48,61 €, CTR 2,56 %, hook rate 20,71 %, CPC 1,90 €, coût/ATC 10,66 €, coût/paiement initié 10,18 €, 3 achats Meta (104,70 €).
+- Shopify : 4 commandes payées, toutes Allemagne et Facebook payant, 144,60 € (#1009, #1011 = B003 ; #1010, #1012 = B001). ROAS réel 0,65. #1008 (Liège) = test remboursé.
+- Tunnel Shopify Allemagne « social » : 106 sessions, 19 paniers, 16 paiements, 4 commandes. Belgique « direct » : 35 sessions, 14 paiements, 0 commande (tests de Raji, comptés par Meta).
+- Par ensemble : B001 73,17 € (2 ventes réelles), B003 68,80 € (2 ventes réelles, CPC 2,65 €, hook 42 %), B002 29,30 € (0), images B004 à B008 de 5,92 € à 19,91 € chacune (0 vente, toutes sous 30 €).
+- À vérifier : les packs « 2 Paar » et « 3 + 3 gratis » sont payés tous les deux 39,90 € dans les commandes. Coût produit pas encore dans le vault (reste sur le PC Windows), donc ROAS de rentabilité inconnu ici.
+- Lien Gestionnaire : `date=DEBUT_FIN%2Ctoday` affiche seulement aujourd'hui. Pour une période, `date=DEBUT_FIN` sans `%2Ctoday`.
