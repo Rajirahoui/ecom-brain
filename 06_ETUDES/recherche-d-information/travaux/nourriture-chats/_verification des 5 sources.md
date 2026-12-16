@@ -27,7 +27,14 @@ Comment j'ai vérifié : chaque source rouverte dans le Chrome de Raji ou relue 
   - « Nourriture ET médicaments » sont dans la même ligne : la dépense n'est pas celle de la nourriture seule.
 - Le calcul 98,04 € × 5 160 486 ménages ≈ 506 M€ est **mon calcul**, pas un chiffre de Statbel.
 
-## 3. FEDIAF, *Annual Report 2026*
+## 3. Eurostat, IPCH ECOICOP ver.2, Belgique, produits pour animaux (source 3 depuis le 16-12)
+- Base Eurostat consultée le 16-12-2026 : série `prc_hicp_minr` (DOI 10.2908/prc_hicp_minr), mise à jour du 01-12-2026 11:00, filtrée sur BE et CP09322. Valeurs de l'écran (annexe 3a) identiques à l'API : 98,27 (mars) ; 97,12 (juin) ; 99,80 (juillet) ; 96,76 (septembre) ; 99,23 (octobre 2026) ; novembre « : » (pas disponible).
+- Métadonnées ESMS (annexe 3b) : « Compiling agency: European Commission (including Eurostat) » ; « National HICPs are produced by National Statistical Institutes (NSIs) » ; pondérations publiées chaque année avec les données de janvier ; mesure officielle de l'inflation de la zone euro. Base légale : règlement (UE) 2016/792.
+- Ce que couvre CP09322 (Insee, COICOP 2018, sous-classe 09.3.2.2) : aliments pour animaux de compagnie, produits vétérinaires et de toilettage, colliers, laisses, chenils, cages à oiseaux, aquariums, litières pour chats. Donc plus large que la nourriture pour chats : pertinence « moyen ».
+- Contrôle avec Statbel (open data « Indice par groupe de produits », `CPI All groups.xlsx`, code 09.3.2.2) : juin 2026 97,41 ; octobre 99,69 ; janvier 101,56 contre 98,47 chez Eurostat. Recoupement partiel : exactitude « moyen ».
+- Cote 8/10 (deux réserves « Bon, mais partiel » : exactitude, pertinence).
+
+## 3 bis. FEDIAF, *Annual Report 2026* (écartée le 16-12, cote 6/10)
 - PDF officiel relu : 3 128 000 chats en Belgique (p. 28) ; ménages avec au moins un chien 28 % et au moins un chat 33 % (p. 35) ; 15 associations nationales, BEPEFA pour la Belgique ; Soulor Consulting ; données de 2024 publiées en 2026 : tous retrouvés. Page web relue : 140 millions de ménages, 49 %, 306 millions d'animaux, 29,4 milliards d'euros, 8,6 millions de tonnes, « published in June 2026 ». Le PDF (p. 1, avant-propos de Rosa Carbonell, présidente de la FEDIAF) dit 9,1 millions de tonnes et 29,3 milliards d'euros.
 - Couleurs du graphique p. 35 : pas de légende sur la page. Vérifié sur les autres pages du rapport : la population de chiens est en rouge (p. 27), celle des chats en orange (p. 28). Donc 33 % = chat. À signaler comme défaut de présentation.
 - **Qui est la FEDIAF (page « Our members »)** : la fédération des associations nationales de fabricants (BEPEFA pour la Belgique), mais aussi des entreprises en direct : **Nestlé Purina PetCare, Hill's Pet Nutrition, Mars Pet Care**, WellPet, Affinity Petcare. Mars et Nestlé Purina sont les deux premières entreprises du marché belge selon Euromonitor (Royal Canin appartient à Mars). **Intérêt commercial fort : à écrire au critère « objectivité ».**

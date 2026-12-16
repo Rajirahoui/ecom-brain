@@ -1,5 +1,8 @@
 # Source 3 — FEDIAF, Annual Report 2026 / Facts & Figures 2026 (juin 2026, données 2024)
 
+> [!warning] Écartée le 2026-12-16
+> Cote 6/10 (fédération des fabricants). Remplacée par Eurostat : `source-3-eurostat-ipch-produits-animaux-belgique.md`.
+
 Lu le 2026-12-15. Page : https://europeanpetfood.org/about/statistics/
 PDF : https://europeanpetfood.org/wp-content/uploads/2026/06/FEDIAF_Annual-Report_2026_WEBv1.1.pdf (40 pages)
 

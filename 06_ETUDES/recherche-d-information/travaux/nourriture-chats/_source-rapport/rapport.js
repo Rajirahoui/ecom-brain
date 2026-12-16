@@ -143,19 +143,19 @@ const cover = [
 ];
 
 // =====================================================================
-// INTRODUCTION ET DÉCLARATION D'UTILISATION DE L'IA (page à part)
+// DÉCLARATION D'UTILISATION DE L'IA (introduction, page à part)
 // =====================================================================
 const intro = [
   pageBreak(),
-  H1("Introduction"),
-  P("Ce rapport présente la recherche documentaire que j'ai menée sur le marché de la nourriture pour chats en Belgique en 2026. Il ne répond pas à la question de recherche et il n'analyse pas le marché : il montre comment j'ai cherché et pourquoi je peux faire confiance à mes sources. La partie 1 prépare la recherche, la partie 2 la réalise et justifie les 5 sources retenues."),
-  H2("Déclaration d'utilisation de l'intelligence artificielle"),
-  P("J'ai utilisé ", { t: "Claude", b: true }, " (Anthropic, modèle Opus 5.5, version payante), dans l'application Claude Code, le 15 décembre 2026, aux étapes suivantes :"),
-  BUL({ t: "Choix du sujet (partie 1). ", b: true }, "Je n'avais pas de sujet. J'ai demandé une idée « simple, par rapport aux animaux » : Claude a proposé la nourriture pour chats et je l'ai choisie. Je lui ai ensuite demandé si ce produit n'était pas trop compliqué à cause des règles ; après sa réponse, j'ai gardé le sujet."),
-  BUL({ t: "Recherche des sources (partie 2). ", b: true }, "Claude a lancé les recherches dans mon propre navigateur, connecté à mes accès HELMo (Passport, Statista, Belga Press, LSA), et sur les sites officiels, avec les mots-clés du tableau 2. Il a ouvert et lu les documents complets, relevé les auteurs, les dates et les méthodes, et réalisé les captures des annexes 1 à 5."),
-  BUL({ t: "Vérification. ", b: true }, "J'ai exigé de ne garder que des sources sûres à 100 %, lues en entier. J'ai ensuite demandé de vérifier, source par source, que chaque information se trouve mot pour mot dans le document d'origine et que les auteurs sont exacts. Écartés : Statista (pas d'accès, document non lu), une page de l'AFSCA (trop générale), l'indice des prix de Statbel (catégorie qui mêle nourriture et accessoires), une page de la Wallonie (une seule Région) et les résultats de Belga Press et de LSA (voir partie 2). L'article de la source 5 n'a été gardé qu'après la lecture de son texte complet, en libre accès."),
-  BUL({ t: "Rédaction. ", b: true }, "Claude a rédigé le texte de ce rapport, y compris la liste du brainstorming, la carte mentale et les tableaux, à partir des consignes, des slides du cours et de mes demandes (Anthropic, 2026). Il n'est jamais cité comme source d'information : chaque information vient d'une source présentée en annexe."),
-  P("Avant de déposer ce travail, j'ai ouvert et relu moi-même les 5 sources (annexes 1 à 5) et vérifié chaque référence de la bibliographie. Les prompts utilisés, tels que je les ai écrits, figurent en annexes 6 à 9."),
+  H1("Déclaration d'utilisation de l'intelligence artificielle"),
+  P("J'ai utilisé ", { t: "Claude", b: true }, " (Anthropic, 2026), modèle Opus 5.5, version payante, dans l'application Claude Code, les 15 et 16 décembre 2026, aux étapes suivantes :"),
+  BUL({ t: "Choix du sujet (partie 1). ", b: true }, "Je n'avais pas de sujet. J'ai demandé une idée simple, liée aux animaux : Claude a proposé la nourriture pour chats et je l'ai choisie. Je lui ai ensuite demandé si ce produit n'était pas trop compliqué à cause des règles ; après sa réponse, j'ai gardé le sujet."),
+  BUL({ t: "Recherche des sources (partie 2). ", b: true }, "Claude a cherché et trouvé les sources, dans les bases de l'école (Passport, Statista, Belga Press, LSA) et sur les sites officiels, avec les mots-clés des tableaux 2 et 3. Il a lu les documents complets, relevé les auteurs, les dates et les méthodes, et réalisé les captures des annexes 1 à 5."),
+  BUL({ t: "Vérification. ", b: true }, "J'ai exigé de ne garder que des sources sûres à 100 %. J'ai ensuite demandé de vérifier, source par source, que chaque information se trouve mot pour mot dans le document d'origine et que les auteurs sont exacts. Écartés : Statista (pas d'accès, document non lu), une page de l'AFSCA (trop générale), une page de la Wallonie (une seule Région) et les résultats de Belga Press et de LSA (voir partie 2). L'indice des prix de Statbel sert seulement à contrôler la source 3. L'article de la source 5 n'a été gardé qu'après la lecture de son texte complet, en libre accès."),
+  BUL({ t: "Remplacement de la source 3. ", b: true }, "Le rapport de la FEDIAF, d'abord retenu, n'obtenait que 6/10 : c'est la fédération des fabricants. J'ai demandé une source cotée 8 au moins ; Claude a proposé l'indice des prix d'Eurostat, l'a vérifié et a fait les captures de l'annexe 3."),
+  BUL({ t: "Rédaction. ", b: true }, "Claude a rédigé le texte de ce rapport, y compris la liste du brainstorming, la carte mentale et les tableaux, à partir des consignes, des slides du cours et de mes demandes. Il n'est jamais cité comme source d'information : les informations viennent des documents lus, cités dans le texte et dans la bibliographie."),
+  BUL({ t: "Contrôle final (16 décembre). ", b: true }, "J'ai demandé à Claude de rédiger quatre prompts de contrôle à partir des modèles du cours, puis je les lui ai envoyés (annexe 11). Claude a relu les consignes et les slides, rouvert les 5 sources, vérifié la bibliographie et corrigé le rapport : appréciations et cotes des tableaux justificatifs, références, longueur de la partie 2."),
+  P("Avant de déposer ce travail, j'ai ouvert et relu moi-même les 5 sources (annexes 1 à 5) et vérifié chaque référence de la bibliographie. Les prompts figurent en annexes 6 à 11 : les prompts 1 à 14 tels que je les ai écrits, les prompts 15 à 18 tels que je les ai envoyés."),
 ];
 
 // =====================================================================
@@ -166,10 +166,10 @@ const partie1 = [
   H1("Partie 1 : Préparer la recherche"),
   H2("1. Délimiter le travail"),
   H3("a. Nature du travail"),
-  P("Je prépare une recherche documentaire sur le thème du marché de la nourriture pour chats en Belgique en 2026, afin de réunir 5 sources de qualité pour une future analyse macro et micro externe de ce marché, dans le cadre du cours de technique d'apprentissage (Bac 1 Marketing)."),
+  P("Je prépare une recherche documentaire sur le thème du marché de la nourriture pour chats en Belgique en 2026, afin de réunir 5 sources de qualité pour une future analyse macro et micro externe de ce marché, dans le cadre du cours de Technique d'apprentissage (Bac 1 Marketing)."),
   P("Les consignes demandent un rapport de 7 pages au maximum qui prépare la recherche, la réalise, justifie 5 sources avec un tableau de 7 critères et les référence selon les normes APA 7. L'objectif est de répondre à la question « Comment ai-je cherché, et pourquoi puis-je faire confiance à mes sources ? » : je ne réponds pas à la question de recherche, je ne résume pas les sources et je n'analyse pas le marché."),
   H3("b. Choix du sujet"),
-  P("J'ai choisi un bien : la nourriture pour chats vendue en Belgique. C'est un produit de consommation courante, acheté souvent par de nombreux ménages, que je peux aussi observer moi-même en magasin. Il se prête bien à une étude de marché : le marché est suivi par une base de l'école (Passport), par la statistique publique belge et par une fédération professionnelle, et il est encadré par des règles européennes et belges. Je pouvais donc espérer des sources variées et vérifiables."),
+  P("J'ai choisi un bien : la nourriture pour chats vendue en Belgique, un produit que je peux observer moi-même en magasin. Il se prête bien à une étude de marché : le marché est suivi par une base de l'école (Passport) et par la statistique publique belge et européenne, et il est encadré par des règles européennes et belges. Je pouvais donc espérer des sources variées et vérifiables."),
 
   H2("2. Définir le sujet"),
   H3("a. Définitions"),
@@ -215,35 +215,36 @@ const partie2 = [
   pageBreak(),
   H1("Partie 2 : Réaliser la recherche documentaire"),
   H2("1. Les types de sources visés"),
-  P("Le cours distingue les sources primaires, qui créent l'information, les sources secondaires, qui la reprennent ou l'expliquent, et les sources tertiaires, qui aident à repérer les documents. Pour couvrir l'analyse macro (environnement économique, démographique et légal) et micro externe (offre, concurrence, distribution, demande), je vise cinq catégories : une étude de marché d'une base de l'école, une statistique publique, une étude de fédération professionnelle, un document d'une autorité publique et un article scientifique évalué par les pairs. Les bases de données et les moteurs de recherche me servent d'outils tertiaires."),
+  P("Le cours distingue les sources primaires (elles créent l'information), secondaires (elles la reprennent) et tertiaires (elles aident à les trouver). Pour l'analyse macro et micro externe, je vise cinq catégories : une étude de marché d'une base de l'école, une statistique publique belge, une statistique publique européenne, un document d'une autorité publique et un article scientifique évalué par les pairs."),
   H2("2. Lancer la recherche : outils et mots-clés"),
-  table([1650, 3350, 1900, 2738], ["Outil", "Mots-clés ou chemin", "Pourquoi cet outil", "Résultat"], [
-    ["Passport (base de l'école)", "cat food Belgium", "Études de marché par pays", "« Cat Food in Belgium » : source 1"],
+  table([1550, 3600, 1750, 2738], ["Outil", "Mots-clés ou chemin", "Pourquoi cet outil", "Résultat"], [
+    ["Passport (base de l'école)", "cat food Belgium", "Études de marché par pays", [{ t: "Cat food in Belgium", i: true }, " : source 1"]],
     ["Statista (base de l'école)", "cat food belgium", "Chiffres de marché", "Pas d'accès : rien lu, rien retenu"],
-    ["Belga Press (base de l'école)", "« nourriture pour chats » ; kattenvoer ; petfood Belgique", "Presse belge en français et en néerlandais", "295, 1 et 6 résultats, aucun sur le marché"],
+    ["Belga Press (base de l'école)", "« nourriture pour chats » ; kattenvoer ; petfood Belgique", "Presse belge bilingue", "295, 1 et 6 résultats, aucun sur le marché"],
     ["LSA (base de l'école)", "petfood", "Presse de la distribution", "414 résultats sur le marché français : écarté"],
-    ["Statbel", "Thèmes > Ménages > Budget des ménages", "Statistique officielle belge", "Enquête 2024 : source 2 ; indice des prix écarté"],
-    ["FEDIAF", "About > Statistics", "Données des fabricants par pays", "Rapport 2026 : source 3"],
+    ["Statbel", "Thèmes > Ménages > Budget des ménages", "Statistique officielle belge", "Enquête 2024 : source 2 ; indice des prix : contrôle de la source 3"],
+    ["FEDIAF", "About > Statistics", "Données des fabricants par pays", "Rapport 2026 lu, écarté : fédération des fabricants (6/10)"],
+    ["Eurostat (base de données)", "Prix > IPCH ; Belgique ; produits pour animaux de compagnie", "Statistique officielle européenne", "Série prc_hicp_minr : source 3"],
     ["Google", "site:health.belgium.be aliments pour animaux familiers étiquetage ; site:favv-afsca.be aliments pour animaux de compagnie", "Sites des autorités belges", "FAQ du SPF : source 4 ; page de l'AFSCA trop générale, écartée"],
-    ["Google Scholar", "cat owners Belgium feeding pet food survey (depuis 2022), puis le titre exact entre guillemets", "Articles scientifiques", "Menniti et al. : source 5, texte complet sur PubMed Central"],
-    ["EUR-Lex", "767/2009", "Texte officiel de la loi", "Définitions de la partie 1"],
+    ["Google Scholar", "cat owners Belgium feeding pet food survey (depuis 2022) ; puis le titre exact", "Articles scientifiques", "Menniti et al. : source 5, texte complet sur PubMed Central"],
+    ["EUR-Lex", "767/2009", "Texte de la loi", "Définitions de la partie 1"],
   ]),
-  caption("Tableau 3. Outils, mots-clés et résultats (recherche du 15 décembre 2026)"),
-  P({ t: "Bruit et silence. ", b: true }, "Dans Belga Press, la recherche donnait le même nombre de résultats avec ou sans guillemets, surtout des articles sur des refuges : c'est du bruit, comme les études d'autres pays dans Google Scholar. « Kattenvoer » ne donnait qu'un article hors sujet et Statista n'était pas accessible : c'est du silence. Pour réduire le bruit, j'ai ajouté le concept « Belgique » et limité les dates. J'ai aussi écarté une page de la Wallonie sur la stérilisation des chats, qui ne concerne qu'une Région."),
+  caption("Tableau 3. Outils, mots-clés et résultats (recherches des 15 et 16 décembre 2026)"),
+  P({ t: "Bruit et silence. ", b: true }, "Belga Press donnait surtout des articles sur des refuges, avec ou sans guillemets, et Google Scholar des études d'autres pays : c'est du bruit, réduit par le concept « Belgique » et une limite de dates. « Kattenvoer » ne donnait qu'un article hors sujet et Statista restait fermé : c'est du silence."),
   H2("3. Le portefeuille de lectures"),
-  table([450, 4250, 2700, 2238], ["N°", "Source", "Catégorie", "Analyse"], [
-    ["1", "Euromonitor International (2026), Cat food in Belgium", "Étude de marché ; secondaire", "Micro externe : offre, concurrence"],
+  table([400, 4700, 2300, 2238], ["N°", "Source", "Catégorie", "Analyse"], [
+    ["1", ["Euromonitor International (2026), ", { t: "Cat food in Belgium", i: true }], "Étude de marché ; secondaire", "Micro externe : offre, concurrence"],
     ["2", "Statbel (2025), enquête sur le budget des ménages", "Statistique publique ; primaire", "Macro (ménages) et demande"],
-    ["3", "FEDIAF (2026), Annual report 2026", "Fédération professionnelle ; secondaire", "Demande, repère européen"],
-    ["4", "SPF Santé publique (2026), FAQ sur le règlement 767/2009", "Autorité publique ; secondaire", "Macro : environnement légal"],
-    ["5", "Menniti et al. (2026), Veterinary Record", "Article scientifique ; primaire", "Micro externe : offre en rayon"],
+    ["3", "Eurostat (2026), indice des prix à la consommation harmonisé", "Statistique publique ; secondaire", "Macro : prix des produits pour animaux"],
+    ["4", "SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement (2026), FAQ sur le règlement 767/2009", "Autorité publique ; secondaire", "Macro : environnement légal"],
+    ["5", ["Menniti et al. (2026), article de ", { t: "Veterinary Record", i: true }], "Article scientifique ; primaire", "Micro externe : offre en rayon"],
   ]),
   caption("Tableau 4. Les 5 sources retenues"),
   H2("4. Justifier la qualité des sources"),
-  P("Chaque tableau applique les 7 critères du cours ; « moyen » signale un point à surveiller. La cote finale est sur 10."),
+  P("Chaque tableau applique les 7 critères du cours : « Bon », « Bon, mais » (rempli avec une réserve) ou « Non ». La cote finale sur 10 tient compte du nombre et du poids des réserves."),
 ];
 
-const JW = [1400, 5338, 2900];
+const JW = [1350, 5088, 3200];
 const JH = ["Critère", "Ce que j'ai vérifié sur la source", "Mon appréciation"];
 function justif(num, titleParts, rows, cote, limite, amelioration) {
   return [
@@ -256,53 +257,53 @@ function justif(num, titleParts, rows, cote, limite, amelioration) {
 
 const justifs = [
   ...justif(1, ["Tableau 5. Source 1 : ", { t: "Cat food in Belgium", i: true }, ` (${S1})`], [
-    ["Fiabilité", "Bureau d'études de marché privé et indépendant, actif depuis plus de 50 ans dans plus de 100 pays ; rapport lu dans Passport, base de l'école.", "Bon : éditeur spécialisé et reconnu."],
-    ["Crédibilité de l'auteur", "Aucun analyste nommé : l'auteur est l'organisation. Le rapport dit être rédigé avec l'aide de l'IA, puis relu par ses experts.", "Moyen : auteur individuel inconnu."],
-    ["Validité", "Méthode non détaillée dans le rapport ; décrite en termes généraux sur le site de l'éditeur (sources multiples, entretiens avec la profession).", "Moyen : méthode connue dans ses grandes lignes."],
-    ["Objectivité", "Rapport vendu aux entreprises et aux écoles ; Euromonitor ne vend pas de nourriture pour chats.", "Bon : pas d'intérêt lié au produit."],
-    ["Exactitude", "Deux constats (le poids de l'humide, l'offre pour chats stérilisés) se retrouvent chez Menniti et al. (2026) ; les montants sont des estimations propres à Euromonitor.", "Moyen : recoupement partiel."],
-    ["Actualité", "Mis en ligne le 15 juin 2026, données arrêtées le 27 avril 2026 ; l'année 2026 est une estimation.", "Bon : très récent."],
-    ["Pertinence", "Seule source qui décrit tout le marché belge : taille, catégories, marques, entreprises, circuits de vente, prévisions.", "Bon : base de l'analyse micro externe."],
-  ], 8, "aucun auteur nommé, chiffres 2026 estimés.", "confronter chaque chiffre clé à Statbel ou à la FEDIAF."),
+    ["Fiabilité", "Bureau d'études privé et indépendant, actif depuis plus de 50 ans dans plus de 100 pays ; rapport lu dans Passport.", "Bon : éditeur spécialisé et reconnu, choisi par l'école."],
+    ["Crédibilité de l'auteur", "Aucun analyste nommé : l'auteur est l'organisation. Rapport rédigé avec l'aide de l'IA, puis relu par ses experts.", "Bon, mais : auteur non nommé ; texte en partie écrit par une IA."],
+    ["Validité", "Méthode non détaillée dans le rapport, seulement sur le site (sources multiples, entretiens avec la profession).", "Bon, mais partiel : méthode connue seulement dans ses grandes lignes."],
+    ["Objectivité", "Rapport vendu aux entreprises et aux écoles ; Euromonitor ne vend pas de nourriture pour chats.", "Bon : rien à vendre sur ce marché, pas d'intérêt à favoriser une marque."],
+    ["Exactitude", "Une partie de l'offre décrite se retrouve chez Menniti et al. (2026) ; les montants sont des estimations d'Euromonitor.", "Bon, mais partiel : l'offre se recoupe, les montants non."],
+    ["Actualité", "Mis en ligne le 15 juin 2026, données arrêtées le 27 avril 2026 ; l'année 2026 est une estimation.", "Bon : rapport de cette année, données du printemps 2026."],
+    ["Pertinence", "Seule source sur tout le marché belge : taille, catégories, marques, entreprises, circuits de vente, prévisions.", "Bon : base de l'analyse micro externe (offre, concurrence, distribution)."],
+  ], 8, "aucun auteur nommé ; montants estimés par Euromonitor seul.", "confronter les chiffres clés aux statistiques publiques (Statbel, Eurostat)."),
 
   ...justif(2, ["Tableau 6. Source 2 : enquête sur le budget des ménages 2024 (Statbel, 2025)"], [
-    ["Fiabilité", "Office belge de statistique (Direction générale Statistique du SPF Économie), qui suit le Code de bonnes pratiques de la statistique européenne.", "Bon : organisme public officiel."],
-    ["Crédibilité de l'auteur", "Auteur institutionnel ; version belge de l'enquête européenne sur le budget des ménages (Eurostat), menée par des statisticiens publics.", "Bon : méthode européenne commune."],
-    ["Validité", "Méthode publiée : 5 696 ménages interrogés, résultats extrapolés ; fichier Excel avec métadonnées. Mais la page dit « près de 5.500 ménages » et « tous les deux ans », le fichier « chaque année », et aucun taux de réponse n'est publié pour 2024.", "Bon, avec réserves : petites incohérences."],
-    ["Objectivité", "Information publique, sans publicité ni intérêt commercial.", "Bon : neutre."],
-    ["Exactitude", "Valeurs retrouvées à l'identique dans le fichier officiel. La part des ménages qui ont un chat diffère de celle de la FEDIAF (2026), qui suit une autre méthode.", "Bon : vérifiable ; écart à signaler."],
-    ["Actualité", "Publié le 17 septembre 2025 ; données de 2024, l'enquête la plus récente.", "Moyen : données de deux ans."],
-    ["Pertinence", "Part des ménages qui ont un chat, par Région, et dépense des ménages pour la nourriture et les médicaments pour chats.", "Bon : demande et analyse macro."],
-  ], 9, "la dépense mêle nourriture et médicaments pour chats.", "isoler la nourriture avec Euromonitor et suivre la prochaine enquête."),
+    ["Fiabilité", "Office belge de statistique (SPF Économie), qui suit le Code de bonnes pratiques de la statistique européenne.", "Bon : organisme public officiel, sans intérêt commercial."],
+    ["Crédibilité de l'auteur", "Auteur institutionnel ; version belge de l'enquête européenne sur le budget des ménages.", "Bon : statisticiens publics, méthode européenne commune."],
+    ["Validité", "5 696 ménages, résultats extrapolés. Page : « près de 5.500 ménages », « tous les deux ans » ; fichier : « chaque année ».", "Bon, mais : méthode publiée, avec de petites incohérences."],
+    ["Objectivité", "Information publique, sans publicité ni intérêt commercial.", "Bon : il informe, sans rien vendre."],
+    ["Exactitude", "Valeurs identiques dans le fichier officiel de Statbel.", "Bon : chaque valeur se vérifie."],
+    ["Actualité", "Publié le 17 septembre 2025 ; données de 2024, l'enquête la plus récente.", "Bon, mais : enquête la plus récente, sur l'année 2024."],
+    ["Pertinence", "Part des ménages qui ont un chat, par Région ; dépense pour la nourriture et les médicaments pour chats.", "Bon, mais partiel : éclaire la demande (macro), sans isoler la nourriture."],
+  ], 8, "la dépense mêle nourriture et médicaments pour chats ; données de 2024.", "isoler la nourriture avec Euromonitor et suivre la prochaine enquête."),
 
-  ...justif(3, ["Tableau 7. Source 3 : ", { t: "Annual report 2026", i: true }, " (FEDIAF, 2026)"], [
-    ["Fiabilité", "Fédération européenne des fabricants d'aliments pour animaux familiers : associations nationales (BEPEFA pour la Belgique) et, en direct, Nestlé Purina, Hill's, Mars Pet Care, WellPet et Affinity Petcare.", "Moyen : c'est l'organisation des fabricants."],
-    ["Crédibilité de l'auteur", "Auteur collectif ; avant-propos de Rosa Carbonell, présidente. Données de 15 associations nationales, harmonisées par le cabinet Soulor Consulting.", "Moyen : professionnels du secteur, pas des chercheurs."],
-    ["Validité", "Fournisseurs de données cités, mais ni méthode de calcul ni échantillon. Graphique de la page 35 sans légende (couleurs retrouvées pages 27 et 28).", "Pas bon : méthode peu expliquée."],
-    ["Objectivité", "Rapport de représentation du secteur ; plusieurs membres sont des entreprises leaders du marché belge selon Euromonitor International (2026).", "Pas bon : intérêt commercial direct."],
-    ["Exactitude", "Valeurs retrouvées dans le PDF, mais le site web et le PDF donnent des totaux européens différents ; écart avec Statbel (2025) sur les ménages qui ont un chat.", "Moyen : vérifiable, mais incohérent."],
-    ["Actualité", "Publié en juin 2026 ; données de 2024.", "Moyen : données de deux ans."],
-    ["Pertinence", "Nombre de chats en Belgique et part des ménages qui en ont un, comparables d'un pays européen à l'autre.", "Bon : seule source sur la population de chats."],
-  ], 6, "source du secteur, méthode peu détaillée.", "toujours la présenter à côté de Statbel, en nommant la FEDIAF."),
+  ...justif(3, ["Tableau 7. Source 3 : indice des prix des produits pour animaux de compagnie (Eurostat, 2026)"], [
+    ["Fiabilité", "Office statistique de l'Union européenne ; base de données officielle, série avec un code (prc_hicp_minr) et un DOI.", "Bon : organisme public officiel, sans intérêt commercial."],
+    ["Crédibilité de l'auteur", "Auteur institutionnel ; selon les métadonnées, l'indice belge est calculé par Statbel, puis publié par Eurostat.", "Bon : travail de statisticiens publics, belges et européens."],
+    ["Validité", "Métadonnées : règles fixées par un règlement européen, classification ECOICOP, pondérations annuelles.", "Bon : méthode détaillée, la même dans tous les pays."],
+    ["Objectivité", "Information publique, sans publicité ; mesure officielle de l'inflation dans la zone euro.", "Bon : le but est de mesurer les prix, pas de vendre."],
+    ["Exactitude", "Valeurs de l'annexe 3a retrouvées dans le fichier de la base ; Statbel (2026) n'en est proche que certains mois.", "Bon, mais partiel : vérifiable ; recoupement avec Statbel partiel."],
+    ["Actualité", "Mise à jour du 1er décembre 2026 ; données mensuelles jusqu'en octobre 2026.", "Bon : mis à jour chaque mois, données de cette année."],
+    ["Pertinence", "Prix de tous les produits pour animaux de compagnie en Belgique (pas seulement la nourriture pour chats).", "Bon, mais partiel : prix (macro) d'une catégorie plus large que le sujet."],
+  ], 8, "catégorie plus large que la nourriture pour chats ; un indice, pas un prix en euros.", "relever les prix de la nourriture pour chats en magasin."),
 
   ...justif(4, ["Tableau 8. Source 4 : FAQ sur le règlement 767/2009 (SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement, 2026)"], [
-    ["Fiabilité", "Service public fédéral belge : sa DG Animaux, Végétaux et Alimentation fixe les règles, l'AFSCA les contrôle. Document publié sur son site officiel.", "Bon : autorité compétente."],
-    ["Crédibilité de l'auteur", "Aucune personne nommée : l'auteur est le SPF. Le nom dans les propriétés du PDF est celui du créateur du fichier, pas une signature.", "Bon : expertise de l'administration."],
-    ["Validité", "Les réponses renvoient en marge aux articles du règlement ; j'ai lu les articles 3 et 13 sur EUR-Lex.", "Bon : sources indiquées et vérifiables."],
-    ["Objectivité", "But : expliquer la loi aux entreprises ; aucun intérêt commercial.", "Bon : neutre."],
-    ["Exactitude", "La règle sur les allégations correspond à l'article 13 du règlement (Union européenne, 2009). Dates discordantes : page du 6 mars 2026, document « avril 2026 », fichier de juin 2026.", "Bon : contenu conforme ; date à préciser."],
-    ["Actualité", "Version d'avril 2026 ; règlement toujours en vigueur (version consolidée).", "Bon : à jour."],
-    ["Pertinence", "Règles de vente : langues de l'étiquette selon la Région, numéro de contact gratuit, allégations à prouver.", "Bon : environnement légal (macro)."],
+    ["Fiabilité", "Service public fédéral : sa DG Animaux, Végétaux et Alimentation fixe ces règles ; document publié sur son site.", "Bon : autorité publique compétente pour ces règles."],
+    ["Crédibilité de l'auteur", "Aucune personne nommée : l'auteur est le SPF ; le nom dans les propriétés du PDF n'est pas une signature.", "Bon : expertise de l'administration qui applique le règlement."],
+    ["Validité", "Les réponses renvoient en marge aux articles du règlement ; articles 3 et 13 vérifiés sur EUR-Lex.", "Bon : chaque réponse indique sa base légale."],
+    ["Objectivité", "But : expliquer la loi ; aucun intérêt commercial.", "Bon : il informe, sans rien vendre."],
+    ["Exactitude", "Allégations conformes à l'article 13 (Union européenne, 2009) ; dates discordantes (mars, avril, juin 2026).", "Bon, mais : contenu conforme à la loi ; date exacte incertaine."],
+    ["Actualité", "Version d'avril 2026 ; loi en vigueur selon EUR-Lex.", "Bon : récente, loi en vigueur."],
+    ["Pertinence", "Règles de vente : langues de l'étiquette selon la Région, numéro de contact gratuit, allégations à prouver.", "Bon, mais : éclaire l'environnement légal (macro), sans remplacer la loi."],
   ], 8, "document d'explication, qui ne remplace pas la loi ; dates incohérentes.", "vérifier chaque règle utilisée dans le règlement, sur EUR-Lex."),
 
   ...justif(5, ["Tableau 9. Source 5 : article de ", { t: "Veterinary Record", i: true }, " (Menniti et al., 2026)"], [
-    ["Fiabilité", "Revue officielle de la British Veterinary Association (éditeur Wiley) ; évaluation par les pairs : reçu le 28 juillet 2025, accepté le 1er avril 2026.", "Bon : revue à comité de lecture."],
-    ["Crédibilité de l'auteur", "Six vétérinaires et chercheurs ; autrice de correspondance : Myriam Hesta, professeure ordinaire de nutrition vétérinaire à l'Université de Gand (profil vérifié).", "Bon : expertise universitaire belge."],
-    ["Validité", "Méthode détaillée : 13 magasins belges, 1 002 produits relevés, 918 analysés, tests statistiques. Date de collecte absente, faute de frappe dans le tableau 2.", "Bon : deux défauts mineurs."],
-    ["Objectivité", "Aucun financement ; liens d'intérêts déclarés (Royal Canin, Dechra, honoraires de fabricants ; un auteur travaille aujourd'hui chez Hill's).", "Moyen : liens déclarés, mais réels."],
-    ["Exactitude", "Valeurs retrouvées dans le texte complet (PubMed Central) ; l'offre décrite va dans le même sens qu'Euromonitor International (2026).", "Bon : vérifiable et recoupé."],
-    ["Actualité", "Publié le 31 mai 2026 (vol. 199, n° 2) ; collecte antérieure à juillet 2025.", "Bon : récent."],
-    ["Pertinence", "Seule source qui observe l'offre réelle en rayon en Belgique : fabricants, marques, types d'aliments, étiquettes.", "Bon : micro externe, observation indépendante."],
+    ["Fiabilité", "Revue officielle de la British Veterinary Association (Wiley) ; article évalué par les pairs, accepté le 1er avril 2026.", "Bon : revue scientifique à comité de lecture."],
+    ["Crédibilité de l'auteur", "Six auteurs, dont Myriam Hesta, professeure ordinaire de nutrition vétérinaire à l'Université de Gand (profil vérifié).", "Bon : spécialistes de la nutrition animale, dont une experte belge."],
+    ["Validité", "13 magasins belges, 1 002 produits relevés, 918 analysés, tests statistiques ; date de collecte absente, une faute de frappe.", "Bon, mais : méthode détaillée, avec deux défauts mineurs."],
+    ["Objectivité", "Aucun financement ; liens d'intérêts déclarés (Royal Canin, Dechra, fabricants ; un auteur travaille chez Hill's).", "Bon, mais : aucun financement ; liens réels avec des fabricants."],
+    ["Exactitude", "Valeurs retrouvées dans le texte complet (PubMed Central) ; l'offre décrite rejoint Euromonitor International (2026).", "Bon : chiffres vérifiables et recoupés par une autre source."],
+    ["Actualité", "Publié en ligne le 31 mai 2026 (vol. 199, n° 2) ; collecte antérieure à juillet 2025.", "Bon : article de cette année ; données d'avant juillet 2025."],
+    ["Pertinence", "Seule source qui observe l'offre réelle en rayon en Belgique : fabricants, marques, types d'aliments, étiquettes.", "Bon, mais partiel : l'offre (micro externe), dans 13 magasins seulement."],
   ], 8, "porte sur les étiquettes, pas sur les ventes, dans 13 magasins seulement.", "compléter par des relevés de prix ou des données de ventes."),
 ];
 
@@ -319,11 +320,12 @@ const biblio = [
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 240 }, children: [new TextRun({ text: "Bibliographie", bold: true, size: 28, font: FONT })] }),
   ref("Anthropic. (2026). ", { t: "Claude", i: true }, " [Grand modèle de langage]. https://claude.ai/"),
   ref("Euromonitor International. (2026, 15 juin). ", { t: "Cat food in Belgium", i: true }, " [Rapport]. Passport. ", { t: "https://www.portal.euromonitor.com/?U8nyd6oQZmcIk7iYejJjGR1ThY0c8hvV9IueAlb%2fcAr4t9v1F5NDAg%3d%3d", raw: true }),
-  ref("FEDIAF. (2026). ", { t: "Annual report 2026", i: true }, ". https://europeanpetfood.org/wp-content/uploads/2026/06/FEDIAF_Annual-Report_2026_WEBv1.1.pdf"),
+  ref("Eurostat. (2026). ", { t: "Indice des prix à la consommation harmonisé (IPCH) - ECOICOP ver.2 - indices et taux de variation, données mensuelles", i: true }, " (prc_hicp_minr) [Jeu de données]. Consulté le 16 décembre 2026, sur https://doi.org/10.2908/prc_hicp_minr"),
   ref("Menniti, M. F., Dewulf, A., Poblanno, F., Witzel-Rollins, A., Verbrugghe, A., & Hesta, M. (2026). An investigation of feeding instructions on cat food labels in Belgium and comparison with European industry energy intake recommendations. ", { t: "Veterinary Record, 199", i: true }, "(2), e87–e97. https://doi.org/10.1002/vetr.70802"),
   ref("SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement. (2026). ", { t: "Les questions fréquemment posées au sujet de la mise en application du règlement 767/2009 du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux (avril 2026)", i: true }, ". https://www.health.belgium.be/fr/outils/faq-mise-marche-lutilisation-aliments-animaux"),
   ref("Statbel. (2025, 17 septembre). ", { t: "Le logement, premier poste de dépenses des Belges", i: true }, ". https://statbel.fgov.be/fr/themes/menages/budget-des-menages"),
-  ref("Union européenne. (2009). ", { t: "Règlement (CE) n° 767/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux", i: true }, ". EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A02009R0767-20181226"),
+  ref("Statbel. (2026). ", { t: "Indice par groupe de produits", i: true }, " [Jeu de données]. Consulté le 16 décembre 2026, sur https://statbel.fgov.be/fr/open-data/indice-par-groupe-de-produits"),
+  ref("Union européenne. (2009). ", { t: "Règlement (CE) n° 767/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant la mise sur le marché et l'utilisation des aliments pour animaux, modifiant le règlement (CE) n° 1831/2003 du Parlement européen et du Conseil et abrogeant la directive 79/373/CEE du Conseil, la directive 80/511/CEE de la Commission, les directives 82/471/CEE, 83/228/CEE, 93/74/CEE, 93/113/CE et 96/25/CE du Conseil, ainsi que la décision 2004/217/CE de la Commission", i: true }, ". EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32009R0767"),
 ];
 
 // =====================================================================
@@ -348,24 +350,22 @@ const annexes = [
   imgPara(A("annexe-2b-statbel-possession-chat-2024.png"), PX, null, "Annexe 2b"),
   caption("Annexe 2b. Possession d'un chat ou d'un chien par Région, 2024"),
 
-  annexTitleBreak("Annexe 3. Source 3 : FEDIAF (2026)"),
-  annexRef({ t: "Annual report 2026", i: true }, ", PDF officiel : couverture, population de chats par pays (p. 28) et part des ménages qui ont un chien ou un chat (p. 35)."),
-  imageGrid([
-    [[A("annexe-3a-fediaf-annual-report-2026-couverture.png"), "Annexe 3a. Couverture", 400]],
-    [[A("annexe-3b-fediaf-population-chats-2024.png"), "Annexe 3b. Population de chats (p. 28)", 400]],
-  ], 300),
-  imgPara(A("annexe-3c-fediaf-menages-chien-chat-2024.png"), 300, 400, "Annexe 3c"),
-  caption("Annexe 3c. Ménages avec un chien ou un chat (p. 35)"),
+  annexTitleBreak("Annexe 3. Source 3 : Eurostat (2026)"),
+  annexRef("Base de données d'Eurostat, consultée le 16 décembre 2026 : série prc_hicp_minr filtrée sur la Belgique et les produits pour animaux de compagnie (en haut), puis page des métadonnées de l'indice (en bas)."),
+  imgPara(A("annexe-3a-eurostat-ipch-produits-animaux-belgique.png"), 540, null, "Annexe 3a"),
+  caption("Annexe 3a. Indice 2025 = 100, Belgique, produits pour animaux de compagnie"),
+  imgPara(A("annexe-3b-eurostat-metadonnees-ipch.png"), 330, null, "Annexe 3b"),
+  caption("Annexe 3b. Métadonnées de l'IPCH : auteur et description des données"),
 
   annexTitleBreak("Annexe 4. Source 4 : SPF Santé publique, Sécurité de la Chaîne alimentaire et Environnement (2026)"),
-  annexRef("Page de téléchargement de la FAQ sur le site du SPF et pages 1, 6 et 7 du PDF (titre, numéro de contact et langues, allégations)."),
+  annexRef("Page de téléchargement de la FAQ sur le site du SPF (4a) et pages 1, 6 et 7 du PDF (4b à 4d : titre, numéro de contact et langues, allégations)."),
   imageGrid([
-    [[A("annexe-4-spf-sante-page-faq.png"), "Annexe 4. Page du SPF", 400]],
-    [[A("annexe-4a-spf-sante-faq-r767-2009-p1.png"), "Annexe 4a. FAQ, page 1", 400]],
+    [[A("annexe-4-spf-sante-page-faq.png"), "Annexe 4a. Page du SPF", 400]],
+    [[A("annexe-4a-spf-sante-faq-r767-2009-p1.png"), "Annexe 4b. FAQ, page 1", 400]],
   ], 300),
   imageGrid([
-    [[A("annexe-4b-spf-sante-faq-r767-2009-p6.png"), "Annexe 4b. FAQ, page 6", 400]],
-    [[A("annexe-4c-spf-sante-faq-r767-2009-p7.png"), "Annexe 4c. FAQ, page 7", 400]],
+    [[A("annexe-4b-spf-sante-faq-r767-2009-p6.png"), "Annexe 4c. FAQ, page 6", 400]],
+    [[A("annexe-4c-spf-sante-faq-r767-2009-p7.png"), "Annexe 4d. FAQ, page 7", 400]],
   ], 300),
 
   annexTitleBreak("Annexe 5. Source 5 : Menniti et al. (2026)"),
@@ -378,9 +378,10 @@ const annexes = [
   ], 300),
 ];
 
-// ---------- prompts (annexes 6 à 9), tels qu'écrits ----------
+// ---------- prompts (annexes 6 à 11) ----------
+const P1518 = require("./prompts_15_18.js");
 const PW = [500, 1400, 7738];
-const promptTable = (rows) => table(PW, ["N°", "15 déc. 2026", "Prompt, tel que je l'ai écrit"],
+const promptTable = (rows, jour = "15 déc. 2026") => table(PW, ["N°", jour, "Prompt, tel que je l'ai écrit"],
   rows.map(([n, h, txt, pj]) => [n, h, pj ? [{ t: txt, raw: true }, { t: "  [" + pj + "]", i: true }] : [{ t: txt, raw: true }]]));
 
 const prompts = [
@@ -398,7 +399,7 @@ const prompts = [
   new Paragraph({ spacing: { after: 200 }, children: [] }),
   annexTitle("Annexe 7. Prompts : recherche des sources"),
   promptTable([
-    ["8", "23 h 07", "pour l'intantn recherhce els 5 soruce 100 pourcent fiable tien \"PLAYWRIGHT_MCP_EXTENSION_TOKEN=[jeton de connexion personnel masqué]\""],
+    ["8", "23 h 07", "pour l'intantn recherhce els 5 soruce 100 pourcent fiable tien \"[code d'accès personnel masqué]\""],
     ["9", "23 h 23", "ne emt pzds une source qui n'est pa ssur a 100 pourcent ok ?"],
   ]),
   new Paragraph({ spacing: { after: 200 }, children: [] }),
@@ -411,6 +412,22 @@ const prompts = [
   annexTitle("Annexe 9. Prompt : rédaction du rapport"),
   promptTable([
     ["12", "23 h 37", "ok parfait passe a la suite et suis exactement les consigne ilf aut que ce slit parfaitement fais comme la prod le demande"],
+  ]),
+  new Paragraph({ spacing: { after: 200 }, children: [] }),
+  annexTitle("Annexe 10. Prompts : remplacement de la source 3"),
+  promptTable([
+    ["13", "0 h 08", "mais tu cote uen sorce a 6 c pas ouf je veux que tu m'en toruve des 8 minimum pk tu l'a pads fias je comprend pas"],
+    ["14", "0 h 09", "oui bah chnage lka source c tout"],
+  ], "16 déc. 2026"),
+  annexTitleBreak("Annexe 11. Prompts : contrôle final du rapport"),
+  annexRef("Prompts 15 à 18, rédigés par Claude à ma demande, à partir des modèles du cours (séance 5 : prompt de départ, bloc 1, modules E et F), puis envoyés en un seul message le 16 décembre 2026 à 0 h 30. Texte envoyé, sans correction."),
+  ...P1518.flatMap((pr) => [
+    new Paragraph({ keepNext: true, spacing: { before: 160, after: 60 }, children: runs([{ t: "Prompt " + pr.n, b: true, color: DARK }], 20) }),
+    ...pr.lignes.map((l, k) => new Paragraph({
+      shading: { type: ShadingType.CLEAR, color: "auto", fill: "F4F3F9" },
+      border: { left: { style: BorderStyle.SINGLE, size: 12, color: "A9A6BF", space: 6 } },
+      spacing: { after: 40 }, keepLines: true, keepNext: k < pr.lignes.length - 1,
+      children: [new TextRun({ text: l, size: 19, font: FONT, bold: k === 0 })] })),
   ]),
 ];
 
