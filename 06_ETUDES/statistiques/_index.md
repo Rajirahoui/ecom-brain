@@ -72,6 +72,21 @@ tags: [etudes, statistiques]
 
 → Conséquence pour les révisions : savoir calculer ne suffit pas. Chaque résultat doit être **interprété en une phrase** (le syllabus donne le gabarit de ces phrases dans chaque corrigé).
 
+## Ancien examen reçu
+
+**Juin 2019, questionnaire A** (BAC Marketing bloc 1, UE 1, profs S. Pirnay-Bodart et K. Urban), photos archivées le 2026-12-17 : `raw/cours/statistiques/2026-12-17-examen-juin-2019-questionnaire-A-p1.png` et `-p2.png`. Consignes : 4 chiffres significatifs pour les calculs intermédiaires, 2 pour les réponses finales · détailler les calculs et **écrire la formule** · 1 h 30 · calculatrice autorisée.
+
+- **Q1** variable continue, 6 classes, n = 5000 Belges, colonnes nᵢxᵢ et nᵢxᵢ² **déjà données** : a) budget minimum des ~60 % qui dépensent **le plus**, « sans calcul » (le piège du cours 05) · b) moyenne, **écart-type**, D8, interprétés · c) comparer avec l'Espagne (x̄ et σ donnés, moyennes différentes : coefficient de variation).
+- **Q2** série brute de 6 tarifs : médiane, mode, moyenne géométrique, moyenne quadratique.
+- **Q3** deux groupes de 50 (échelle 1 à 5, discrète) : quel groupe a l'intention moyenne la plus haute ? lequel est le plus homogène ?
+- **Q4** Q1, Q3 et Mé donnés : coefficient d'asymétrie, conclusion, schéma avec Mé, Mo et x̄.
+
+⚠️ L'écart-type et le coefficient de variation tombent (Q1 b, c ; Q3 b) mais ne sont pas encore dans un chapitre déposé : leur seule source est le syllabus (Ch. II § 5 et 6).
+
+## Révision d'examen : où on en est
+
+- **2026-12-17** : entraînement sur l'examen de juin 2019, une question à la fois, Raji calcule et je corrige. Démarré à la Q1.
+
 ## Points faibles
 
 _Alimenté à chaque session d'apprentissage._
