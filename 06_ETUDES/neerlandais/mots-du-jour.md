@@ -73,6 +73,10 @@ _Demandé par Raji le 2026-12-02 : chaque mot qu'il n'a pas su traduire dans un 
 | de les | le cours | 2026-12-07 (test 11, Q1 et Q10) | ~~less~~, ~~leer~~ | |
 | de kat | le chat | 2026-12-07 (test 11, Q8) | ~~cat~~ (anglais) | |
 | de kamer | la chambre | 2026-12-07 (test 11, Q8) | « chambre » | |
+| afscheid nemen (van) | dire au revoir (à), prendre congé (de) · ch. 01 p. 14 | 2026-12-18 (test 12, partie 1 Q4) | compris « prendre des vacances » (*vacances* = *de vakantie*) : la traduction « prendre congé » l'a piégé, il entend « congé » = jour de vacances → toujours traduire par **dire au revoir** · truc : af**scheid** comme ge**scheid**en (divorcé, ch. 13) = on se sépare | |
+| bezoeken | rendre visite à, visiter (*hij bezoekt*) · ch. 04 | 2026-12-18 (test 12, partie 2 Q1) | a demandé le sens, écrit ~~bezokt~~ · truc : be-**zoek**-en, *zoeken* = chercher (aller chercher quelqu'un chez lui) | |
+| vaak · hoe vaak | souvent · combien de fois (ch. 03 et 13 : *Ze helpt ons vaak*) | 2026-12-18 (test 12, partie 2 Q1) | a demandé le sens | |
+| de vrienden | les amis (*de vriend*) | 2026-12-18 (test 12, partie 1 Q1) | ~~vrinden~~ (mal écrit, *ie* oublié) | |
 
 ## File d'attente
 
