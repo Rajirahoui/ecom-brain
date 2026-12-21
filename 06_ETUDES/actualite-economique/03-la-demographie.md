@@ -109,7 +109,9 @@ Un **graphique** (« pas la pyramide des âges ») qui montre le **taux de natal
 
 1. **Vers 1800, avant la révolution industrielle** : **beaucoup de mortalité et beaucoup de natalité**.
 2. **Chute de la mortalité** : la croissance augmente fortement, donc la population augmente aussi fortement.
-3. ⚠️ [doute : l'étape suivante (la natalité qui baisse à son tour) n'est pas audible]
+3. **La natalité baisse à son tour**, alors que la mortalité est déjà basse : l'accroissement naturel ralentit. (Inaudible en classe ; confirmé par l'examen blanc du 2026-12-21, Q12 B.)
+
+**Noms des phases dans l'examen blanc** : 1 = **pré-transition** · 2 = **phase 1** · 3 = **phase 2** · 4 = **post-transition**. Axes : le temps en abscisse, les taux en ordonnée.
 4. **Natalité et mortalité faibles** : c'est ce qu'on a actuellement **en Europe**.
 
 **Toutes les régions n'évoluent pas de la même manière au même moment.** Le prof demande de compléter : quelle région a bien fini cette phase ? Quelle région doit encore la faire ? ⚠️ [doute : réponse inaudible. D'après le reste du cours : l'Europe a fini, l'Afrique (population jeune) est encore en transition. À vérifier]
@@ -173,7 +175,7 @@ Dernière notion : **le marketing générationnel**, entre les différentes gén
 - **Taux de croissance** = (Pn − P0) / P0 × 100. On divise par la population **initiale**.
 - **Variation absolue** = finale − initiale (en unités). **Variation relative** = (finale − initiale) / initiale (en %).
 - **Piège** : 100 → 800 = +700 personnes = **+700 %** = 800 % de l'initial.
-- **Transition démographique** : natalité et mortalité fortes (avant 1800) → la mortalité chute, la population explose → … → natalité et mortalité faibles (Europe aujourd'hui). Les régions n'en sont pas au même stade.
+- **Transition démographique** : natalité et mortalité fortes (avant 1800) → la mortalité chute, la population explose → la natalité baisse à son tour, la croissance ralentit → natalité et mortalité faibles (Europe aujourd'hui). Noms : pré-transition, phase 1, phase 2, post-transition. Les régions n'en sont pas au même stade.
 - **Chine** : 1 400 M (2023) → 767 M (2100, projection) = division par deux.
 - **Vieillissement** : % des plus de 65 ans en Europe monte. Silver boom (*Les Échos*). Japon : la **caisse lente**. Un marketeur s'adapte : service adapté = plus de clients. Ou se tourner vers d'autres régions du monde.
 - **Clients potentiels** = population × part de la cible.
