@@ -59,6 +59,8 @@ _À lire avant de reprendre. Mis à jour après chaque quiz._
 **Acquis** : les chemins micro (offre, demande, distributeurs, entreprise), politico-légal, démographique, socio-culturel, le piège du nom quand c'est un concurrent qui agit.
 **À retravailler** : la Q2 (économique / naturel) · le piège du nom quand c'est le public qui agit · une info « pas pertinente » n'existe pas quand elle touche les ventes du marché.
 
+**Reprise du 2026-12-21** : Raji a refusé de commencer directement par l'exo 12 et a demandé d'abord un rappel avec les tableaux du cours. Donné dans le chat : les 3 zones (macro, micro externe, micro interne) et les analyses externe / interne, le chemin en 3 questions (ch. 11), le PESTELD avec les exemples du cours, les 5 cases du micro (A à E), la matrice SWOT et ce qu'on fait de chaque case (ch. 08), les combinaisons possibles à l'examen et les pièges déjà ratés. Après une pause de plusieurs semaines, faire ce rappel avant de relancer les quiz.
+
 **Prochain exo prévu (exo 12)** : Lavazza, café en Belgique · « le cours du café vert a doublé sur les marchés mondiaux en deux ans » → externe + macro · E économique · F · T (piège : « café » est dans la phrase, mais c'est un prix de matière première).
 
 **Ensuite** : encore des extraits mélangés jusqu'à plusieurs 4 sur 4 de suite (dont un public et un économique) · puis les **indicateurs** (« le plus gros chapitre de l'examen ») · puis les questions ouvertes (SWOT sur le cas, une menace et la réaction de l'entreprise, valeurs, piliers du marketing sociétal, optiques) · puis le chapitre 1 (omnicanal, ATAWADAC / SOLOMO, besoin / désir, valeur perçue).
