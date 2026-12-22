@@ -35,12 +35,14 @@ Bloc 1 Marketing · HELMo · 2026-2027. Les PDF du prof sont numérotés : « 1 
 **Examen écrit en janvier** (slide 4 de l'intro). En B1, rattrapage en juin et en août. Piège annoncé : la session de juin est trop chargée.
 
 **Forme de l'examen** : annoncée par Raji le 2026-12-21, puis confirmée par un **examen blanc** reçu le même jour (`raw/cours/actualite-economique/2026-12-21-examen-blanc.md`, 6 photos ; auteur ⚠️ à préciser). **2 h, /40.**
-- **Partie 1 : QCM /15.** 15 questions, notées **+1 / 0 / −0,25** : une mauvaise réponse coûte un quart de point, donc dans le doute on ne coche rien. Seule la grille est corrigée.
+- **Partie 1 : QCM /15.** 15 questions, notées **+1 / 0 / −0,25** : une mauvaise réponse coûte un quart de point. Calcul (Claude, pas le prof) : cocher au hasard entre 4 réponses rapporte en moyenne +0,06 point ; dès qu'une réponse est éliminée, cocher est nettement gagnant (+0,17 avec 3 restantes, +0,38 avec 2). Donc on coche presque toujours ; on ne laisse vide que si aucune réponse ne peut être éliminée et qu'on préfère ne pas risquer. Seule la grille est corrigée.
 - **Partie 2 : 3 questions ouvertes /15.** Schéma complet du **circuit économique mixte fermé** avec les institutions financières, chaque flux nommé et dit réel ou monétaire (/6). **Graphique de la transition démographique** avec axes, courbes et 4 phases (pré-transition, phase 1, phase 2, post-transition), puis le lien avec le vieillissement européen et 3 conséquences pour les finances publiques belges (/5). **Macro-environnement** d'une start-up liégeoise : 2 indicateurs économiques, 2 démographiques et 2 facteurs socioculturels, nommés précisément et justifiés (/4).
 - **Partie 3 : analyse de texte /10** sur la dette publique belge : besoin brut de financement contre déficit, effet boule de neige au refinancement des OLO, indexation et indice santé (UCM contre syndicats).
 - Calculs : détailler tout le raisonnement.
 
 **Notions de l'examen blanc absentes des chapitres déposés.** Depuis le 2026-12-21, couvertes par les slides 3.2 et 4 (slides seules, sans notes ni audio : ce qui a été dit à l'oral manque). Les cours après le 18-11 n'ont pas été reçus en notes ; le plan du cours (slide 5 de l'intro) annonce « Indicateurs économiques » et « Finances publiques ». Notions concernées : PIB en volume et en valeur, PIB et RNB, inflation, chômage naturel, indice santé et IPC, balance commerciale, rapport de dépendance des âgés, dépenses primaires, effet boule de neige, besoin brut de financement, OLO, indexation. Le dossier « Mission 10 milliards » (consigne dans `raw/`) couvre une partie des finances publiques.
+
+**Indice du prof, rapporté par Raji le 2026-12-21 : l'examen portera sur la génération Z** (« il a bien fait un clin d'œil »). Pas dans les enregistrements reçus. À prévoir : un cas pratique ou un texte centré sur la génération Z (macro-environnement : 2 indicateurs économiques, 2 démographiques, 2 socioculturels), comme la Q10 du QCM et la partie 2 Q3 de l'examen blanc. Voir chapitre 04.
 
 **Vu en classe = matière d'examen** (slide 3 de l'intro, « Attention ! Important »). Les cases vides des slides se remplissent à l'oral : les exemples vus en classe peuvent revenir à l'examen.
 
@@ -86,6 +88,8 @@ Bloc 1 Marketing · HELMo · 2026-2027. Les PDF du prof sont numérotés : « 1 
 - **2026-12-21 (suite)** : examen blanc reçu (6 photos, non fait par Raji), transcrit dans `raw/`. Phases renommées comme l'examen blanc : pré-transition, phase 1, phase 2, post-transition. Plan : le faire question par question, en commençant par la partie 2 Q2 (graphique de la transition). Question posée, en attente.
 - **2026-12-21 (suite)** : 3 PDF reçus (3.2, 4, 5), rangés dans `raw/` avec le texte extrait. Le PDF 5 donne le vrai graphique de la transition (slide 11) ; le PDF 4 tranche Q4 (A). Dernières notes de Raji : 2026-11-21. Question partie 2 Q2 reposée, en attente.
 - **2026-12-21 (suite)** : cours des générations reçu (notes + 2 transcripts), rangé en chapitre 04 « Le marketing générationnel », avec les consignes du travail de groupe. 15 doutes marqués. Question partie 2 Q2 toujours en attente.
+- **2026-12-21 (suite) — nouvelle façon de réviser, choisie par Raji** : on fait l'examen blanc ensemble, question par question, dans l'ordre. Pour chaque question : Claude explique la notion depuis le cours, donne la méthode pour répondre, puis Raji répond. Pas de révision du cours à part. Départ : QCM Q1. Corrigé au passage : « dans le doute on ne coche rien » était faux (voir § Forme de l'examen).
+- **Examen blanc, avancement** : QCM Q1 ✅ (B) · Q2 ✅ (C) · Q3 ✅ (C) · Q4 ❌ puis compris (A ; PIB, volume/valeur, 3 cas de calcul) · Q5 ✅ (B) · Q6 ✅ (C) · Q7 ✅ (C) · Q8 ✅ (B) · Q9 ✅ (C) · Q10 ✅ (B, génération Z ; récap génération Z donné depuis le ch. 04, la slide des traits manque : sans doute dans le PDF « 6. Travail de groupe »). En cours : Q11 (PIB et RNB).
 
 ## Points faibles
 
@@ -93,4 +97,5 @@ _Ce que Raji a raté en session d'apprentissage. Alimenté à chaque test. C'est
 
 | Notion | Chapitre | Raté le | Revu le |
 |---|---|---|---|
-| | | | |
+| PIB / RNB : la différence (« rien compris » deux fois ; d'abord la question elle-même, puis la notion) | dette publique et indicateurs (PDF 3.2 slide 26) | 2026-12-21 | |
+| PIB : la définition elle-même n'était pas connue (« je sais pas ce que veut dire PIB, production »), puis PIB en valeur / PIB en volume (l'inflation est déjà retirée du volume) — QCM Q4 de l'examen blanc | indicateurs économiques (PDF 4 slide 5, PDF 3.2 slide 23) | 2026-12-21 | |
