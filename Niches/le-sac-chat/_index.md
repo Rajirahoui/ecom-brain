@@ -6,19 +6,20 @@ statut: live
 etape: 9
 etape_suivante: "brancher le robot Instagram sur moments.json"
 store: le-sac-chat.com
-pilote_operationnel: "vault Obsidian Google (robot quotidien : article, backlink, Pinterest, Instagram)"
-marche: FR
-updated: 2026-10-19
+pilote_operationnel: "PC Windows : boutique, blog et indexation (depuis le 2026-12-23) ; Mac, vault Obsidian Google : liens payants, Pinterest, Instagram"
+marche: FR/BE/CH/LU/CA
+updated: 2026-12-23
 tags: [niche, chat, instagram, contenu]
 ---
 
 # le-sac-chat — banque de contenu Instagram
 
-> [!important] Ce dossier ne pilote pas le store
-> `le-sac-chat.com` tourne depuis le vault `Obsidian Google` : SEO, netlinking,
-> blog quotidien, Pinterest, Instagram, affiliation. **Rien n'a été déplacé de
-> là-bas.** Ecom Brain ne porte ici que la **matière de contenu** extraite le
-> 2026-09-11, et les scripts qui la régénèrent.
+> [!important] Le blog se fait sur le PC Windows depuis le 2026-12-23 (ordre de Raji)
+> Sujets, textes, publication, correction des anciens articles et indexation : PC Windows,
+> dossier `blog/`. Le Mac applique `blog/Message au Mac — 2026-12-23.md`.
+> Netlinking, Pinterest, Instagram et affiliation restent dans le vault `Obsidian Google`.
+> Ce dossier porte aussi la **matière de contenu** extraite le 2026-09-11, et les scripts
+> qui la régénèrent.
 
 ## Ce qu'il y a dedans
 
